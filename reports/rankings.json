@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T11:56:17.539587+08:00",
+  "generatedAt": "2026-12-11T06:28:46.424467+08:00",
   "boards": [
     {
       "id": "aa-video",
@@ -15,36 +15,36 @@
         {
           "rank": 1,
           "model": "Agnes Video 3.0 Preview",
-          "score": 1178.0,
-          "interval": "1178 ±13 95% interval 1165 to 1191",
-          "votes": "6,362",
+          "score": 1176.0,
+          "interval": "1176 ±12 95% interval 1164 to 1188",
+          "votes": "6,611",
           "release": "-",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 2,
           "model": "Utopai X",
-          "score": 1172.0,
-          "interval": "1172 ±12 95% interval 1160 to 1184",
-          "votes": "9,161",
+          "score": 1173.0,
+          "interval": "1173 ±12 95% interval 1161 to 1185",
+          "votes": "9,434",
           "release": "Sep 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 3,
           "model": "Wan 3.0",
-          "score": 1172.0,
-          "interval": "1172 ±11 95% interval 1161 to 1183",
-          "votes": "9,841",
+          "score": 1171.0,
+          "interval": "1171 ±11 95% interval 1160 to 1182",
+          "votes": "10,123",
           "release": "Aug 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 4,
           "model": "MiniMax H3 (768p)",
-          "score": 1163.0,
-          "interval": "1163 ±11 95% interval 1152 to 1174",
-          "votes": "9,969",
+          "score": 1162.0,
+          "interval": "1162 ±11 95% interval 1151 to 1173",
+          "votes": "10,220",
           "release": "Jul 2026",
           "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
         },
@@ -53,142 +53,142 @@
           "model": "Hyperflow H3",
           "score": 1156.0,
           "interval": "1156 ±12 95% interval 1144 to 1168",
-          "votes": "6,576",
+          "votes": "6,853",
           "release": "Sep 2026",
           "url": "https://huggingface.co/videorebirth/hyperflow"
         },
         {
           "rank": 6,
           "model": "Dreamina Seedance 2.5",
-          "score": 1151.0,
-          "interval": "1151 ±11 95% interval 1140 to 1162",
-          "votes": "9,833",
+          "score": 1150.0,
+          "interval": "1150 ±11 95% interval 1139 to 1161",
+          "votes": "10,101",
           "release": "Jul 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 7,
-          "model": "FLUX 3 Max",
-          "score": 1151.0,
-          "interval": "1151 ±13 95% interval 1138 to 1164",
-          "votes": "6,288",
-          "release": "Oct 2026",
-          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
-        },
-        {
-          "rank": 8,
-          "model": "Gemini Omni Flash 1.2",
+          "model": "MAGI-2",
           "score": 1150.0,
           "interval": "1150 ±12 95% interval 1138 to 1162",
-          "votes": "7,318",
+          "votes": "6,326",
           "release": "Nov 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
+          "rank": 8,
+          "model": "FLUX 3 Max",
+          "score": 1150.0,
+          "interval": "1150 ±12 95% interval 1138 to 1162",
+          "votes": "6,538",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
           "rank": 9,
-          "model": "MAGI-2",
+          "model": "Gemini Omni Flash 1.2",
           "score": 1149.0,
-          "interval": "1149 ±13 95% interval 1136 to 1162",
-          "votes": "6,056",
+          "interval": "1149 ±12 95% interval 1137 to 1161",
+          "votes": "7,600",
           "release": "Nov 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 10,
-          "model": "MiniMax H3 Max",
-          "score": 1147.0,
-          "interval": "1147 ±13 95% interval 1134 to 1160",
-          "votes": "6,278",
-          "release": "Aug 2026",
+          "model": "HeyGen Video 1",
+          "score": 1148.0,
+          "interval": "1148 ±11 95% interval 1137 to 1159",
+          "votes": "9,191",
+          "release": "Oct 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 11,
-          "model": "HeyGen Video 1",
+          "model": "MiniMax H3 Max",
           "score": 1147.0,
-          "interval": "1147 ±11 95% interval 1136 to 1158",
-          "votes": "8,936",
-          "release": "Oct 2026",
+          "interval": "1147 ±12 95% interval 1135 to 1159",
+          "votes": "6,551",
+          "release": "Aug 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 12,
           "model": "Kling 4.0",
-          "score": 1143.0,
-          "interval": "1143 ±14 95% interval 1129 to 1157",
-          "votes": "4,551",
+          "score": 1144.0,
+          "interval": "1144 ±13 95% interval 1131 to 1157",
+          "votes": "4,825",
           "release": "Oct 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 13,
           "model": "FLUX 3",
-          "score": 1137.0,
-          "interval": "1137 ±11 95% interval 1126 to 1148",
-          "votes": "8,942",
+          "score": 1138.0,
+          "interval": "1138 ±11 95% interval 1127 to 1149",
+          "votes": "9,206",
           "release": "Jul 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 14,
-          "model": "Dreamina Seedance 2.0",
+          "model": "SkyReels V4",
           "score": 1134.0,
-          "interval": "1134 ±11 95% interval 1123 to 1145",
-          "votes": "8,889",
+          "interval": "1134 ±12 95% interval 1122 to 1146",
+          "votes": "7,537",
           "release": "Mar 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 15,
-          "model": "SkyReels V4",
+          "model": "Dreamina Seedance 2.0",
           "score": 1133.0,
-          "interval": "1133 ±12 95% interval 1121 to 1145",
-          "votes": "7,238",
+          "interval": "1133 ±11 95% interval 1122 to 1144",
+          "votes": "9,140",
           "release": "Mar 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 16,
           "model": "P-Video-2-Pro",
-          "score": 1129.0,
-          "interval": "1129 ±13 95% interval 1116 to 1142",
-          "votes": "5,810",
+          "score": 1128.0,
+          "interval": "1128 ±12 95% interval 1116 to 1140",
+          "votes": "6,060",
           "release": "Sep 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 17,
-          "model": "Dreamina Seedance 2.5 Flash (720p)",
+          "model": "Pika H3 Flex",
           "score": 1121.0,
-          "interval": "1121 ±14 95% interval 1107 to 1135",
-          "votes": "3,938",
-          "release": "Nov 2026",
-          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+          "interval": "1121 ±12 95% interval 1109 to 1133",
+          "votes": "7,083",
+          "release": "Oct 2026",
+          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
         },
         {
           "rank": 18,
           "model": "Gemini Omni Flash 1.1",
-          "score": 1121.0,
-          "interval": "1121 ±11 95% interval 1110 to 1132",
-          "votes": "10,270",
+          "score": 1120.0,
+          "interval": "1120 ±11 95% interval 1109 to 1131",
+          "votes": "10,526",
           "release": "Aug 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 19,
-          "model": "Pika H3 Flex",
-          "score": 1120.0,
-          "interval": "1120 ±12 95% interval 1108 to 1132",
-          "votes": "6,815",
-          "release": "Oct 2026",
-          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
+          "model": "Dreamina Seedance 2.5 Flash (720p)",
+          "score": 1119.0,
+          "interval": "1119 ±14 95% interval 1105 to 1133",
+          "votes": "4,225",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 20,
           "model": "Agnes-Video-2.5",
-          "score": 1068.0,
-          "interval": "1068 ±12 95% interval 1056 to 1080",
-          "votes": "7,703",
+          "score": 1067.0,
+          "interval": "1067 ±12 95% interval 1055 to 1079",
+          "votes": "7,968",
           "release": "Aug 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -197,34 +197,34 @@
           "model": "Grok Imagine Video 1.5",
           "score": 1050.0,
           "interval": "1050 ±12 95% interval 1038 to 1062",
-          "votes": "7,829",
+          "votes": "8,112",
           "release": "May 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 22,
           "model": "HappyHorse-1.1",
-          "score": 1047.0,
-          "interval": "1047 ±12 95% interval 1035 to 1059",
-          "votes": "9,252",
+          "score": 1046.0,
+          "interval": "1046 ±11 95% interval 1035 to 1057",
+          "votes": "9,518",
           "release": "Jun 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 23,
           "model": "PixVerse V6 Max",
-          "score": 1040.0,
-          "interval": "1040 ±14 95% interval 1026 to 1054",
-          "votes": "4,104",
+          "score": 1041.0,
+          "interval": "1041 ±14 95% interval 1027 to 1055",
+          "votes": "4,351",
           "release": "Oct 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 24,
           "model": "MAGI-2 Preview",
-          "score": 1038.0,
-          "interval": "1038 ±11 95% interval 1027 to 1049",
-          "votes": "9,355",
+          "score": 1036.0,
+          "interval": "1036 ±11 95% interval 1025 to 1047",
+          "votes": "9,637",
           "release": "Sep 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -233,25 +233,25 @@
           "model": "Wan2.7-260612",
           "score": 1032.0,
           "interval": "1032 ±12 95% interval 1020 to 1044",
-          "votes": "8,481",
+          "votes": "8,742",
           "release": "Jun 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 26,
           "model": "HappyHorse-1.0",
-          "score": 1031.0,
-          "interval": "1031 ±12 95% interval 1019 to 1043",
-          "votes": "7,640",
+          "score": 1030.0,
+          "interval": "1030 ±12 95% interval 1018 to 1042",
+          "votes": "7,903",
           "release": "Apr 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 27,
           "model": "Kling 3.0 Omni 1080p (Pro)",
-          "score": 1013.0,
-          "interval": "1013 ±12 95% interval 1001 to 1025",
-          "votes": "7,408",
+          "score": 1012.0,
+          "interval": "1012 ±12 95% interval 1000 to 1024",
+          "votes": "7,657",
           "release": "Feb 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -260,7 +260,7 @@
           "model": "Kling 3.0 1080p (Pro)",
           "score": 1000.0,
           "interval": "1000 Anchor Fixed at 1000 as the reference point for this board's Elo scale.",
-          "votes": "8,627",
+          "votes": "8,891",
           "release": "Feb 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -269,7 +269,7 @@
           "model": "Grok Imagine Video 1.5 Lite",
           "score": 989.0,
           "interval": "989 ±11 95% interval 978 to 1000",
-          "votes": "10,018",
+          "votes": "10,325",
           "release": "Aug 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -278,25 +278,25 @@
           "model": "PixVerse V6",
           "score": 976.0,
           "interval": "976 ±14 95% interval 962 to 990",
-          "votes": "4,278",
+          "votes": "4,521",
           "release": "Mar 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 31,
           "model": "Veo 3.1",
-          "score": 962.0,
-          "interval": "962 ±12 95% interval 950 to 974",
-          "votes": "7,060",
+          "score": 963.0,
+          "interval": "963 ±12 95% interval 951 to 975",
+          "votes": "7,322",
           "release": "Jan 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 32,
           "model": "Veo 3.1 Lite",
-          "score": 953.0,
-          "interval": "953 ±13 95% interval 940 to 966",
-          "votes": "7,000",
+          "score": 954.0,
+          "interval": "954 ±12 95% interval 942 to 966",
+          "votes": "7,267",
           "release": "Mar 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -305,43 +305,43 @@
           "model": "Veo 3.1 Fast",
           "score": 952.0,
           "interval": "952 ±12 95% interval 940 to 964",
-          "votes": "8,002",
+          "votes": "8,264",
           "release": "Jan 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 34,
           "model": "LTX-2.5 Fast",
-          "score": 936.0,
-          "interval": "936 ±13 95% interval 923 to 949",
-          "votes": "6,913",
+          "score": 935.0,
+          "interval": "935 ±13 95% interval 922 to 948",
+          "votes": "7,165",
           "release": "Aug 2026",
           "url": "https://huggingface.co/Lightricks/LTX-2.5"
         },
         {
           "rank": 35,
-          "model": "Vidu Q3 Pro",
+          "model": "LTX-2.5 Pro",
           "score": 932.0,
-          "interval": "932 ±12 95% interval 920 to 944",
-          "votes": "7,714",
-          "release": "Jan 2026",
-          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+          "interval": "932 ±13 95% interval 919 to 945",
+          "votes": "7,044",
+          "release": "Aug 2026",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
         },
         {
           "rank": 36,
-          "model": "LTX-2.5 Pro",
+          "model": "Vidu Q3 Pro",
           "score": 931.0,
-          "interval": "931 ±13 95% interval 918 to 944",
-          "votes": "6,773",
-          "release": "Aug 2026",
-          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+          "interval": "931 ±12 95% interval 919 to 943",
+          "votes": "7,974",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
         {
           "rank": 37,
           "model": "Vidu Q3 Turbo",
           "score": 904.0,
           "interval": "904 ±13 95% interval 891 to 917",
-          "votes": "7,328",
+          "votes": "7,561",
           "release": "Feb 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         },
@@ -350,16 +350,16 @@
           "model": "LTX-2.3 Pro",
           "score": 881.0,
           "interval": "881 ±13 95% interval 868 to 894",
-          "votes": "7,335",
+          "votes": "7,625",
           "release": "Mar 2026",
           "url": "https://huggingface.co/Lightricks/LTX-2.3"
         },
         {
           "rank": 39,
           "model": "LTX-2.3 Fast",
-          "score": 829.0,
-          "interval": "829 ±14 95% interval 815 to 843",
-          "votes": "7,071",
+          "score": 828.0,
+          "interval": "828 ±14 95% interval 814 to 842",
+          "votes": "7,362",
           "release": "Mar 2026",
           "url": "https://huggingface.co/Lightricks/LTX-2.3"
         },
@@ -368,13 +368,13 @@
           "model": "Boreal",
           "score": 827.0,
           "interval": "827 ±14 95% interval 813 to 841",
-          "votes": "6,766",
+          "votes": "7,046",
           "release": "Sep 2026",
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
-      "contentHash": "e24464d4787172ea5a3d98836a58e46fce661abe2721293b97bb021bd54ae1fe",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
+      "contentHash": "7aa3a868ea4bdcac1fd0accdc8400893cdf8968eae5b1d8cda2581b42640a4a2",
       "status": "ok"
     },
     {
@@ -540,7 +540,7 @@
           "access": "Open weights"
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "contentHash": "d0139c9a6c5beebcde447ab4a9b76fe90d907a648d2feedd8ec2dbe99980285b",
       "status": "ok"
     },
@@ -647,7 +647,7 @@
           "access": "Open weights"
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "contentHash": "d0139c9a6c5beebcde447ab4a9b76fe90d907a648d2feedd8ec2dbe99980285b",
       "status": "ok"
     },
@@ -1050,7 +1050,7 @@
           "rank": 35
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "contentHash": "a1c51fa9e6f1d4970f58293f4f648dda890a68d987f48b21ab8e61e0542adff3",
       "status": "ok"
     },
@@ -1453,7 +1453,7 @@
           "rank": 35
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "contentHash": "a1c51fa9e6f1d4970f58293f4f648dda890a68d987f48b21ab8e61e0542adff3",
       "status": "ok"
     },
@@ -1925,8 +1925,8 @@
           "rank": 76
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
-      "contentHash": "49aeac9e73858ac53dd1a43c35522c8b6b758c20b8d282f51e5acad33c09aa2d",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
+      "contentHash": "25eb4e30a6328de7cb602199c31b6fbf4044a1ae3f6e4fc94b28e81053e43ce8",
       "status": "ok"
     },
     {
@@ -3030,8 +3030,8 @@
           "url": "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT"
         }
       ],
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
-      "contentHash": "a889b9708ccface475a43907291cbcc7878aab14e162b3d0191103f42d8969ee",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
+      "contentHash": "a1072908187d8e1601df6ae4942c79bf9bfdce8af06dd9731631f2f56758faea",
       "status": "ok"
     }
   ],
@@ -3039,31 +3039,31 @@
     {
       "name": "Artificial Analysis",
       "ok": true,
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "rows": 40
     },
     {
       "name": "Music Arena",
       "ok": true,
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "rows": 24
     },
     {
       "name": "WorldScore",
       "ok": true,
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "rows": 70
     },
     {
       "name": "Artificial Analysis LLM",
       "ok": true,
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "rows": 76
     },
     {
       "name": "Artificial Analysis Image",
       "ok": true,
-      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "retrievedAt": "2026-12-11T06:28:46.424467+08:00",
       "rows": 121
     }
   ]
