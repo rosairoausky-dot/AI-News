@@ -1,0 +1,1842 @@
+{
+  "note": "模型家族覆盖基线；型号仅为可追溯参考，不宣称最新或穷尽。",
+  "projects": [
+    {
+      "id": "openai-gpt",
+      "domain": "llm",
+      "company": "OpenAI",
+      "project": "GPT / o 系列",
+      "region": "US",
+      "hf": "",
+      "paper": "2303.08774",
+      "description": "通用语言与推理模型家族；闭源 API 和 ChatGPT 产品并存。技术报告不能替代当前型号、价格或团队核验。",
+      "products": [
+        "GPT 系列",
+        "o 系列",
+        "ChatGPT",
+        "OpenAI API"
+      ],
+      "capabilities": [
+        "通用对话",
+        "推理",
+        "工具调用"
+      ],
+      "official": "https://openai.com/research/"
+    },
+    {
+      "id": "anthropic-claude",
+      "domain": "llm",
+      "company": "Anthropic",
+      "project": "Claude",
+      "region": "US",
+      "hf": "",
+      "paper": "2212.08073",
+      "description": "Claude 对话与推理产品家族；Constitutional AI 为相关历史研究文献，不等于当前闭源模型的完整架构披露。",
+      "products": [
+        "Claude",
+        "Claude API",
+        "Claude Code（应用）"
+      ],
+      "capabilities": [
+        "对话",
+        "代码",
+        "工具调用"
+      ],
+      "official": "https://www.anthropic.com/research"
+    },
+    {
+      "id": "google-gemini",
+      "domain": "llm",
+      "company": "Google DeepMind",
+      "project": "Gemini",
+      "region": "US",
+      "hf": "",
+      "paper": "2312.11805",
+      "description": "原生多模态语言模型家族，覆盖对话、长上下文和工具使用；下列报告是明确日期的研究基线。",
+      "products": [
+        "Gemini",
+        "Gemini API",
+        "Google AI Studio"
+      ],
+      "capabilities": [
+        "长上下文",
+        "多模态",
+        "推理"
+      ],
+      "official": "https://deepmind.google/models/gemini/"
+    },
+    {
+      "id": "qwen-llm",
+      "domain": "llm",
+      "company": "阿里巴巴 Qwen",
+      "project": "Qwen / 通义千问",
+      "region": "CN",
+      "hf": "Qwen/Qwen3-8B",
+      "paper": "2505.09388",
+      "description": "Qwen 开放模型家族，覆盖稠密/MoE 与思考模式；模型卡与技术报告为版本级依据。",
+      "products": [
+        "Qwen3",
+        "通义千问",
+        "Qwen API"
+      ],
+      "capabilities": [
+        "开放权重",
+        "推理",
+        "多语言"
+      ],
+      "official": ""
+    },
+    {
+      "id": "deepseek-llm",
+      "domain": "llm",
+      "company": "DeepSeek / 深度求索",
+      "project": "DeepSeek V3 / R1",
+      "region": "CN",
+      "hf": "deepseek-ai/DeepSeek-R1",
+      "paper": "2501.12948",
+      "description": "MoE 语言与强化学习推理路线；R1 和 V3 是不同研究节点，蒸馏模型与原模型分开识别。",
+      "products": [
+        "DeepSeek-V3",
+        "DeepSeek-R1",
+        "DeepSeek API",
+        "蒸馏模型"
+      ],
+      "capabilities": [
+        "MoE",
+        "推理",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "meta-llama",
+      "domain": "llm",
+      "company": "Meta",
+      "project": "Llama",
+      "region": "US",
+      "hf": "meta-llama/Llama-3.3-70B-Instruct",
+      "paper": "2407.21783",
+      "description": "Llama 开放权重语言模型家族；权重可得不等于无条件开源，具体许可看模型卡。",
+      "products": [
+        "Llama 3.x",
+        "Llama Stack"
+      ],
+      "capabilities": [
+        "开放权重",
+        "多语言",
+        "对话"
+      ],
+      "official": ""
+    },
+    {
+      "id": "mistral-llm",
+      "domain": "llm",
+      "company": "Mistral AI",
+      "project": "Mistral / Mixtral",
+      "region": "FR",
+      "hf": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+      "paper": "2401.04088",
+      "description": "欧洲模型创业公司，覆盖稠密、MoE 与 API；Mixtral 论文为历史技术路线，不代表全部现售模型。",
+      "products": [
+        "Mistral Small",
+        "Mistral Large",
+        "Mixtral",
+        "Le Chat"
+      ],
+      "capabilities": [
+        "开放权重",
+        "MoE",
+        "企业"
+      ],
+      "official": ""
+    },
+    {
+      "id": "zhipu-glm",
+      "domain": "llm",
+      "company": "智谱 AI / 清华 KEG",
+      "project": "GLM / 智谱清言",
+      "region": "CN",
+      "hf": "THUDM/GLM-4-9B-Chat",
+      "paper": "2406.12793",
+      "description": "GLM 语言模型与 API 产品；开放模型报告提供作者关系，不能直接推断当期商业模型团队。",
+      "products": [
+        "GLM",
+        "智谱清言",
+        "BigModel API"
+      ],
+      "capabilities": [
+        "开放权重",
+        "工具调用",
+        "中文"
+      ],
+      "official": ""
+    },
+    {
+      "id": "moonshot-kimi",
+      "domain": "llm",
+      "company": "月之暗面 Moonshot AI",
+      "project": "Kimi",
+      "region": "CN",
+      "hf": "moonshotai/Kimi-K2-Instruct",
+      "paper": "2507.20534",
+      "description": "Kimi 长上下文与 MoE 模型家族；K2 技术报告用于核对具体训练和工具调用路线。",
+      "products": [
+        "Kimi",
+        "Kimi K2",
+        "Moonshot API"
+      ],
+      "capabilities": [
+        "MoE",
+        "工具调用",
+        "长上下文"
+      ],
+      "official": ""
+    },
+    {
+      "id": "minimax-llm",
+      "domain": "llm",
+      "company": "MiniMax",
+      "project": "MiniMax M 系列",
+      "region": "CN",
+      "hf": "MiniMaxAI/MiniMax-M1-80k",
+      "paper": "2506.13585",
+      "description": "MiniMax 长上下文混合注意力推理路线；此档案与原有音乐/视频产品档案分开。",
+      "products": [
+        "MiniMax M1",
+        "MiniMax API"
+      ],
+      "capabilities": [
+        "混合注意力",
+        "长上下文",
+        "推理"
+      ],
+      "official": ""
+    },
+    {
+      "id": "bytedance-doubao",
+      "domain": "llm",
+      "company": "字节跳动 ByteDance Seed",
+      "project": "Doubao / 豆包",
+      "region": "CN",
+      "hf": "",
+      "paper": "",
+      "description": "豆包对话与企业 API 模型产品线；未取得可核验的项目级算法人员名单，不能将公司管理层补作算法负责人。",
+      "products": [
+        "豆包",
+        "火山方舟",
+        "Doubao API"
+      ],
+      "capabilities": [
+        "中文",
+        "API",
+        "多模态"
+      ],
+      "official": "https://seed.bytedance.com/"
+    },
+    {
+      "id": "tencent-hunyuan-llm",
+      "domain": "llm",
+      "company": "腾讯 Tencent",
+      "project": "Hunyuan / 混元语言模型",
+      "region": "CN",
+      "hf": "tencent/Hunyuan-A13B-Instruct",
+      "paper": "",
+      "description": "混元语言模型家族，A13B 为已选取的开放 MoE 参考型号；与混元视频和图像模型分开记录。",
+      "products": [
+        "混元语言模型",
+        "Hunyuan-A13B",
+        "腾讯云 API"
+      ],
+      "capabilities": [
+        "MoE",
+        "开放权重",
+        "中文"
+      ],
+      "official": ""
+    },
+    {
+      "id": "baidu-ernie",
+      "domain": "llm",
+      "company": "百度 Baidu",
+      "project": "ERNIE / 文心",
+      "region": "CN",
+      "hf": "baidu/ERNIE-4.5-21B-A3B-PT",
+      "paper": "",
+      "description": "文心语言与多模态模型家族，开放权重与商业平台版本分别识别；模型卡作为所列版本入口。",
+      "products": [
+        "ERNIE 4.5",
+        "文心一言",
+        "百度智能云千帆"
+      ],
+      "capabilities": [
+        "MoE",
+        "中文",
+        "多模态"
+      ],
+      "official": ""
+    },
+    {
+      "id": "01ai-yi",
+      "domain": "llm",
+      "company": "零一万物 01.AI",
+      "project": "Yi",
+      "region": "CN",
+      "hf": "01-ai/Yi-1.5-9B-Chat",
+      "paper": "2403.04652",
+      "description": "中英双语开放模型家族；Yi 技术报告为历史贡献记录，不据此断言公司当前业务和任职状态。",
+      "products": [
+        "Yi",
+        "Yi-1.5"
+      ],
+      "capabilities": [
+        "中英双语",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "shanghai-internlm",
+      "domain": "llm",
+      "company": "上海人工智能实验室",
+      "project": "InternLM / 书生浦语",
+      "region": "CN",
+      "hf": "internlm/internlm2_5-7b-chat",
+      "paper": "2403.17297",
+      "description": "开放语言模型、推理部署与工具链生态；InternLM2 报告为版本化研究基线。",
+      "products": [
+        "InternLM",
+        "InternLM2.5",
+        "LMDeploy"
+      ],
+      "capabilities": [
+        "开放权重",
+        "中文",
+        "工具链"
+      ],
+      "official": ""
+    },
+    {
+      "id": "allenai-olmo",
+      "domain": "llm",
+      "company": "Allen Institute for AI (Ai2)",
+      "project": "OLMo",
+      "region": "US",
+      "hf": "allenai/OLMo-2-1124-7B-Instruct",
+      "paper": "2402.00838",
+      "description": "强调训练数据、代码和权重开放的语言模型研究路线；检查各版本发布范围。",
+      "products": [
+        "OLMo",
+        "OLMo 2",
+        "Dolma"
+      ],
+      "capabilities": [
+        "开放训练",
+        "研究复现"
+      ],
+      "official": ""
+    },
+    {
+      "id": "tii-falcon",
+      "domain": "llm",
+      "company": "Technology Innovation Institute",
+      "project": "Falcon",
+      "region": "AE",
+      "hf": "tiiuae/Falcon3-7B-Instruct",
+      "paper": "2306.01116",
+      "description": "阿联酋 TII 的开放语言模型家族；RefinedWeb 是相关训练数据研究，不是当前型号的全部说明。",
+      "products": [
+        "Falcon",
+        "Falcon3"
+      ],
+      "capabilities": [
+        "开放权重",
+        "多语言"
+      ],
+      "official": ""
+    },
+    {
+      "id": "ibm-granite",
+      "domain": "llm",
+      "company": "IBM Research",
+      "project": "Granite",
+      "region": "US",
+      "hf": "ibm-granite/granite-3.3-8b-instruct",
+      "paper": "2405.04324",
+      "description": "企业场景开放模型与代码模型家族；所列参考论文为 Granite Code 历史研究，不能套为所有语言型号的负责人。",
+      "products": [
+        "Granite",
+        "watsonx.ai"
+      ],
+      "capabilities": [
+        "企业",
+        "开放权重",
+        "RAG"
+      ],
+      "official": ""
+    },
+    {
+      "id": "qwen-vl",
+      "domain": "multimodal",
+      "company": "阿里巴巴 Qwen",
+      "project": "Qwen VL / Omni",
+      "region": "CN",
+      "hf": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "paper": "2502.13923",
+      "description": "视觉语言模型，关注图文理解、定位、文档与视频输入；Omni 作为跨语音业务的相关家族。",
+      "products": [
+        "Qwen2.5-VL",
+        "Qwen VL",
+        "Qwen Omni"
+      ],
+      "capabilities": [
+        "视觉理解",
+        "OCR",
+        "视频理解"
+      ],
+      "official": ""
+    },
+    {
+      "id": "internvl",
+      "domain": "multimodal",
+      "company": "上海人工智能实验室 / OpenGVLab",
+      "project": "InternVL",
+      "region": "CN",
+      "hf": "OpenGVLab/InternVL3-8B",
+      "paper": "2504.10479",
+      "description": "开放视觉语言模型，连接视觉编码器与语言模型，覆盖文档、图像与视频理解。",
+      "products": [
+        "InternVL",
+        "InternVL3"
+      ],
+      "capabilities": [
+        "视觉理解",
+        "OCR",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "llava",
+      "domain": "multimodal",
+      "company": "LLaVA 研究团队",
+      "project": "LLaVA / LLaVA-NeXT",
+      "region": "US",
+      "hf": "llava-hf/llava-1.5-7b-hf",
+      "paper": "2304.08485",
+      "description": "视觉指令微调代表性开放研究项目；不同 LLaVA 变体不视为同一发布版本。",
+      "products": [
+        "LLaVA",
+        "LLaVA-NeXT",
+        "LLaVA-OneVision"
+      ],
+      "capabilities": [
+        "视觉指令微调",
+        "开放研究"
+      ],
+      "official": ""
+    },
+    {
+      "id": "allenai-molmo",
+      "domain": "multimodal",
+      "company": "Allen Institute for AI (Ai2)",
+      "project": "Molmo",
+      "region": "US",
+      "hf": "allenai/Molmo-7B-D-0924",
+      "paper": "2409.17146",
+      "description": "开放视觉语言研究，包含图像描述、视觉问答和指向能力；具体开放范围看项目资料。",
+      "products": [
+        "Molmo",
+        "PixMo 数据"
+      ],
+      "capabilities": [
+        "视觉定位",
+        "视觉问答"
+      ],
+      "official": ""
+    },
+    {
+      "id": "mistral-pixtral",
+      "domain": "multimodal",
+      "company": "Mistral AI",
+      "project": "Pixtral",
+      "region": "FR",
+      "hf": "mistralai/Pixtral-12B-2409",
+      "paper": "",
+      "description": "图像与文本输入的视觉语言模型，支持多图理解；此条以模型卡为据，未补写不存在的独立论文。",
+      "products": [
+        "Pixtral 12B",
+        "Pixtral Large"
+      ],
+      "capabilities": [
+        "视觉理解",
+        "多图",
+        "API"
+      ],
+      "official": ""
+    },
+    {
+      "id": "hf-idefics",
+      "domain": "multimodal",
+      "company": "Hugging Face",
+      "project": "Idefics / SmolVLM",
+      "region": "FR / US",
+      "hf": "HuggingFaceM4/Idefics3-8B-Llama3",
+      "paper": "2408.12637",
+      "description": "开放视觉语言模型路线，覆盖文档理解与小型多模态模型；论文以原题和作者元数据展示。",
+      "products": [
+        "Idefics3",
+        "SmolVLM"
+      ],
+      "capabilities": [
+        "视觉理解",
+        "文档",
+        "小模型"
+      ],
+      "official": ""
+    },
+    {
+      "id": "openbmb-minicpmv",
+      "domain": "multimodal",
+      "company": "面壁智能 / OpenBMB",
+      "project": "MiniCPM-V",
+      "region": "CN",
+      "hf": "openbmb/MiniCPM-V-2_6",
+      "paper": "2408.01800",
+      "description": "面向端侧部署的视觉语言模型研究，覆盖 OCR、多图和视频理解。",
+      "products": [
+        "MiniCPM-V",
+        "MiniCPM-o"
+      ],
+      "capabilities": [
+        "端侧",
+        "OCR",
+        "多模态"
+      ],
+      "official": ""
+    },
+    {
+      "id": "zhipu-glmv",
+      "domain": "multimodal",
+      "company": "智谱 AI / 清华 KEG",
+      "project": "GLM-4V",
+      "region": "CN",
+      "hf": "THUDM/glm-4v-9b",
+      "paper": "2406.12793",
+      "description": "GLM 系列视觉语言模型，图像理解和多轮对话；此条与语言模型产品共享机构但分别归档。",
+      "products": [
+        "GLM-4V",
+        "GLM 视觉 API"
+      ],
+      "capabilities": [
+        "视觉理解",
+        "中文"
+      ],
+      "official": ""
+    },
+    {
+      "id": "bfl-flux",
+      "domain": "image",
+      "company": "Black Forest Labs",
+      "project": "FLUX",
+      "region": "DE",
+      "hf": "black-forest-labs/FLUX.1-schnell",
+      "paper": "",
+      "description": "流匹配图像生成模型家族，开放与商业产品的许可证/使用条件不同；以具体型号模型卡为据。",
+      "products": [
+        "FLUX.1 schnell",
+        "FLUX.1 dev",
+        "FLUX 图像 API"
+      ],
+      "capabilities": [
+        "文生图",
+        "流匹配",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "stability-image",
+      "domain": "image",
+      "company": "Stability AI",
+      "project": "Stable Diffusion",
+      "region": "GB",
+      "hf": "stabilityai/stable-diffusion-3.5-large",
+      "paper": "2403.03206",
+      "description": "扩散/流匹配图像生成家族；多模态扩散 Transformer 论文为 SD3 技术节点。",
+      "products": [
+        "Stable Diffusion XL",
+        "SD3 / SD3.5",
+        "Stable Image API"
+      ],
+      "capabilities": [
+        "文生图",
+        "编辑",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "openai-image",
+      "domain": "image",
+      "company": "OpenAI",
+      "project": "DALL·E / GPT 图像生成",
+      "region": "US",
+      "hf": "",
+      "paper": "",
+      "description": "OpenAI 图像生成产品家族；DALL·E 3 的历史研究不代表 GPT 图像产品当前架构已完全披露。",
+      "products": [
+        "DALL·E",
+        "GPT 图像生成",
+        "Images API"
+      ],
+      "capabilities": [
+        "文生图",
+        "编辑",
+        "API"
+      ],
+      "official": "https://openai.com/index/dall-e-3/"
+    },
+    {
+      "id": "midjourney-image",
+      "domain": "image",
+      "company": "Midjourney",
+      "project": "Midjourney",
+      "region": "US",
+      "hf": "",
+      "paper": "",
+      "description": "商业图像创作平台；未取得公开的完整算法报告与算法负责人名单，不将创始人等同于算法负责人。",
+      "products": [
+        "Midjourney",
+        "图像创作与编辑"
+      ],
+      "capabilities": [
+        "文生图",
+        "创作平台"
+      ],
+      "official": "https://www.midjourney.com/"
+    },
+    {
+      "id": "google-imagen",
+      "domain": "image",
+      "company": "Google DeepMind",
+      "project": "Imagen",
+      "region": "US",
+      "hf": "",
+      "paper": "2205.11487",
+      "description": "文本条件图像生成研究与 API 产品家族；Imagen 原始论文用于展示历史技术贡献。",
+      "products": [
+        "Imagen",
+        "Vertex AI 图像服务"
+      ],
+      "capabilities": [
+        "文生图",
+        "API"
+      ],
+      "official": "https://deepmind.google/models/imagen/"
+    },
+    {
+      "id": "ideogram-image",
+      "domain": "image",
+      "company": "Ideogram",
+      "project": "Ideogram",
+      "region": "CA",
+      "hf": "",
+      "paper": "",
+      "description": "聚焦文字排版和设计可控性的商业图像生成产品；算法人员与现任职务未公开核验。",
+      "products": [
+        "Ideogram",
+        "Canvas",
+        "Ideogram API"
+      ],
+      "capabilities": [
+        "图中文字",
+        "设计",
+        "API"
+      ],
+      "official": "https://ideogram.ai/"
+    },
+    {
+      "id": "tencent-hunyuanimage",
+      "domain": "image",
+      "company": "腾讯 Tencent",
+      "project": "HunyuanImage / 混元图像",
+      "region": "CN",
+      "hf": "Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers",
+      "paper": "2405.08748",
+      "description": "中文理解与双语文生图路线，HunyuanDiT 为开放参考；不要将其当作所有混元图像版本的架构。",
+      "products": [
+        "HunyuanDiT",
+        "混元图像"
+      ],
+      "capabilities": [
+        "文生图",
+        "中文",
+        "DiT"
+      ],
+      "official": ""
+    },
+    {
+      "id": "kuaishou-kolors",
+      "domain": "image",
+      "company": "快手 Kwai",
+      "project": "Kolors / 可图",
+      "region": "CN",
+      "hf": "Kwai-Kolors/Kolors",
+      "paper": "",
+      "description": "中文与复杂语义文生图模型；模型卡和代码为具体开放能力依据。",
+      "products": [
+        "Kolors",
+        "可图"
+      ],
+      "capabilities": [
+        "文生图",
+        "中文",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "pixart-image",
+      "domain": "image",
+      "company": "PixArt 研究团队",
+      "project": "PixArt-α / PixArt-Σ",
+      "region": "CN / International",
+      "hf": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+      "paper": "2310.00426",
+      "description": "Transformer 扩散文生图研究，关注训练效率；α 与 Σ 为不同研究版本。",
+      "products": [
+        "PixArt-α",
+        "PixArt-Σ"
+      ],
+      "capabilities": [
+        "DiT",
+        "开放研究",
+        "文生图"
+      ],
+      "official": ""
+    },
+    {
+      "id": "openai-whisper",
+      "domain": "speech",
+      "company": "OpenAI",
+      "project": "Whisper",
+      "region": "US",
+      "hf": "openai/whisper-large-v3",
+      "paper": "2212.04356",
+      "description": "弱监督多语言语音识别与翻译；ASR 能力与 TTS 分开，不归为音乐生成。",
+      "products": [
+        "Whisper",
+        "Whisper large-v3"
+      ],
+      "capabilities": [
+        "ASR",
+        "翻译",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "fun-sensevoice",
+      "domain": "speech",
+      "company": "阿里巴巴 FunAudioLLM",
+      "project": "SenseVoice",
+      "region": "CN",
+      "hf": "FunAudioLLM/SenseVoiceSmall",
+      "paper": "2407.04051",
+      "description": "语音识别、语言识别、情感和音频事件理解；与 CosyVoice 为不同任务。",
+      "products": [
+        "SenseVoiceSmall",
+        "FunASR"
+      ],
+      "capabilities": [
+        "ASR",
+        "情感",
+        "事件识别"
+      ],
+      "official": ""
+    },
+    {
+      "id": "fun-cosyvoice",
+      "domain": "speech",
+      "company": "阿里巴巴 FunAudioLLM",
+      "project": "CosyVoice",
+      "region": "CN",
+      "hf": "FunAudioLLM/CosyVoice2-0.5B",
+      "paper": "2412.10117",
+      "description": "流式语音合成和音色条件生成，按授权数据与声音使用范围区分具体应用。",
+      "products": [
+        "CosyVoice",
+        "CosyVoice2"
+      ],
+      "capabilities": [
+        "TTS",
+        "流式",
+        "音色克隆"
+      ],
+      "official": ""
+    },
+    {
+      "id": "f5-tts",
+      "domain": "speech",
+      "company": "F5-TTS 研究团队",
+      "project": "F5-TTS",
+      "region": "CN / International",
+      "hf": "SWivid/F5-TTS",
+      "paper": "2410.06885",
+      "description": "流匹配非自回归语音合成研究，使用文本与参考音频进行语音生成。",
+      "products": [
+        "F5-TTS"
+      ],
+      "capabilities": [
+        "TTS",
+        "流匹配",
+        "开放研究"
+      ],
+      "official": ""
+    },
+    {
+      "id": "coqui-xtts",
+      "domain": "speech",
+      "company": "Coqui 社区",
+      "project": "XTTS",
+      "region": "International",
+      "hf": "coqui/XTTS-v2",
+      "paper": "",
+      "description": "多语言语音合成与音色迁移模型；模型仍可获取不等于原公司仍正常经营，不推定当前团队状态。",
+      "products": [
+        "XTTS-v2"
+      ],
+      "capabilities": [
+        "TTS",
+        "多语言",
+        "音色克隆"
+      ],
+      "official": ""
+    },
+    {
+      "id": "myshell-openvoice",
+      "domain": "speech",
+      "company": "MyShell / MIT / 清华研究作者",
+      "project": "OpenVoice",
+      "region": "US / CN",
+      "hf": "myshell-ai/OpenVoiceV2",
+      "paper": "2312.01479",
+      "description": "音色克隆与风格控制的开放研究项目；作者单位应以论文年代为准。",
+      "products": [
+        "OpenVoice",
+        "OpenVoiceV2"
+      ],
+      "capabilities": [
+        "TTS",
+        "音色克隆",
+        "风格控制"
+      ],
+      "official": ""
+    },
+    {
+      "id": "nvidia-parakeet",
+      "domain": "speech",
+      "company": "NVIDIA",
+      "project": "Parakeet",
+      "region": "US",
+      "hf": "nvidia/parakeet-tdt-0.6b-v2",
+      "paper": "",
+      "description": "语音识别模型家族，TDT 转录与延迟条件按具体模型卡核对；不把识别吞吐量当 TTS 质量。",
+      "products": [
+        "Parakeet TDT",
+        "NVIDIA NeMo"
+      ],
+      "capabilities": [
+        "ASR",
+        "转录",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "fish-speech",
+      "domain": "speech",
+      "company": "Fish Audio",
+      "project": "Fish Speech",
+      "region": "CN / International",
+      "hf": "fishaudio/fish-speech-1.5",
+      "paper": "2411.01156",
+      "description": "语音合成和音色条件模型研究；商业 API 与开放研究的许可边界分别核对。",
+      "products": [
+        "Fish Speech",
+        "Fish Audio API"
+      ],
+      "capabilities": [
+        "TTS",
+        "音色克隆",
+        "API"
+      ],
+      "official": ""
+    },
+    {
+      "id": "qwen-audio",
+      "domain": "speech",
+      "company": "阿里巴巴 Qwen",
+      "project": "Qwen Audio / Omni",
+      "region": "CN",
+      "hf": "Qwen/Qwen2-Audio-7B-Instruct",
+      "paper": "2407.10759",
+      "description": "音频理解、多轮音频问答与全模态交互路线；Qwen2-Audio 论文不等于 Omni 的完整规格。",
+      "products": [
+        "Qwen2-Audio",
+        "Qwen2.5-Omni"
+      ],
+      "capabilities": [
+        "音频理解",
+        "语音对话",
+        "多模态"
+      ],
+      "official": ""
+    },
+    {
+      "id": "deepseek-coder",
+      "domain": "code",
+      "company": "DeepSeek / 深度求索",
+      "project": "DeepSeek Coder",
+      "region": "CN",
+      "hf": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
+      "paper": "2406.11931",
+      "description": "面向代码和数学的 MoE 模型参考版本，覆盖代码生成/补全；与通用 DeepSeek R1 分开。",
+      "products": [
+        "DeepSeek-Coder",
+        "DeepSeek-Coder-V2"
+      ],
+      "capabilities": [
+        "代码生成",
+        "MoE",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "qwen-coder",
+      "domain": "code",
+      "company": "阿里巴巴 Qwen",
+      "project": "Qwen Coder",
+      "region": "CN",
+      "hf": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "paper": "2409.12186",
+      "description": "面向代码生成、补全、修复的模型家族；实际代理运行成功率取决于工具与评测设置。",
+      "products": [
+        "Qwen2.5-Coder",
+        "Qwen Coder"
+      ],
+      "capabilities": [
+        "代码生成",
+        "补全",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "bigcode-starcoder",
+      "domain": "code",
+      "company": "BigCode / Hugging Face / ServiceNow",
+      "project": "StarCoder",
+      "region": "FR / US",
+      "hf": "bigcode/starcoder2-15b",
+      "paper": "2402.19173",
+      "description": "开放代码模型与训练数据研究；论文作者为历史研究团队，不直接等于当前产品负责人。",
+      "products": [
+        "StarCoder",
+        "StarCoder2",
+        "The Stack v2"
+      ],
+      "capabilities": [
+        "代码补全",
+        "开放数据",
+        "研究"
+      ],
+      "official": ""
+    },
+    {
+      "id": "google-codegemma",
+      "domain": "code",
+      "company": "Google DeepMind",
+      "project": "CodeGemma",
+      "region": "US",
+      "hf": "google/codegemma-7b-it",
+      "paper": "2406.11409",
+      "description": "Gemma 系列代码模型，区分基础补全与指令版本；以原始模型报告为据。",
+      "products": [
+        "CodeGemma"
+      ],
+      "capabilities": [
+        "代码补全",
+        "代码指令",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "mistral-codestral",
+      "domain": "code",
+      "company": "Mistral AI",
+      "project": "Codestral / Devstral",
+      "region": "FR",
+      "hf": "mistralai/Codestral-22B-v0.1",
+      "paper": "",
+      "description": "代码补全与软件工程模型产品线；Codestral 与 Devstral 不混为同一型号，逐版本核对许可。",
+      "products": [
+        "Codestral",
+        "Devstral",
+        "Mistral Code API"
+      ],
+      "capabilities": [
+        "代码补全",
+        "软件修复",
+        "API"
+      ],
+      "official": ""
+    },
+    {
+      "id": "moonshot-kimidev",
+      "domain": "code",
+      "company": "月之暗面 Moonshot AI",
+      "project": "Kimi Dev",
+      "region": "CN",
+      "hf": "moonshotai/Kimi-Dev-72B",
+      "paper": "",
+      "description": "软件工程模型参考项目；仓库级修复能力需要在指定 SWE-bench 设置下解释，不直接等同于通用代理。",
+      "products": [
+        "Kimi-Dev-72B"
+      ],
+      "capabilities": [
+        "软件修复",
+        "仓库理解",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "baai-bge",
+      "domain": "embedding",
+      "company": "北京智源人工智能研究院 BAAI",
+      "project": "BGE / BGE-M3 / Reranker",
+      "region": "CN",
+      "hf": "BAAI/bge-m3",
+      "paper": "2402.03216",
+      "description": "多语言、多粒度、多检索功能向量模型；稠密/稀疏/多向量与重排不是同一分数尺度。",
+      "products": [
+        "BGE",
+        "BGE-M3",
+        "BGE Reranker",
+        "FlagEmbedding"
+      ],
+      "capabilities": [
+        "向量",
+        "多语言",
+        "重排"
+      ],
+      "official": ""
+    },
+    {
+      "id": "qwen-embedding",
+      "domain": "embedding",
+      "company": "阿里巴巴 Qwen",
+      "project": "Qwen Embedding / Reranker",
+      "region": "CN",
+      "hf": "Qwen/Qwen3-Embedding-0.6B",
+      "paper": "2506.05176",
+      "description": "基于 Qwen 的向量检索与重排模型；按任务、语言和维度比较，不能把 MTEB 平均分当通用质量。",
+      "products": [
+        "Qwen3-Embedding",
+        "Qwen3-Reranker"
+      ],
+      "capabilities": [
+        "向量",
+        "多语言",
+        "重排"
+      ],
+      "official": ""
+    },
+    {
+      "id": "jina-embedding",
+      "domain": "embedding",
+      "company": "Jina AI",
+      "project": "Jina Embeddings / Reranker",
+      "region": "DE",
+      "hf": "jinaai/jina-embeddings-v3",
+      "paper": "2409.10173",
+      "description": "多语言多任务向量模型家族，任务适配器与输出维度影响评测；商业与开放许可分别检查。",
+      "products": [
+        "Jina Embeddings",
+        "Jina Reranker",
+        "Jina API"
+      ],
+      "capabilities": [
+        "向量",
+        "多语言",
+        "Matryoshka"
+      ],
+      "official": ""
+    },
+    {
+      "id": "alibaba-gte",
+      "domain": "embedding",
+      "company": "阿里巴巴 通义实验室",
+      "project": "GTE",
+      "region": "CN",
+      "hf": "Alibaba-NLP/gte-multilingual-base",
+      "paper": "2308.03281",
+      "description": "通用文本嵌入与多语言检索家族；此论文为 GTE 历史研究节点，型号能力看模型卡。",
+      "products": [
+        "GTE",
+        "GTE multilingual",
+        "GTE Qwen"
+      ],
+      "capabilities": [
+        "向量",
+        "多语言",
+        "检索"
+      ],
+      "official": ""
+    },
+    {
+      "id": "microsoft-e5",
+      "domain": "embedding",
+      "company": "Microsoft Research",
+      "project": "E5",
+      "region": "US",
+      "hf": "intfloat/multilingual-e5-large",
+      "paper": "2212.03533",
+      "description": "对比学习文本嵌入家族，查询与文档前缀/指令设置对结果有影响。",
+      "products": [
+        "E5",
+        "Multilingual E5",
+        "E5-Mistral"
+      ],
+      "capabilities": [
+        "向量",
+        "对比学习",
+        "检索"
+      ],
+      "official": ""
+    },
+    {
+      "id": "nomic-embedding",
+      "domain": "embedding",
+      "company": "Nomic AI",
+      "project": "Nomic Embed",
+      "region": "US",
+      "hf": "nomic-ai/nomic-embed-text-v1.5",
+      "paper": "2402.01613",
+      "description": "开放文本嵌入研究，强调长上下文与可调维度；多模态版本需独立模型卡。",
+      "products": [
+        "Nomic Embed Text",
+        "Nomic Embed Vision"
+      ],
+      "capabilities": [
+        "向量",
+        "长上下文",
+        "开放研究"
+      ],
+      "official": ""
+    },
+    {
+      "id": "openvla",
+      "domain": "robotics",
+      "company": "Stanford / UC Berkeley 等研究团队",
+      "project": "OpenVLA",
+      "region": "US",
+      "hf": "openvla/openvla-7b",
+      "paper": "2406.09246",
+      "description": "视觉语言动作模型，将图像和语言条件映射为机器人动作；跨本体泛化受数据和动作空间约束。",
+      "products": [
+        "OpenVLA",
+        "OpenVLA 微调"
+      ],
+      "capabilities": [
+        "VLA",
+        "动作策略",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "octo-policy",
+      "domain": "robotics",
+      "company": "UC Berkeley 等 Octo 团队",
+      "project": "Octo",
+      "region": "US",
+      "hf": "",
+      "paper": "2405.12213",
+      "description": "开放通用机器人策略，跨机器人数据预训练与下游适配；不是任意环境的通用世界模拟器。",
+      "products": [
+        "Octo",
+        "Octo Small",
+        "Octo Base"
+      ],
+      "capabilities": [
+        "机器人策略",
+        "扩散动作",
+        "开放研究"
+      ],
+      "official": "https://octo-models.github.io/"
+    },
+    {
+      "id": "pi0-policy",
+      "domain": "robotics",
+      "company": "Physical Intelligence",
+      "project": "π0 / pi0",
+      "region": "US",
+      "hf": "",
+      "paper": "2410.24164",
+      "description": "视觉语言动作流模型，面向多任务机器人操作；公司创始人与具体算法负责人分开核对。",
+      "products": [
+        "π0",
+        "Physical Intelligence"
+      ],
+      "capabilities": [
+        "VLA",
+        "流匹配",
+        "机器人操作"
+      ],
+      "official": "https://www.physicalintelligence.company/blog/pi0"
+    },
+    {
+      "id": "nvidia-groot",
+      "domain": "robotics",
+      "company": "NVIDIA",
+      "project": "Isaac GR00T",
+      "region": "US",
+      "hf": "nvidia/GR00T-N1-2B",
+      "paper": "2503.14734",
+      "description": "人形机器人基础模型路线，结合视觉语言与动作；模型与 Isaac 仿真平台是不同产品层。",
+      "products": [
+        "GR00T N1",
+        "Isaac 平台"
+      ],
+      "capabilities": [
+        "人形机器人",
+        "VLA",
+        "动作策略"
+      ],
+      "official": ""
+    },
+    {
+      "id": "google-rt2",
+      "domain": "robotics",
+      "company": "Google DeepMind",
+      "project": "RT-2 / RT 系列",
+      "region": "US",
+      "hf": "",
+      "paper": "2307.15818",
+      "description": "视觉语言动作研究，将网络视觉语言知识迁移至机器人控制；研究原型不等于开放商用模型。",
+      "products": [
+        "RT-1",
+        "RT-2",
+        "Open X-Embodiment"
+      ],
+      "capabilities": [
+        "VLA",
+        "机器人操作",
+        "研究原型"
+      ],
+      "official": "https://robotics-transformer2.github.io/"
+    },
+    {
+      "id": "xai-grok",
+      "domain": "llm",
+      "company": "xAI",
+      "project": "Grok",
+      "region": "US",
+      "hf": "xai-org/grok-1",
+      "paper": "",
+      "description": "Grok 商业对话与推理家族；开放的 Grok-1 是历史参考，不代表当前 API 型号或完整训练披露。",
+      "products": [
+        "Grok",
+        "xAI API",
+        "Grok-1"
+      ],
+      "capabilities": [
+        "推理",
+        "对话",
+        "API"
+      ],
+      "official": "https://x.ai/news"
+    },
+    {
+      "id": "cohere-command",
+      "domain": "llm",
+      "company": "Cohere",
+      "project": "Command / Aya",
+      "region": "CA",
+      "hf": "CohereForAI/c4ai-command-r-v01",
+      "paper": "",
+      "description": "面向企业 RAG、工具调用和多语言的模型家族；现有资料以 Command R 模型卡为据，未取得项目级现任算法负责人信息。",
+      "products": [
+        "Command R",
+        "Command",
+        "Aya"
+      ],
+      "capabilities": [
+        "企业",
+        "RAG",
+        "多语言"
+      ],
+      "official": ""
+    },
+    {
+      "id": "google-gemma",
+      "domain": "llm",
+      "company": "Google DeepMind",
+      "project": "Gemma",
+      "region": "US",
+      "hf": "google/gemma-3-4b-it",
+      "paper": "2503.19786",
+      "description": "轻量级开放权重模型家族，Gemma 3 包含多模态型号；具体许可与上下文看模型卡。",
+      "products": [
+        "Gemma",
+        "Gemma 3"
+      ],
+      "capabilities": [
+        "轻量",
+        "开放权重",
+        "多模态"
+      ],
+      "official": ""
+    },
+    {
+      "id": "microsoft-phi",
+      "domain": "llm",
+      "company": "Microsoft Research",
+      "project": "Phi",
+      "region": "US",
+      "hf": "microsoft/phi-4",
+      "paper": "2412.08905",
+      "description": "小型语言与推理模型家族，Phi-4 为参考技术节点；参数规模不能直接替代目标任务质量。",
+      "products": [
+        "Phi",
+        "Phi-4",
+        "Phi 小模型"
+      ],
+      "capabilities": [
+        "小模型",
+        "推理",
+        "开放权重"
+      ],
+      "official": ""
+    },
+    {
+      "id": "stepfun-step",
+      "domain": "llm",
+      "company": "阶跃星辰 StepFun",
+      "project": "Step / 阶跃",
+      "region": "CN",
+      "hf": "stepfun-ai/step3",
+      "paper": "",
+      "description": "语言与多模态模型创业团队，开放参考型号与商业 API 分别识别；未核验现任项目级算法负责人。",
+      "products": [
+        "Step",
+        "Step3",
+        "阶跃 API"
+      ],
+      "capabilities": [
+        "多模态",
+        "推理",
+        "API"
+      ],
+      "official": "https://www.stepfun.com/"
+    },
+    {
+      "id": "elevenlabs-speech",
+      "domain": "speech",
+      "company": "ElevenLabs",
+      "project": "ElevenLabs Speech",
+      "region": "US / GB",
+      "hf": "",
+      "paper": "",
+      "description": "商业语音合成、克隆、转录与语音代理平台；与原有音乐产品分开归档，语音质量和歌曲生成不混比。",
+      "products": [
+        "Text to Speech",
+        "Speech to Text",
+        "Voice Design",
+        "ElevenLabs API"
+      ],
+      "capabilities": [
+        "TTS",
+        "ASR",
+        "语音对话"
+      ],
+      "official": "https://elevenlabs.io/"
+    },
+    {
+      "id": "cohere-embed",
+      "domain": "embedding",
+      "company": "Cohere",
+      "project": "Embed / Rerank",
+      "region": "CA",
+      "hf": "Cohere/Cohere-embed-multilingual-v3.0",
+      "paper": "",
+      "description": "商业与可获取的多语言向量检索/重排家族；模型用途、访问限制和许可逐条看原始入口。",
+      "products": [
+        "Cohere Embed",
+        "Cohere Rerank"
+      ],
+      "capabilities": [
+        "向量",
+        "重排",
+        "多语言"
+      ],
+      "official": "https://cohere.com/embeddings"
+    },
+    {
+      "id": "voyage-embed",
+      "domain": "embedding",
+      "company": "Voyage AI",
+      "project": "Voyage Embeddings / Rerank",
+      "region": "US",
+      "hf": "",
+      "paper": "",
+      "description": "检索向量和重排服务，覆盖文本、代码、行业与多模态；机构归属和 API 定价以带日期公告核验。",
+      "products": [
+        "Voyage Embeddings",
+        "Voyage Rerank"
+      ],
+      "capabilities": [
+        "向量",
+        "代码检索",
+        "重排"
+      ],
+      "official": "https://www.voyageai.com/"
+    },
+    {
+      "id": "wan-video",
+      "domain": "video",
+      "company": "阿里巴巴 / Wan",
+      "project": "Wan / 通义万相",
+      "region": "CN",
+      "hf": "Wan-AI/Wan2.1-T2V-1.3B",
+      "paper": "2503.20314",
+      "official": "https://github.com/Wan-Video/Wan2.1",
+      "description": "开放视频生成模型，参考 Wan2.1 技术报告。",
+      "products": [
+        "Wan / 通义万相"
+      ],
+      "capabilities": [
+        "文生视频",
+        "图生视频"
+      ]
+    },
+    {
+      "id": "hunyuan-video",
+      "domain": "video",
+      "company": "腾讯",
+      "project": "HunyuanVideo",
+      "region": "CN",
+      "hf": "tencent/HunyuanVideo",
+      "paper": "2412.03603",
+      "official": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "description": "开放视频生成模型和推理实现。",
+      "products": [
+        "HunyuanVideo"
+      ],
+      "capabilities": [
+        "文生视频",
+        "开放权重"
+      ]
+    },
+    {
+      "id": "vidu-video",
+      "domain": "video",
+      "company": "生数科技 / 清华大学",
+      "project": "Vidu",
+      "region": "CN",
+      "hf": "",
+      "paper": "",
+      "official": "https://www.vidu.com/",
+      "description": "视频生成产品；当前版本、团队职责需分别核验。",
+      "products": [
+        "Vidu"
+      ],
+      "capabilities": [
+        "文生视频",
+        "图生视频"
+      ]
+    },
+    {
+      "id": "minimax-hailuo",
+      "domain": "video",
+      "company": "MiniMax",
+      "project": "Hailuo / 海螺视频",
+      "region": "CN",
+      "hf": "MiniMaxAI/MiniMax-Hailuo-02",
+      "paper": "",
+      "official": "https://hailuoai.video/",
+      "description": "海螺视频生成产品；模型卡不可用时以官网实际取回内容为准。",
+      "products": [
+        "Hailuo / 海螺视频"
+      ],
+      "capabilities": [
+        "视频生成",
+        "创作平台"
+      ]
+    },
+    {
+      "id": "pixverse-video",
+      "domain": "video",
+      "company": "爱诗科技 / AISphere",
+      "project": "PixVerse",
+      "region": "CN",
+      "hf": "",
+      "paper": "",
+      "official": "https://pixverse.ai/",
+      "description": "视频生成创作产品。",
+      "products": [
+        "PixVerse"
+      ],
+      "capabilities": [
+        "视频生成",
+        "创作平台"
+      ]
+    },
+    {
+      "id": "ltx-video",
+      "domain": "video",
+      "company": "Lightricks",
+      "project": "LTX-Video",
+      "region": "IL",
+      "hf": "Lightricks/LTX-Video",
+      "paper": "2501.00103",
+      "official": "https://github.com/Lightricks/LTX-Video",
+      "description": "开放视频生成模型；低延迟生成研究。",
+      "products": [
+        "LTX-Video"
+      ],
+      "capabilities": [
+        "视频生成",
+        "开放权重"
+      ]
+    },
+    {
+      "id": "cogvideo",
+      "domain": "video",
+      "company": "清华大学 / 智谱",
+      "project": "CogVideoX",
+      "region": "CN",
+      "hf": "THUDM/CogVideoX-5b",
+      "paper": "2408.06072",
+      "official": "https://github.com/THUDM/CogVideo",
+      "description": "视频生成模型及技术报告。",
+      "products": [
+        "CogVideoX"
+      ],
+      "capabilities": [
+        "文生视频",
+        "开放权重"
+      ]
+    },
+    {
+      "id": "ace-step-music",
+      "domain": "music",
+      "company": "ACE Studio / StepFun",
+      "project": "ACE-Step",
+      "region": "CN",
+      "hf": "ACE-Step/ACE-Step-v1-3.5B",
+      "paper": "",
+      "official": "https://github.com/ace-step/ACE-Step",
+      "description": "开放音乐生成基础模型与实现。",
+      "products": [
+        "ACE-Step"
+      ],
+      "capabilities": [
+        "音乐生成",
+        "开放权重"
+      ]
+    },
+    {
+      "id": "tencent-yue",
+      "domain": "music",
+      "company": "YuE 研究团队",
+      "project": "YuE",
+      "region": "CN",
+      "hf": "m-a-p/YuE-s1-7B-anneal-en-cot",
+      "paper": "",
+      "official": "https://github.com/multimodal-art-projection/YuE",
+      "description": "歌词到歌曲生成研究；不将仓库组织名视为公司或现任负责人。",
+      "products": [
+        "YuE"
+      ],
+      "capabilities": [
+        "歌曲生成",
+        "人声"
+      ]
+    },
+    {
+      "id": "tencent-diffrhythm",
+      "domain": "music",
+      "company": "西北工业大学 / ASLP",
+      "project": "DiffRhythm",
+      "region": "CN",
+      "hf": "ASLP-lab/DiffRhythm",
+      "paper": "2503.01183",
+      "official": "https://github.com/ASLP-lab/DiffRhythm",
+      "description": "潜在扩散音乐生成研究。",
+      "products": [
+        "DiffRhythm"
+      ],
+      "capabilities": [
+        "歌曲生成",
+        "扩散模型"
+      ]
+    },
+    {
+      "id": "dreamer-world",
+      "domain": "world",
+      "company": "Danijar Hafner 等研究作者",
+      "project": "Dreamer",
+      "region": "INT",
+      "hf": "",
+      "paper": "2301.04104",
+      "official": "https://github.com/danijar/dreamerv3",
+      "description": "学习世界模型的强化学习智能体研究。",
+      "products": [
+        "Dreamer"
+      ],
+      "capabilities": [
+        "潜在世界模型",
+        "强化学习"
+      ]
+    },
+    {
+      "id": "diamond-world",
+      "domain": "world",
+      "company": "DIAMOND 研究团队",
+      "project": "DIAMOND",
+      "region": "INT",
+      "hf": "",
+      "paper": "2405.12399",
+      "official": "https://github.com/eloialonso/diamond",
+      "description": "使用扩散世界模型的强化学习研究。",
+      "products": [
+        "DIAMOND"
+      ],
+      "capabilities": [
+        "世界预测",
+        "强化学习"
+      ]
+    },
+    {
+      "id": "genesis-world",
+      "domain": "world",
+      "company": "Genesis 研究团队",
+      "project": "Genesis",
+      "region": "INT",
+      "hf": "",
+      "paper": "",
+      "official": "https://github.com/Genesis-Embodied-AI/Genesis",
+      "description": "物理模拟平台，属于世界模型相邻基础设施；不是单一学习世界模型。",
+      "products": [
+        "Genesis"
+      ],
+      "capabilities": [
+        "物理模拟",
+        "具身基础设施"
+      ]
+    },
+    {
+      "id": "nvidia-nemotron",
+      "domain": "llm",
+      "company": "NVIDIA",
+      "project": "Nemotron",
+      "region": "US",
+      "hf": "nvidia/Llama-3_1-Nemotron-70B-Instruct",
+      "paper": "",
+      "official": "https://huggingface.co/nvidia",
+      "description": "NVIDIA 语言模型家族；具体参考模型不代表当前最新型号。",
+      "products": [
+        "Nemotron"
+      ],
+      "capabilities": [
+        "语言模型",
+        "推理"
+      ]
+    },
+    {
+      "id": "amazon-nova",
+      "domain": "llm",
+      "company": "Amazon",
+      "project": "Nova",
+      "region": "US",
+      "hf": "",
+      "paper": "",
+      "official": "https://aws.amazon.com/ai/generative-ai/nova/",
+      "description": "Amazon 基础模型产品家族。",
+      "products": [
+        "Nova"
+      ],
+      "capabilities": [
+        "语言模型",
+        "多模态"
+      ]
+    },
+    {
+      "id": "upstage-solar",
+      "domain": "llm",
+      "company": "Upstage",
+      "project": "SOLAR",
+      "region": "KR",
+      "hf": "upstage/SOLAR-10.7B-Instruct-v1.0",
+      "paper": "2312.15166",
+      "official": "https://www.upstage.ai/",
+      "description": "SOLAR 语言模型研究与产品。",
+      "products": [
+        "SOLAR"
+      ],
+      "capabilities": [
+        "语言模型",
+        "开放权重"
+      ]
+    },
+    {
+      "id": "reka-model",
+      "domain": "multimodal",
+      "company": "Reka AI",
+      "project": "Reka",
+      "region": "US",
+      "hf": "",
+      "paper": "2404.12387",
+      "official": "https://www.reka.ai/",
+      "description": "多模态模型研究与产品家族。",
+      "products": [
+        "Reka"
+      ],
+      "capabilities": [
+        "多模态",
+        "视觉理解"
+      ]
+    },
+    {
+      "id": "sana-image",
+      "domain": "image",
+      "company": "NVIDIA / MIT 等研究团队",
+      "project": "Sana",
+      "region": "US",
+      "hf": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+      "paper": "2410.10629",
+      "official": "https://github.com/NVlabs/Sana",
+      "description": "高效图像生成模型研究。",
+      "products": [
+        "Sana"
+      ],
+      "capabilities": [
+        "文生图",
+        "高效生成"
+      ]
+    },
+    {
+      "id": "recraft-image",
+      "domain": "image",
+      "company": "Recraft",
+      "project": "Recraft",
+      "region": "UK",
+      "hf": "",
+      "paper": "",
+      "official": "https://www.recraft.ai/",
+      "description": "图像生成与设计产品。",
+      "products": [
+        "Recraft"
+      ],
+      "capabilities": [
+        "图像生成",
+        "设计"
+      ]
+    },
+    {
+      "id": "higgs-audio",
+      "domain": "speech",
+      "company": "Boson AI",
+      "project": "Higgs Audio",
+      "region": "US",
+      "hf": "bosonai/higgs-audio-v2-generation-3B-base",
+      "paper": "",
+      "official": "https://github.com/boson-ai/higgs-audio",
+      "description": "开放音频生成模型研究。",
+      "products": [
+        "Higgs Audio"
+      ],
+      "capabilities": [
+        "语音生成",
+        "音频生成"
+      ]
+    },
+    {
+      "id": "kokoro-speech",
+      "domain": "speech",
+      "company": "Kokoro 开源贡献者",
+      "project": "Kokoro",
+      "region": "INT",
+      "hf": "hexgrad/Kokoro-82M",
+      "paper": "",
+      "official": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "description": "轻量语音合成模型；作者与维护者以模型卡为准。",
+      "products": [
+        "Kokoro"
+      ],
+      "capabilities": [
+        "语音合成",
+        "轻量模型"
+      ]
+    },
+    {
+      "id": "seed-oss",
+      "domain": "llm",
+      "company": "字节跳动 / Seed",
+      "project": "Seed OSS",
+      "region": "CN",
+      "hf": "ByteDance-Seed/Seed-OSS-36B-Instruct",
+      "paper": "",
+      "official": "https://github.com/ByteDance-Seed/seed-oss",
+      "description": "开放语言模型项目。",
+      "products": [
+        "Seed OSS"
+      ],
+      "capabilities": [
+        "语言模型",
+        "开放权重"
+      ]
+    },
+    {
+      "id": "lerobot-smolvla",
+      "domain": "robotics",
+      "company": "Hugging Face",
+      "project": "SmolVLA",
+      "region": "INT",
+      "hf": "lerobot/smolvla_base",
+      "paper": "2506.01844",
+      "official": "https://github.com/huggingface/lerobot",
+      "description": "轻量视觉语言动作模型及机器人训练工具链。",
+      "products": [
+        "SmolVLA"
+      ],
+      "capabilities": [
+        "VLA",
+        "机器人策略"
+      ]
+    },
+    {
+      "id": "agibot-go1",
+      "domain": "robotics",
+      "company": "智元机器人 / AgiBot",
+      "project": "GO-1",
+      "region": "CN",
+      "hf": "",
+      "paper": "",
+      "official": "https://github.com/OpenDriveLab/AgiBot-World",
+      "description": "机器人数据与策略研究，相关项目关系以仓库和论文为准。",
+      "products": [
+        "GO-1"
+      ],
+      "capabilities": [
+        "机器人策略",
+        "具身数据"
+      ]
+    }
+  ]
+}

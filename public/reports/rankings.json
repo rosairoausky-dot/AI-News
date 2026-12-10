@@ -1,0 +1,3070 @@
+{
+  "generatedAt": "2026-12-10T11:56:17.539587+08:00",
+  "boards": [
+    {
+      "id": "aa-video",
+      "domain": "video",
+      "title": "Artificial Analysis · 文生视频",
+      "publisher": "Artificial Analysis（独立第三方评测）",
+      "metric": "Elo",
+      "sourceUrl": "https://artificialanalysis.ai/video/leaderboard/text-to-video",
+      "method": "AA-Video-T2V v2.1：同提示词生成视频，盲测配对偏好投票。分数来自此榜自身尺度，不可与其他 Elo 榜直接比较。",
+      "sourceUpdatedAt": null,
+      "asOfNote": "原网页未提供统一更新时间；显示本次取回的 Overall 榜，保留区间和样本数。",
+      "rows": [
+        {
+          "rank": 1,
+          "model": "Agnes Video 3.0 Preview",
+          "score": 1178.0,
+          "interval": "1178 ±13 95% interval 1165 to 1191",
+          "votes": "6,362",
+          "release": "-",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 2,
+          "model": "Utopai X",
+          "score": 1172.0,
+          "interval": "1172 ±12 95% interval 1160 to 1184",
+          "votes": "9,161",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 3,
+          "model": "Wan 3.0",
+          "score": 1172.0,
+          "interval": "1172 ±11 95% interval 1161 to 1183",
+          "votes": "9,841",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 4,
+          "model": "MiniMax H3 (768p)",
+          "score": 1163.0,
+          "interval": "1163 ±11 95% interval 1152 to 1174",
+          "votes": "9,969",
+          "release": "Jul 2026",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+        },
+        {
+          "rank": 5,
+          "model": "Hyperflow H3",
+          "score": 1156.0,
+          "interval": "1156 ±12 95% interval 1144 to 1168",
+          "votes": "6,576",
+          "release": "Sep 2026",
+          "url": "https://huggingface.co/videorebirth/hyperflow"
+        },
+        {
+          "rank": 6,
+          "model": "Dreamina Seedance 2.5",
+          "score": 1151.0,
+          "interval": "1151 ±11 95% interval 1140 to 1162",
+          "votes": "9,833",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 7,
+          "model": "FLUX 3 Max",
+          "score": 1151.0,
+          "interval": "1151 ±13 95% interval 1138 to 1164",
+          "votes": "6,288",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 8,
+          "model": "Gemini Omni Flash 1.2",
+          "score": 1150.0,
+          "interval": "1150 ±12 95% interval 1138 to 1162",
+          "votes": "7,318",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 9,
+          "model": "MAGI-2",
+          "score": 1149.0,
+          "interval": "1149 ±13 95% interval 1136 to 1162",
+          "votes": "6,056",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 10,
+          "model": "MiniMax H3 Max",
+          "score": 1147.0,
+          "interval": "1147 ±13 95% interval 1134 to 1160",
+          "votes": "6,278",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 11,
+          "model": "HeyGen Video 1",
+          "score": 1147.0,
+          "interval": "1147 ±11 95% interval 1136 to 1158",
+          "votes": "8,936",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 12,
+          "model": "Kling 4.0",
+          "score": 1143.0,
+          "interval": "1143 ±14 95% interval 1129 to 1157",
+          "votes": "4,551",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 13,
+          "model": "FLUX 3",
+          "score": 1137.0,
+          "interval": "1137 ±11 95% interval 1126 to 1148",
+          "votes": "8,942",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 14,
+          "model": "Dreamina Seedance 2.0",
+          "score": 1134.0,
+          "interval": "1134 ±11 95% interval 1123 to 1145",
+          "votes": "8,889",
+          "release": "Mar 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 15,
+          "model": "SkyReels V4",
+          "score": 1133.0,
+          "interval": "1133 ±12 95% interval 1121 to 1145",
+          "votes": "7,238",
+          "release": "Mar 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 16,
+          "model": "P-Video-2-Pro",
+          "score": 1129.0,
+          "interval": "1129 ±13 95% interval 1116 to 1142",
+          "votes": "5,810",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 17,
+          "model": "Dreamina Seedance 2.5 Flash (720p)",
+          "score": 1121.0,
+          "interval": "1121 ±14 95% interval 1107 to 1135",
+          "votes": "3,938",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 18,
+          "model": "Gemini Omni Flash 1.1",
+          "score": 1121.0,
+          "interval": "1121 ±11 95% interval 1110 to 1132",
+          "votes": "10,270",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 19,
+          "model": "Pika H3 Flex",
+          "score": 1120.0,
+          "interval": "1120 ±12 95% interval 1108 to 1132",
+          "votes": "6,815",
+          "release": "Oct 2026",
+          "url": "https://huggingface.co/Pika-Labs/Pika-H3-Flex"
+        },
+        {
+          "rank": 20,
+          "model": "Agnes-Video-2.5",
+          "score": 1068.0,
+          "interval": "1068 ±12 95% interval 1056 to 1080",
+          "votes": "7,703",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 21,
+          "model": "Grok Imagine Video 1.5",
+          "score": 1050.0,
+          "interval": "1050 ±12 95% interval 1038 to 1062",
+          "votes": "7,829",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 22,
+          "model": "HappyHorse-1.1",
+          "score": 1047.0,
+          "interval": "1047 ±12 95% interval 1035 to 1059",
+          "votes": "9,252",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 23,
+          "model": "PixVerse V6 Max",
+          "score": 1040.0,
+          "interval": "1040 ±14 95% interval 1026 to 1054",
+          "votes": "4,104",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 24,
+          "model": "MAGI-2 Preview",
+          "score": 1038.0,
+          "interval": "1038 ±11 95% interval 1027 to 1049",
+          "votes": "9,355",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 25,
+          "model": "Wan2.7-260612",
+          "score": 1032.0,
+          "interval": "1032 ±12 95% interval 1020 to 1044",
+          "votes": "8,481",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 26,
+          "model": "HappyHorse-1.0",
+          "score": 1031.0,
+          "interval": "1031 ±12 95% interval 1019 to 1043",
+          "votes": "7,640",
+          "release": "Apr 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 27,
+          "model": "Kling 3.0 Omni 1080p (Pro)",
+          "score": 1013.0,
+          "interval": "1013 ±12 95% interval 1001 to 1025",
+          "votes": "7,408",
+          "release": "Feb 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 28,
+          "model": "Kling 3.0 1080p (Pro)",
+          "score": 1000.0,
+          "interval": "1000 Anchor Fixed at 1000 as the reference point for this board's Elo scale.",
+          "votes": "8,627",
+          "release": "Feb 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 29,
+          "model": "Grok Imagine Video 1.5 Lite",
+          "score": 989.0,
+          "interval": "989 ±11 95% interval 978 to 1000",
+          "votes": "10,018",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 30,
+          "model": "PixVerse V6",
+          "score": 976.0,
+          "interval": "976 ±14 95% interval 962 to 990",
+          "votes": "4,278",
+          "release": "Mar 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 31,
+          "model": "Veo 3.1",
+          "score": 962.0,
+          "interval": "962 ±12 95% interval 950 to 974",
+          "votes": "7,060",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 32,
+          "model": "Veo 3.1 Lite",
+          "score": 953.0,
+          "interval": "953 ±13 95% interval 940 to 966",
+          "votes": "7,000",
+          "release": "Mar 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 33,
+          "model": "Veo 3.1 Fast",
+          "score": 952.0,
+          "interval": "952 ±12 95% interval 940 to 964",
+          "votes": "8,002",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 34,
+          "model": "LTX-2.5 Fast",
+          "score": 936.0,
+          "interval": "936 ±13 95% interval 923 to 949",
+          "votes": "6,913",
+          "release": "Aug 2026",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+        },
+        {
+          "rank": 35,
+          "model": "Vidu Q3 Pro",
+          "score": 932.0,
+          "interval": "932 ±12 95% interval 920 to 944",
+          "votes": "7,714",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 36,
+          "model": "LTX-2.5 Pro",
+          "score": 931.0,
+          "interval": "931 ±13 95% interval 918 to 944",
+          "votes": "6,773",
+          "release": "Aug 2026",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5"
+        },
+        {
+          "rank": 37,
+          "model": "Vidu Q3 Turbo",
+          "score": 904.0,
+          "interval": "904 ±13 95% interval 891 to 917",
+          "votes": "7,328",
+          "release": "Feb 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        },
+        {
+          "rank": 38,
+          "model": "LTX-2.3 Pro",
+          "score": 881.0,
+          "interval": "881 ±13 95% interval 868 to 894",
+          "votes": "7,335",
+          "release": "Mar 2026",
+          "url": "https://huggingface.co/Lightricks/LTX-2.3"
+        },
+        {
+          "rank": 39,
+          "model": "LTX-2.3 Fast",
+          "score": 829.0,
+          "interval": "829 ±14 95% interval 815 to 843",
+          "votes": "7,071",
+          "release": "Mar 2026",
+          "url": "https://huggingface.co/Lightricks/LTX-2.3"
+        },
+        {
+          "rank": 40,
+          "model": "Boreal",
+          "score": 827.0,
+          "interval": "827 ±14 95% interval 813 to 841",
+          "votes": "6,766",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "e24464d4787172ea5a3d98836a58e46fce661abe2721293b97bb021bd54ae1fe",
+      "status": "ok"
+    },
+    {
+      "id": "music-instrumental",
+      "domain": "music",
+      "title": "Music Arena · 纯音乐",
+      "publisher": "Music Arena / CMU G-clef 研究团队",
+      "metric": "Arena Score",
+      "sourceUrl": "https://www.music-arena.org/leaderboard",
+      "paperUrl": "https://arxiv.org/abs/2507.20900",
+      "method": "Bradley–Terry 人类偏好模型；至少 30 票；bootstrap 95% 置信区间。人声和纯音乐分别排行。",
+      "sourceUpdatedAt": "2026-07-31",
+      "asOfNote": "官网注明投票截止日期，抓取时间不代表投票截止时间；与视频 Elo 不可直接比较。",
+      "rows": [
+        {
+          "rank": 1,
+          "model": "Lyria 3 Pro",
+          "score": 1394,
+          "interval": "±58",
+          "votes": 241,
+          "organization": "Google DeepMind",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 2,
+          "model": "Stable Audio 3 (Medium)",
+          "score": 1333,
+          "interval": "±38",
+          "votes": 444,
+          "organization": "Stability AI",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 3,
+          "model": "Riffusion FUZZ v1.0",
+          "score": 1225,
+          "interval": "±66",
+          "votes": 220,
+          "organization": "Producer.ai",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 4,
+          "model": "Sonauto v2.2",
+          "score": 1150,
+          "interval": "±41",
+          "votes": 469,
+          "organization": "Sonauto",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 5,
+          "model": "Riffusion FUZZ v1.1",
+          "score": 1119,
+          "interval": "±43",
+          "votes": 452,
+          "organization": "Producer.ai",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 6,
+          "model": "ElevenLabs Music v1",
+          "score": 1055,
+          "interval": "±40",
+          "votes": 330,
+          "organization": "ElevenLabs",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 7,
+          "model": "Lyria 3 Clip",
+          "score": 1003,
+          "interval": "±74",
+          "votes": 85,
+          "organization": "Google DeepMind",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 8,
+          "model": "Sonauto v3 Preview",
+          "score": 950,
+          "interval": "±95",
+          "votes": 41,
+          "organization": "Sonauto",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 9,
+          "model": "Magenta RealTime (Large)",
+          "score": 911,
+          "interval": "±26",
+          "votes": 829,
+          "organization": "Google DeepMind",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 10,
+          "model": "ACE-Step 1.5 Turbo (1.7B)",
+          "score": 894,
+          "interval": "±55",
+          "votes": 176,
+          "organization": "ACE Studio / StepFun",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 11,
+          "model": "Stable Audio Open",
+          "score": 842,
+          "interval": "±30",
+          "votes": 694,
+          "organization": "Stability AI",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 12,
+          "model": "MusicGen Medium",
+          "score": 838,
+          "interval": "±31",
+          "votes": 569,
+          "organization": "Meta",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 13,
+          "model": "Magenta RealTime 2 (Base)",
+          "score": 809,
+          "interval": "±69",
+          "votes": 200,
+          "organization": "Google DeepMind",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 14,
+          "model": "MusicGen Small",
+          "score": 794,
+          "interval": "±35",
+          "votes": 463,
+          "organization": "Meta",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 15,
+          "model": "Stable Audio Open Small",
+          "score": 682,
+          "interval": "±44",
+          "votes": 435,
+          "organization": "Stability AI",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "d0139c9a6c5beebcde447ab4a9b76fe90d907a648d2feedd8ec2dbe99980285b",
+      "status": "ok"
+    },
+    {
+      "id": "music-vocal",
+      "domain": "music",
+      "title": "Music Arena · 人声歌曲",
+      "publisher": "Music Arena / CMU G-clef 研究团队",
+      "metric": "Arena Score",
+      "sourceUrl": "https://www.music-arena.org/leaderboard",
+      "paperUrl": "https://arxiv.org/abs/2507.20900",
+      "method": "Bradley–Terry 人类偏好模型；至少 30 票；bootstrap 95% 置信区间。人声和纯音乐分别排行。",
+      "sourceUpdatedAt": "2026-07-31",
+      "asOfNote": "官网注明投票截止日期，抓取时间不代表投票截止时间；与视频 Elo 不可直接比较。",
+      "rows": [
+        {
+          "rank": 1,
+          "model": "Riffusion FUZZ v1.0",
+          "score": 1132,
+          "interval": "±39",
+          "votes": 426,
+          "organization": "Producer.ai",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 2,
+          "model": "Lyria 3 Pro",
+          "score": 1107,
+          "interval": "±30",
+          "votes": 581,
+          "organization": "Google DeepMind",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 3,
+          "model": "Riffusion FUZZ v1.1",
+          "score": 1103,
+          "interval": "±38",
+          "votes": 421,
+          "organization": "Producer.ai",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 4,
+          "model": "Sonauto v3 Preview",
+          "score": 1102,
+          "interval": "±46",
+          "votes": 157,
+          "organization": "Sonauto",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 5,
+          "model": "Lyria 3 Clip",
+          "score": 1019,
+          "interval": "±42",
+          "votes": 243,
+          "organization": "Google DeepMind",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 6,
+          "model": "ElevenLabs Music v1",
+          "score": 998,
+          "interval": "±24",
+          "votes": 872,
+          "organization": "ElevenLabs",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 7,
+          "model": "Sonauto v2.2",
+          "score": 944,
+          "interval": "±25",
+          "votes": 824,
+          "organization": "Sonauto",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Proprietary"
+        },
+        {
+          "rank": 8,
+          "model": "ACE-Step 1.5 Turbo (1.7B)",
+          "score": 939,
+          "interval": "±29",
+          "votes": 668,
+          "organization": "ACE Studio / StepFun",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        },
+        {
+          "rank": 9,
+          "model": "ACE-Step",
+          "score": 656,
+          "interval": "±69",
+          "votes": 312,
+          "organization": "ACE Studio",
+          "url": "https://www.music-arena.org/leaderboard",
+          "access": "Open weights"
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "d0139c9a6c5beebcde447ab4a9b76fe90d907a648d2feedd8ec2dbe99980285b",
+      "status": "ok"
+    },
+    {
+      "id": "worldscore-static",
+      "domain": "world",
+      "title": "WorldScore · 静态世界",
+      "publisher": "WorldScore 原论文团队（Stanford 等）",
+      "metric": "WorldScore-Static",
+      "sourceUrl": "https://huggingface.co/spaces/Howieeeee/WorldScore_Leaderboard",
+      "dataUrl": "https://huggingface.co/spaces/Howieeeee/WorldScore_Leaderboard/raw/main/leaderboard.csv",
+      "paperUrl": "https://arxiv.org/abs/2504.00983",
+      "method": "按原始 CSV 的 WorldScore-Static 分数降序。评测世界生成的控制、质量与一致性；不代表所有世界模型/机器人能力的统一排名。保留自报团队，不能把团队提交等同于独立复测。",
+      "sourceUpdatedAt": "2026.09.10",
+      "asOfNote": "条目日期为原榜报告日期；CSV 存在少量额外列，本页面仅读取明确命名的指标列。",
+      "rows": [
+        {
+          "model": "UniWorld-View",
+          "url": "https://github.com/PKU-YuanGroup/UniWorld-View",
+          "score": 85.53,
+          "evaluatedBy": "UniWorld-View Team",
+          "sampledBy": "UniWorld-View Team",
+          "reportedDate": "2026.07.23",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 1
+        },
+        {
+          "model": "WorldScape-0.2(MoE)",
+          "url": "https://worldscape.io/",
+          "score": 85.13,
+          "evaluatedBy": "WorldScape Team",
+          "sampledBy": "WorldScape Team",
+          "reportedDate": "2026.07.13",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 2
+        },
+        {
+          "model": "World Dreamer",
+          "url": "https://github.com/worldAgents-c",
+          "score": 84.52,
+          "evaluatedBy": "World Dreamer Team",
+          "sampledBy": "World Dreamer Team",
+          "reportedDate": "2026.07.10",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 3
+        },
+        {
+          "model": "EvoPhys-World",
+          "url": "https://evophys.com/",
+          "score": 83.45,
+          "evaluatedBy": "EvoPhys Team",
+          "sampledBy": "EvoPhys Team",
+          "reportedDate": "2026.06.03",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 4
+        },
+        {
+          "model": "Inspatio-World",
+          "url": "https://github.com/inspatio/inspatio-world/",
+          "score": 83.15,
+          "evaluatedBy": "Inspatio-World Team",
+          "sampledBy": "Inspatio-World Team",
+          "reportedDate": "2026.06.30",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 5
+        },
+        {
+          "model": "WorldScape-0.2",
+          "url": "https://worldscape.io/",
+          "score": 81.37,
+          "evaluatedBy": "WorldScape Team",
+          "sampledBy": "WorldScape Team",
+          "reportedDate": "2026.05.24",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 6
+        },
+        {
+          "model": "EonWorld",
+          "url": "https://github.com/X-EraAI",
+          "score": 81.08,
+          "evaluatedBy": "EonWorld Team",
+          "sampledBy": "EonWorld Team",
+          "reportedDate": "2026.04.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 7
+        },
+        {
+          "model": "WorldScape-0.1",
+          "url": "https://worldscape.io/",
+          "score": 80.76,
+          "evaluatedBy": "WorldScape Team",
+          "sampledBy": "WorldScape Team",
+          "reportedDate": "2026.04.08",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 8
+        },
+        {
+          "model": "FantasyWorld-1.0",
+          "url": "https://fantasy-amap.github.io/fantasy-world/",
+          "score": 80.45,
+          "evaluatedBy": "Fantasy AIGC Team",
+          "sampledBy": "Fantasy AIGC Team",
+          "reportedDate": "2026.02.13",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 9
+        },
+        {
+          "model": "FantasyWorld-0.1",
+          "url": "https://fantasy-amap.github.io/fantasy-world/",
+          "score": 78.55,
+          "evaluatedBy": "FantasyAMAP",
+          "sampledBy": "FantasyAMAP",
+          "reportedDate": "2025.12.28",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 10
+        },
+        {
+          "model": "TeleWorld",
+          "url": "https://github.com/Tele-AI/MMPL/",
+          "score": 78.23,
+          "evaluatedBy": "TeleWorld",
+          "sampledBy": "TeleWorld",
+          "reportedDate": "2025.12.09",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 11
+        },
+        {
+          "model": "Voyager",
+          "url": "https://3d-models.hunyuan.tencent.com/world/",
+          "score": 77.62,
+          "evaluatedBy": "Voyager",
+          "sampledBy": "Voyager",
+          "reportedDate": "2025.06.25",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 12
+        },
+        {
+          "model": "WonderWorld",
+          "url": "https://kovenyu.com/wonderworld/",
+          "score": 72.69,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 13
+        },
+        {
+          "model": "FlashWorld",
+          "url": "https://imlixinyang.github.io/FlashWorld-Project-Page/",
+          "score": 70.85,
+          "evaluatedBy": "FlashWorld",
+          "sampledBy": "FlashWorld",
+          "reportedDate": "2025.10.13",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 14
+        },
+        {
+          "model": "LucidDreamer",
+          "url": "https://luciddreamer-cvlab.github.io/",
+          "score": 70.4,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 15
+        },
+        {
+          "model": "WonderJourney",
+          "url": "https://kovenyu.com/wonderjourney/",
+          "score": 63.75,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 16
+        },
+        {
+          "model": "CogVideoX-I2V",
+          "url": "https://github.com/THUDM/CogVideo",
+          "score": 62.15,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 17
+        },
+        {
+          "model": "Text2Room",
+          "url": "https://lukashoel.github.io/text-to-room/",
+          "score": 62.1,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 18
+        },
+        {
+          "model": "InvisibleStitch",
+          "url": "https://research.paulengstler.com/invisible-stitch/",
+          "score": 61.12,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 19
+        },
+        {
+          "model": "Gen-3",
+          "url": "https://runwayml.com/",
+          "score": 60.71,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "API",
+          "rank": 20
+        },
+        {
+          "model": "Wan2.1",
+          "url": "https://wan.video/",
+          "score": 57.56,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.10.01",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 21
+        },
+        {
+          "model": "Hailuo",
+          "url": "https://hailuoai.video/",
+          "score": 57.55,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "API",
+          "rank": 22
+        },
+        {
+          "model": "LTX-Video",
+          "url": "https://www.lightricks.com/",
+          "score": 55.44,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.07.03",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 23
+        },
+        {
+          "model": "Allegro",
+          "url": "https://github.com/rhymes-ai/Allegro",
+          "score": 55.31,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 24
+        },
+        {
+          "model": "CogVideoX-T2V",
+          "url": "https://github.com/THUDM/CogVideo",
+          "score": 54.18,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 25
+        },
+        {
+          "model": "EasyAnimate",
+          "url": "https://easyanimate.github.io/",
+          "score": 52.85,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 26
+        },
+        {
+          "model": "VideoCrafter2",
+          "url": "https://ailab-cvc.github.io/videocrafter2/",
+          "score": 52.57,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 27
+        },
+        {
+          "model": "DynamiCrafter",
+          "url": "https://doubiiu.github.io/projects/DynamiCrafter/",
+          "score": 52.09,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 28
+        },
+        {
+          "model": "SceneScape",
+          "url": "https://scenescape.github.io/",
+          "score": 50.73,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 29
+        },
+        {
+          "model": "VideoCrafter1-I2V",
+          "url": "https://ailab-cvc.github.io/videocrafter1/",
+          "score": 50.47,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 30
+        },
+        {
+          "model": "VWA-World",
+          "url": "https://github.com/111546869/VWA-World",
+          "score": 49.74,
+          "evaluatedBy": "VWA-World Team",
+          "sampledBy": "VWA-World Team",
+          "reportedDate": "2026.09.10",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 31
+        },
+        {
+          "model": "VideoCrafter1-T2V",
+          "url": "https://ailab-cvc.github.io/videocrafter1/",
+          "score": 47.1,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 32
+        },
+        {
+          "model": "T2V-Turbo",
+          "url": "https://t2v-turbo.github.io/",
+          "score": 45.65,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 33
+        },
+        {
+          "model": "Vchitect-2.0",
+          "url": "https://vchitect.intern-ai.org.cn/",
+          "score": 42.28,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 34
+        },
+        {
+          "model": "4D-fy",
+          "url": "https://sherwinbahmani.github.io/4dfy/",
+          "score": 27.98,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 35
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "a1c51fa9e6f1d4970f58293f4f648dda890a68d987f48b21ab8e61e0542adff3",
+      "status": "ok"
+    },
+    {
+      "id": "worldscore-dynamic",
+      "domain": "world",
+      "title": "WorldScore · 动态世界",
+      "publisher": "WorldScore 原论文团队（Stanford 等）",
+      "metric": "WorldScore-Dynamic",
+      "sourceUrl": "https://huggingface.co/spaces/Howieeeee/WorldScore_Leaderboard",
+      "dataUrl": "https://huggingface.co/spaces/Howieeeee/WorldScore_Leaderboard/raw/main/leaderboard.csv",
+      "paperUrl": "https://arxiv.org/abs/2504.00983",
+      "method": "按原始 CSV 的 WorldScore-Dynamic 分数降序。评测世界生成的控制、质量与一致性；不代表所有世界模型/机器人能力的统一排名。保留自报团队，不能把团队提交等同于独立复测。",
+      "sourceUpdatedAt": "2026.09.10",
+      "asOfNote": "条目日期为原榜报告日期；CSV 存在少量额外列，本页面仅读取明确命名的指标列。",
+      "rows": [
+        {
+          "model": "WorldScape-0.2(MoE)",
+          "url": "https://worldscape.io/",
+          "score": 76.23,
+          "evaluatedBy": "WorldScape Team",
+          "sampledBy": "WorldScape Team",
+          "reportedDate": "2026.07.13",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 1
+        },
+        {
+          "model": "UniWorld-View",
+          "url": "https://github.com/PKU-YuanGroup/UniWorld-View",
+          "score": 76.09,
+          "evaluatedBy": "UniWorld-View Team",
+          "sampledBy": "UniWorld-View Team",
+          "reportedDate": "2026.07.23",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 2
+        },
+        {
+          "model": "World Dreamer",
+          "url": "https://github.com/worldAgents-c",
+          "score": 74.35,
+          "evaluatedBy": "World Dreamer Team",
+          "sampledBy": "World Dreamer Team",
+          "reportedDate": "2026.07.10",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 3
+        },
+        {
+          "model": "Inspatio-World",
+          "url": "https://github.com/inspatio/inspatio-world/",
+          "score": 74.1,
+          "evaluatedBy": "Inspatio-World Team",
+          "sampledBy": "Inspatio-World Team",
+          "reportedDate": "2026.06.30",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 4
+        },
+        {
+          "model": "EvoPhys-World",
+          "url": "https://evophys.com/",
+          "score": 73.78,
+          "evaluatedBy": "EvoPhys Team",
+          "sampledBy": "EvoPhys Team",
+          "reportedDate": "2026.06.03",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 5
+        },
+        {
+          "model": "WorldScape-0.2",
+          "url": "https://worldscape.io/",
+          "score": 73.62,
+          "evaluatedBy": "WorldScape Team",
+          "sampledBy": "WorldScape Team",
+          "reportedDate": "2026.05.24",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 6
+        },
+        {
+          "model": "EonWorld",
+          "url": "https://github.com/X-EraAI",
+          "score": 73.37,
+          "evaluatedBy": "EonWorld Team",
+          "sampledBy": "EonWorld Team",
+          "reportedDate": "2026.04.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 7
+        },
+        {
+          "model": "WorldScape-0.1",
+          "url": "https://worldscape.io/",
+          "score": 73.18,
+          "evaluatedBy": "WorldScape Team",
+          "sampledBy": "WorldScape Team",
+          "reportedDate": "2026.04.08",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 8
+        },
+        {
+          "model": "FantasyWorld-1.0",
+          "url": "https://fantasy-amap.github.io/fantasy-world/",
+          "score": 71.39,
+          "evaluatedBy": "Fantasy AIGC Team",
+          "sampledBy": "Fantasy AIGC Team",
+          "reportedDate": "2026.02.13",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 9
+        },
+        {
+          "model": "TeleWorld",
+          "url": "https://github.com/Tele-AI/MMPL/",
+          "score": 66.73,
+          "evaluatedBy": "TeleWorld",
+          "sampledBy": "TeleWorld",
+          "reportedDate": "2025.12.09",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 10
+        },
+        {
+          "model": "CogVideoX-I2V",
+          "url": "https://github.com/THUDM/CogVideo",
+          "score": 59.12,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 11
+        },
+        {
+          "model": "Gen-3",
+          "url": "https://runwayml.com/",
+          "score": 57.58,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "API",
+          "rank": 12
+        },
+        {
+          "model": "LTX-Video",
+          "url": "https://www.lightricks.com/",
+          "score": 56.54,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.07.03",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 13
+        },
+        {
+          "model": "Hailuo",
+          "url": "https://hailuoai.video/",
+          "score": 56.36,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "API",
+          "rank": 14
+        },
+        {
+          "model": "FantasyWorld-0.1",
+          "url": "https://fantasy-amap.github.io/fantasy-world/",
+          "score": 54.99,
+          "evaluatedBy": "FantasyAMAP",
+          "sampledBy": "FantasyAMAP",
+          "reportedDate": "2025.12.28",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 15
+        },
+        {
+          "model": "Voyager",
+          "url": "https://3d-models.hunyuan.tencent.com/world/",
+          "score": 54.53,
+          "evaluatedBy": "Voyager",
+          "sampledBy": "Voyager",
+          "reportedDate": "2025.06.25",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 16
+        },
+        {
+          "model": "Wan2.1",
+          "url": "https://wan.video/",
+          "score": 52.85,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.10.01",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 17
+        },
+        {
+          "model": "Allegro",
+          "url": "https://github.com/rhymes-ai/Allegro",
+          "score": 51.97,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 18
+        },
+        {
+          "model": "EasyAnimate",
+          "url": "https://easyanimate.github.io/",
+          "score": 51.65,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 19
+        },
+        {
+          "model": "WonderWorld",
+          "url": "https://kovenyu.com/wonderworld/",
+          "score": 50.88,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 20
+        },
+        {
+          "model": "FlashWorld",
+          "url": "https://imlixinyang.github.io/FlashWorld-Project-Page/",
+          "score": 49.6,
+          "evaluatedBy": "FlashWorld",
+          "sampledBy": "FlashWorld",
+          "reportedDate": "2025.10.13",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 21
+        },
+        {
+          "model": "LucidDreamer",
+          "url": "https://luciddreamer-cvlab.github.io/",
+          "score": 49.28,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 22
+        },
+        {
+          "model": "CogVideoX-T2V",
+          "url": "https://github.com/THUDM/CogVideo",
+          "score": 48.79,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 23
+        },
+        {
+          "model": "VideoCrafter1-I2V",
+          "url": "https://ailab-cvc.github.io/videocrafter1/",
+          "score": 47.64,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 24
+        },
+        {
+          "model": "VideoCrafter2",
+          "url": "https://ailab-cvc.github.io/videocrafter2/",
+          "score": 47.49,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 25
+        },
+        {
+          "model": "DynamiCrafter",
+          "url": "https://doubiiu.github.io/projects/DynamiCrafter/",
+          "score": 47.19,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 26
+        },
+        {
+          "model": "VWA-World",
+          "url": "https://github.com/111546869/VWA-World",
+          "score": 45.92,
+          "evaluatedBy": "VWA-World Team",
+          "sampledBy": "VWA-World Team",
+          "reportedDate": "2026.09.10",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 27
+        },
+        {
+          "model": "WonderJourney",
+          "url": "https://kovenyu.com/wonderjourney/",
+          "score": 44.63,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 28
+        },
+        {
+          "model": "VideoCrafter1-T2V",
+          "url": "https://ailab-cvc.github.io/videocrafter1/",
+          "score": 43.54,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 29
+        },
+        {
+          "model": "Text2Room",
+          "url": "https://lukashoel.github.io/text-to-room/",
+          "score": 43.47,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 30
+        },
+        {
+          "model": "InvisibleStitch",
+          "url": "https://research.paulengstler.com/invisible-stitch/",
+          "score": 42.78,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 31
+        },
+        {
+          "model": "T2V-Turbo",
+          "url": "https://t2v-turbo.github.io/",
+          "score": 40.2,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 32
+        },
+        {
+          "model": "Vchitect-2.0",
+          "url": "https://vchitect.intern-ai.org.cn/",
+          "score": 38.47,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "Video",
+          "access": "Open Source",
+          "rank": 33
+        },
+        {
+          "model": "SceneScape",
+          "url": "https://scenescape.github.io/",
+          "score": 35.51,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "3D",
+          "access": "Open Source",
+          "rank": 34
+        },
+        {
+          "model": "4D-fy",
+          "url": "https://sherwinbahmani.github.io/4dfy/",
+          "score": 32.1,
+          "evaluatedBy": "WorldScore",
+          "sampledBy": "WorldScore",
+          "reportedDate": "2025.03.30",
+          "modelType": "4D",
+          "access": "Open Source",
+          "rank": 35
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "a1c51fa9e6f1d4970f58293f4f648dda890a68d987f48b21ab8e61e0542adff3",
+      "status": "ok"
+    },
+    {
+      "id": "aa-llm",
+      "domain": "llm",
+      "title": "Artificial Analysis · LLM Intelligence Index",
+      "publisher": "Artificial Analysis（独立第三方评测）",
+      "metric": "Intelligence Index",
+      "sourceUrl": "https://artificialanalysis.ai/leaderboards/models",
+      "sourceUpdatedAt": null,
+      "method": "原榜 Intelligence Index 多项能力综合指标；按页面公开数值排序。推理档位属于模型配置的一部分，不与视频/图像偏好 Elo 混比。",
+      "asOfNote": "展示抓取时原榜综合指数；评测集版本、推理预算和运行成本请同时查原榜。无样本或置信区间时不补写。",
+      "rows": [
+        {
+          "model": "Claude Fable 5.2 Max, Default Fallback",
+          "score": 65.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 1
+        },
+        {
+          "model": "GPT-6.2 Astra Max",
+          "score": 62.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 2
+        },
+        {
+          "model": "Gemini 4 Neon Xhigh",
+          "score": 62.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 3
+        },
+        {
+          "model": "Gemini 4 Carbon High",
+          "score": 60.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 4
+        },
+        {
+          "model": "Claude Opus 5.5 Max, Default Fallback",
+          "score": 59.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 5
+        },
+        {
+          "model": "GPT-6.2 Sol Max",
+          "score": 57.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 6
+        },
+        {
+          "model": "Claude Sonnet 5.5 Max, Default Fallback",
+          "score": 55.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 7
+        },
+        {
+          "model": "Gemini 4 Hydrogen Xhigh",
+          "score": 54.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 8
+        },
+        {
+          "model": "GPT-6.1 Terra Max",
+          "score": 51.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 9
+        },
+        {
+          "model": "Gemini 4 Argon High",
+          "score": 51.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 10
+        },
+        {
+          "model": "Muse Wonder Full Max",
+          "score": 50.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 11
+        },
+        {
+          "model": "MiniMax-M4 Max",
+          "score": 47.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 12
+        },
+        {
+          "model": "Kimi K3.1 Pro",
+          "score": 47.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 13
+        },
+        {
+          "model": "Muse Wonder Max",
+          "score": 44.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 14
+        },
+        {
+          "model": "Qwen4 Max",
+          "score": 43.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 15
+        },
+        {
+          "model": "GLM-5.4 Max",
+          "score": 42.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 16
+        },
+        {
+          "model": "Muse Ember 1.1 Max",
+          "score": 41.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 17
+        },
+        {
+          "model": "Step 5",
+          "score": 40.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 18
+        },
+        {
+          "model": "Amazon Ergo",
+          "score": 38.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 19
+        },
+        {
+          "model": "Claude Haiku 5.5 Max",
+          "score": 37.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 20
+        },
+        {
+          "model": "Grok 4.7 Xhigh",
+          "score": 35.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 21
+        },
+        {
+          "model": "Tencent Hy4",
+          "score": 35.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 22
+        },
+        {
+          "model": "Ling 3.2 Flash",
+          "score": 33.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 23
+        },
+        {
+          "model": "DeepSeek V4.1 Flash 1017 Max",
+          "score": 32.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 24
+        },
+        {
+          "model": "ERNIE 5.5 Flash Preview",
+          "score": 31.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 25
+        },
+        {
+          "model": "Inkling 2 Small",
+          "score": 31.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 26
+        },
+        {
+          "model": "MiMo-V2.6-Pro",
+          "score": 30.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 27
+        },
+        {
+          "model": "MiniMax-M3.1-Flash",
+          "score": 29.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 28
+        },
+        {
+          "model": "Qwen3.8-Flash-Next",
+          "score": 28.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 29
+        },
+        {
+          "model": "JoyAI-VL-Preview",
+          "score": 28.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 30
+        },
+        {
+          "model": "GPT-6 Luna Max",
+          "score": 28.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 31
+        },
+        {
+          "model": "GLM-5.3-Flash Max",
+          "score": 28.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 32
+        },
+        {
+          "model": "MiMo-V2.6-Flash",
+          "score": 27.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 33
+        },
+        {
+          "model": "Mistral Large 4 High",
+          "score": 26.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 34
+        },
+        {
+          "model": "Muse Spark Open Xhigh",
+          "score": 25.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 35
+        },
+        {
+          "model": "Qwen4 35B A3B Xhigh",
+          "score": 25.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 36
+        },
+        {
+          "model": "Solar Mini 4.5",
+          "score": 24.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 37
+        },
+        {
+          "model": "Tencent Hy4 Flash",
+          "score": 24.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 38
+        },
+        {
+          "model": "Agnes 2.5 Pro Theta",
+          "score": 24.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 39
+        },
+        {
+          "model": "Ling-3.2-air",
+          "score": 23.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 40
+        },
+        {
+          "model": "Quasar 1.2 358B Max, Based on GLM-5.3",
+          "score": 23.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 41
+        },
+        {
+          "model": "DeepSeek V4 Pro 0813 Max",
+          "score": 23.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 42
+        },
+        {
+          "model": "Nanbeige4.3-33B",
+          "score": 20.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 43
+        },
+        {
+          "model": "Inkling 2 Mini",
+          "score": 20.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 44
+        },
+        {
+          "model": "JT-4.1 Flash 236B A21B",
+          "score": 19.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 45
+        },
+        {
+          "model": "K2 Horizon 375B A23B",
+          "score": 18.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 46
+        },
+        {
+          "model": "Beam 1.0",
+          "score": 18.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 47
+        },
+        {
+          "model": "Nanbeige4.3-3B",
+          "score": 15.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 48
+        },
+        {
+          "model": "Solar Pro 4",
+          "score": 14.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 49
+        },
+        {
+          "model": "K2 Horizon 32B",
+          "score": 14.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 50
+        },
+        {
+          "model": "K2 Horizon MoVA 36B A4B",
+          "score": 14.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 51
+        },
+        {
+          "model": "Apodex 1.1",
+          "score": 14.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 52
+        },
+        {
+          "model": "Nemotron 3.5 Super VL",
+          "score": 14.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 53
+        },
+        {
+          "model": "Inkling Xhigh",
+          "score": 13.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 54
+        },
+        {
+          "model": "Nemotron 3 Ultra 550B A55B Reasoning",
+          "score": 12.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 55
+        },
+        {
+          "model": "Gemini 3.5 Flash-Lite",
+          "score": 12.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 56
+        },
+        {
+          "model": "MiniCPM5-15B-A2.5B",
+          "score": 11.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 57
+        },
+        {
+          "model": "Mi:dm K 3.0 Pro",
+          "score": 11.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 58
+        },
+        {
+          "model": "K2 Horizon 7B",
+          "score": 11.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 59
+        },
+        {
+          "model": "A.X-K2",
+          "score": 9.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 60
+        },
+        {
+          "model": "K2 Horizon 3.7B",
+          "score": 8.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 61
+        },
+        {
+          "model": "K-EXAONE 2.0",
+          "score": 8.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 62
+        },
+        {
+          "model": "Muse Glimmer High",
+          "score": 6.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 63
+        },
+        {
+          "model": "Command A+",
+          "score": 6.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 64
+        },
+        {
+          "model": "LFM3-1.7B",
+          "score": 6.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 65
+        },
+        {
+          "model": "Nemotron 3.5 Lightning",
+          "score": 6.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 66
+        },
+        {
+          "model": "Gemma 4 E4B Reasoning",
+          "score": 5.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 67
+        },
+        {
+          "model": "Mistral Medium 3.5",
+          "score": 5.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 68
+        },
+        {
+          "model": "Gemma 4 31B Reasoning",
+          "score": 4.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 69
+        },
+        {
+          "model": "Mistral Small 4 Reasoning",
+          "score": 4.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 70
+        },
+        {
+          "model": "Gemma 4 26B A4B Reasoning",
+          "score": 4.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 71
+        },
+        {
+          "model": "gpt-oss-120b High",
+          "score": 4.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 72
+        },
+        {
+          "model": "North Mini Code",
+          "score": 3.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 73
+        },
+        {
+          "model": "K2 Horizon 0.9B",
+          "score": 3.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 74
+        },
+        {
+          "model": "NVIDIA Nemotron 3 Nano 4B",
+          "score": 2.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 75
+        },
+        {
+          "model": "LFM3-VL-2B",
+          "score": 2.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 76
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "49aeac9e73858ac53dd1a43c35522c8b6b758c20b8d282f51e5acad33c09aa2d",
+      "status": "ok"
+    },
+    {
+      "id": "aa-image",
+      "domain": "image",
+      "title": "Artificial Analysis · 文生图偏好榜",
+      "publisher": "Artificial Analysis（独立第三方评测）",
+      "metric": "Elo",
+      "sourceUrl": "https://artificialanalysis.ai/image/leaderboard/text-to-image",
+      "method": "按原榜公开人类配对偏好 Elo、置信区间和样本量展示。图像模型的推理档位和定价会影响比较；不等于编辑、OCR 或所有视觉能力总榜。",
+      "sourceUpdatedAt": null,
+      "asOfNote": "抓取时的文生图 Overall 榜；不同能力榜、Elo 与 LLM Intelligence Index 不可合并比较。",
+      "rows": [
+        {
+          "rank": 1,
+          "model": "GPT Image 2.6 Sunburst (max)",
+          "score": 1266.0,
+          "interval": "1266 ±13 95% interval 1253 to 1279",
+          "votes": "5,939",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 2,
+          "model": "GPT Image 2.6 Flare (max)",
+          "score": 1227.0,
+          "interval": "1227 ±12 95% interval 1215 to 1239",
+          "votes": "7,834",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 3,
+          "model": "GPT Image 2.5 Sunburst (max)",
+          "score": 1227.0,
+          "interval": "1227 ±10 95% interval 1217 to 1237",
+          "votes": "14,294",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 4,
+          "model": "Nano Banana 3",
+          "score": 1212.0,
+          "interval": "1212 ±14 95% interval 1198 to 1226",
+          "votes": "5,035",
+          "release": "Dec 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 5,
+          "model": "GPT Image 2.5 Flare (max)",
+          "score": 1211.0,
+          "interval": "1211 ±10 95% interval 1201 to 1221",
+          "votes": "13,671",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 6,
+          "model": "MAI-Image-2.7",
+          "score": 1206.0,
+          "interval": "1206 ±13 95% interval 1193 to 1219",
+          "votes": "6,075",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 7,
+          "model": "GPT Image 2 (high)",
+          "score": 1198.0,
+          "interval": "1198 ±11 95% interval 1187 to 1209",
+          "votes": "14,106",
+          "release": "Apr 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 8,
+          "model": "FLUX 3.1 Image (Fast)",
+          "score": 1186.0,
+          "interval": "1186 ±12 95% interval 1174 to 1198",
+          "votes": "6,264",
+          "release": "Dec 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 9,
+          "model": "FLUX 3.1 Image (Quality)",
+          "score": 1183.0,
+          "interval": "1183 ±12 95% interval 1171 to 1195",
+          "votes": "6,315",
+          "release": "Dec 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 10,
+          "model": "Kling Image 4.0",
+          "score": 1178.0,
+          "interval": "1178 ±12 95% interval 1166 to 1190",
+          "votes": "6,133",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 11,
+          "model": "Nano Banana 2.1",
+          "score": 1171.0,
+          "interval": "1171 ±11 95% interval 1160 to 1182",
+          "votes": "7,393",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 12,
+          "model": "Grok Imagine Image 2.0",
+          "score": 1167.0,
+          "interval": "1167 ±12 95% interval 1155 to 1179",
+          "votes": "8,633",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 13,
+          "model": "MAI-Image-2.6",
+          "score": 1167.0,
+          "interval": "1167 ±11 95% interval 1156 to 1178",
+          "votes": "9,609",
+          "release": "Aug 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 14,
+          "model": "MAI-Image-2.7-Flash",
+          "score": 1160.0,
+          "interval": "1160 ±12 95% interval 1148 to 1172",
+          "votes": "6,591",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 15,
+          "model": "Canva Craft",
+          "score": 1154.0,
+          "interval": "1154 ±12 95% interval 1142 to 1166",
+          "votes": "5,958",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 16,
+          "model": "Nano Banana 2 (Gemini 3.1 Flash Image)",
+          "score": 1144.0,
+          "interval": "1144 ±10 95% interval 1134 to 1154",
+          "votes": "17,246",
+          "release": "Feb 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 17,
+          "model": "Seedream 5.5",
+          "score": 1133.0,
+          "interval": "1133 ±12 95% interval 1121 to 1145",
+          "votes": "5,911",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 18,
+          "model": "Muse Image",
+          "score": 1125.0,
+          "interval": "1125 ±11 95% interval 1114 to 1136",
+          "votes": "9,670",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 19,
+          "model": "MAI-Image-2.6-Flash",
+          "score": 1122.0,
+          "interval": "1122 ±11 95% interval 1111 to 1133",
+          "votes": "6,678",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 20,
+          "model": "GPT Image 1.5 (high)",
+          "score": 1122.0,
+          "interval": "1122 ±10 95% interval 1112 to 1132",
+          "votes": "14,078",
+          "release": "Dec 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 21,
+          "model": "MAI-Image-2.5",
+          "score": 1117.0,
+          "interval": "1117 ±10 95% interval 1107 to 1127",
+          "votes": "15,027",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 22,
+          "model": "FLUX 3 Image",
+          "score": 1116.0,
+          "interval": "1116 ±11 95% interval 1105 to 1127",
+          "votes": "7,339",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 23,
+          "model": "Nano Banana Pro (Gemini 3 Pro Image)",
+          "score": 1116.0,
+          "interval": "1116 ±10 95% interval 1106 to 1126",
+          "votes": "16,480",
+          "release": "Nov 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 24,
+          "model": "MAI-Image-2.5-Pro",
+          "score": 1113.0,
+          "interval": "1113 ±9 95% interval 1104 to 1122",
+          "votes": "13,452",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 25,
+          "model": "Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)",
+          "score": 1108.0,
+          "interval": "1108 ±10 95% interval 1098 to 1118",
+          "votes": "16,298",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 26,
+          "model": "Seedream 5.0 Pro",
+          "score": 1102.0,
+          "interval": "1102 ±10 95% interval 1092 to 1112",
+          "votes": "12,887",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 27,
+          "model": "Ming-Image-0.2-Design",
+          "score": 1094.0,
+          "interval": "1094 ±12 95% interval 1082 to 1106",
+          "votes": "5,295",
+          "release": "Nov 2026",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+        },
+        {
+          "rank": 28,
+          "model": "Qwen-Image-3.0-Pro",
+          "score": 1090.0,
+          "interval": "1090 ±11 95% interval 1079 to 1101",
+          "votes": "7,554",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 29,
+          "model": "Qwen-Image-3.0",
+          "score": 1076.0,
+          "interval": "1076 ±11 95% interval 1065 to 1087",
+          "votes": "7,330",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 30,
+          "model": "H3-Image Highspeed",
+          "score": 1068.0,
+          "interval": "1068 ±13 95% interval 1055 to 1081",
+          "votes": "3,989",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 31,
+          "model": "H3-Image",
+          "score": 1066.0,
+          "interval": "1066 ±13 95% interval 1053 to 1079",
+          "votes": "3,896",
+          "release": "Nov 2026",
+          "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image"
+        },
+        {
+          "rank": 32,
+          "model": "Qwen-Image-2.1-Pro",
+          "score": 1058.0,
+          "interval": "1058 ±11 95% interval 1047 to 1069",
+          "votes": "6,224",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 33,
+          "model": "grok-imagine-image-quality",
+          "score": 1049.0,
+          "interval": "1049 ±9 95% interval 1040 to 1058",
+          "votes": "17,964",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 34,
+          "model": "Qwen-Image-2.1",
+          "score": 1046.0,
+          "interval": "1046 ±11 95% interval 1035 to 1057",
+          "votes": "6,913",
+          "release": "Sep 2026",
+          "url": "https://huggingface.co/Qwen/Qwen-Image-2.1"
+        },
+        {
+          "rank": 35,
+          "model": "FLUX 3 Image Klein",
+          "score": 1038.0,
+          "interval": "1038 ±11 95% interval 1027 to 1049",
+          "votes": "6,372",
+          "release": "Oct 2026",
+          "url": "https://huggingface.co/black-forest-labs/flux-3-image-klein"
+        },
+        {
+          "rank": 36,
+          "model": "Fibo 2.0",
+          "score": 1035.0,
+          "interval": "1035 ±11 95% interval 1024 to 1046",
+          "votes": "6,303",
+          "release": "Oct 2026",
+          "url": "https://huggingface.co/briaai/Fibo-2.0-dev"
+        },
+        {
+          "rank": 37,
+          "model": "MAI-Image-2.5-Flash",
+          "score": 1035.0,
+          "interval": "1035 ±11 95% interval 1024 to 1046",
+          "votes": "7,082",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 38,
+          "model": "Krea 2 Large",
+          "score": 1034.0,
+          "interval": "1034 ±9 95% interval 1025 to 1043",
+          "votes": "15,778",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 39,
+          "model": "Qwen Image 2.0 Pro (2026-04-22)",
+          "score": 1031.0,
+          "interval": "1031 ±11 95% interval 1020 to 1042",
+          "votes": "7,252",
+          "release": "Apr 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 40,
+          "model": "Seedream 4.5",
+          "score": 1031.0,
+          "interval": "1031 ±11 95% interval 1020 to 1042",
+          "votes": "7,606",
+          "release": "Dec 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 41,
+          "model": "Recraft V4.1 Utility",
+          "score": 1026.0,
+          "interval": "1026 ±10 95% interval 1016 to 1036",
+          "votes": "8,727",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 42,
+          "model": "Luma UNI 1 Max",
+          "score": 1026.0,
+          "interval": "1026 ±11 95% interval 1015 to 1037",
+          "votes": "6,741",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 43,
+          "model": "Wan 2.6 Image",
+          "score": 1025.0,
+          "interval": "1025 ±11 95% interval 1014 to 1036",
+          "votes": "6,569",
+          "release": "Dec 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 44,
+          "model": "FLUX.2 [flex]",
+          "score": 1025.0,
+          "interval": "1025 ±11 95% interval 1014 to 1036",
+          "votes": "7,290",
+          "release": "Nov 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 45,
+          "model": "Qwen-Image-2.1-Turbo",
+          "score": 1024.0,
+          "interval": "1024 ±11 95% interval 1013 to 1035",
+          "votes": "5,925",
+          "release": "Oct 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 46,
+          "model": "Ideogram 4.0 (Quality)",
+          "score": 1023.0,
+          "interval": "1023 ±10 95% interval 1013 to 1033",
+          "votes": "11,873",
+          "release": "Jun 2026",
+          "url": "https://huggingface.co/collections/ideogram-ai/ideogram-4"
+        },
+        {
+          "rank": 47,
+          "model": "grok-imagine-image",
+          "score": 1022.0,
+          "interval": "1022 ±11 95% interval 1011 to 1033",
+          "votes": "7,599",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 48,
+          "model": "HiDream-O1-Image-1.5",
+          "score": 1020.0,
+          "interval": "1020 ±10 95% interval 1010 to 1030",
+          "votes": "13,392",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 49,
+          "model": "Recraft V4.1 Utility Pro",
+          "score": 1019.0,
+          "interval": "1019 ±9 95% interval 1010 to 1028",
+          "votes": "16,654",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 50,
+          "model": "FLUX.2 [max]",
+          "score": 1019.0,
+          "interval": "1019 ±10 95% interval 1009 to 1029",
+          "votes": "12,293",
+          "release": "Dec 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 51,
+          "model": "Krea 2 Medium Turbo",
+          "score": 1018.0,
+          "interval": "1018 ±11 95% interval 1007 to 1029",
+          "votes": "7,268",
+          "release": "Jun 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 52,
+          "model": "Seedream 5.0 Lite",
+          "score": 1018.0,
+          "interval": "1018 ±11 95% interval 1007 to 1029",
+          "votes": "6,829",
+          "release": "Feb 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 53,
+          "model": "GPT Image 1 (high)",
+          "score": 1017.0,
+          "interval": "1017 ±11 95% interval 1006 to 1028",
+          "votes": "6,762",
+          "release": "Apr 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 54,
+          "model": "Ideogram 4.5 (High)",
+          "score": 1015.0,
+          "interval": "1015 ±13 95% interval 1002 to 1028",
+          "votes": "4,068",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 55,
+          "model": "Wan2.6 Text to Image",
+          "score": 1014.0,
+          "interval": "1014 ±11 95% interval 1003 to 1025",
+          "votes": "6,809",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 56,
+          "model": "Krea 2 Medium",
+          "score": 1013.0,
+          "interval": "1013 ±9 95% interval 1004 to 1022",
+          "votes": "15,653",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 57,
+          "model": "FLUX.2 [pro]",
+          "score": 1002.0,
+          "interval": "1002 ±10 95% interval 992 to 1012",
+          "votes": "12,041",
+          "release": "Nov 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 58,
+          "model": "Ideogram 4.0",
+          "score": 1001.0,
+          "interval": "1001 ±10 95% interval 991 to 1011",
+          "votes": "11,258",
+          "release": "Jun 2026",
+          "url": "https://huggingface.co/collections/ideogram-ai/ideogram-4"
+        },
+        {
+          "rank": 59,
+          "model": "FLUX.2 [dev]",
+          "score": 1000.0,
+          "interval": "1000 Anchor Fixed at 1000 as the reference point for this board's Elo scale.",
+          "votes": "19,285",
+          "release": "Nov 2025",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.2-dev"
+        },
+        {
+          "rank": 60,
+          "model": "Ming-Image-0.1-Design",
+          "score": 999.0,
+          "interval": "999 ±9 95% interval 990 to 1008",
+          "votes": "21,408",
+          "release": "Sep 2026",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.1-Design"
+        },
+        {
+          "rank": 61,
+          "model": "Luma UNI 1",
+          "score": 997.0,
+          "interval": "997 ±11 95% interval 986 to 1008",
+          "votes": "6,771",
+          "release": "May 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 62,
+          "model": "FLUX.2 [dev] Turbo",
+          "score": 997.0,
+          "interval": "997 ±11 95% interval 986 to 1008",
+          "votes": "7,536",
+          "release": "Dec 2025",
+          "url": "https://huggingface.co/fal/FLUX.2-dev-Turbo"
+        },
+        {
+          "rank": 63,
+          "model": "Cosmos3-Super-Text2Image (agentic)",
+          "score": 995.0,
+          "interval": "995 ±9 95% interval 986 to 1004",
+          "votes": "12,763",
+          "release": "May 2026",
+          "url": "https://huggingface.co/nvidia/Cosmos3-Super-Text2Image"
+        },
+        {
+          "rank": 64,
+          "model": "P-Image-Ideogram (High)",
+          "score": 994.0,
+          "interval": "994 ±12 95% interval 982 to 1006",
+          "votes": "4,833",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 65,
+          "model": "P-Image-Ideogram (Very High)",
+          "score": 993.0,
+          "interval": "993 ±13 95% interval 980 to 1006",
+          "votes": "3,983",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 66,
+          "model": "HunyuanImage 3.0 (Tencent Cloud)",
+          "score": 992.0,
+          "interval": "992 ±14 95% interval 978 to 1006",
+          "votes": "3,816",
+          "release": "Sep 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 67,
+          "model": "Wan 2.7",
+          "score": 991.0,
+          "interval": "991 ±11 95% interval 980 to 1002",
+          "votes": "6,687",
+          "release": "Apr 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 68,
+          "model": "Qwen Image 2.0 (2026-03-03)",
+          "score": 988.0,
+          "interval": "988 ±14 95% interval 974 to 1002",
+          "votes": "3,834",
+          "release": "Mar 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 69,
+          "model": "Nano Banana (Gemini 2.5 Flash Image)",
+          "score": 987.0,
+          "interval": "987 ±11 95% interval 976 to 998",
+          "votes": "6,495",
+          "release": "Aug 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 70,
+          "model": "Cosmos3-Super-Text2Image",
+          "score": 986.0,
+          "interval": "986 ±10 95% interval 976 to 996",
+          "votes": "12,131",
+          "release": "May 2026",
+          "url": "https://huggingface.co/nvidia/Cosmos3-Super-Text2Image"
+        },
+        {
+          "rank": 71,
+          "model": "Ideogram 4.0 Instant",
+          "score": 984.0,
+          "interval": "984 ±11 95% interval 973 to 995",
+          "votes": "6,739",
+          "release": "Jul 2026",
+          "url": "https://huggingface.co/fal/ideogram-v4-instant"
+        },
+        {
+          "rank": 72,
+          "model": "Ideogram 4.0 Fast (Quality)",
+          "score": 984.0,
+          "interval": "984 ±11 95% interval 973 to 995",
+          "votes": "7,140",
+          "release": "Jul 2026",
+          "url": "https://huggingface.co/fal/ideogram-v4-fast"
+        },
+        {
+          "rank": 73,
+          "model": "HunyuanImage 3.0 Instruct",
+          "score": 983.0,
+          "interval": "983 ±11 95% interval 972 to 994",
+          "votes": "6,909",
+          "release": "Jan 2026",
+          "url": "https://huggingface.co/tencent/HunyuanImage-3.0-Instruct"
+        },
+        {
+          "rank": 74,
+          "model": "Wan 2.7 Pro",
+          "score": 982.0,
+          "interval": "982 ±11 95% interval 971 to 993",
+          "votes": "6,703",
+          "release": "Apr 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 75,
+          "model": "FLUX.2 [dev] Flash",
+          "score": 982.0,
+          "interval": "982 ±11 95% interval 971 to 993",
+          "votes": "6,600",
+          "release": "Dec 2025",
+          "url": "https://huggingface.co/fal/FLUX.2-dev-Turbo"
+        },
+        {
+          "rank": 76,
+          "model": "Ideogram 4.6 (High)",
+          "score": 982.0,
+          "interval": "982 ±12 95% interval 970 to 994",
+          "votes": "4,622",
+          "release": "Nov 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 77,
+          "model": "HiDream-O1-Image",
+          "score": 979.0,
+          "interval": "979 ±10 95% interval 969 to 989",
+          "votes": "11,876",
+          "release": "May 2026",
+          "url": "https://huggingface.co/HiDream-ai/HiDream-O1-Image"
+        },
+        {
+          "rank": 78,
+          "model": "P-Image-Ideogram (Medium)",
+          "score": 974.0,
+          "interval": "974 ±12 95% interval 962 to 986",
+          "votes": "5,041",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 79,
+          "model": "Cosmos3-Super-Text2Image-4Step",
+          "score": 971.0,
+          "interval": "971 ±10 95% interval 961 to 981",
+          "votes": "9,040",
+          "release": "Jul 2026",
+          "url": "https://huggingface.co/nvidia/Cosmos3-Super-Text2Image"
+        },
+        {
+          "rank": 80,
+          "model": "HunyuanImage 3.5 (Preview)",
+          "score": 969.0,
+          "interval": "969 ±11 95% interval 958 to 980",
+          "votes": "6,871",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 81,
+          "model": "Ideogram 4.0 Fast",
+          "score": 964.0,
+          "interval": "964 ±11 95% interval 953 to 975",
+          "votes": "6,704",
+          "release": "Jul 2026",
+          "url": "https://huggingface.co/fal/ideogram-v4-fast"
+        },
+        {
+          "rank": 82,
+          "model": "P-Image-Ideogram (Low)",
+          "score": 963.0,
+          "interval": "963 ±12 95% interval 951 to 975",
+          "votes": "5,038",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 83,
+          "model": "Qwen Image Plus 2601",
+          "score": 959.0,
+          "interval": "959 ±14 95% interval 945 to 973",
+          "votes": "3,871",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 84,
+          "model": "Recraft V4.1 Flash",
+          "score": 947.0,
+          "interval": "947 ±11 95% interval 936 to 958",
+          "votes": "7,010",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 85,
+          "model": "GPT Image 1 Mini (medium)",
+          "score": 943.0,
+          "interval": "943 ±15 95% interval 928 to 958",
+          "votes": "3,520",
+          "release": "Oct 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 86,
+          "model": "Z-Image Turbo",
+          "score": 935.0,
+          "interval": "935 ±11 95% interval 924 to 946",
+          "votes": "9,384",
+          "release": "Dec 2025",
+          "url": "https://huggingface.co/Tongyi-MAI/Z-Image-Turbo"
+        },
+        {
+          "rank": 87,
+          "model": "HunyuanImage 3.0",
+          "score": 934.0,
+          "interval": "934 ±14 95% interval 920 to 948",
+          "votes": "3,661",
+          "release": "Sep 2025",
+          "url": "https://huggingface.co/tencent/HunyuanImage-3.0"
+        },
+        {
+          "rank": 88,
+          "model": "FLUX.2 [klein] 9B",
+          "score": 930.0,
+          "interval": "930 ±10 95% interval 920 to 940",
+          "votes": "12,007",
+          "release": "Jan 2026",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-9B"
+        },
+        {
+          "rank": 89,
+          "model": "FLUX.1 Kontext [max]",
+          "score": 928.0,
+          "interval": "928 ±11 95% interval 917 to 939",
+          "votes": "6,560",
+          "release": "May 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 90,
+          "model": "FLUX.1 Kontext [pro]",
+          "score": 926.0,
+          "interval": "926 ±15 95% interval 911 to 941",
+          "votes": "3,440",
+          "release": "May 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 91,
+          "model": "Dreamina 3.1",
+          "score": 925.0,
+          "interval": "925 ±15 95% interval 910 to 940",
+          "votes": "3,631",
+          "release": "Aug 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 92,
+          "model": "Kling Image 3.0 Omni",
+          "score": 925.0,
+          "interval": "925 ±14 95% interval 911 to 939",
+          "votes": "3,951",
+          "release": "Feb 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 93,
+          "model": "P-Image-Ideogram (Very Low)",
+          "score": 913.0,
+          "interval": "913 ±13 95% interval 900 to 926",
+          "votes": "4,489",
+          "release": "Jul 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 94,
+          "model": "ERNIE Image Turbo",
+          "score": 913.0,
+          "interval": "913 ±10 95% interval 903 to 923",
+          "votes": "11,846",
+          "release": "Apr 2026",
+          "url": "https://huggingface.co/baidu/ERNIE-Image-Turbo"
+        },
+        {
+          "rank": 95,
+          "model": "Qwen Image",
+          "score": 912.0,
+          "interval": "912 ±15 95% interval 897 to 927",
+          "votes": "3,558",
+          "release": "Aug 2025",
+          "url": "https://huggingface.co/Qwen/Qwen-Image"
+        },
+        {
+          "rank": 96,
+          "model": "ADM 3 Cloud (Image)",
+          "score": 909.0,
+          "interval": "909 ±14 95% interval 895 to 923",
+          "votes": "3,747",
+          "release": "Sep 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 97,
+          "model": "ERNIE Image",
+          "score": 906.0,
+          "interval": "906 ±10 95% interval 896 to 916",
+          "votes": "11,936",
+          "release": "Apr 2026",
+          "url": "https://huggingface.co/baidu/ERNIE-Image"
+        },
+        {
+          "rank": 98,
+          "model": "Ideogram 3.0",
+          "score": 900.0,
+          "interval": "900 ±15 95% interval 885 to 915",
+          "votes": "3,578",
+          "release": "Mar 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 99,
+          "model": "Vidu Q2",
+          "score": 898.0,
+          "interval": "898 ±15 95% interval 883 to 913",
+          "votes": "3,766",
+          "release": "Nov 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 100,
+          "model": "Z-Image Base",
+          "score": 894.0,
+          "interval": "894 ±15 95% interval 879 to 909",
+          "votes": "3,752",
+          "release": "Jan 2026",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 101,
+          "model": "P-Image",
+          "score": 890.0,
+          "interval": "890 ±16 95% interval 874 to 906",
+          "votes": "3,605",
+          "release": "Dec 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 102,
+          "model": "GLM-Image",
+          "score": 884.0,
+          "interval": "884 ±15 95% interval 869 to 899",
+          "votes": "3,696",
+          "release": "Jan 2026",
+          "url": "https://huggingface.co/zai-org/GLM-Image"
+        },
+        {
+          "rank": 103,
+          "model": "FLUX.1 Krea [dev]",
+          "score": 878.0,
+          "interval": "878 ±24 95% interval 854 to 902",
+          "votes": "1,740",
+          "release": "Jul 2025",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-Krea-dev"
+        },
+        {
+          "rank": 104,
+          "model": "FLUX1.1 [pro]",
+          "score": 872.0,
+          "interval": "872 ±16 95% interval 856 to 888",
+          "votes": "3,483",
+          "release": "Oct 2024",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 105,
+          "model": "Lucid Origin Ultra",
+          "score": 872.0,
+          "interval": "872 ±15 95% interval 857 to 887",
+          "votes": "3,887",
+          "release": "Aug 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 106,
+          "model": "Lucid Origin Fast",
+          "score": 864.0,
+          "interval": "864 ±15 95% interval 849 to 879",
+          "votes": "3,817",
+          "release": "Aug 2025",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 107,
+          "model": "LongCat Image",
+          "score": 861.0,
+          "interval": "861 ±17 95% interval 844 to 878",
+          "votes": "3,431",
+          "release": "Dec 2025",
+          "url": "https://huggingface.co/meituan-longcat/LongCat-Image"
+        },
+        {
+          "rank": 108,
+          "model": "FLUX1.1 [pro] Ultra",
+          "score": 856.0,
+          "interval": "856 ±16 95% interval 840 to 872",
+          "votes": "3,537",
+          "release": "Nov 2024",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 109,
+          "model": "FIBO",
+          "score": 856.0,
+          "interval": "856 ±16 95% interval 840 to 872",
+          "votes": "3,499",
+          "release": "Oct 2025",
+          "url": "https://huggingface.co/briaai/FIBO"
+        },
+        {
+          "rank": 110,
+          "model": "FLUX.2 [klein] 4B",
+          "score": 836.0,
+          "interval": "836 ±12 95% interval 824 to 848",
+          "votes": "7,659",
+          "release": "Jan 2026",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.2-klein-4B"
+        },
+        {
+          "rank": 111,
+          "model": "Phoenix 0.9 Ultra",
+          "score": 836.0,
+          "interval": "836 ±17 95% interval 819 to 853",
+          "votes": "3,441",
+          "release": "Jun 2024",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 112,
+          "model": "Luma Photon",
+          "score": 835.0,
+          "interval": "835 ±17 95% interval 818 to 852",
+          "votes": "3,517",
+          "release": "Dec 2024",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 113,
+          "model": "SRPO",
+          "score": 831.0,
+          "interval": "831 ±18 95% interval 813 to 849",
+          "votes": "3,367",
+          "release": "Sep 2025",
+          "url": "https://huggingface.co/tencent/SRPO"
+        },
+        {
+          "rank": 114,
+          "model": "Phoenix 1.0 Fast",
+          "score": 820.0,
+          "interval": "820 ±18 95% interval 802 to 838",
+          "votes": "3,440",
+          "release": "Dec 2024",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 115,
+          "model": "FIBO Lite",
+          "score": 815.0,
+          "interval": "815 ±15 95% interval 800 to 830",
+          "votes": "4,488",
+          "release": "Nov 2025",
+          "url": "https://huggingface.co/briaai/Fibo-lite"
+        },
+        {
+          "rank": 116,
+          "model": "FLUX.1 [dev]",
+          "score": 811.0,
+          "interval": "811 ±27 95% interval 784 to 838",
+          "votes": "1,743",
+          "release": "Aug 2024",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+        },
+        {
+          "rank": 117,
+          "model": "HiDream-O1-Image-Dev",
+          "score": 807.0,
+          "interval": "807 ±18 95% interval 789 to 825",
+          "votes": "3,565",
+          "release": "May 2026",
+          "url": "https://huggingface.co/HiDream-ai/HiDream-O1-Image-Dev"
+        },
+        {
+          "rank": 118,
+          "model": "Luma Photon Flash",
+          "score": 768.0,
+          "interval": "768 ±20 95% interval 748 to 788",
+          "votes": "3,204",
+          "release": "Dec 2024",
+          "url": "https://artificialanalysis.ai/image/leaderboard/text-to-image"
+        },
+        {
+          "rank": 119,
+          "model": "FLUX.1 [schnell]",
+          "score": 743.0,
+          "interval": "743 ±18 95% interval 725 to 761",
+          "votes": "4,293",
+          "release": "Aug 2024",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
+        },
+        {
+          "rank": 120,
+          "model": "OmniGen V2",
+          "score": 699.0,
+          "interval": "699 ±24 95% interval 675 to 723",
+          "votes": "3,315",
+          "release": "Jun 2025",
+          "url": "https://huggingface.co/OmniGen2/OmniGen2"
+        },
+        {
+          "rank": 121,
+          "model": "Bagel",
+          "score": 606.0,
+          "interval": "606 ±30 95% interval 576 to 636",
+          "votes": "3,278",
+          "release": "May 2025",
+          "url": "https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT"
+        }
+      ],
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "contentHash": "a889b9708ccface475a43907291cbcc7878aab14e162b3d0191103f42d8969ee",
+      "status": "ok"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Artificial Analysis",
+      "ok": true,
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "rows": 40
+    },
+    {
+      "name": "Music Arena",
+      "ok": true,
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "rows": 24
+    },
+    {
+      "name": "WorldScore",
+      "ok": true,
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "rows": 70
+    },
+    {
+      "name": "Artificial Analysis LLM",
+      "ok": true,
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "rows": 76
+    },
+    {
+      "name": "Artificial Analysis Image",
+      "ok": true,
+      "retrievedAt": "2026-12-10T11:56:17.539587+08:00",
+      "rows": 121
+    }
+  ]
+}

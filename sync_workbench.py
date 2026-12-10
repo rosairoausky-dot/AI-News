@@ -3,6 +3,12 @@ import json
 import re
 
 def sync(app, report, root):
+    catalog_path=root/'reports/catalog.json'
+    if catalog_path.exists():
+        catalog=json.loads(catalog_path.read_text(encoding='utf-8'))
+        encoded_projects=json.dumps(catalog['projects'],ensure_ascii=False).replace('<','\\u003c')
+        app,count=re.subn(r'DATA.push\(\.\.\.\[.*?\]\);',lambda _: 'DATA.push(...'+encoded_projects+');',app,count=1,flags=re.S)
+        if count!=1:raise ValueError('Missing catalog insertion point')
     pattern=r'(<script id="researchSnapshot" type="application/json">)(.*?)(</script>)'
     match=re.search(pattern,app,re.S)
     if not match:

@@ -13,6 +13,8 @@ AI 视频、AI 音乐、世界模型、LLM、多模态、图像生成、语音�
 
 ## 运行
 
+2026-12-10 项目库由89扩充至113个家族，本次新增24个；[逐项来源与覆盖缺口](reports/catalog-audit-2026-12-10.md)。七张榜单、历史媒介库与周内新闻各自保留采集时间。每周任务已接入 `refresh_catalog.py`、`refresh_media.py`、`refresh_rankings.py`；项目新增仍需有证据的研究与配置维护。
+
 Python 3.10+，仅标准库，无必填模型密钥。
 
 ```sh

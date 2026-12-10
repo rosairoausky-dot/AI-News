@@ -24,6 +24,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python agent.py
       - name: 重建工作台与统一页面
+        run: |
+          python refresh_catalog.py
+          python refresh_media.py
+          python refresh_rankings.py
+      - name: 构建公开页面
         run: python build_review.py
       - name: 检查输出
         run: python agent.py --check
