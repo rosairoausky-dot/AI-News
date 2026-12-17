@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:28:40.825873+08:00",
+  "generatedAt": "2026-12-17T20:53:14.670952+08:00",
   "projects": [
     {
       "id": "openai-gpt",
@@ -8,7 +8,7 @@
       "project": "GPT / o 系列",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "GPT 系列",
         "o 系列",
@@ -619,14 +619,14 @@
         {
           "url": "https://openai.com/research/",
           "ok": true,
-          "hash": "3eb5386c70e53af842d4da5abb99a2fa3bd70b0703cfdb16a74e8dc907f959ad",
+          "hash": "e2a537aa4e8f2056763ff3127b1e95a44bff7298c369dfc94bc8ae4be7d45559",
           "title": "Research",
           "authors": [],
           "published": "",
           "excerpt": "Explore OpenAI research on frontier models, reasoning, multimodal AI, and safe deployment as we work toward artificial general intelligence that benefits humanity."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -636,7 +636,7 @@
       "project": "Claude",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Claude",
         "Claude API",
@@ -786,14 +786,14 @@
         {
           "url": "https://www.anthropic.com/research",
           "ok": true,
-          "hash": "477cc97770a2e67204ccae2c0ff4f98c330e6c41e9da87020e2e01be0a34d8a7",
+          "hash": "3110db0eb3657519d446a4570ed9fb059edf48bfac44396f9b5600dbd89b14d7",
           "title": "Research",
           "authors": [],
           "published": "",
           "excerpt": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -803,7 +803,7 @@
       "project": "Gemini",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Gemini",
         "Gemini API",
@@ -3553,14 +3553,14 @@
         {
           "url": "https://deepmind.google/models/gemini/",
           "ok": true,
-          "hash": "60c3f24131a533fad0331676b015f663ce9e9212c4c9565930725d8c52143b57",
+          "hash": "5ee4b151b1facff4a81368849b141b05faaf57de6fd1d5e65364dbfec3f38286",
           "title": "",
           "authors": [],
           "published": "",
           "excerpt": ""
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -3570,7 +3570,7 @@
       "project": "Qwen / 通义千问",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Qwen3",
         "通义千问",
@@ -3738,7 +3738,7 @@
         {
           "url": "https://huggingface.co/api/models/Qwen/Qwen3-8B",
           "ok": true,
-          "hash": "d912a54bfbf59423d11be4689567eb8aa7378ee7ced710465c3bd60a70f0637b",
+          "hash": "684cb4ddd93e75f0ab42d999bc7168a80b49d1bb09fd7311cecbf4ef680dec86",
           "modelId": "Qwen/Qwen3-8B",
           "lastModified": "2025-07-26T03:49:13.000Z",
           "tags": [
@@ -3763,7 +3763,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -3773,7 +3773,7 @@
       "project": "DeepSeek V3 / R1",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "DeepSeek-V3",
         "DeepSeek-R1",
@@ -4222,7 +4222,7 @@
         {
           "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1",
           "ok": true,
-          "hash": "9764ac53e7dda77978ea2ec19ce5bb89e74e94822db68cb155905f535372b68c",
+          "hash": "f7bd95ecf25d49641f515dfb7cd62c83dbce6766bf9df9281a90f22f41a0fab2",
           "modelId": "deepseek-ai/DeepSeek-R1",
           "lastModified": "2025-03-27T04:01:59.000Z",
           "tags": [
@@ -4245,7 +4245,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -4255,7 +4255,7 @@
       "project": "Llama",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Llama 3.x",
         "Llama Stack"
@@ -5424,7 +5424,7 @@
         {
           "url": "https://huggingface.co/api/models/meta-llama/Llama-3.3-70B-Instruct",
           "ok": true,
-          "hash": "4289bb53b1b8534260e9a46b0ef2e3caede96f6a26113d16ee40c78aaedfa04d",
+          "hash": "f1fc33cc998df891e72d7b99761a5669c90451c4196c120ed7309e40416e9218",
           "modelId": "meta-llama/Llama-3.3-70B-Instruct",
           "lastModified": "2024-12-21T18:28:01.000Z",
           "tags": [
@@ -5458,7 +5458,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -5468,7 +5468,7 @@
       "project": "Mistral / Mixtral",
       "region": "FR",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Mistral Small",
         "Mistral Large",
@@ -5569,7 +5569,7 @@
         {
           "url": "https://huggingface.co/api/models/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
           "ok": true,
-          "hash": "ede18ab59698cde9974e4d68bb4ae734cbed97147dc9d530158cb82e2a892f39",
+          "hash": "6914c2c89425e17efa357cfe4846a9ca34791b2b71c43702428e0cfadcd24825",
           "modelId": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
           "lastModified": "2026-11-24T08:09:18.000Z",
           "tags": [
@@ -5612,7 +5612,7 @@
           "pipeline": null
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -5622,7 +5622,7 @@
       "project": "GLM / 智谱清言",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "GLM",
         "智谱清言",
@@ -5788,7 +5788,7 @@
         {
           "url": "https://huggingface.co/api/models/THUDM/GLM-4-9B-Chat",
           "ok": true,
-          "hash": "e5de6132e17b08dea0808b3e5efaa2a5267df2d73e1739679814256d11516f47",
+          "hash": "8a73bb846fa5d595ba73e1f970b91f25370bf21986b3172a2023a7d09d4ef289",
           "modelId": "zai-org/glm-4-9b-chat",
           "lastModified": "2025-03-13T15:48:14.000Z",
           "tags": [
@@ -5808,7 +5808,7 @@
           "pipeline": null
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -5818,7 +5818,7 @@
       "project": "Kimi",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Kimi",
         "Kimi K2",
@@ -6266,7 +6266,7 @@
         {
           "url": "https://huggingface.co/api/models/moonshotai/Kimi-K2-Instruct",
           "ok": true,
-          "hash": "e6e4ff5e0f9792a2fdff6216b705acdaf93ec49b8ba4f58f7e30596cfe6b1556",
+          "hash": "91f97993deb6def90febaa9d22c7f53d60bba32f9ce7cd264b91d519aab05f9d",
           "modelId": "moonshotai/Kimi-K2-Instruct",
           "lastModified": "2026-04-23T02:08:36.000Z",
           "tags": [
@@ -6287,7 +6287,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -6297,7 +6297,7 @@
       "project": "MiniMax M 系列",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "MiniMax M1",
         "MiniMax API"
@@ -6600,7 +6600,7 @@
         {
           "url": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M1-80k",
           "ok": true,
-          "hash": "a34c893c1fbbc7e1d49248efc489c1cf33d7211179f6f3b2ee0724e3f2cb9c57",
+          "hash": "b721789e3cc15ebc14141d9f87826929d1200a2ef3f228221d45eed6034d693b",
           "modelId": "MiniMaxAI/MiniMax-M1-80k",
           "lastModified": "2025-07-07T07:51:42.000Z",
           "tags": [
@@ -6619,7 +6619,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -6629,7 +6629,7 @@
       "project": "Doubao / 豆包",
       "region": "CN",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "豆包",
         "火山方舟",
@@ -6658,14 +6658,14 @@
         {
           "url": "https://seed.bytedance.com/",
           "ok": true,
-          "hash": "5e9954080c63667a83f5af3432458b7da9441178257e684d6772c762e67670bb",
+          "hash": "b0484e45214c0cebdea4726c73a133366ba79455733491a51e63107ae5506949",
           "title": "",
           "authors": [],
           "published": "",
           "excerpt": "The ByteDance Seed team was established in 2023, dedicated to discovering new approaches to general intelligence, pushing the boundaries of AI. The team's research areas include LLM, speech, vision, world models, infrastructure, AI Infra, and next-generation AI interactions. The team operates labs in China, Singapore, the United States, and other locations."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -6675,7 +6675,7 @@
       "project": "Hunyuan / 混元语言模型",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "混元语言模型",
         "Hunyuan-A13B",
@@ -6704,7 +6704,7 @@
         {
           "url": "https://huggingface.co/api/models/tencent/Hunyuan-A13B-Instruct",
           "ok": true,
-          "hash": "9e2733ffd466922132b22954d47ed61f1dcfc8dbeaa89120c2a1175694fc2caf",
+          "hash": "1856f3041dcffe11b41eb8fffff76c9cfb87fd5aa3e98e674782cd2d4e6a56dd",
           "modelId": "tencent/Hunyuan-A13B-Instruct",
           "lastModified": "2025-08-21T08:36:52.000Z",
           "tags": [
@@ -6723,7 +6723,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -6733,7 +6733,7 @@
       "project": "ERNIE / 文心",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "ERNIE 4.5",
         "文心一言",
@@ -6762,7 +6762,7 @@
         {
           "url": "https://huggingface.co/api/models/baidu/ERNIE-4.5-21B-A3B-PT",
           "ok": true,
-          "hash": "d3d74cc392db0c78d02f1d5aa0b6e66c2766e0e96965d871e7db41e477424525",
+          "hash": "e0a2269b2374568a6db560b8ede6603e3e173154d26274f9a07e95ebc718986d",
           "modelId": "baidu/ERNIE-4.5-21B-A3B-PT",
           "lastModified": "2025-11-26T07:52:39.000Z",
           "tags": [
@@ -6783,7 +6783,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -6793,7 +6793,7 @@
       "project": "Yi",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Yi",
         "Yi-1.5"
@@ -6905,7 +6905,7 @@
         {
           "url": "https://huggingface.co/api/models/01-ai/Yi-1.5-9B-Chat",
           "ok": true,
-          "hash": "187c4b817bedae785e5b7de5731421c7ecf8e53faa596a65ecd777771227b19a",
+          "hash": "e6f9cf2e02f0eb80aa873a8f741688e5825bf833b7d8343132d45744f10ba82e",
           "modelId": "01-ai/Yi-1.5-9B-Chat",
           "lastModified": "2024-06-26T10:41:03.000Z",
           "tags": [
@@ -6926,7 +6926,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -6936,7 +6936,7 @@
       "project": "InternLM / 书生浦语",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "InternLM",
         "InternLM2.5",
@@ -7184,7 +7184,7 @@
         {
           "url": "https://huggingface.co/api/models/internlm/internlm2_5-7b-chat",
           "ok": true,
-          "hash": "d8ab5d3bc950dc780012a4042372fe4900b78a6e1e9fd8c8b2f4248e8b56b341",
+          "hash": "0317f9a4994a0cd78b02b43d257982ba5fe5a232f785145fa05cc23e9bb40c72",
           "modelId": "internlm/internlm2_5-7b-chat",
           "lastModified": "2025-03-13T07:04:49.000Z",
           "tags": [
@@ -7203,7 +7203,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -7213,7 +7213,7 @@
       "project": "OLMo",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "OLMo",
         "OLMo 2",
@@ -7293,7 +7293,7 @@
         {
           "url": "https://arxiv.org/abs/2402.00838",
           "ok": true,
-          "hash": "1750a5d44cad3870e8fa93aa98e7d79e6613bfea7dcc294e2c58d9e6ddaf34e6",
+          "hash": "47b141cb9952065e9a8e3305c54f090bd569b81809ed34ef8d97f9877dbeb871",
           "title": "OLMo: Accelerating the Science of Language Models",
           "authors": [
             "Groeneveld, Dirk",
@@ -7346,7 +7346,7 @@
         {
           "url": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-Instruct",
           "ok": true,
-          "hash": "e4002832a81185139c386404dda0381bd4e064dadcc5e4654f0af6225a2ef0b1",
+          "hash": "27b82428284ab5a6773987307b977de1bae8df08800c04c6afa71774c1290006",
           "modelId": "allenai/OLMo-2-1124-7B-Instruct",
           "lastModified": "2025-01-06T01:02:35.000Z",
           "tags": [
@@ -7369,7 +7369,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -7379,7 +7379,7 @@
       "project": "Falcon",
       "region": "AE",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Falcon",
         "Falcon3"
@@ -7443,7 +7443,7 @@
         {
           "url": "https://huggingface.co/api/models/tiiuae/Falcon3-7B-Instruct",
           "ok": true,
-          "hash": "4b6c81257cdfc356d09ecf4f7ca38f5cac14ffbe69891a1559e8b2f63105e5c2",
+          "hash": "65f5f21bc554b55dd20a86865958a8d1f401b19b523bb5ceeb0c4c8d699fabba",
           "modelId": "tiiuae/Falcon3-7B-Instruct",
           "lastModified": "2025-05-31T08:24:41.000Z",
           "tags": [
@@ -7469,7 +7469,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -7479,7 +7479,7 @@
       "project": "Granite",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Granite",
         "watsonx.ai"
@@ -7618,7 +7618,7 @@
         {
           "url": "https://huggingface.co/api/models/ibm-granite/granite-3.3-8b-instruct",
           "ok": true,
-          "hash": "d97365a54650336395c927a883bd7a7b7d0a2a05cb34285bd7ee590019b3badf",
+          "hash": "0fbc2a1f95abfd3851c1491b237a50a4737e87a57be2d23b9e152631d1704119",
           "modelId": "ibm-granite/granite-3.3-8b-instruct",
           "lastModified": "2025-05-12T06:39:42.000Z",
           "tags": [
@@ -7640,7 +7640,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -7650,7 +7650,7 @@
       "project": "Qwen VL / Omni",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Qwen2.5-VL",
         "Qwen VL",
@@ -7715,7 +7715,7 @@
         {
           "url": "https://arxiv.org/abs/2502.13923",
           "ok": true,
-          "hash": "f88c6b69b22a90a5a0bcc999c9708de3e5ac9a1df22865358ffa87d3782c345f",
+          "hash": "4ff0730b954e871e09ffa6a5e050e8100a05459d8847a99e9a7859efc8fd0750",
           "title": "Qwen2.5-VL Technical Report",
           "authors": [
             "Bai, Shuai",
@@ -7752,7 +7752,7 @@
         {
           "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-7B-Instruct",
           "ok": true,
-          "hash": "6e062bbe19f0dad2f8264c7c645600df73e80f6f2e6c821be32f18b7118c2793",
+          "hash": "6f9170c8a51a6b8235b71f67374de360138246abc778b6a0cb972691c7955ae8",
           "modelId": "Qwen/Qwen2.5-VL-7B-Instruct",
           "lastModified": "2025-04-06T16:23:01.000Z",
           "tags": [
@@ -7777,7 +7777,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -7787,7 +7787,7 @@
       "project": "InternVL",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "InternVL",
         "InternVL3"
@@ -7936,7 +7936,7 @@
         {
           "url": "https://huggingface.co/api/models/OpenGVLab/InternVL3-8B",
           "ok": true,
-          "hash": "51482632f7a9e9f6e32d4e55c4bdeee8d9fd1b488953820a7d295e16c6e61d61",
+          "hash": "9439d49ab3e70f38c1579a9c2e2a08bb0eff97585d63f40381a345d390d1adf7",
           "modelId": "OpenGVLab/InternVL3-8B",
           "lastModified": "2025-09-11T12:50:07.000Z",
           "tags": [
@@ -7966,7 +7966,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -7976,7 +7976,7 @@
       "project": "LLaVA / LLaVA-NeXT",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "LLaVA",
         "LLaVA-NeXT",
@@ -8030,7 +8030,7 @@
         {
           "url": "https://huggingface.co/api/models/llava-hf/llava-1.5-7b-hf",
           "ok": true,
-          "hash": "0c73ce6ce431f04980541fa9c2d31c74002d063696b3494d7b90cac55b84967d",
+          "hash": "25c78dc0b4b374b5824d99224dc6377bf04f3fd52a753722846701d93c415f8a",
           "modelId": "llava-hf/llava-1.5-7b-hf",
           "lastModified": "2025-06-06T08:42:20.000Z",
           "tags": [
@@ -8050,7 +8050,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8060,7 +8060,7 @@
       "project": "Molmo",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Molmo",
         "PixMo 数据"
@@ -8206,7 +8206,7 @@
         {
           "url": "https://huggingface.co/api/models/allenai/Molmo-7B-D-0924",
           "ok": true,
-          "hash": "840f4628bc12f6a0eb22d5fd0f1efff2e571ab160d6cddd68905661a7f7a4046",
+          "hash": "1356f2bb19cd07cb7aa36d70c632c59e9cbdb797057974d969978fbba836543a",
           "modelId": "allenai/Molmo-7B-D-0924",
           "lastModified": "2025-12-15T19:39:34.000Z",
           "tags": [
@@ -8231,7 +8231,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8241,7 +8241,7 @@
       "project": "Pixtral",
       "region": "FR",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Pixtral 12B",
         "Pixtral Large"
@@ -8269,7 +8269,7 @@
         {
           "url": "https://huggingface.co/api/models/mistralai/Pixtral-12B-2409",
           "ok": true,
-          "hash": "c293d9c0a973309f19ba83a72990ce61ed243b1d6f4baff4fefe52e9679fe143",
+          "hash": "c8f03fe255e6c9ba08946256914056dc5b3783cb664796bdfe436a3bd27ab6cd",
           "modelId": "mistralai/Pixtral-12B-2409",
           "lastModified": "2026-06-02T04:44:58.000Z",
           "tags": [
@@ -8295,7 +8295,7 @@
           "pipeline": null
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8305,7 +8305,7 @@
       "project": "Idefics / SmolVLM",
       "region": "FR / US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Idefics3",
         "SmolVLM"
@@ -8359,7 +8359,7 @@
         {
           "url": "https://huggingface.co/api/models/HuggingFaceM4/Idefics3-8B-Llama3",
           "ok": true,
-          "hash": "ebb26ba816ed141022aa31d784ab823d5b21edd9de4b83d8e41a3605c722865f",
+          "hash": "3f93b1bd317efc6a235dea7701ea77a6dee45bb9d4d93e8b5fe8cb27cdae11b7",
           "modelId": "HuggingFaceM4/Idefics3-8B-Llama3",
           "lastModified": "2024-12-02T09:35:34.000Z",
           "tags": [
@@ -8386,7 +8386,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8396,7 +8396,7 @@
       "project": "MiniCPM-V",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "MiniCPM-V",
         "MiniCPM-o"
@@ -8489,7 +8489,7 @@
         {
           "url": "https://huggingface.co/api/models/openbmb/MiniCPM-V-2_6",
           "ok": true,
-          "hash": "ec8e99c8e0b917ebf761055dfd3a6356ad66e67760bb0597ec8792573e6e24b1",
+          "hash": "91f7da94bf1da0509008dffd793e7528a04034c7b8d7cfbadcd1dfabeae90aa8",
           "modelId": "openbmb/MiniCPM-V-2_6",
           "lastModified": "2025-06-13T07:37:59.000Z",
           "tags": [
@@ -8514,7 +8514,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8524,7 +8524,7 @@
       "project": "GLM-4V",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "GLM-4V",
         "GLM 视觉 API"
@@ -8688,7 +8688,7 @@
         {
           "url": "https://huggingface.co/api/models/THUDM/glm-4v-9b",
           "ok": true,
-          "hash": "2cc333d98414f1ab49d1d50d89554102984e9e86df32d2d2eb9673305c8a5d9f",
+          "hash": "021478bb328e5ae0192b6d7bf0b40d2378b8160e3aa9412f69822cd3753e3eb0",
           "modelId": "zai-org/glm-4v-9b",
           "lastModified": "2025-03-03T13:26:05.000Z",
           "tags": [
@@ -8709,7 +8709,7 @@
           "pipeline": null
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8719,7 +8719,7 @@
       "project": "FLUX",
       "region": "DE",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "FLUX.1 schnell",
         "FLUX.1 dev",
@@ -8748,7 +8748,7 @@
         {
           "url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-schnell",
           "ok": true,
-          "hash": "2b6764ece0de130841e6d9e4ad189c80dafeb0023a6cb8a0a764891dc0b31c6e",
+          "hash": "3bbe9d862519518a96ae7e36918834458af78d86954ae6dee568e0580f704ec3",
           "modelId": "black-forest-labs/FLUX.1-schnell",
           "lastModified": "2026-11-19T14:49:47.000Z",
           "tags": [
@@ -8769,7 +8769,7 @@
           "pipeline": "text-to-image"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8779,7 +8779,7 @@
       "project": "Stable Diffusion",
       "region": "GB",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Stable Diffusion XL",
         "SD3 / SD3.5",
@@ -8861,7 +8861,7 @@
         {
           "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-3.5-large",
           "ok": true,
-          "hash": "5f762db3386f0c9da196a4fcdef119a33d2fa174eb6068f7a796e47f220da4af",
+          "hash": "f92d6d2ded88cba99552cbce776e6bca13cfb081720f9726a618504dc267465d",
           "modelId": "stabilityai/stable-diffusion-3.5-large",
           "lastModified": "2026-12-10T19:31:00.000Z",
           "tags": [
@@ -8879,7 +8879,7 @@
           "pipeline": "text-to-image"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8889,7 +8889,7 @@
       "project": "DALL·E / GPT 图像生成",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "DALL·E",
         "GPT 图像生成",
@@ -8918,14 +8918,14 @@
         {
           "url": "https://openai.com/index/dall-e-3/",
           "ok": true,
-          "hash": "0f74fe74b5cef87ed2ab4328fd92e439863df7904ca2f573773c4b6aa50b18af",
+          "hash": "a077f8dca04d450214261d1237549c12da4d056548131eb3cb16e1fad53e3ea3",
           "title": "DALL·E 3",
           "authors": [],
           "published": "",
           "excerpt": "This page introduced DALL·E 3, OpenAI’s 2023 image generation system with stronger prompt adherence and ChatGPT integration. Explore ChatGPT Images 2.5."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -8935,7 +8935,7 @@
       "project": "Midjourney",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Midjourney",
         "图像创作与编辑"
@@ -8965,7 +8965,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 公开来源部分未取回，见证据状态。"
     },
     {
@@ -8975,7 +8975,7 @@
       "project": "Imagen",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Imagen",
         "Vertex AI 图像服务"
@@ -9025,7 +9025,7 @@
         {
           "url": "https://arxiv.org/abs/2205.11487",
           "ok": true,
-          "hash": "1a4d9b14a90f31bf9721e59fb4a872910eead9756ae6fcc7f955364465475a20",
+          "hash": "36488adcac696a2b2b6c594675e8779213d5a2c9a5237cde0e9276821e96bad2",
           "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
           "authors": [
             "Saharia, Chitwan",
@@ -9049,14 +9049,14 @@
         {
           "url": "https://deepmind.google/models/imagen/",
           "ok": true,
-          "hash": "8254d2b69e69009635b87b1b999790c65ef97c5b583305b3f846316c8a585771",
-          "title": "",
+          "hash": "d8f555f598a80a3e588b640f138161f6b2005bbe4769fd3de9391113e6789123",
+          "title": "Nano Banana",
           "authors": [],
           "published": "",
-          "excerpt": ""
+          "excerpt": "Precise and intelligent image generation and editing models"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9066,7 +9066,7 @@
       "project": "Ideogram",
       "region": "CA",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Ideogram",
         "Canvas",
@@ -9095,14 +9095,14 @@
         {
           "url": "https://ideogram.ai/",
           "ok": true,
-          "hash": "890d9be920757cba8e4dc52d41ae0c335b4098d9eb8fc39d2b413302ca5e5ab4",
+          "hash": "9475e20c9d69504c3883c604952131409998d2a3851afa39a4e95c29f2163d05",
           "title": "Ideogram | AI image generator, editing apps and video models",
           "authors": [],
           "published": "",
           "excerpt": "Ideogram is a generative media platform for AI image generation and editing. Use its AI image generator, editing apps and video models in the app or through one API."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9112,7 +9112,7 @@
       "project": "HunyuanImage / 混元图像",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "HunyuanDiT",
         "混元图像"
@@ -9249,7 +9249,7 @@
         {
           "url": "https://huggingface.co/api/models/Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers",
           "ok": true,
-          "hash": "0f7406086803e48adf5a41023b3e85268660197c4c349c8ca11e20d8e9955ad8",
+          "hash": "3273e00dc4a1e4608771bd93e9d2ba5d43fd8b344cf9e3a49695c082db27feac",
           "modelId": "Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers",
           "lastModified": "2024-07-01T06:52:23.000Z",
           "tags": [
@@ -9265,7 +9265,7 @@
           "pipeline": "text-to-image"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9275,7 +9275,7 @@
       "project": "Kolors / 可图",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Kolors",
         "可图"
@@ -9303,7 +9303,7 @@
         {
           "url": "https://huggingface.co/api/models/Kwai-Kolors/Kolors",
           "ok": true,
-          "hash": "1a26265ed0d6ecc682e62e5a1b9013ba325624e363a3845a478e5dc91dd66ce4",
+          "hash": "9e6db1224462fe23ca0df7187a1c01fd760d4a824f041f1560c719fde4ef43ab",
           "modelId": "Kwai-Kolors/Kolors",
           "lastModified": "2024-07-12T09:26:09.000Z",
           "tags": [
@@ -9323,7 +9323,7 @@
           "pipeline": "text-to-image"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9333,7 +9333,7 @@
       "project": "PixArt-α / PixArt-Σ",
       "region": "CN / International",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "PixArt-α",
         "PixArt-Σ"
@@ -9402,7 +9402,7 @@
         {
           "url": "https://huggingface.co/api/models/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
           "ok": true,
-          "hash": "58f1d379c5dce9cef5c4b6c260b28fb07008dd467fc447b57fc92fa80125c227",
+          "hash": "4365e2241da48e3be9a1885d782a5e2e581c96ef14da219ced581ec6aa8432c2",
           "modelId": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
           "lastModified": "2024-05-04T12:52:44.000Z",
           "tags": [
@@ -9422,7 +9422,7 @@
           "pipeline": "text-to-image"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9432,7 +9432,7 @@
       "project": "Whisper",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Whisper",
         "Whisper large-v3"
@@ -9491,7 +9491,7 @@
         {
           "url": "https://huggingface.co/api/models/openai/whisper-large-v3",
           "ok": true,
-          "hash": "b2ab3d91d5cf46752c67fd993a9fb517aa8a4b937c03851ca960a20d055d55eb",
+          "hash": "a4fc7230dd3aa132d7387fb96d4db1bbd5b9e6b9a8109d1cf6d948f78fd591da",
           "modelId": "openai/whisper-large-v3",
           "lastModified": "2024-08-12T10:20:10.000Z",
           "tags": [
@@ -9614,7 +9614,7 @@
           "pipeline": "automatic-speech-recognition"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9624,7 +9624,7 @@
       "project": "SenseVoice",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "SenseVoiceSmall",
         "FunASR"
@@ -9694,7 +9694,7 @@
         {
           "url": "https://arxiv.org/abs/2407.04051",
           "ok": true,
-          "hash": "9427d99173abc4ba18584fffebcce1cfbfe7a6f29d7006204f2b5c72b45d251f",
+          "hash": "1cf8b3210b90d35b4793a5dd7e75766ee52f3298a8912259e2c3dc8948ff4e05",
           "title": "FunAudioLLM: Voice Understanding and Generation Foundation Models for Natural Interaction Between Humans and LLMs",
           "authors": [
             "An, Keyu",
@@ -9737,9 +9737,9 @@
         {
           "url": "https://huggingface.co/api/models/FunAudioLLM/SenseVoiceSmall",
           "ok": true,
-          "hash": "e2c5d86511d9469782f003eb10801c5ef019c254aa4ac267c486296b098a6edd",
+          "hash": "871eb4609ae58cea975b011bca98d4aae2e421cc40a8ec0fe68db44f9e4f67c1",
           "modelId": "FunAudioLLM/SenseVoiceSmall",
-          "lastModified": "2026-06-20T10:39:39.000Z",
+          "lastModified": "2026-12-16T09:32:07.000Z",
           "tags": [
             "funasr",
             "speech-recognition",
@@ -9764,7 +9764,7 @@
           "pipeline": "automatic-speech-recognition"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9774,7 +9774,7 @@
       "project": "CosyVoice",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "CosyVoice",
         "CosyVoice2"
@@ -9859,7 +9859,7 @@
         {
           "url": "https://huggingface.co/api/models/FunAudioLLM/CosyVoice2-0.5B",
           "ok": true,
-          "hash": "362ef70e8086cacd45cf7401f1728b3c3ceb0be105c0c7ad23d2e47f6cb253ff",
+          "hash": "2d727d0eb9879d4af4935be29b102e1e5d201651924ce9b1503d9535dfb4c0fb",
           "modelId": "FunAudioLLM/CosyVoice2-0.5B",
           "lastModified": "2026-05-31T03:10:15.000Z",
           "tags": [
@@ -9885,7 +9885,7 @@
           "pipeline": "text-to-speech"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9895,7 +9895,7 @@
       "project": "F5-TTS",
       "region": "CN / International",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "F5-TTS"
       ],
@@ -9957,7 +9957,7 @@
         {
           "url": "https://huggingface.co/api/models/SWivid/F5-TTS",
           "ok": true,
-          "hash": "6212d67f1805f006692279cfb59cd1677a5dbd375eccfbbef19e63993cd09845",
+          "hash": "96501a48eb2a7c0bed4c14519518fc1ad8cf964d287315d9ce75eb44eea83a18",
           "modelId": "SWivid/F5-TTS",
           "lastModified": "2025-03-21T05:05:00.000Z",
           "tags": [
@@ -9972,7 +9972,7 @@
           "pipeline": "text-to-speech"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -9982,7 +9982,7 @@
       "project": "XTTS",
       "region": "International",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "XTTS-v2"
       ],
@@ -10009,7 +10009,7 @@
         {
           "url": "https://huggingface.co/api/models/coqui/XTTS-v2",
           "ok": true,
-          "hash": "a248d89d9463f66e8c821fbe2ee35e67bd728b7f621cb77be57affe3312251af",
+          "hash": "b713f839764bc44af73e73368987f3afd85b11d420084c7d717c368a066e7f82",
           "modelId": "coqui/XTTS-v2",
           "lastModified": "2023-12-11T17:50:00.000Z",
           "tags": [
@@ -10022,7 +10022,7 @@
           "pipeline": "text-to-speech"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10032,7 +10032,7 @@
       "project": "OpenVoice",
       "region": "US / CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "OpenVoice",
         "OpenVoiceV2"
@@ -10086,7 +10086,7 @@
         {
           "url": "https://huggingface.co/api/models/myshell-ai/OpenVoiceV2",
           "ok": true,
-          "hash": "06e3f0f5df1d462be02e8afc93657572ba2c4a0059968da1130e9ced7f4f7ee6",
+          "hash": "a9615ea109d2023398c65002a46a7d52c3ef1811128eadb1ce8212ae918cce06",
           "modelId": "myshell-ai/OpenVoiceV2",
           "lastModified": "2024-12-24T19:19:30.000Z",
           "tags": [
@@ -10102,7 +10102,7 @@
           "pipeline": "text-to-speech"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10112,7 +10112,7 @@
       "project": "Parakeet",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Parakeet TDT",
         "NVIDIA NeMo"
@@ -10140,7 +10140,7 @@
         {
           "url": "https://huggingface.co/api/models/nvidia/parakeet-tdt-0.6b-v2",
           "ok": true,
-          "hash": "169901c9cda121359cd4deb31f515bb0e927a77476dc9bd0d34499dc43c66ac3",
+          "hash": "b37562b689b4d3abef8f75bee418071a2fa2568608161a5929b6b2ed28bc2c1f",
           "modelId": "nvidia/parakeet-tdt-0.6b-v2",
           "lastModified": "2026-11-19T22:38:38.000Z",
           "tags": [
@@ -10173,7 +10173,7 @@
           "pipeline": "automatic-speech-recognition"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10183,7 +10183,7 @@
       "project": "Fish Speech",
       "region": "CN / International",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Fish Speech",
         "Fish Audio API"
@@ -10244,7 +10244,7 @@
         {
           "url": "https://huggingface.co/api/models/fishaudio/fish-speech-1.5",
           "ok": true,
-          "hash": "0a2046d8b4f34403429ee69fb8f1e8125edbaba2d083e39723c369e69a0432d2",
+          "hash": "7d71020f5c950eea1a354cf89fea152516253e5b621204c2577d086c9b4deb9c",
           "modelId": "fishaudio/fish-speech-1.5",
           "lastModified": "2025-03-25T10:07:44.000Z",
           "tags": [
@@ -10271,7 +10271,7 @@
           "pipeline": "text-to-speech"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10281,7 +10281,7 @@
       "project": "Qwen Audio / Omni",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Qwen2-Audio",
         "Qwen2.5-Omni"
@@ -10352,7 +10352,7 @@
         {
           "url": "https://huggingface.co/api/models/Qwen/Qwen2-Audio-7B-Instruct",
           "ok": true,
-          "hash": "a1531839438341dd84a3370dc6d24b7e5ec6fd0d03435fc64e0677f325e2e2ae",
+          "hash": "0a485a61fb5437f91d016773acfdcb6a97761ab908a8f13e2ee7063e96e17eb8",
           "modelId": "Qwen/Qwen2-Audio-7B-Instruct",
           "lastModified": "2025-01-12T02:05:48.000Z",
           "tags": [
@@ -10374,7 +10374,7 @@
           "pipeline": "audio-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10384,7 +10384,7 @@
       "project": "DeepSeek Coder",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "DeepSeek-Coder",
         "DeepSeek-Coder-V2"
@@ -10511,7 +10511,7 @@
         {
           "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
           "ok": true,
-          "hash": "f8873cd4643b978e35a7e2c5f559c22c7163994ed54bd38b139a15778617a18a",
+          "hash": "4312ae47e4773d67a62afa1e6718683279a3978aa5e9189a6a3400bceb67ab23",
           "modelId": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
           "lastModified": "2024-07-03T05:16:11.000Z",
           "tags": [
@@ -10532,7 +10532,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10542,7 +10542,7 @@
       "project": "Qwen Coder",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Qwen2.5-Coder",
         "Qwen Coder"
@@ -10637,7 +10637,7 @@
         {
           "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct",
           "ok": true,
-          "hash": "41c3bd82b6649e89dcb5db624c013c26ef1308c7efc20b671b49634ec92d1da1",
+          "hash": "aa537fad3623766bc5ad1b2428ab993b4997509d34a359f8a1c748b26bbc3bcb",
           "modelId": "Qwen/Qwen2.5-Coder-7B-Instruct",
           "lastModified": "2025-01-12T02:03:41.000Z",
           "tags": [
@@ -10668,7 +10668,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10678,7 +10678,7 @@
       "project": "StarCoder",
       "region": "FR / US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "StarCoder",
         "StarCoder2",
@@ -10858,7 +10858,7 @@
         {
           "url": "https://huggingface.co/api/models/bigcode/starcoder2-15b",
           "ok": true,
-          "hash": "af0c3a227998d7d95f29801e3d9a28922146aad5efe87c29a3af82e623a8df9e",
+          "hash": "3a5cb9c6b4bd1edbcb7d81222b584d34e9e437e45865cd9e3f8c2a80ced032ce",
           "modelId": "bigcode/starcoder2-15b",
           "lastModified": "2024-06-05T19:52:45.000Z",
           "tags": [
@@ -10884,7 +10884,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -10894,7 +10894,7 @@
       "project": "CodeGemma",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "CodeGemma"
       ],
@@ -10994,7 +10994,7 @@
         {
           "url": "https://huggingface.co/api/models/google/codegemma-7b-it",
           "ok": true,
-          "hash": "2f4e11041b5277c80a7e9b99fbf27292fbc8841f1f7471e289ce83dff2b002c3",
+          "hash": "015d8abc705826bb08a3d2c08113d09cd790988cb67c1261b46806885ec49bde",
           "modelId": "google/codegemma-7b-it",
           "lastModified": "2024-08-07T18:27:26.000Z",
           "tags": [
@@ -11012,7 +11012,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11022,7 +11022,7 @@
       "project": "Codestral / Devstral",
       "region": "FR",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Codestral",
         "Devstral",
@@ -11051,7 +11051,7 @@
         {
           "url": "https://huggingface.co/api/models/mistralai/Codestral-22B-v0.1",
           "ok": true,
-          "hash": "c8382f715064fec6b23558eb3a1ad17ad01b678f435b7b983980578e0fcf2217",
+          "hash": "2c1c6e8aa72544b69462da5fe45c1ed5906d9bf773c0420b614465b26f1a3079",
           "modelId": "mistralai/Codestral-22B-v0.1",
           "lastModified": "2025-07-24T16:43:37.000Z",
           "tags": [
@@ -11067,7 +11067,7 @@
           "pipeline": null
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11077,7 +11077,7 @@
       "project": "Kimi Dev",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Kimi-Dev-72B"
       ],
@@ -11104,7 +11104,7 @@
         {
           "url": "https://huggingface.co/api/models/moonshotai/Kimi-Dev-72B",
           "ok": true,
-          "hash": "540a6949756be4869b4c1a847796ddd1e2ba5e6dc7067fc155764a3d101c6003",
+          "hash": "2029f7cc80d7879310d7ccc62f072c2c3583a987f6d850d0a10783b9bb508469",
           "modelId": "moonshotai/Kimi-Dev-72B",
           "lastModified": "2025-06-17T06:27:40.000Z",
           "tags": [
@@ -11128,7 +11128,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11138,7 +11138,7 @@
       "project": "BGE / BGE-M3 / Reranker",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "BGE",
         "BGE-M3",
@@ -11199,7 +11199,7 @@
         {
           "url": "https://huggingface.co/api/models/BAAI/bge-m3",
           "ok": true,
-          "hash": "4ddfe3fe04bbbfa453aeeab858e1892213cb7b68074fbbce882d918e98e209f4",
+          "hash": "e12206dc360a1f2c2f63d19356f8910d03d47236b61e465774e3f166c8afe38c",
           "modelId": "BAAI/bge-m3",
           "lastModified": "2024-07-03T14:50:10.000Z",
           "tags": [
@@ -11226,7 +11226,7 @@
           "pipeline": "sentence-similarity"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11236,7 +11236,7 @@
       "project": "Qwen Embedding / Reranker",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Qwen3-Embedding",
         "Qwen3-Reranker"
@@ -11307,7 +11307,7 @@
         {
           "url": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B",
           "ok": true,
-          "hash": "9307e048a318fbe353a2bbaa182d4082fd5ad521a95358c67c2290823e61c639",
+          "hash": "0ee60bdd00abe7b6fc2490066def4589840745eb30b7fe3ab8d9257c224e4bc6",
           "modelId": "Qwen/Qwen3-Embedding-0.6B",
           "lastModified": "2026-04-20T02:45:58.000Z",
           "tags": [
@@ -11332,7 +11332,7 @@
           "pipeline": "feature-extraction"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11342,7 +11342,7 @@
       "project": "Jina Embeddings / Reranker",
       "region": "DE",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Jina Embeddings",
         "Jina Reranker",
@@ -11412,7 +11412,7 @@
         {
           "url": "https://huggingface.co/api/models/jinaai/jina-embeddings-v3",
           "ok": true,
-          "hash": "68e10b32eb741d268d29e0c55b16e163973d7e0e3fe95cc9c0ff17174df3c6f1",
+          "hash": "7c5e222211a2be1c364ca76a537eca005942e5f81b24c124625fcfee7e7ec0fd",
           "modelId": "jinaai/jina-embeddings-v3",
           "lastModified": "2026-04-08T14:04:08.000Z",
           "tags": [
@@ -11529,7 +11529,7 @@
           "pipeline": "feature-extraction"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11539,7 +11539,7 @@
       "project": "GTE",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "GTE",
         "GTE multilingual",
@@ -11599,7 +11599,7 @@
         {
           "url": "https://huggingface.co/api/models/Alibaba-NLP/gte-multilingual-base",
           "ok": true,
-          "hash": "9073d986c6f4a9e4ce489996d020edea5e46b05d5167bc182f58e36074532dee",
+          "hash": "f9bc3876195b907d7c83aba6625a78fbe898babd8461c23586285d3372a881da",
           "modelId": "Alibaba-NLP/gte-multilingual-base",
           "lastModified": "2026-11-21T09:29:11.000Z",
           "tags": [
@@ -11703,7 +11703,7 @@
           "pipeline": "sentence-similarity"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11713,7 +11713,7 @@
       "project": "E5",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "E5",
         "Multilingual E5",
@@ -11777,7 +11777,7 @@
         {
           "url": "https://huggingface.co/api/models/intfloat/multilingual-e5-large",
           "ok": true,
-          "hash": "9755cf7ebec5c2d307c78e66135d794c37165cf1a34f969564b9602e93d30a2e",
+          "hash": "e988a9f98896109f637bcd9e0d6f88aa0b0ce8ffd76dcb89a8ae805c1414a69a",
           "modelId": "intfloat/multilingual-e5-large",
           "lastModified": "2026-04-02T02:16:59.000Z",
           "tags": [
@@ -11902,7 +11902,7 @@
           "pipeline": "feature-extraction"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -11912,7 +11912,7 @@
       "project": "Nomic Embed",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Nomic Embed Text",
         "Nomic Embed Vision"
@@ -11966,7 +11966,7 @@
         {
           "url": "https://huggingface.co/api/models/nomic-ai/nomic-embed-text-v1.5",
           "ok": true,
-          "hash": "921e1536b4127100b139dc52cd1dae9e6d400b99aa61a3f06381b02d5969d4f8",
+          "hash": "810f625be542fa933a927df006675c6c54cccd0dff2f4f3d9b631f02c7b65eae",
           "modelId": "nomic-ai/nomic-embed-text-v1.5",
           "lastModified": "2026-04-07T14:17:02.000Z",
           "tags": [
@@ -11994,7 +11994,7 @@
           "pipeline": "sentence-similarity"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12004,7 +12004,7 @@
       "project": "OpenVLA",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "OpenVLA",
         "OpenVLA 微调"
@@ -12059,7 +12059,7 @@
         {
           "url": "https://arxiv.org/abs/2406.09246",
           "ok": true,
-          "hash": "15675be64cbf57a5136ece8962256c38bc2b96dfa2369ef2676175a003566642",
+          "hash": "6eee376f1fe547b781dc37cf881690453e55929b51d7b3c00720f9c436228545",
           "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
           "authors": [
             "Kim, Moo Jin",
@@ -12087,7 +12087,7 @@
         {
           "url": "https://huggingface.co/api/models/openvla/openvla-7b",
           "ok": true,
-          "hash": "869e4aa03fcf43bd6bbf4d24949ddb673b01c2c9186c045657a75407c50766a4",
+          "hash": "c766aa1944a539a69be23114880230f63ee30f510068afef27c6273fd899e775",
           "modelId": "openvla/openvla-7b",
           "lastModified": "2026-02-17T03:43:23.000Z",
           "tags": [
@@ -12110,7 +12110,7 @@
           "pipeline": "robotics"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12120,7 +12120,7 @@
       "project": "Octo",
       "region": "US",
       "maturity": "research",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Octo",
         "Octo Small",
@@ -12213,7 +12213,7 @@
           "excerpt": ""
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12223,7 +12223,7 @@
       "project": "π0 / pi0",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "π0",
         "Physical Intelligence"
@@ -12284,7 +12284,7 @@
         {
           "url": "https://arxiv.org/abs/2410.24164",
           "ok": true,
-          "hash": "5aeb521d18675c2f54c3bb404dc7dba4eb21f8eb7ec9db84ff10c103de8ff91c",
+          "hash": "ed35d9986af04ba0289a57c0e988160e56b7c681d69da38de67f73fa837ba5f5",
           "title": "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
           "authors": [
             "Black, Kevin",
@@ -12321,7 +12321,7 @@
           "error": "HTTP Error 429: Too Many Requests"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 公开来源部分未取回，见证据状态。"
     },
     {
@@ -12331,7 +12331,7 @@
       "project": "Isaac GR00T",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "GR00T N1",
         "Isaac 平台"
@@ -12411,7 +12411,7 @@
         {
           "url": "https://arxiv.org/abs/2503.14734",
           "ok": true,
-          "hash": "6849554e183816e88a26565c1065acf1bce37386c76e8f48414983f623748e61",
+          "hash": "a3f24e4ea3e6025b026a04802d9e16802794e09e4bf999a3023babbb0aebfd73",
           "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
           "authors": [
             "NVIDIA",
@@ -12464,7 +12464,7 @@
         {
           "url": "https://huggingface.co/api/models/nvidia/GR00T-N1-2B",
           "ok": true,
-          "hash": "f47cd4b5a72000d10e0f243b45de5c951191b665f92fb43b9f1a556c0d26aa6c",
+          "hash": "b03a8ea3bdd12a5ff5c65b9a5153960bd8aac1fdbcb5ff9e3d8875e0456a6636",
           "modelId": "nvidia/GR00T-N1-2B",
           "lastModified": "2025-09-02T22:25:27.000Z",
           "tags": [
@@ -12482,7 +12482,7 @@
           "pipeline": "robotics"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12492,7 +12492,7 @@
       "project": "RT-2 / RT 系列",
       "region": "US",
       "maturity": "research",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "RT-1",
         "RT-2",
@@ -12655,7 +12655,7 @@
           "excerpt": "Project page for RT-2"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12665,7 +12665,7 @@
       "project": "Grok",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Grok",
         "xAI API",
@@ -12698,7 +12698,7 @@
         {
           "url": "https://huggingface.co/api/models/xai-org/grok-1",
           "ok": true,
-          "hash": "43068e81e542822a1dd2676c3cf078ff0c97bbc1532a28f9ba4b48566a080498",
+          "hash": "c3208622c2bc5ad69a63fc89828d38fcdec8241221964dcf06a4ce9ac08ecf53",
           "modelId": "xai-org/grok-1",
           "lastModified": "2024-03-28T16:25:32.000Z",
           "tags": [
@@ -12714,14 +12714,14 @@
         {
           "url": "https://x.ai/news",
           "ok": true,
-          "hash": "17bc8e07b510987810e8532e15f1fa37385d63fcd3e6f95101ede78cd041bbcf",
+          "hash": "cbf6addaa3fa9e6d85ed2cd966e99b5a0eb89a358531021038f0e13044438429",
           "title": "News: Research, Product & Company Updates | SpaceX Super Intelligence",
           "authors": [],
           "published": "",
           "excerpt": "SpaceXSI builds Grok, an AI chatbot with voice chat, image and video generation, real-time search, and advanced reasoning. Try Grok at grok.com."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12731,7 +12731,7 @@
       "project": "Command / Aya",
       "region": "CA",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Command R",
         "Command",
@@ -12760,7 +12760,7 @@
         {
           "url": "https://huggingface.co/api/models/CohereForAI/c4ai-command-r-v01",
           "ok": true,
-          "hash": "520a3b63cd6e60f65fe01e5362427006d0055c6172a323bf59b4dcb6ee8f3dd7",
+          "hash": "880484ab8ab33b79c9207ec9dfddb73daf0c606df1502c364a90e2b32507b17e",
           "modelId": "CohereLabs/c4ai-command-r-v01",
           "lastModified": "2025-04-16T03:10:13.000Z",
           "tags": [
@@ -12789,7 +12789,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -12799,7 +12799,7 @@
       "project": "Gemma",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Gemma",
         "Gemma 3"
@@ -13278,7 +13278,7 @@
         {
           "url": "https://huggingface.co/api/models/google/gemma-3-4b-it",
           "ok": true,
-          "hash": "158aae65abaf8b724498a1ad7ebf3792a0e680df020153c53469672394e864bf",
+          "hash": "2aacf248e1e4f2b5354ddeea0edaf0c4e5c974a5f35cb6bf7165da726e5dca57",
           "modelId": "google/gemma-3-4b-it",
           "lastModified": "2025-03-21T20:20:53.000Z",
           "tags": [
@@ -13328,7 +13328,7 @@
           "pipeline": "image-text-to-text"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13338,7 +13338,7 @@
       "project": "Phi",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Phi",
         "Phi-4",
@@ -13440,7 +13440,7 @@
         {
           "url": "https://huggingface.co/api/models/microsoft/phi-4",
           "ok": true,
-          "hash": "73582799b28ebdcda7ea2b7749cd7603e27187b70df4494939ef96615d1fb078",
+          "hash": "614d16a3bd234ba6e9ae9a9fbe32486ee07aa93a92255bcacb8986bd9eabe2f5",
           "modelId": "microsoft/phi-4",
           "lastModified": "2026-07-14T14:22:25.000Z",
           "tags": [
@@ -13467,7 +13467,7 @@
           "pipeline": "text-generation"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13477,7 +13477,7 @@
       "project": "Step / 阶跃",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Step",
         "Step3",
@@ -13510,7 +13510,7 @@
         {
           "url": "https://huggingface.co/api/models/stepfun-ai/step3",
           "ok": true,
-          "hash": "49586c7772aab8daf636a8e58bd957e12a02200ab2bd684753ffc3a4aa29220c",
+          "hash": "57535968c39ded604df240bb2ff7d60d6a98d3d6fb5e92276873e911685dafad",
           "modelId": "stepfun-ai/step3",
           "lastModified": "2026-01-29T07:41:03.000Z",
           "tags": [
@@ -13539,7 +13539,7 @@
           "excerpt": "阶跃星辰于2023年4月成立，以“智能阶跃，十倍每个人的可能”为使命。阶跃星辰坚定自研超级模型，积极布局算力、数据等关键资源，发挥算法和人才优势，已完成 Step-1 千亿参数语言大模型和 Step-1V 千亿多模态大模型的研发，在图像理解、多轮指令跟随、数学能力、逻辑推理、文本创作等方面性能达到业界领先水平。"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13549,7 +13549,7 @@
       "project": "ElevenLabs Speech",
       "region": "US / GB",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Text to Speech",
         "Speech to Text",
@@ -13579,14 +13579,14 @@
         {
           "url": "https://elevenlabs.io/",
           "ok": true,
-          "hash": "033809cd304f8f72a0f89384a4f631448ea5487264a70eb87418e12e0ab4bc1f",
+          "hash": "8717a8f49dcb1dff56767a8a2f498e7ffc9a62c9bcb77746b2b93d91d6e52c85",
           "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
           "authors": [],
           "published": "",
           "excerpt": "Create lifelike speech with our AI voice generator and voice agents platform. Access 17,500+ voices in 90+ languages with secure APIs and SDKs."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13596,7 +13596,7 @@
       "project": "Embed / Rerank",
       "region": "CA",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Cohere Embed",
         "Cohere Rerank"
@@ -13628,7 +13628,7 @@
         {
           "url": "https://huggingface.co/api/models/Cohere/Cohere-embed-multilingual-v3.0",
           "ok": true,
-          "hash": "a527f5a2ac8795e2acc6393ca34f8b95ce23f6162208a59e939b247838ba87b6",
+          "hash": "6c6ef2411e34e1d74c44436215465108e9d603bef53043cdcd04fe717e3b4667",
           "modelId": "CohereLabs/Cohere-embed-multilingual-v3.0",
           "lastModified": "2023-11-07T12:59:44.000Z",
           "tags": [
@@ -13644,14 +13644,14 @@
         {
           "url": "https://cohere.com/embeddings",
           "ok": true,
-          "hash": "01db95befb310f96c40c0c0885865145aa1eed6733f5fe68eedee16dde9576c1",
+          "hash": "176d0c7a358a45c911873fcc1268264176e57689944d2da40876f90a1f606075",
           "title": "Enterprise AI: Private, Secure, Customizable | Cohere",
           "authors": [],
           "published": "",
           "excerpt": "Cohere builds powerful models and AI solutions enabling enterprises to automate processes, empower employees, and turn fragmented data into actionable insights."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13661,7 +13661,7 @@
       "project": "Voyage Embeddings / Rerank",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Voyage Embeddings",
         "Voyage Rerank"
@@ -13696,7 +13696,7 @@
           "excerpt": "Voyage AI provides cutting-edge embedding models and rerankers for search and retrieval"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13706,7 +13706,7 @@
       "project": "Wan / 通义万相",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Wan / 通义万相"
       ],
@@ -13879,7 +13879,7 @@
         {
           "url": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B",
           "ok": true,
-          "hash": "fe75feb3ffa229cd533498b4efd86a54027415c77ea97cd7894739acf91e5916",
+          "hash": "36a2b47a3e41f6d8f2150a1fc8107d436378643ec3de37054bf8490b4ef31ffa",
           "modelId": "Wan-AI/Wan2.1-T2V-1.3B",
           "lastModified": "2025-03-01T09:31:33.000Z",
           "tags": [
@@ -13900,14 +13900,14 @@
         {
           "url": "https://github.com/Wan-Video/Wan2.1",
           "ok": true,
-          "hash": "34b73fde2611ed99ba249e692876887d8e85801e327ca6ecaf18757145ac1d90",
+          "hash": "1bd63295ced9580bc96b870004d2377fb15b445dc879ee9159e71f4a5156e050",
           "title": "GitHub - Wan-Video/Wan2.1: Wan: Open and Advanced Large-Scale Video Generative Models",
           "authors": [],
           "published": "",
           "excerpt": "Wan: Open and Advanced Large-Scale Video Generative Models - Wan-Video/Wan2.1"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -13917,7 +13917,7 @@
       "project": "HunyuanVideo",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "HunyuanVideo"
       ],
@@ -14070,7 +14070,7 @@
         {
           "url": "https://huggingface.co/api/models/tencent/HunyuanVideo",
           "ok": true,
-          "hash": "b2706cdab2743f9f9378609b69ae3672ab34186203b12f239b19e9ae42aff593",
+          "hash": "2c777f7f99b56dddbc11296e30508b278236b10a4f74d452768a4f98da5125ac",
           "modelId": "tencent/HunyuanVideo",
           "lastModified": "2025-03-06T15:39:29.000Z",
           "tags": [
@@ -14086,14 +14086,14 @@
         {
           "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
           "ok": true,
-          "hash": "45158bcad14a71516d4ea11abb645c7761870335ab45c265f1fe3caf77a00437",
+          "hash": "193d0d155067b53cb8278db1b42e31df8dbae9ba1209700bbae9ad6df612cdbe",
           "title": "GitHub - Tencent-Hunyuan/HunyuanVideo: HunyuanVideo: A Systematic Framework For Large Video Generation Model",
           "authors": [],
           "published": "",
           "excerpt": "HunyuanVideo: A Systematic Framework For Large Video Generation Model - Tencent-Hunyuan/HunyuanVideo"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14103,7 +14103,7 @@
       "project": "Vidu",
       "region": "CN",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Vidu"
       ],
@@ -14129,14 +14129,14 @@
         {
           "url": "https://www.vidu.com/",
           "ok": true,
-          "hash": "a96af60a6fe77da698f6a57dc74420f3eb800d8e5b572b3990a2606603185d1c",
+          "hash": "c762742d990667337bc2bfb33abf782f1871c8913ccbd958e2d1c888ab0ede5c",
           "title": "AI Video Generator for Text, Image & Reference Videos",
           "authors": [],
           "published": "",
           "excerpt": "Create videos with Vidu, an AI video generator for text prompts, images, and references with fast workflows for social content, ads, and storytelling."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14146,7 +14146,7 @@
       "project": "Hailuo / 海螺视频",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Hailuo / 海螺视频"
       ],
@@ -14181,14 +14181,14 @@
         {
           "url": "https://hailuoai.video/",
           "ok": true,
-          "hash": "ceb2032b24c3db13634f2aba4469a9b37aa857414baa6b53d422cb04b1a69b47",
+          "hash": "1bff2a9aa5b28ca491b6b9c5f005a317c0a1f3bd7d6cd7a0e17fc46d68894b8e",
           "title": "Hailuo AI: MiniMax H3 LIVE NOW. Top-Tier Quality, Versatile References",
           "authors": [],
           "published": "",
           "excerpt": "Create AI videos and images from text or photos with Hailuo AI. Explore video, image, and meme tools built for creators and social content online."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 公开来源部分未取回，见证据状态。"
     },
     {
@@ -14198,7 +14198,7 @@
       "project": "PixVerse",
       "region": "CN",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "PixVerse"
       ],
@@ -14224,14 +14224,14 @@
         {
           "url": "https://pixverse.ai/",
           "ok": true,
-          "hash": "65fd8ee07e73182cb9d8bef3c5865176a11206acc2ffcad480d32957ff13f40e",
+          "hash": "907577cde0505a0ab6b84a1d7ac37de0809bf9e7b6a392070ebe091aeb9875a9",
           "title": "The Generative Core for AI Video & Interactive Worlds | PixVerse AI",
           "authors": [],
           "published": "",
           "excerpt": "Proprietary AI research in video generation and production, extended into real-time worlds. Create with PixVerse Web, Canvas, CLI and Plugin."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14241,7 +14241,7 @@
       "project": "LTX-Video",
       "region": "IL",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "LTX-Video"
       ],
@@ -14322,7 +14322,7 @@
         {
           "url": "https://huggingface.co/api/models/Lightricks/LTX-Video",
           "ok": true,
-          "hash": "1028c061f14ec9099ede73647ca97a691ef3fee9f852f126831114aeb7cd7abb",
+          "hash": "831a327e7aefefdf2913e66e366d88a5227a3b687384fa53cb2a61100c659b0d",
           "modelId": "Lightricks/LTX-Video",
           "lastModified": "2025-07-16T14:32:35.000Z",
           "tags": [
@@ -14341,14 +14341,14 @@
         {
           "url": "https://github.com/Lightricks/LTX-Video",
           "ok": true,
-          "hash": "bf0408e0742afd7365371130e946885fa1b17b597579b92df857bb9568b7a1f5",
+          "hash": "def9fb463e982530b53e0aa3e0d2b5eb3287569ce0dc1afb244afb358cda6018",
           "title": "GitHub - Lightricks/LTX-Video: Official repository for LTX-Video",
           "authors": [],
           "published": "",
           "excerpt": "Official repository for LTX-Video. Contribute to Lightricks/LTX-Video development by creating an account on GitHub."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14358,7 +14358,7 @@
       "project": "CogVideoX",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "CogVideoX"
       ],
@@ -14415,7 +14415,7 @@
         {
           "url": "https://arxiv.org/abs/2408.06072",
           "ok": true,
-          "hash": "19cfc2dfe74e6d14d9c1c0a9316d8d31aec6931779068e9770b4fc9127681283",
+          "hash": "8f802fd3244ef6db456507166e4af7c7f7ad60c1d4e92cd2666c171d37fe0dde",
           "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
           "authors": [
             "Yang, Zhuoyi",
@@ -14443,7 +14443,7 @@
         {
           "url": "https://huggingface.co/api/models/THUDM/CogVideoX-5b",
           "ok": true,
-          "hash": "fb48869655f606f1fa6728c1d113b9a3b20ee0d9bd59e72d85ec85beee63bffd",
+          "hash": "5667c4b07d654c0029745e5b568156faa1d4735e59a4fd136b8418714fc8fd5c",
           "modelId": "zai-org/CogVideoX-5b",
           "lastModified": "2024-11-23T06:30:11.000Z",
           "tags": [
@@ -14465,14 +14465,14 @@
         {
           "url": "https://github.com/THUDM/CogVideo",
           "ok": true,
-          "hash": "032d45dc469faabfba47ebd7f58cd0bb588abeac9ab4e22bab4d5c975474037b",
+          "hash": "b2532bc1b4dab058d7de732822172d4eb79fbffe381ee8d2f1ffff998589abb8",
           "title": "GitHub - zai-org/CogVideo: text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
           "authors": [],
           "published": "",
           "excerpt": "text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023) - zai-org/CogVideo"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14482,7 +14482,7 @@
       "project": "ACE-Step",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "ACE-Step"
       ],
@@ -14512,7 +14512,7 @@
         {
           "url": "https://huggingface.co/api/models/ACE-Step/ACE-Step-v1-3.5B",
           "ok": true,
-          "hash": "34c361afc7a18864f0471e3e1e6640d8c01d2a5b8dabcc43831f6860d51f0900",
+          "hash": "ad16c830806523d3461e7ba1360d66d586e91ffa7f790e1de113edf421aba6e6",
           "modelId": "ACE-Music/ACE-Step-v1-3.5B",
           "lastModified": "2025-05-22T09:15:43.000Z",
           "tags": [
@@ -14548,14 +14548,14 @@
         {
           "url": "https://github.com/ace-step/ACE-Step",
           "ok": true,
-          "hash": "4061ff485d9cd34045265c31a14c4e60b9c4cd10e5f23ebd45a5814fc6ed70f9",
+          "hash": "4e1a6ae11866864353bbfcc30663214ba803ff50a732faee4c9dcb01b33f9895",
           "title": "GitHub - ACE-Music/ACE-Step: ACE-Step: A Step Towards Music Generation Foundation Model",
           "authors": [],
           "published": "",
           "excerpt": "ACE-Step: A Step Towards Music Generation Foundation Model - ACE-Music/ACE-Step"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14565,7 +14565,7 @@
       "project": "YuE",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "YuE"
       ],
@@ -14595,7 +14595,7 @@
         {
           "url": "https://huggingface.co/api/models/m-a-p/YuE-s1-7B-anneal-en-cot",
           "ok": true,
-          "hash": "93fc41c7836fb2c555c83fc14de0799aba62f99dd05d10f0c8bad8a6ba4c479f",
+          "hash": "8eed5a7c665d7d7d0abf89d6876fc2bedf2f823eac27c93f65d700c4bcf5d340",
           "modelId": "m-a-p/YuE-s1-7B-anneal-en-cot",
           "lastModified": "2025-03-12T07:07:19.000Z",
           "tags": [
@@ -14616,14 +14616,14 @@
         {
           "url": "https://github.com/multimodal-art-projection/YuE",
           "ok": true,
-          "hash": "eb638d81f249b462de29eb39210583232d77a7e3b565b6f0e7c2b452d3be5757",
+          "hash": "7496807ca7dc60d3bada1d9f84b6c0fc25236d23dd01c8e440739373e125253e",
           "title": "GitHub - multimodal-art-projection/YuE: YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
           "authors": [],
           "published": "",
           "excerpt": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing. - multimodal-art-projection/YuE"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14633,7 +14633,7 @@
       "project": "DiffRhythm",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "DiffRhythm"
       ],
@@ -14703,14 +14703,14 @@
         {
           "url": "https://github.com/ASLP-lab/DiffRhythm",
           "ok": true,
-          "hash": "994441ab4cc5d25462c3c72bcd14742557c5adcec8086dfc10a133b531042ea5",
+          "hash": "c8d40504356187f6b6d261788f3d288544176738679bbb6013cf5ff33da95fed",
           "title": "GitHub - ASLP-lab/DiffRhythm: Di♪♪Rhythm: Blazingly Fast and Embarrassingly Simple End-to-End Full-Length Song Generation with Latent Diffusion",
           "authors": [],
           "published": "",
           "excerpt": "Di♪♪Rhythm: Blazingly Fast and Embarrassingly Simple End-to-End Full-Length Song Generation with Latent Diffusion - ASLP-lab/DiffRhythm"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 公开来源部分未取回，见证据状态。"
     },
     {
@@ -14720,7 +14720,7 @@
       "project": "Dreamer",
       "region": "INT",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Dreamer"
       ],
@@ -14772,14 +14772,14 @@
         {
           "url": "https://github.com/danijar/dreamerv3",
           "ok": true,
-          "hash": "e09651012056eb5535ac9ee463dae0595eb7e92839b4ee00028af9fcb6e89859",
+          "hash": "2965b92bf6cdc7a861545ee4baf9669317d8dc4d3c33536325878aba8b453cec",
           "title": "GitHub - danijar/dreamerv3: Mastering Diverse Domains through World Models",
           "authors": [],
           "published": "",
           "excerpt": "Mastering Diverse Domains through World Models. Contribute to danijar/dreamerv3 development by creating an account on GitHub."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14789,7 +14789,7 @@
       "project": "DIAMOND",
       "region": "INT",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "DIAMOND"
       ],
@@ -14848,14 +14848,14 @@
         {
           "url": "https://github.com/eloialonso/diamond",
           "ok": true,
-          "hash": "81e3f503981ccebcb26568295cf53993340d61e49562e409e4a1063f9aadd5fd",
+          "hash": "1ba0ff0817e078c80388f9fbf1e66f0b723f0f987654014951a84bf3f93d3a29",
           "title": "GitHub - eloialonso/diamond: DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model. NeurIPS 2024 Spotlight.",
           "authors": [],
           "published": "",
           "excerpt": "DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model. NeurIPS 2024 Spotlight. - eloialonso/diamond"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14865,7 +14865,7 @@
       "project": "Genesis",
       "region": "INT",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Genesis"
       ],
@@ -14891,14 +14891,14 @@
         {
           "url": "https://github.com/Genesis-Embodied-AI/Genesis",
           "ok": true,
-          "hash": "9147519498258dfc43e40156fcb2a3bf59ba256309533f3e854f5d372a2aee64",
+          "hash": "1c543eeda03ca4923c799fc0d5f4ed68acba86556b7b5bb41b0dc2eafc877140",
           "title": "GitHub - Genesis-Embodied-AI/genesis-world: Simulation platform for general-purpose robotics & embodied AI learning.",
           "authors": [],
           "published": "",
           "excerpt": "Simulation platform for general-purpose robotics & embodied AI learning. - Genesis-Embodied-AI/genesis-world"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -14908,7 +14908,7 @@
       "project": "Nemotron",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Nemotron"
       ],
@@ -14943,14 +14943,14 @@
         {
           "url": "https://huggingface.co/nvidia",
           "ok": true,
-          "hash": "9829b49c8135da982b7a6c562a06f736f4fb790d68c394ae60d708fe257fcda9",
+          "hash": "dcbeb106f0f080a7579b40af3f9ba7447440b01f3bba4882bb99584fbf68a9bd",
           "title": "nvidia (NVIDIA)",
           "authors": [],
           "published": "",
           "excerpt": "Org profile for NVIDIA on Hugging Face, the AI community building the future."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 公开来源部分未取回，见证据状态。"
     },
     {
@@ -14960,7 +14960,7 @@
       "project": "Nova",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Nova"
       ],
@@ -14986,14 +14986,14 @@
         {
           "url": "https://aws.amazon.com/ai/generative-ai/nova/",
           "ok": true,
-          "hash": "d648e4e355c004a54548bff2279c9eef5b25fa65edf6be9456939cff833dcf20",
+          "hash": "90cc42082761919bcf5874093c3f9dea0877aa262453f0d9de5ec83c85d4a3d9",
           "title": "Amazon Nova foundation models – frontier intelligence and industry leading price-performance",
           "authors": [],
           "published": "",
           "excerpt": "Amazon Nova is a family of foundation models and services that delivers frontier intelligence and industry-leading price performance."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15003,7 +15003,7 @@
       "project": "SOLAR",
       "region": "KR",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "SOLAR"
       ],
@@ -15088,7 +15088,7 @@
         {
           "url": "https://huggingface.co/api/models/upstage/SOLAR-10.7B-Instruct-v1.0",
           "ok": true,
-          "hash": "3bc32efaf896b648798ec5ace2b1eff2ac0f21f362ce4d5f862f54327dec481b",
+          "hash": "60f11267107814a4f5856ce1960467713b3e28764d69154457530433b3e9b013",
           "modelId": "upstage/SOLAR-10.7B-Instruct-v1.0",
           "lastModified": "2024-09-10T21:44:55.000Z",
           "tags": [
@@ -15119,14 +15119,14 @@
         {
           "url": "https://www.upstage.ai/",
           "ok": true,
-          "hash": "9fadb8b061ae64ffd4b83c9cd4e22337c1e85940c8ec454ce7a2723c4c389b5f",
+          "hash": "ca95f51c917495cf25afec5f42551bd34c856a59c317742ef2ff3f589de588d9",
           "title": "Upstage AI - Building intelligence for the future of work",
           "authors": [],
           "published": "",
           "excerpt": "Upstage builds powerful large language models and document processing engines to transform workflows and empower leading businesses like yours."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15136,7 +15136,7 @@
       "project": "Reka",
       "region": "US",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Reka"
       ],
@@ -15240,7 +15240,7 @@
           "excerpt": "Reka AI builds natively multimodal models (Spark, Edge, Flash, Core) for video, image, audio, and text. Used by enterprises in security, media, and defense."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15250,7 +15250,7 @@
       "project": "Sana",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Sana"
       ],
@@ -15321,7 +15321,7 @@
         {
           "url": "https://huggingface.co/api/models/Efficient-Large-Model/Sana_1600M_1024px_diffusers",
           "ok": true,
-          "hash": "31f5d8cbebff753b8d9bc40feedafc67bf8f5c677171e759729df89ea9b3d15b",
+          "hash": "ed6446d35fef5493c6290259fcdf5a48f6864bc37ef257a2b06b81678b80c6ae",
           "modelId": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
           "lastModified": "2026-07-31T14:29:01.000Z",
           "tags": [
@@ -15346,14 +15346,14 @@
         {
           "url": "https://github.com/NVlabs/Sana",
           "ok": true,
-          "hash": "87530d95b67e6b4da9d0b6ce6bf7197e0a84144c60d366a7d69b7ddb3c5b4f61",
+          "hash": "47c90892c6a016edd03002cab19c6b657e3e1298fca1f506d5f36a4d9dd9bd39",
           "title": "GitHub - NVlabs/Sana: SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
           "authors": [],
           "published": "",
           "excerpt": "SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics  - NVlabs/Sana"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15363,7 +15363,7 @@
       "project": "Recraft",
       "region": "UK",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Recraft"
       ],
@@ -15389,14 +15389,14 @@
         {
           "url": "https://www.recraft.ai/",
           "ok": true,
-          "hash": "8aeee00da5f5270e6200037e714efe8ac3649ec394baf798f33950528c3f3072",
+          "hash": "4dc148e56c8fda152f04fadc5223ba8ef4bf8e8038138d4e92f113580befeb23",
           "title": "Recraft | AI for designers, creatives, sellers, and teams",
           "authors": [],
           "published": "",
           "excerpt": "Recraft is a top-ranked text-to-image model and design platform for photorealism, vector generation, custom styles, mockups, and more"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15406,7 +15406,7 @@
       "project": "Higgs Audio",
       "region": "US",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Higgs Audio"
       ],
@@ -15436,7 +15436,7 @@
         {
           "url": "https://huggingface.co/api/models/bosonai/higgs-audio-v2-generation-3B-base",
           "ok": true,
-          "hash": "6f8fc8717a37c5b079d233743e727aa9ee7b888a2537bef5f78ac3fc081202e1",
+          "hash": "c8ca7c3dc4b623c56502a9a71b6462230412a759d7229c515ffcee1b442cbe79",
           "modelId": "bosonai/higgs-tts-2-3b-base",
           "lastModified": "2026-06-25T16:58:29.000Z",
           "tags": [
@@ -15460,14 +15460,14 @@
         {
           "url": "https://github.com/boson-ai/higgs-audio",
           "ok": true,
-          "hash": "d9522a9f6b3f890cf13ccccff2834954a2861912b64329df80205577b0fad329",
+          "hash": "44fbe8c1d9f6128cb8216765c985d8112f16b7c3577a7102c1c5d9893a54488a",
           "title": "GitHub - boson-ai/higgs-audio: Text-audio foundation model from Boson AI",
           "authors": [],
           "published": "",
           "excerpt": "Text-audio foundation model from Boson AI. Contribute to boson-ai/higgs-audio development by creating an account on GitHub."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15477,7 +15477,7 @@
       "project": "Kokoro",
       "region": "INT",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Kokoro"
       ],
@@ -15507,7 +15507,7 @@
         {
           "url": "https://huggingface.co/api/models/hexgrad/Kokoro-82M",
           "ok": true,
-          "hash": "2fe3a600d1f0b5ac1d2b1bed94ccd35a15aa1680291f461a64497bd772803d79",
+          "hash": "f3cf262682d4d85b230ec35725ab96b40f385a6b240e99846c7a99fae8cc8519",
           "modelId": "hexgrad/Kokoro-82M",
           "lastModified": "2025-04-10T18:12:48.000Z",
           "tags": [
@@ -15527,14 +15527,14 @@
         {
           "url": "https://huggingface.co/hexgrad/Kokoro-82M",
           "ok": true,
-          "hash": "7129c6d9ac5756292c566eaea1128e7cc16e3f2fb616c497a5f132e5146f3361",
+          "hash": "2dbcaee34916ccf890e356873cf98bb56d1ecfd1f1edb93a0c02f768c3a12e07",
           "title": "hexgrad/Kokoro-82M · Hugging Face",
           "authors": [],
           "published": "",
           "excerpt": "Text-to-Speech model. Download, explore files and run it on Hugging Face."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15544,7 +15544,7 @@
       "project": "Seed OSS",
       "region": "CN",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "Seed OSS"
       ],
@@ -15574,9 +15574,9 @@
         {
           "url": "https://huggingface.co/api/models/ByteDance-Seed/Seed-OSS-36B-Instruct",
           "ok": true,
-          "hash": "778e8313e0bcae722979f573c4d96f7832bd42a323b2aaf4c603603a054b2036",
+          "hash": "97f73973e45ca193e2582287ae39e44ed7644fbf497b8804e2933e31ffa106b8",
           "modelId": "ByteDance-Seed/Seed-OSS-36B-Instruct",
-          "lastModified": "2025-08-26T02:33:00.000Z",
+          "lastModified": "2026-12-14T07:50:12.000Z",
           "tags": [
             "transformers",
             "safetensors",
@@ -15596,14 +15596,14 @@
         {
           "url": "https://github.com/ByteDance-Seed/seed-oss",
           "ok": true,
-          "hash": "cdfce53922c5be287428ef849d7f644bbb9d7fec5143cd7c8530effd94c155af",
+          "hash": "1e1d573d828968a49e0976456295763dbaffd4f42aa1642036af83c23b89f5ab",
           "title": "GitHub - ByteDance-Seed/seed-oss",
           "authors": [],
           "published": "",
           "excerpt": "Contribute to ByteDance-Seed/seed-oss development by creating an account on GitHub."
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15613,7 +15613,7 @@
       "project": "SmolVLA",
       "region": "INT",
       "maturity": "open",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "SmolVLA"
       ],
@@ -15690,7 +15690,7 @@
         {
           "url": "https://huggingface.co/api/models/lerobot/smolvla_base",
           "ok": true,
-          "hash": "e4db942727b5737eff2c7dfe3adde46b62b6880edb555dec44b05b0c6bbef454",
+          "hash": "fccb006bceb9bf0501e72f6852b2262f0cc4a57d8eba00ba03eb822bae35084a",
           "modelId": "lerobot/smolvla_base",
           "lastModified": "2026-10-06T13:57:08.000Z",
           "tags": [
@@ -15712,14 +15712,14 @@
         {
           "url": "https://github.com/huggingface/lerobot",
           "ok": true,
-          "hash": "be83e9f66b9168d721a8ad927b1f2c3e7fb800f7cdd6b57d5c8c61253eecfe73",
+          "hash": "dfa9c6c015fb5ed2f7ad99b57eb86bae29f9ee5689c2f080676a80f31c3c9193",
           "title": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
           "authors": [],
           "published": "",
           "excerpt": "🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning - huggingface/lerobot"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     },
     {
@@ -15729,7 +15729,7 @@
       "project": "GO-1",
       "region": "CN",
       "maturity": "product",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "products": [
         "GO-1"
       ],
@@ -15755,14 +15755,14 @@
         {
           "url": "https://github.com/OpenDriveLab/AgiBot-World",
           "ok": true,
-          "hash": "7b4b1765cc03da218a44005802d802325439ed5fe4eed6783d43daf370ec2e00",
+          "hash": "9d719271c5192884b5953c70cc86eca683bf8df73edd006811b3af3398818f98",
           "title": "GitHub - OpenDriveLab/AgiBot-World: [IROS 2025 Best Paper Award Finalist & IEEE TRO 2026] The Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
           "authors": [],
           "published": "",
           "excerpt": "[IROS 2025 Best Paper Award Finalist & IEEE TRO 2026] The Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems - OpenDriveLab/AgiBot-World"
         }
       ],
-      "retrievedAt": "2026-12-11T06:28:40.825873+08:00",
+      "retrievedAt": "2026-12-17T20:53:14.670952+08:00",
       "coverageNote": "人物为论文署名关系，非现任团队名录。 已读取公开来源；内容仍需按版本理解。"
     }
   ],
@@ -15770,7 +15770,7 @@
     {
       "url": "https://arxiv.org/abs/2205.11487",
       "ok": true,
-      "hash": "1a4d9b14a90f31bf9721e59fb4a872910eead9756ae6fcc7f955364465475a20",
+      "hash": "36488adcac696a2b2b6c594675e8779213d5a2c9a5237cde0e9276821e96bad2",
       "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
       "authors": [
         "Saharia, Chitwan",
@@ -17767,7 +17767,7 @@
     {
       "url": "https://arxiv.org/abs/2402.00838",
       "ok": true,
-      "hash": "1750a5d44cad3870e8fa93aa98e7d79e6613bfea7dcc294e2c58d9e6ddaf34e6",
+      "hash": "47b141cb9952065e9a8e3305c54f090bd569b81809ed34ef8d97f9877dbeb871",
       "title": "OLMo: Accelerating the Science of Language Models",
       "authors": [
         "Groeneveld, Dirk",
@@ -18299,7 +18299,7 @@
     {
       "url": "https://arxiv.org/abs/2406.09246",
       "ok": true,
-      "hash": "15675be64cbf57a5136ece8962256c38bc2b96dfa2369ef2676175a003566642",
+      "hash": "6eee376f1fe547b781dc37cf881690453e55929b51d7b3c00720f9c436228545",
       "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
       "authors": [
         "Kim, Moo Jin",
@@ -18483,7 +18483,7 @@
     {
       "url": "https://arxiv.org/abs/2407.04051",
       "ok": true,
-      "hash": "9427d99173abc4ba18584fffebcce1cfbfe7a6f29d7006204f2b5c72b45d251f",
+      "hash": "1cf8b3210b90d35b4793a5dd7e75766ee52f3298a8912259e2c3dc8948ff4e05",
       "title": "FunAudioLLM: Voice Understanding and Generation Foundation Models for Natural Interaction Between Humans and LLMs",
       "authors": [
         "An, Keyu",
@@ -19152,7 +19152,7 @@
     {
       "url": "https://arxiv.org/abs/2408.06072",
       "ok": true,
-      "hash": "19cfc2dfe74e6d14d9c1c0a9316d8d31aec6931779068e9770b4fc9127681283",
+      "hash": "8f802fd3244ef6db456507166e4af7c7f7ad60c1d4e92cd2666c171d37fe0dde",
       "title": "CogVideoX: Text-to-Video Diffusion Models with An Expert Transformer",
       "authors": [
         "Yang, Zhuoyi",
@@ -19348,7 +19348,7 @@
     {
       "url": "https://arxiv.org/abs/2410.24164",
       "ok": true,
-      "hash": "5aeb521d18675c2f54c3bb404dc7dba4eb21f8eb7ec9db84ff10c103de8ff91c",
+      "hash": "ed35d9986af04ba0289a57c0e988160e56b7c681d69da38de67f73fa837ba5f5",
       "title": "$\\pi_0$: A Vision-Language-Action Flow Model for General Robot Control",
       "authors": [
         "Black, Kevin",
@@ -19763,7 +19763,7 @@
     {
       "url": "https://arxiv.org/abs/2502.13923",
       "ok": true,
-      "hash": "f88c6b69b22a90a5a0bcc999c9708de3e5ac9a1df22865358ffa87d3782c345f",
+      "hash": "4ff0730b954e871e09ffa6a5e050e8100a05459d8847a99e9a7859efc8fd0750",
       "title": "Qwen2.5-VL Technical Report",
       "authors": [
         "Bai, Shuai",
@@ -19818,7 +19818,7 @@
     {
       "url": "https://arxiv.org/abs/2503.14734",
       "ok": true,
-      "hash": "6849554e183816e88a26565c1065acf1bce37386c76e8f48414983f623748e61",
+      "hash": "a3f24e4ea3e6025b026a04802d9e16802794e09e4bf999a3023babbb0aebfd73",
       "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
       "authors": [
         "NVIDIA",
@@ -20694,7 +20694,7 @@
     {
       "url": "https://aws.amazon.com/ai/generative-ai/nova/",
       "ok": true,
-      "hash": "d648e4e355c004a54548bff2279c9eef5b25fa65edf6be9456939cff833dcf20",
+      "hash": "90cc42082761919bcf5874093c3f9dea0877aa262453f0d9de5ec83c85d4a3d9",
       "title": "Amazon Nova foundation models – frontier intelligence and industry leading price-performance",
       "authors": [],
       "published": "",
@@ -20703,7 +20703,7 @@
     {
       "url": "https://cohere.com/embeddings",
       "ok": true,
-      "hash": "01db95befb310f96c40c0c0885865145aa1eed6733f5fe68eedee16dde9576c1",
+      "hash": "176d0c7a358a45c911873fcc1268264176e57689944d2da40876f90a1f606075",
       "title": "Enterprise AI: Private, Secure, Customizable | Cohere",
       "authors": [],
       "published": "",
@@ -20712,7 +20712,7 @@
     {
       "url": "https://deepmind.google/models/gemini/",
       "ok": true,
-      "hash": "60c3f24131a533fad0331676b015f663ce9e9212c4c9565930725d8c52143b57",
+      "hash": "5ee4b151b1facff4a81368849b141b05faaf57de6fd1d5e65364dbfec3f38286",
       "title": "",
       "authors": [],
       "published": "",
@@ -20721,16 +20721,16 @@
     {
       "url": "https://deepmind.google/models/imagen/",
       "ok": true,
-      "hash": "8254d2b69e69009635b87b1b999790c65ef97c5b583305b3f846316c8a585771",
-      "title": "",
+      "hash": "d8f555f598a80a3e588b640f138161f6b2005bbe4769fd3de9391113e6789123",
+      "title": "Nano Banana",
       "authors": [],
       "published": "",
-      "excerpt": ""
+      "excerpt": "Precise and intelligent image generation and editing models"
     },
     {
       "url": "https://elevenlabs.io/",
       "ok": true,
-      "hash": "033809cd304f8f72a0f89384a4f631448ea5487264a70eb87418e12e0ab4bc1f",
+      "hash": "8717a8f49dcb1dff56767a8a2f498e7ffc9a62c9bcb77746b2b93d91d6e52c85",
       "title": "Free AI Voice Generator & Voice Agents Platform | ElevenLabs",
       "authors": [],
       "published": "",
@@ -20739,7 +20739,7 @@
     {
       "url": "https://github.com/ASLP-lab/DiffRhythm",
       "ok": true,
-      "hash": "994441ab4cc5d25462c3c72bcd14742557c5adcec8086dfc10a133b531042ea5",
+      "hash": "c8d40504356187f6b6d261788f3d288544176738679bbb6013cf5ff33da95fed",
       "title": "GitHub - ASLP-lab/DiffRhythm: Di♪♪Rhythm: Blazingly Fast and Embarrassingly Simple End-to-End Full-Length Song Generation with Latent Diffusion",
       "authors": [],
       "published": "",
@@ -20748,7 +20748,7 @@
     {
       "url": "https://github.com/ByteDance-Seed/seed-oss",
       "ok": true,
-      "hash": "cdfce53922c5be287428ef849d7f644bbb9d7fec5143cd7c8530effd94c155af",
+      "hash": "1e1d573d828968a49e0976456295763dbaffd4f42aa1642036af83c23b89f5ab",
       "title": "GitHub - ByteDance-Seed/seed-oss",
       "authors": [],
       "published": "",
@@ -20757,7 +20757,7 @@
     {
       "url": "https://github.com/Genesis-Embodied-AI/Genesis",
       "ok": true,
-      "hash": "9147519498258dfc43e40156fcb2a3bf59ba256309533f3e854f5d372a2aee64",
+      "hash": "1c543eeda03ca4923c799fc0d5f4ed68acba86556b7b5bb41b0dc2eafc877140",
       "title": "GitHub - Genesis-Embodied-AI/genesis-world: Simulation platform for general-purpose robotics & embodied AI learning.",
       "authors": [],
       "published": "",
@@ -20766,7 +20766,7 @@
     {
       "url": "https://github.com/Lightricks/LTX-Video",
       "ok": true,
-      "hash": "bf0408e0742afd7365371130e946885fa1b17b597579b92df857bb9568b7a1f5",
+      "hash": "def9fb463e982530b53e0aa3e0d2b5eb3287569ce0dc1afb244afb358cda6018",
       "title": "GitHub - Lightricks/LTX-Video: Official repository for LTX-Video",
       "authors": [],
       "published": "",
@@ -20775,7 +20775,7 @@
     {
       "url": "https://github.com/NVlabs/Sana",
       "ok": true,
-      "hash": "87530d95b67e6b4da9d0b6ce6bf7197e0a84144c60d366a7d69b7ddb3c5b4f61",
+      "hash": "47c90892c6a016edd03002cab19c6b657e3e1298fca1f506d5f36a4d9dd9bd39",
       "title": "GitHub - NVlabs/Sana: SANA & Sol: Efficient Generative Models and Full-Stack Training & Inference Engines for Image, Video, World Modeling and Robotics",
       "authors": [],
       "published": "",
@@ -20784,7 +20784,7 @@
     {
       "url": "https://github.com/OpenDriveLab/AgiBot-World",
       "ok": true,
-      "hash": "7b4b1765cc03da218a44005802d802325439ed5fe4eed6783d43daf370ec2e00",
+      "hash": "9d719271c5192884b5953c70cc86eca683bf8df73edd006811b3af3398818f98",
       "title": "GitHub - OpenDriveLab/AgiBot-World: [IROS 2025 Best Paper Award Finalist & IEEE TRO 2026] The Large-scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
       "authors": [],
       "published": "",
@@ -20793,7 +20793,7 @@
     {
       "url": "https://github.com/THUDM/CogVideo",
       "ok": true,
-      "hash": "032d45dc469faabfba47ebd7f58cd0bb588abeac9ab4e22bab4d5c975474037b",
+      "hash": "b2532bc1b4dab058d7de732822172d4eb79fbffe381ee8d2f1ffff998589abb8",
       "title": "GitHub - zai-org/CogVideo: text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
       "authors": [],
       "published": "",
@@ -20802,7 +20802,7 @@
     {
       "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
       "ok": true,
-      "hash": "45158bcad14a71516d4ea11abb645c7761870335ab45c265f1fe3caf77a00437",
+      "hash": "193d0d155067b53cb8278db1b42e31df8dbae9ba1209700bbae9ad6df612cdbe",
       "title": "GitHub - Tencent-Hunyuan/HunyuanVideo: HunyuanVideo: A Systematic Framework For Large Video Generation Model",
       "authors": [],
       "published": "",
@@ -20811,7 +20811,7 @@
     {
       "url": "https://github.com/Wan-Video/Wan2.1",
       "ok": true,
-      "hash": "34b73fde2611ed99ba249e692876887d8e85801e327ca6ecaf18757145ac1d90",
+      "hash": "1bd63295ced9580bc96b870004d2377fb15b445dc879ee9159e71f4a5156e050",
       "title": "GitHub - Wan-Video/Wan2.1: Wan: Open and Advanced Large-Scale Video Generative Models",
       "authors": [],
       "published": "",
@@ -20820,7 +20820,7 @@
     {
       "url": "https://github.com/ace-step/ACE-Step",
       "ok": true,
-      "hash": "4061ff485d9cd34045265c31a14c4e60b9c4cd10e5f23ebd45a5814fc6ed70f9",
+      "hash": "4e1a6ae11866864353bbfcc30663214ba803ff50a732faee4c9dcb01b33f9895",
       "title": "GitHub - ACE-Music/ACE-Step: ACE-Step: A Step Towards Music Generation Foundation Model",
       "authors": [],
       "published": "",
@@ -20829,7 +20829,7 @@
     {
       "url": "https://github.com/boson-ai/higgs-audio",
       "ok": true,
-      "hash": "d9522a9f6b3f890cf13ccccff2834954a2861912b64329df80205577b0fad329",
+      "hash": "44fbe8c1d9f6128cb8216765c985d8112f16b7c3577a7102c1c5d9893a54488a",
       "title": "GitHub - boson-ai/higgs-audio: Text-audio foundation model from Boson AI",
       "authors": [],
       "published": "",
@@ -20838,7 +20838,7 @@
     {
       "url": "https://github.com/danijar/dreamerv3",
       "ok": true,
-      "hash": "e09651012056eb5535ac9ee463dae0595eb7e92839b4ee00028af9fcb6e89859",
+      "hash": "2965b92bf6cdc7a861545ee4baf9669317d8dc4d3c33536325878aba8b453cec",
       "title": "GitHub - danijar/dreamerv3: Mastering Diverse Domains through World Models",
       "authors": [],
       "published": "",
@@ -20847,7 +20847,7 @@
     {
       "url": "https://github.com/eloialonso/diamond",
       "ok": true,
-      "hash": "81e3f503981ccebcb26568295cf53993340d61e49562e409e4a1063f9aadd5fd",
+      "hash": "1ba0ff0817e078c80388f9fbf1e66f0b723f0f987654014951a84bf3f93d3a29",
       "title": "GitHub - eloialonso/diamond: DIAMOND (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained in a diffusion world model. NeurIPS 2024 Spotlight.",
       "authors": [],
       "published": "",
@@ -20856,7 +20856,7 @@
     {
       "url": "https://github.com/huggingface/lerobot",
       "ok": true,
-      "hash": "be83e9f66b9168d721a8ad927b1f2c3e7fb800f7cdd6b57d5c8c61253eecfe73",
+      "hash": "dfa9c6c015fb5ed2f7ad99b57eb86bae29f9ee5689c2f080676a80f31c3c9193",
       "title": "GitHub - huggingface/lerobot: 🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning",
       "authors": [],
       "published": "",
@@ -20865,7 +20865,7 @@
     {
       "url": "https://github.com/multimodal-art-projection/YuE",
       "ok": true,
-      "hash": "eb638d81f249b462de29eb39210583232d77a7e3b565b6f0e7c2b452d3be5757",
+      "hash": "7496807ca7dc60d3bada1d9f84b6c0fc25236d23dd01c8e440739373e125253e",
       "title": "GitHub - multimodal-art-projection/YuE: YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
       "authors": [],
       "published": "",
@@ -20874,7 +20874,7 @@
     {
       "url": "https://hailuoai.video/",
       "ok": true,
-      "hash": "ceb2032b24c3db13634f2aba4469a9b37aa857414baa6b53d422cb04b1a69b47",
+      "hash": "1bff2a9aa5b28ca491b6b9c5f005a317c0a1f3bd7d6cd7a0e17fc46d68894b8e",
       "title": "Hailuo AI: MiniMax H3 LIVE NOW. Top-Tier Quality, Versatile References",
       "authors": [],
       "published": "",
@@ -20883,7 +20883,7 @@
     {
       "url": "https://huggingface.co/api/models/01-ai/Yi-1.5-9B-Chat",
       "ok": true,
-      "hash": "187c4b817bedae785e5b7de5731421c7ecf8e53faa596a65ecd777771227b19a",
+      "hash": "e6f9cf2e02f0eb80aa873a8f741688e5825bf833b7d8343132d45744f10ba82e",
       "modelId": "01-ai/Yi-1.5-9B-Chat",
       "lastModified": "2024-06-26T10:41:03.000Z",
       "tags": [
@@ -20906,7 +20906,7 @@
     {
       "url": "https://huggingface.co/api/models/ACE-Step/ACE-Step-v1-3.5B",
       "ok": true,
-      "hash": "34c361afc7a18864f0471e3e1e6640d8c01d2a5b8dabcc43831f6860d51f0900",
+      "hash": "ad16c830806523d3461e7ba1360d66d586e91ffa7f790e1de113edf421aba6e6",
       "modelId": "ACE-Music/ACE-Step-v1-3.5B",
       "lastModified": "2025-05-22T09:15:43.000Z",
       "tags": [
@@ -20947,7 +20947,7 @@
     {
       "url": "https://huggingface.co/api/models/Alibaba-NLP/gte-multilingual-base",
       "ok": true,
-      "hash": "9073d986c6f4a9e4ce489996d020edea5e46b05d5167bc182f58e36074532dee",
+      "hash": "f9bc3876195b907d7c83aba6625a78fbe898babd8461c23586285d3372a881da",
       "modelId": "Alibaba-NLP/gte-multilingual-base",
       "lastModified": "2026-11-21T09:29:11.000Z",
       "tags": [
@@ -21053,7 +21053,7 @@
     {
       "url": "https://huggingface.co/api/models/BAAI/bge-m3",
       "ok": true,
-      "hash": "4ddfe3fe04bbbfa453aeeab858e1892213cb7b68074fbbce882d918e98e209f4",
+      "hash": "e12206dc360a1f2c2f63d19356f8910d03d47236b61e465774e3f166c8afe38c",
       "modelId": "BAAI/bge-m3",
       "lastModified": "2024-07-03T14:50:10.000Z",
       "tags": [
@@ -21082,9 +21082,9 @@
     {
       "url": "https://huggingface.co/api/models/ByteDance-Seed/Seed-OSS-36B-Instruct",
       "ok": true,
-      "hash": "778e8313e0bcae722979f573c4d96f7832bd42a323b2aaf4c603603a054b2036",
+      "hash": "97f73973e45ca193e2582287ae39e44ed7644fbf497b8804e2933e31ffa106b8",
       "modelId": "ByteDance-Seed/Seed-OSS-36B-Instruct",
-      "lastModified": "2025-08-26T02:33:00.000Z",
+      "lastModified": "2026-12-14T07:50:12.000Z",
       "tags": [
         "transformers",
         "safetensors",
@@ -21104,7 +21104,7 @@
     {
       "url": "https://huggingface.co/api/models/Cohere/Cohere-embed-multilingual-v3.0",
       "ok": true,
-      "hash": "a527f5a2ac8795e2acc6393ca34f8b95ce23f6162208a59e939b247838ba87b6",
+      "hash": "6c6ef2411e34e1d74c44436215465108e9d603bef53043cdcd04fe717e3b4667",
       "modelId": "CohereLabs/Cohere-embed-multilingual-v3.0",
       "lastModified": "2023-11-07T12:59:44.000Z",
       "tags": [
@@ -21120,7 +21120,7 @@
     {
       "url": "https://huggingface.co/api/models/CohereForAI/c4ai-command-r-v01",
       "ok": true,
-      "hash": "520a3b63cd6e60f65fe01e5362427006d0055c6172a323bf59b4dcb6ee8f3dd7",
+      "hash": "880484ab8ab33b79c9207ec9dfddb73daf0c606df1502c364a90e2b32507b17e",
       "modelId": "CohereLabs/c4ai-command-r-v01",
       "lastModified": "2025-04-16T03:10:13.000Z",
       "tags": [
@@ -21151,7 +21151,7 @@
     {
       "url": "https://huggingface.co/api/models/Efficient-Large-Model/Sana_1600M_1024px_diffusers",
       "ok": true,
-      "hash": "31f5d8cbebff753b8d9bc40feedafc67bf8f5c677171e759729df89ea9b3d15b",
+      "hash": "ed6446d35fef5493c6290259fcdf5a48f6864bc37ef257a2b06b81678b80c6ae",
       "modelId": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
       "lastModified": "2026-07-31T14:29:01.000Z",
       "tags": [
@@ -21176,7 +21176,7 @@
     {
       "url": "https://huggingface.co/api/models/FunAudioLLM/CosyVoice2-0.5B",
       "ok": true,
-      "hash": "362ef70e8086cacd45cf7401f1728b3c3ceb0be105c0c7ad23d2e47f6cb253ff",
+      "hash": "2d727d0eb9879d4af4935be29b102e1e5d201651924ce9b1503d9535dfb4c0fb",
       "modelId": "FunAudioLLM/CosyVoice2-0.5B",
       "lastModified": "2026-05-31T03:10:15.000Z",
       "tags": [
@@ -21204,9 +21204,9 @@
     {
       "url": "https://huggingface.co/api/models/FunAudioLLM/SenseVoiceSmall",
       "ok": true,
-      "hash": "e2c5d86511d9469782f003eb10801c5ef019c254aa4ac267c486296b098a6edd",
+      "hash": "871eb4609ae58cea975b011bca98d4aae2e421cc40a8ec0fe68db44f9e4f67c1",
       "modelId": "FunAudioLLM/SenseVoiceSmall",
-      "lastModified": "2026-06-20T10:39:39.000Z",
+      "lastModified": "2026-12-16T09:32:07.000Z",
       "tags": [
         "funasr",
         "speech-recognition",
@@ -21233,7 +21233,7 @@
     {
       "url": "https://huggingface.co/api/models/HuggingFaceM4/Idefics3-8B-Llama3",
       "ok": true,
-      "hash": "ebb26ba816ed141022aa31d784ab823d5b21edd9de4b83d8e41a3605c722865f",
+      "hash": "3f93b1bd317efc6a235dea7701ea77a6dee45bb9d4d93e8b5fe8cb27cdae11b7",
       "modelId": "HuggingFaceM4/Idefics3-8B-Llama3",
       "lastModified": "2024-12-02T09:35:34.000Z",
       "tags": [
@@ -21262,7 +21262,7 @@
     {
       "url": "https://huggingface.co/api/models/Kwai-Kolors/Kolors",
       "ok": true,
-      "hash": "1a26265ed0d6ecc682e62e5a1b9013ba325624e363a3845a478e5dc91dd66ce4",
+      "hash": "9e6db1224462fe23ca0df7187a1c01fd760d4a824f041f1560c719fde4ef43ab",
       "modelId": "Kwai-Kolors/Kolors",
       "lastModified": "2024-07-12T09:26:09.000Z",
       "tags": [
@@ -21284,7 +21284,7 @@
     {
       "url": "https://huggingface.co/api/models/Lightricks/LTX-Video",
       "ok": true,
-      "hash": "1028c061f14ec9099ede73647ca97a691ef3fee9f852f126831114aeb7cd7abb",
+      "hash": "831a327e7aefefdf2913e66e366d88a5227a3b687384fa53cb2a61100c659b0d",
       "modelId": "Lightricks/LTX-Video",
       "lastModified": "2025-07-16T14:32:35.000Z",
       "tags": [
@@ -21308,7 +21308,7 @@
     {
       "url": "https://huggingface.co/api/models/MiniMaxAI/MiniMax-M1-80k",
       "ok": true,
-      "hash": "a34c893c1fbbc7e1d49248efc489c1cf33d7211179f6f3b2ee0724e3f2cb9c57",
+      "hash": "b721789e3cc15ebc14141d9f87826929d1200a2ef3f228221d45eed6034d693b",
       "modelId": "MiniMaxAI/MiniMax-M1-80k",
       "lastModified": "2025-07-07T07:51:42.000Z",
       "tags": [
@@ -21329,7 +21329,7 @@
     {
       "url": "https://huggingface.co/api/models/OpenGVLab/InternVL3-8B",
       "ok": true,
-      "hash": "51482632f7a9e9f6e32d4e55c4bdeee8d9fd1b488953820a7d295e16c6e61d61",
+      "hash": "9439d49ab3e70f38c1579a9c2e2a08bb0eff97585d63f40381a345d390d1adf7",
       "modelId": "OpenGVLab/InternVL3-8B",
       "lastModified": "2025-09-11T12:50:07.000Z",
       "tags": [
@@ -21361,7 +21361,7 @@
     {
       "url": "https://huggingface.co/api/models/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
       "ok": true,
-      "hash": "58f1d379c5dce9cef5c4b6c260b28fb07008dd467fc447b57fc92fa80125c227",
+      "hash": "4365e2241da48e3be9a1885d782a5e2e581c96ef14da219ced581ec6aa8432c2",
       "modelId": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
       "lastModified": "2024-05-04T12:52:44.000Z",
       "tags": [
@@ -21383,7 +21383,7 @@
     {
       "url": "https://huggingface.co/api/models/Qwen/Qwen2-Audio-7B-Instruct",
       "ok": true,
-      "hash": "a1531839438341dd84a3370dc6d24b7e5ec6fd0d03435fc64e0677f325e2e2ae",
+      "hash": "0a485a61fb5437f91d016773acfdcb6a97761ab908a8f13e2ee7063e96e17eb8",
       "modelId": "Qwen/Qwen2-Audio-7B-Instruct",
       "lastModified": "2025-01-12T02:05:48.000Z",
       "tags": [
@@ -21407,7 +21407,7 @@
     {
       "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct",
       "ok": true,
-      "hash": "41c3bd82b6649e89dcb5db624c013c26ef1308c7efc20b671b49634ec92d1da1",
+      "hash": "aa537fad3623766bc5ad1b2428ab993b4997509d34a359f8a1c748b26bbc3bcb",
       "modelId": "Qwen/Qwen2.5-Coder-7B-Instruct",
       "lastModified": "2025-01-12T02:03:41.000Z",
       "tags": [
@@ -21440,7 +21440,7 @@
     {
       "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-VL-7B-Instruct",
       "ok": true,
-      "hash": "6e062bbe19f0dad2f8264c7c645600df73e80f6f2e6c821be32f18b7118c2793",
+      "hash": "6f9170c8a51a6b8235b71f67374de360138246abc778b6a0cb972691c7955ae8",
       "modelId": "Qwen/Qwen2.5-VL-7B-Instruct",
       "lastModified": "2025-04-06T16:23:01.000Z",
       "tags": [
@@ -21467,7 +21467,7 @@
     {
       "url": "https://huggingface.co/api/models/Qwen/Qwen3-8B",
       "ok": true,
-      "hash": "d912a54bfbf59423d11be4689567eb8aa7378ee7ced710465c3bd60a70f0637b",
+      "hash": "684cb4ddd93e75f0ab42d999bc7168a80b49d1bb09fd7311cecbf4ef680dec86",
       "modelId": "Qwen/Qwen3-8B",
       "lastModified": "2025-07-26T03:49:13.000Z",
       "tags": [
@@ -21494,7 +21494,7 @@
     {
       "url": "https://huggingface.co/api/models/Qwen/Qwen3-Embedding-0.6B",
       "ok": true,
-      "hash": "9307e048a318fbe353a2bbaa182d4082fd5ad521a95358c67c2290823e61c639",
+      "hash": "0ee60bdd00abe7b6fc2490066def4589840745eb30b7fe3ab8d9257c224e4bc6",
       "modelId": "Qwen/Qwen3-Embedding-0.6B",
       "lastModified": "2026-04-20T02:45:58.000Z",
       "tags": [
@@ -21521,7 +21521,7 @@
     {
       "url": "https://huggingface.co/api/models/SWivid/F5-TTS",
       "ok": true,
-      "hash": "6212d67f1805f006692279cfb59cd1677a5dbd375eccfbbef19e63993cd09845",
+      "hash": "96501a48eb2a7c0bed4c14519518fc1ad8cf964d287315d9ce75eb44eea83a18",
       "modelId": "SWivid/F5-TTS",
       "lastModified": "2025-03-21T05:05:00.000Z",
       "tags": [
@@ -21538,7 +21538,7 @@
     {
       "url": "https://huggingface.co/api/models/THUDM/CogVideoX-5b",
       "ok": true,
-      "hash": "fb48869655f606f1fa6728c1d113b9a3b20ee0d9bd59e72d85ec85beee63bffd",
+      "hash": "5667c4b07d654c0029745e5b568156faa1d4735e59a4fd136b8418714fc8fd5c",
       "modelId": "zai-org/CogVideoX-5b",
       "lastModified": "2024-11-23T06:30:11.000Z",
       "tags": [
@@ -21560,7 +21560,7 @@
     {
       "url": "https://huggingface.co/api/models/THUDM/GLM-4-9B-Chat",
       "ok": true,
-      "hash": "e5de6132e17b08dea0808b3e5efaa2a5267df2d73e1739679814256d11516f47",
+      "hash": "8a73bb846fa5d595ba73e1f970b91f25370bf21986b3172a2023a7d09d4ef289",
       "modelId": "zai-org/glm-4-9b-chat",
       "lastModified": "2025-03-13T15:48:14.000Z",
       "tags": [
@@ -21582,7 +21582,7 @@
     {
       "url": "https://huggingface.co/api/models/THUDM/glm-4v-9b",
       "ok": true,
-      "hash": "2cc333d98414f1ab49d1d50d89554102984e9e86df32d2d2eb9673305c8a5d9f",
+      "hash": "021478bb328e5ae0192b6d7bf0b40d2378b8160e3aa9412f69822cd3753e3eb0",
       "modelId": "zai-org/glm-4v-9b",
       "lastModified": "2025-03-03T13:26:05.000Z",
       "tags": [
@@ -21605,7 +21605,7 @@
     {
       "url": "https://huggingface.co/api/models/Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers",
       "ok": true,
-      "hash": "0f7406086803e48adf5a41023b3e85268660197c4c349c8ca11e20d8e9955ad8",
+      "hash": "3273e00dc4a1e4608771bd93e9d2ba5d43fd8b344cf9e3a49695c082db27feac",
       "modelId": "Tencent-Hunyuan/HunyuanDiT-v1.2-Diffusers",
       "lastModified": "2024-07-01T06:52:23.000Z",
       "tags": [
@@ -21623,7 +21623,7 @@
     {
       "url": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B",
       "ok": true,
-      "hash": "fe75feb3ffa229cd533498b4efd86a54027415c77ea97cd7894739acf91e5916",
+      "hash": "36a2b47a3e41f6d8f2150a1fc8107d436378643ec3de37054bf8490b4ef31ffa",
       "modelId": "Wan-AI/Wan2.1-T2V-1.3B",
       "lastModified": "2025-03-01T09:31:33.000Z",
       "tags": [
@@ -21644,7 +21644,7 @@
     {
       "url": "https://huggingface.co/api/models/allenai/Molmo-7B-D-0924",
       "ok": true,
-      "hash": "840f4628bc12f6a0eb22d5fd0f1efff2e571ab160d6cddd68905661a7f7a4046",
+      "hash": "1356f2bb19cd07cb7aa36d70c632c59e9cbdb797057974d969978fbba836543a",
       "modelId": "allenai/Molmo-7B-D-0924",
       "lastModified": "2025-12-15T19:39:34.000Z",
       "tags": [
@@ -21671,7 +21671,7 @@
     {
       "url": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-Instruct",
       "ok": true,
-      "hash": "e4002832a81185139c386404dda0381bd4e064dadcc5e4654f0af6225a2ef0b1",
+      "hash": "27b82428284ab5a6773987307b977de1bae8df08800c04c6afa71774c1290006",
       "modelId": "allenai/OLMo-2-1124-7B-Instruct",
       "lastModified": "2025-01-06T01:02:35.000Z",
       "tags": [
@@ -21696,7 +21696,7 @@
     {
       "url": "https://huggingface.co/api/models/baidu/ERNIE-4.5-21B-A3B-PT",
       "ok": true,
-      "hash": "d3d74cc392db0c78d02f1d5aa0b6e66c2766e0e96965d871e7db41e477424525",
+      "hash": "e0a2269b2374568a6db560b8ede6603e3e173154d26274f9a07e95ebc718986d",
       "modelId": "baidu/ERNIE-4.5-21B-A3B-PT",
       "lastModified": "2025-11-26T07:52:39.000Z",
       "tags": [
@@ -21719,7 +21719,7 @@
     {
       "url": "https://huggingface.co/api/models/bigcode/starcoder2-15b",
       "ok": true,
-      "hash": "af0c3a227998d7d95f29801e3d9a28922146aad5efe87c29a3af82e623a8df9e",
+      "hash": "3a5cb9c6b4bd1edbcb7d81222b584d34e9e437e45865cd9e3f8c2a80ced032ce",
       "modelId": "bigcode/starcoder2-15b",
       "lastModified": "2024-06-05T19:52:45.000Z",
       "tags": [
@@ -21747,7 +21747,7 @@
     {
       "url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-schnell",
       "ok": true,
-      "hash": "2b6764ece0de130841e6d9e4ad189c80dafeb0023a6cb8a0a764891dc0b31c6e",
+      "hash": "3bbe9d862519518a96ae7e36918834458af78d86954ae6dee568e0580f704ec3",
       "modelId": "black-forest-labs/FLUX.1-schnell",
       "lastModified": "2026-11-19T14:49:47.000Z",
       "tags": [
@@ -21770,7 +21770,7 @@
     {
       "url": "https://huggingface.co/api/models/bosonai/higgs-audio-v2-generation-3B-base",
       "ok": true,
-      "hash": "6f8fc8717a37c5b079d233743e727aa9ee7b888a2537bef5f78ac3fc081202e1",
+      "hash": "c8ca7c3dc4b623c56502a9a71b6462230412a759d7229c515ffcee1b442cbe79",
       "modelId": "bosonai/higgs-tts-2-3b-base",
       "lastModified": "2026-06-25T16:58:29.000Z",
       "tags": [
@@ -21794,7 +21794,7 @@
     {
       "url": "https://huggingface.co/api/models/coqui/XTTS-v2",
       "ok": true,
-      "hash": "a248d89d9463f66e8c821fbe2ee35e67bd728b7f621cb77be57affe3312251af",
+      "hash": "b713f839764bc44af73e73368987f3afd85b11d420084c7d717c368a066e7f82",
       "modelId": "coqui/XTTS-v2",
       "lastModified": "2023-12-11T17:50:00.000Z",
       "tags": [
@@ -21809,7 +21809,7 @@
     {
       "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
       "ok": true,
-      "hash": "f8873cd4643b978e35a7e2c5f559c22c7163994ed54bd38b139a15778617a18a",
+      "hash": "4312ae47e4773d67a62afa1e6718683279a3978aa5e9189a6a3400bceb67ab23",
       "modelId": "deepseek-ai/DeepSeek-Coder-V2-Lite-Instruct",
       "lastModified": "2024-07-03T05:16:11.000Z",
       "tags": [
@@ -21832,7 +21832,7 @@
     {
       "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1",
       "ok": true,
-      "hash": "9764ac53e7dda77978ea2ec19ce5bb89e74e94822db68cb155905f535372b68c",
+      "hash": "f7bd95ecf25d49641f515dfb7cd62c83dbce6766bf9df9281a90f22f41a0fab2",
       "modelId": "deepseek-ai/DeepSeek-R1",
       "lastModified": "2025-03-27T04:01:59.000Z",
       "tags": [
@@ -21857,7 +21857,7 @@
     {
       "url": "https://huggingface.co/api/models/fishaudio/fish-speech-1.5",
       "ok": true,
-      "hash": "0a2046d8b4f34403429ee69fb8f1e8125edbaba2d083e39723c369e69a0432d2",
+      "hash": "7d71020f5c950eea1a354cf89fea152516253e5b621204c2577d086c9b4deb9c",
       "modelId": "fishaudio/fish-speech-1.5",
       "lastModified": "2025-03-25T10:07:44.000Z",
       "tags": [
@@ -21886,7 +21886,7 @@
     {
       "url": "https://huggingface.co/api/models/google/codegemma-7b-it",
       "ok": true,
-      "hash": "2f4e11041b5277c80a7e9b99fbf27292fbc8841f1f7471e289ce83dff2b002c3",
+      "hash": "015d8abc705826bb08a3d2c08113d09cd790988cb67c1261b46806885ec49bde",
       "modelId": "google/codegemma-7b-it",
       "lastModified": "2024-08-07T18:27:26.000Z",
       "tags": [
@@ -21906,7 +21906,7 @@
     {
       "url": "https://huggingface.co/api/models/google/gemma-3-4b-it",
       "ok": true,
-      "hash": "158aae65abaf8b724498a1ad7ebf3792a0e680df020153c53469672394e864bf",
+      "hash": "2aacf248e1e4f2b5354ddeea0edaf0c4e5c974a5f35cb6bf7165da726e5dca57",
       "modelId": "google/gemma-3-4b-it",
       "lastModified": "2025-03-21T20:20:53.000Z",
       "tags": [
@@ -21958,7 +21958,7 @@
     {
       "url": "https://huggingface.co/api/models/hexgrad/Kokoro-82M",
       "ok": true,
-      "hash": "2fe3a600d1f0b5ac1d2b1bed94ccd35a15aa1680291f461a64497bd772803d79",
+      "hash": "f3cf262682d4d85b230ec35725ab96b40f385a6b240e99846c7a99fae8cc8519",
       "modelId": "hexgrad/Kokoro-82M",
       "lastModified": "2025-04-10T18:12:48.000Z",
       "tags": [
@@ -21978,7 +21978,7 @@
     {
       "url": "https://huggingface.co/api/models/ibm-granite/granite-3.3-8b-instruct",
       "ok": true,
-      "hash": "d97365a54650336395c927a883bd7a7b7d0a2a05cb34285bd7ee590019b3badf",
+      "hash": "0fbc2a1f95abfd3851c1491b237a50a4737e87a57be2d23b9e152631d1704119",
       "modelId": "ibm-granite/granite-3.3-8b-instruct",
       "lastModified": "2025-05-12T06:39:42.000Z",
       "tags": [
@@ -22002,7 +22002,7 @@
     {
       "url": "https://huggingface.co/api/models/internlm/internlm2_5-7b-chat",
       "ok": true,
-      "hash": "d8ab5d3bc950dc780012a4042372fe4900b78a6e1e9fd8c8b2f4248e8b56b341",
+      "hash": "0317f9a4994a0cd78b02b43d257982ba5fe5a232f785145fa05cc23e9bb40c72",
       "modelId": "internlm/internlm2_5-7b-chat",
       "lastModified": "2025-03-13T07:04:49.000Z",
       "tags": [
@@ -22023,7 +22023,7 @@
     {
       "url": "https://huggingface.co/api/models/intfloat/multilingual-e5-large",
       "ok": true,
-      "hash": "9755cf7ebec5c2d307c78e66135d794c37165cf1a34f969564b9602e93d30a2e",
+      "hash": "e988a9f98896109f637bcd9e0d6f88aa0b0ce8ffd76dcb89a8ae805c1414a69a",
       "modelId": "intfloat/multilingual-e5-large",
       "lastModified": "2026-04-02T02:16:59.000Z",
       "tags": [
@@ -22150,7 +22150,7 @@
     {
       "url": "https://huggingface.co/api/models/jinaai/jina-embeddings-v3",
       "ok": true,
-      "hash": "68e10b32eb741d268d29e0c55b16e163973d7e0e3fe95cc9c0ff17174df3c6f1",
+      "hash": "7c5e222211a2be1c364ca76a537eca005942e5f81b24c124625fcfee7e7ec0fd",
       "modelId": "jinaai/jina-embeddings-v3",
       "lastModified": "2026-04-08T14:04:08.000Z",
       "tags": [
@@ -22269,7 +22269,7 @@
     {
       "url": "https://huggingface.co/api/models/lerobot/smolvla_base",
       "ok": true,
-      "hash": "e4db942727b5737eff2c7dfe3adde46b62b6880edb555dec44b05b0c6bbef454",
+      "hash": "fccb006bceb9bf0501e72f6852b2262f0cc4a57d8eba00ba03eb822bae35084a",
       "modelId": "lerobot/smolvla_base",
       "lastModified": "2026-10-06T13:57:08.000Z",
       "tags": [
@@ -22291,7 +22291,7 @@
     {
       "url": "https://huggingface.co/api/models/llava-hf/llava-1.5-7b-hf",
       "ok": true,
-      "hash": "0c73ce6ce431f04980541fa9c2d31c74002d063696b3494d7b90cac55b84967d",
+      "hash": "25c78dc0b4b374b5824d99224dc6377bf04f3fd52a753722846701d93c415f8a",
       "modelId": "llava-hf/llava-1.5-7b-hf",
       "lastModified": "2025-06-06T08:42:20.000Z",
       "tags": [
@@ -22313,7 +22313,7 @@
     {
       "url": "https://huggingface.co/api/models/m-a-p/YuE-s1-7B-anneal-en-cot",
       "ok": true,
-      "hash": "93fc41c7836fb2c555c83fc14de0799aba62f99dd05d10f0c8bad8a6ba4c479f",
+      "hash": "8eed5a7c665d7d7d0abf89d6876fc2bedf2f823eac27c93f65d700c4bcf5d340",
       "modelId": "m-a-p/YuE-s1-7B-anneal-en-cot",
       "lastModified": "2025-03-12T07:07:19.000Z",
       "tags": [
@@ -22334,7 +22334,7 @@
     {
       "url": "https://huggingface.co/api/models/meta-llama/Llama-3.3-70B-Instruct",
       "ok": true,
-      "hash": "4289bb53b1b8534260e9a46b0ef2e3caede96f6a26113d16ee40c78aaedfa04d",
+      "hash": "f1fc33cc998df891e72d7b99761a5669c90451c4196c120ed7309e40416e9218",
       "modelId": "meta-llama/Llama-3.3-70B-Instruct",
       "lastModified": "2024-12-21T18:28:01.000Z",
       "tags": [
@@ -22370,7 +22370,7 @@
     {
       "url": "https://huggingface.co/api/models/microsoft/phi-4",
       "ok": true,
-      "hash": "73582799b28ebdcda7ea2b7749cd7603e27187b70df4494939ef96615d1fb078",
+      "hash": "614d16a3bd234ba6e9ae9a9fbe32486ee07aa93a92255bcacb8986bd9eabe2f5",
       "modelId": "microsoft/phi-4",
       "lastModified": "2026-07-14T14:22:25.000Z",
       "tags": [
@@ -22399,7 +22399,7 @@
     {
       "url": "https://huggingface.co/api/models/mistralai/Codestral-22B-v0.1",
       "ok": true,
-      "hash": "c8382f715064fec6b23558eb3a1ad17ad01b678f435b7b983980578e0fcf2217",
+      "hash": "2c1c6e8aa72544b69462da5fe45c1ed5906d9bf773c0420b614465b26f1a3079",
       "modelId": "mistralai/Codestral-22B-v0.1",
       "lastModified": "2025-07-24T16:43:37.000Z",
       "tags": [
@@ -22417,7 +22417,7 @@
     {
       "url": "https://huggingface.co/api/models/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
       "ok": true,
-      "hash": "ede18ab59698cde9974e4d68bb4ae734cbed97147dc9d530158cb82e2a892f39",
+      "hash": "6914c2c89425e17efa357cfe4846a9ca34791b2b71c43702428e0cfadcd24825",
       "modelId": "mistralai/Mistral-Small-3.1-24B-Instruct-2503",
       "lastModified": "2026-11-24T08:09:18.000Z",
       "tags": [
@@ -22462,7 +22462,7 @@
     {
       "url": "https://huggingface.co/api/models/mistralai/Pixtral-12B-2409",
       "ok": true,
-      "hash": "c293d9c0a973309f19ba83a72990ce61ed243b1d6f4baff4fefe52e9679fe143",
+      "hash": "c8f03fe255e6c9ba08946256914056dc5b3783cb664796bdfe436a3bd27ab6cd",
       "modelId": "mistralai/Pixtral-12B-2409",
       "lastModified": "2026-06-02T04:44:58.000Z",
       "tags": [
@@ -22490,7 +22490,7 @@
     {
       "url": "https://huggingface.co/api/models/moonshotai/Kimi-Dev-72B",
       "ok": true,
-      "hash": "540a6949756be4869b4c1a847796ddd1e2ba5e6dc7067fc155764a3d101c6003",
+      "hash": "2029f7cc80d7879310d7ccc62f072c2c3583a987f6d850d0a10783b9bb508469",
       "modelId": "moonshotai/Kimi-Dev-72B",
       "lastModified": "2025-06-17T06:27:40.000Z",
       "tags": [
@@ -22516,7 +22516,7 @@
     {
       "url": "https://huggingface.co/api/models/moonshotai/Kimi-K2-Instruct",
       "ok": true,
-      "hash": "e6e4ff5e0f9792a2fdff6216b705acdaf93ec49b8ba4f58f7e30596cfe6b1556",
+      "hash": "91f97993deb6def90febaa9d22c7f53d60bba32f9ce7cd264b91d519aab05f9d",
       "modelId": "moonshotai/Kimi-K2-Instruct",
       "lastModified": "2026-04-23T02:08:36.000Z",
       "tags": [
@@ -22539,7 +22539,7 @@
     {
       "url": "https://huggingface.co/api/models/myshell-ai/OpenVoiceV2",
       "ok": true,
-      "hash": "06e3f0f5df1d462be02e8afc93657572ba2c4a0059968da1130e9ced7f4f7ee6",
+      "hash": "a9615ea109d2023398c65002a46a7d52c3ef1811128eadb1ce8212ae918cce06",
       "modelId": "myshell-ai/OpenVoiceV2",
       "lastModified": "2024-12-24T19:19:30.000Z",
       "tags": [
@@ -22557,7 +22557,7 @@
     {
       "url": "https://huggingface.co/api/models/nomic-ai/nomic-embed-text-v1.5",
       "ok": true,
-      "hash": "921e1536b4127100b139dc52cd1dae9e6d400b99aa61a3f06381b02d5969d4f8",
+      "hash": "810f625be542fa933a927df006675c6c54cccd0dff2f4f3d9b631f02c7b65eae",
       "modelId": "nomic-ai/nomic-embed-text-v1.5",
       "lastModified": "2026-04-07T14:17:02.000Z",
       "tags": [
@@ -22587,7 +22587,7 @@
     {
       "url": "https://huggingface.co/api/models/nvidia/GR00T-N1-2B",
       "ok": true,
-      "hash": "f47cd4b5a72000d10e0f243b45de5c951191b665f92fb43b9f1a556c0d26aa6c",
+      "hash": "b03a8ea3bdd12a5ff5c65b9a5153960bd8aac1fdbcb5ff9e3d8875e0456a6636",
       "modelId": "nvidia/GR00T-N1-2B",
       "lastModified": "2025-09-02T22:25:27.000Z",
       "tags": [
@@ -22612,7 +22612,7 @@
     {
       "url": "https://huggingface.co/api/models/nvidia/parakeet-tdt-0.6b-v2",
       "ok": true,
-      "hash": "169901c9cda121359cd4deb31f515bb0e927a77476dc9bd0d34499dc43c66ac3",
+      "hash": "b37562b689b4d3abef8f75bee418071a2fa2568608161a5929b6b2ed28bc2c1f",
       "modelId": "nvidia/parakeet-tdt-0.6b-v2",
       "lastModified": "2026-11-19T22:38:38.000Z",
       "tags": [
@@ -22647,7 +22647,7 @@
     {
       "url": "https://huggingface.co/api/models/openai/whisper-large-v3",
       "ok": true,
-      "hash": "b2ab3d91d5cf46752c67fd993a9fb517aa8a4b937c03851ca960a20d055d55eb",
+      "hash": "a4fc7230dd3aa132d7387fb96d4db1bbd5b9e6b9a8109d1cf6d948f78fd591da",
       "modelId": "openai/whisper-large-v3",
       "lastModified": "2024-08-12T10:20:10.000Z",
       "tags": [
@@ -22772,7 +22772,7 @@
     {
       "url": "https://huggingface.co/api/models/openbmb/MiniCPM-V-2_6",
       "ok": true,
-      "hash": "ec8e99c8e0b917ebf761055dfd3a6356ad66e67760bb0597ec8792573e6e24b1",
+      "hash": "91f7da94bf1da0509008dffd793e7528a04034c7b8d7cfbadcd1dfabeae90aa8",
       "modelId": "openbmb/MiniCPM-V-2_6",
       "lastModified": "2025-06-13T07:37:59.000Z",
       "tags": [
@@ -22799,7 +22799,7 @@
     {
       "url": "https://huggingface.co/api/models/openvla/openvla-7b",
       "ok": true,
-      "hash": "869e4aa03fcf43bd6bbf4d24949ddb673b01c2c9186c045657a75407c50766a4",
+      "hash": "c766aa1944a539a69be23114880230f63ee30f510068afef27c6273fd899e775",
       "modelId": "openvla/openvla-7b",
       "lastModified": "2026-02-17T03:43:23.000Z",
       "tags": [
@@ -22824,7 +22824,7 @@
     {
       "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-3.5-large",
       "ok": true,
-      "hash": "5f762db3386f0c9da196a4fcdef119a33d2fa174eb6068f7a796e47f220da4af",
+      "hash": "f92d6d2ded88cba99552cbce776e6bca13cfb081720f9726a618504dc267465d",
       "modelId": "stabilityai/stable-diffusion-3.5-large",
       "lastModified": "2026-12-10T19:31:00.000Z",
       "tags": [
@@ -22844,7 +22844,7 @@
     {
       "url": "https://huggingface.co/api/models/stepfun-ai/step3",
       "ok": true,
-      "hash": "49586c7772aab8daf636a8e58bd957e12a02200ab2bd684753ffc3a4aa29220c",
+      "hash": "57535968c39ded604df240bb2ff7d60d6a98d3d6fb5e92276873e911685dafad",
       "modelId": "stepfun-ai/step3",
       "lastModified": "2026-01-29T07:41:03.000Z",
       "tags": [
@@ -22866,7 +22866,7 @@
     {
       "url": "https://huggingface.co/api/models/tencent/Hunyuan-A13B-Instruct",
       "ok": true,
-      "hash": "9e2733ffd466922132b22954d47ed61f1dcfc8dbeaa89120c2a1175694fc2caf",
+      "hash": "1856f3041dcffe11b41eb8fffff76c9cfb87fd5aa3e98e674782cd2d4e6a56dd",
       "modelId": "tencent/Hunyuan-A13B-Instruct",
       "lastModified": "2025-08-21T08:36:52.000Z",
       "tags": [
@@ -22887,7 +22887,7 @@
     {
       "url": "https://huggingface.co/api/models/tencent/HunyuanVideo",
       "ok": true,
-      "hash": "b2706cdab2743f9f9378609b69ae3672ab34186203b12f239b19e9ae42aff593",
+      "hash": "2c777f7f99b56dddbc11296e30508b278236b10a4f74d452768a4f98da5125ac",
       "modelId": "tencent/HunyuanVideo",
       "lastModified": "2025-03-06T15:39:29.000Z",
       "tags": [
@@ -22903,7 +22903,7 @@
     {
       "url": "https://huggingface.co/api/models/tiiuae/Falcon3-7B-Instruct",
       "ok": true,
-      "hash": "4b6c81257cdfc356d09ecf4f7ca38f5cac14ffbe69891a1559e8b2f63105e5c2",
+      "hash": "65f5f21bc554b55dd20a86865958a8d1f401b19b523bb5ceeb0c4c8d699fabba",
       "modelId": "tiiuae/Falcon3-7B-Instruct",
       "lastModified": "2025-05-31T08:24:41.000Z",
       "tags": [
@@ -22931,7 +22931,7 @@
     {
       "url": "https://huggingface.co/api/models/upstage/SOLAR-10.7B-Instruct-v1.0",
       "ok": true,
-      "hash": "3bc32efaf896b648798ec5ace2b1eff2ac0f21f362ce4d5f862f54327dec481b",
+      "hash": "60f11267107814a4f5856ce1960467713b3e28764d69154457530433b3e9b013",
       "modelId": "upstage/SOLAR-10.7B-Instruct-v1.0",
       "lastModified": "2024-09-10T21:44:55.000Z",
       "tags": [
@@ -22962,7 +22962,7 @@
     {
       "url": "https://huggingface.co/api/models/xai-org/grok-1",
       "ok": true,
-      "hash": "43068e81e542822a1dd2676c3cf078ff0c97bbc1532a28f9ba4b48566a080498",
+      "hash": "c3208622c2bc5ad69a63fc89828d38fcdec8241221964dcf06a4ce9ac08ecf53",
       "modelId": "xai-org/grok-1",
       "lastModified": "2024-03-28T16:25:32.000Z",
       "tags": [
@@ -22978,7 +22978,7 @@
     {
       "url": "https://huggingface.co/hexgrad/Kokoro-82M",
       "ok": true,
-      "hash": "7129c6d9ac5756292c566eaea1128e7cc16e3f2fb616c497a5f132e5146f3361",
+      "hash": "2dbcaee34916ccf890e356873cf98bb56d1ecfd1f1edb93a0c02f768c3a12e07",
       "title": "hexgrad/Kokoro-82M · Hugging Face",
       "authors": [],
       "published": "",
@@ -22987,7 +22987,7 @@
     {
       "url": "https://huggingface.co/nvidia",
       "ok": true,
-      "hash": "9829b49c8135da982b7a6c562a06f736f4fb790d68c394ae60d708fe257fcda9",
+      "hash": "dcbeb106f0f080a7579b40af3f9ba7447440b01f3bba4882bb99584fbf68a9bd",
       "title": "nvidia (NVIDIA)",
       "authors": [],
       "published": "",
@@ -22996,7 +22996,7 @@
     {
       "url": "https://ideogram.ai/",
       "ok": true,
-      "hash": "890d9be920757cba8e4dc52d41ae0c335b4098d9eb8fc39d2b413302ca5e5ab4",
+      "hash": "9475e20c9d69504c3883c604952131409998d2a3851afa39a4e95c29f2163d05",
       "title": "Ideogram | AI image generator, editing apps and video models",
       "authors": [],
       "published": "",
@@ -23014,7 +23014,7 @@
     {
       "url": "https://openai.com/index/dall-e-3/",
       "ok": true,
-      "hash": "0f74fe74b5cef87ed2ab4328fd92e439863df7904ca2f573773c4b6aa50b18af",
+      "hash": "a077f8dca04d450214261d1237549c12da4d056548131eb3cb16e1fad53e3ea3",
       "title": "DALL·E 3",
       "authors": [],
       "published": "",
@@ -23023,7 +23023,7 @@
     {
       "url": "https://openai.com/research/",
       "ok": true,
-      "hash": "3eb5386c70e53af842d4da5abb99a2fa3bd70b0703cfdb16a74e8dc907f959ad",
+      "hash": "e2a537aa4e8f2056763ff3127b1e95a44bff7298c369dfc94bc8ae4be7d45559",
       "title": "Research",
       "authors": [],
       "published": "",
@@ -23032,7 +23032,7 @@
     {
       "url": "https://pixverse.ai/",
       "ok": true,
-      "hash": "65fd8ee07e73182cb9d8bef3c5865176a11206acc2ffcad480d32957ff13f40e",
+      "hash": "907577cde0505a0ab6b84a1d7ac37de0809bf9e7b6a392070ebe091aeb9875a9",
       "title": "The Generative Core for AI Video & Interactive Worlds | PixVerse AI",
       "authors": [],
       "published": "",
@@ -23050,7 +23050,7 @@
     {
       "url": "https://seed.bytedance.com/",
       "ok": true,
-      "hash": "5e9954080c63667a83f5af3432458b7da9441178257e684d6772c762e67670bb",
+      "hash": "b0484e45214c0cebdea4726c73a133366ba79455733491a51e63107ae5506949",
       "title": "",
       "authors": [],
       "published": "",
@@ -23059,7 +23059,7 @@
     {
       "url": "https://www.anthropic.com/research",
       "ok": true,
-      "hash": "477cc97770a2e67204ccae2c0ff4f98c330e6c41e9da87020e2e01be0a34d8a7",
+      "hash": "3110db0eb3657519d446a4570ed9fb059edf48bfac44396f9b5600dbd89b14d7",
       "title": "Research",
       "authors": [],
       "published": "",
@@ -23078,7 +23078,7 @@
     {
       "url": "https://www.recraft.ai/",
       "ok": true,
-      "hash": "8aeee00da5f5270e6200037e714efe8ac3649ec394baf798f33950528c3f3072",
+      "hash": "4dc148e56c8fda152f04fadc5223ba8ef4bf8e8038138d4e92f113580befeb23",
       "title": "Recraft | AI for designers, creatives, sellers, and teams",
       "authors": [],
       "published": "",
@@ -23105,7 +23105,7 @@
     {
       "url": "https://www.upstage.ai/",
       "ok": true,
-      "hash": "9fadb8b061ae64ffd4b83c9cd4e22337c1e85940c8ec454ce7a2723c4c389b5f",
+      "hash": "ca95f51c917495cf25afec5f42551bd34c856a59c317742ef2ff3f589de588d9",
       "title": "Upstage AI - Building intelligence for the future of work",
       "authors": [],
       "published": "",
@@ -23114,7 +23114,7 @@
     {
       "url": "https://www.vidu.com/",
       "ok": true,
-      "hash": "a96af60a6fe77da698f6a57dc74420f3eb800d8e5b572b3990a2606603185d1c",
+      "hash": "c762742d990667337bc2bfb33abf782f1871c8913ccbd958e2d1c888ab0ede5c",
       "title": "AI Video Generator for Text, Image & Reference Videos",
       "authors": [],
       "published": "",
@@ -23132,7 +23132,7 @@
     {
       "url": "https://x.ai/news",
       "ok": true,
-      "hash": "17bc8e07b510987810e8532e15f1fa37385d63fcd3e6f95101ede78cd041bbcf",
+      "hash": "cbf6addaa3fa9e6d85ed2cd966e99b5a0eb89a358531021038f0e13044438429",
       "title": "News: Research, Product & Company Updates | SpaceX Super Intelligence",
       "authors": [],
       "published": "",

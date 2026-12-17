@@ -1,12 +1,548 @@
-# 行业动态 · 2026-12-11
+# 行业动态 · 2026-12-17
 
-检索窗口：2026-12-04T06:28:32.568314+08:00 至 2026-12-11T06:28:32.568314+08:00（北京时间）。
+检索窗口：2026-12-10T20:53:05.485390+08:00 至 2026-12-17T20:53:05.485390+08:00（北京时间）。
 
-本周条目：801；无发布日期待核验：0；采集状态：配置来源完成检索（不代表全网覆盖）。
+本周条目：777；无发布日期待核验：0；采集状态：配置来源完成检索（不代表全网覆盖）。
 
 内容为来源摘录与自动分类，未经逐条原文事实核验。
 
 ## 融资与并购
+
+### [Solid 获 $600 万种子轮融资，拓展用于业务运营的 AI 智能体 - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxONFN0eWFfSnpKTy1rY0NuTlk5cXlYNjZNQjNiM0g0YVVVSkN1TDFWNzJBMklmUEhnd0tpcW1kQlVkTjczdWs4M3hVdkpWX3JSeHpjOUNoUnJ3a2ZVV3Mya1gyQ1V3S1ZqS3BMRjRNbVp1M1gyS214U0U0LXFDVUhjQXptd2dRVkxDeUlBdlF1SmNrVFlWY25r?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T12:22:06+00:00
+
+Solid 获 $600 万种子轮融资，拓展用于业务运营的 AI 智能体 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [KIME 获得 580 万欧元种子轮融资，扩大 AI 搜索平台规模 - Unite.AI](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWV0UDlhZURFdVNscjR2SEhmdm9oTmd0SV9RdV9BamhraldCeHJETFNiU2o4VzlUc2lWWTE1WU1ZWVpnSllyZ2JWb04zc1Rad1NDeGowWDZ2ZEFaLTZ2em4yRE5YTGtCM0wwV2lsM0lrZGdUNUt2Z2I0TURlSjBWNW9KS2hhX253a0dj?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T12:01:08+00:00
+
+KIME 获得 580 万欧元种子轮融资，扩大 AI 搜索平台规模 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Effective AI 获 $1,000 万种子轮融资，拟为保险公司打造受治理的平台 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxOazNkTGJWMUNjbXVGWmx4dTZ1YUw4dWoydDd1UjM5Yzg3VEc3NlY0M1NJSi12eFM3SExrb3JGR2NjZmR5dGc1aThEeEUwN3ZOZTE4b3hIS0V4bVVvRU9XaE9yZFBTY0pHT2NqdTVWT2J0NmN3ZDhmZmh0ZzJHRk5xbzJDd0pRWUJXV2ZzOXRkTVcxaUxFRDk1Yk9jcnY?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T11:32:08+00:00
+
+Effective AI 获 $1,000 万种子轮融资，拟为保险公司打造受治理的平台 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [子午线光年获亿元级融资，高瓴红杉押注物理AI - 潮新闻客户端](https://news.google.com/rss/articles/CBMic0FVX3lxTFB3cmxTZ01hMl83VkgtdWNSS2t2RlVKemVRVVVqMWhjTE5VaWpUMkphMWU5MUFYblZvNWZEd3F5Z0YxcERJQTFNRzl2SEJ0MWlpb1IxNnpMbXhKNkR0UGN0TG8xYjQyUnlENUlQVWwxZ3Bha00?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T08:58:07+00:00
+
+子午线光年获亿元级融资，高瓴红杉押注物理AI 潮新闻客户端
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI视频初创公司Higgsfield据悉拟以150亿美元估值进行新融资 - TradingView](https://news.google.com/rss/articles/CBMif0FVX3lxTFBRSFJ5Z2tTME0zVlJmYS13ZWNMM3E0ZFpBOTVNbXRVaHlzVWZhOWtYOWk0MHNoYUpSTFcta0FxclFocEN5WTNNelFkUEZtajJhd0dBLWdTS2hTbTZrOHRtSXBySlBCN2FfZmNoMGJVbGowbzhJeUphOVRNb0NyNVE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T05:57:20+00:00
+
+AI视频初创公司Higgsfield据悉拟以150亿美元估值进行新融资 TradingView
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI视频初创公司Higgsfield据悉拟以150亿美元估值进行新融资 - TradingView](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4Q05PSk5YdkpEb2IwNmJvRjgtRklzdC1vSUp6UTE2WGh6bkZFaktrc2owQUptakVCblhLeXlxY0FzNTFNWnRwcG1OeUlXM3lsZ2JvSXFTbGk1OFVHUThzQk1CaWhTcHM?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T05:57:00+00:00
+
+AI视频初创公司Higgsfield据悉拟以150亿美元估值进行新融资 TradingView
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation - Crypto Briefing](https://news.google.com/rss/articles/CBMid0FVX3lxTE5wYThkY1dsZVlyUFRza0NxMXQtbUdqaVFlTG1zRzlGNXpkM2NFX1FxM2R1ZnBmbG1RZGdQMVpwWDdYREZOVFA5OVNmQ3RXY1FHaHNRbE9zOU4tZTNSTmFWX0x1eDRHQlNWVTRhUTgxOFg3dF9LMmE4?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-17T04:57:15+00:00
+
+AI video startup Higgsfield reportedly prepares funding at about $15 billion valuation Crypto Briefing
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence 融资超过 $15 亿，估值达 $206 亿 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxPQldIS1JmS0p5TklENTNOT0V3VV9aOEZXYUNXZzZEMDNnU25RSk85RTZtcTMxNTBPZHFxa0dUY09ScEhzRWU1UHRVc0FEQUk0RDY5dUtSODJteEVmRmNJTlBLMllXNWNfcXQ0eDJ1eGtsLU43dmpHc09IT2RpaXRBQi14YUZuY0x3cDJJMmMwLVhzQldv?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T00:22:04+00:00
+
+Physical Intelligence 融资超过 $15 亿，估值达 $206 亿 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Folio Photonics 获得 $1600 万 A-2 轮融资，开发光学档案存储 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQWFWc3A2VjVfMzIxMWVYZ3ZlV0V4TW9yUFRKbUdjM1VTN0tpUVI5UkxKMjlvS2JvZDFHTFJVZnBEU1pKM2xrNkxvaTNQZkdRZnBwS3AzYzFxczB1UG1rcmhXd20xb1FyVFN5TWVzMDZqWVRpbk9OTS1iNGJOWndoN0tzYWt6d0thR1psLU9ER1NqbmM0cUdubg?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-16T20:32:02+00:00
+
+Folio Photonics 获得 $1600 万 A-2 轮融资，开发光学档案存储 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Zinco Raises €23.28 Million in Series A Funding for Advisory AI - n24.com.tr](https://news.google.com/rss/articles/CBMingFBVV95cUxNYWRvaktmOUFVYk9wVmRnTF9BLTNhX1BrMTlObkRTaHlMNnRLaHBQeXgxeE5iQ2xYaXo4NGFIVFFoWlV2RW9FRGd2VVV5UGxOVkpWbklSdmFZVHpKT0phRVdnSnJnZXUydDNaS0FueTExbk0wX1BMNUxNVkt5X0IxeG82UlBHbWJDMnFxWGdibnQ2WnM4SUFUZVRiU1J2dw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T19:47:38+00:00
+
+Zinco Raises €23.28 Million in Series A Funding for Advisory AI n24.com.tr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tera AI 完成 $1600 万 A 轮融资，估值达 $9600 万，旨在拓展导航人工智能技术 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWZMcVd4S3hwMzJ3SXZ3UWk4NG5TNjY2b2N4V0lQTWJfLTVuVWM4aTV5TkdjbGRLTXBPMTBhU05WNnNkN1RfX1pvR0xOZ2RHSlBXSUd4LWxxU25sQjBkWGxwZDJJUnpEcU03WHE0M0VGT0poLThBdXFhRW1KNU5PQmNZM183RlNOQm5YTnE1VnJlY2hDN0g3c1RCMnY?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-16T18:57:07+00:00
+
+Tera AI 完成 $1600 万 A 轮融资，估值达 $9600 万，旨在拓展导航人工智能技术 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [机器人数据公司Mecka融资1.26亿美元；鞋类品牌Caleres Q3营收微增至7.9亿美元| 品牌方舟早报 - 品牌方舟](https://news.google.com/rss/articles/CBMiS0FVX3lxTE94ekZkMXNjaHBJdXdlUkZVNGRJMjU1OGpQR3diV2d1OFlPVHFFUS00dGx2LWZSNWNRUzdtVjY0QVo0VTl1RUZ5TTM0QQ?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · CN · 2026-12-16T17:17:00+00:00
+
+机器人数据公司Mecka融资1.26亿美元；鞋类品牌Caleres Q3营收微增至7.9亿美元| 品牌方舟早报 品牌方舟
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Ramp完成$30亿首轮融资，估值达$780亿，将用于打造AI工具 - Unite.AI](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnl3cnhhLVFaZ2c3dTNPOWtBaldRb2RkTXFWUHBFcmw2eDdzN1B5OF9sVUdJRWtCNm0xRUlkUlRhS2VtV0J0TERtOVBxeHVYcVRVLWFjRXBkZHo4WEswRHhEY3ZhZmpVYmJVODl1ZWxtaFVZUlN6V2hBR0plSTRuN0hMdjNfVWhhX2xDSENlX1BXN1JnVWlIQ2pCZTdLaEI0Qlhr?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-16T17:09:05+00:00
+
+Ramp完成$30亿首轮融资，估值达$780亿，将用于打造AI工具 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SplitRAG Raised Intersection F1 for a Non-Fine-Tuned 0.8B Model - Bioengineer.org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeDJUM1o5aXVaLW9uaDZoTFVld3hFYUd6RmhFYXZXMFVqYjFpTGRWeW00dnFiNEhMSE94S1JPd2NvbGxfdnlfSF93cDhLbFhaZTFlM0JpMnhsdy1rbWszelNpaldGR2ZVVExfRGtBYVJ0c3RBa1d6d0hFZF9TVUl3QlNFUy1WSVk0RlRkQVNrWkNsdw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T17:01:23+00:00
+
+SplitRAG Raised Intersection F1 for a Non-Fine-Tuned 0.8B Model Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Databricks完成$40亿融资，扩大Genie和Unity Ontology业务 - Unite.AI](https://news.google.com/rss/articles/CBMigwFBVV95cUxQSDhtazlfaGg3cmJJMldWN2p3TGsyNnJOZ1pzanZnNGVRRXd0RFMwQTRpQm5UamNvVGR2VFpKVC02bXA1ZUlFX3dBTGR1QU1pUlhxYXpTZ00tNndLTjVXNmJNOThBQ1N6eURNV1VyRVRfVWpFUVVCT0xkS3pSUXlDRDdiOA?oc=5)
+
+AI 音乐 / 世界模型 · 行业新闻检索 · music · CN · 2026-12-16T15:39:48+00:00
+
+Databricks完成$40亿融资，扩大Genie和Unity Ontology业务 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Databricks Closes $4 Billion Funding Round to Expand Genie and Unity Ontology - Unite.AI](https://news.google.com/rss/articles/CBMie0FVX3lxTE9zSjQzX3ZmUmRXT1RMbE8xU1diUGxGMko2UFhLMHFRclVMVExPWlE1LWd1UzhIRndJMUxobGZWREd3Q2dOTDBGQnRYS090bzFNZ3JCNnFuN0N2NFVDblhRaGJFSG9PeTF1TmNZZTZiVUZEQTNlUkxtcVAzZw?oc=5)
+
+AI 视频 / 世界模型 · 行业新闻检索 · video · US · 2026-12-16T15:39:48+00:00
+
+Databricks Closes $4 Billion Funding Round to Expand Genie and Unity Ontology Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Terray Therapeutics完成1.57亿美元C轮融资，扩大AI药物发现业务 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxQczdTYWIwWUNwRlJ6ZEd4aVN3VUcxa2g4MFc4YnJwTGQ4NFloODhHZnFBOG94Q2JieHJ2QXVmbTRkaFdhaERtdDJqY3RzOURmdUozYmJDc040Z1lockZxUk9iS3ZNaDVUSDYxZGtXTUJFSFhfdmRLeGN3eXQ4dzlSNy1jZkhWblB6bWhPcGRTS2FBWi1GSWtwRjJOVQ?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-16T14:25:03+00:00
+
+Terray Therapeutics完成1.57亿美元C轮融资，扩大AI药物发现业务 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Coinflow获$4200万战略融资，拓展支付基础设施 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxPRHgybEswaW1KMGw5RkxKWHRhVG42ZjU0T0VaRUVyNFROblFuczBXUTZ0SG9HdDJpUjc2NTR3eGR4dlVZUEtRWTBPb0N3QUJCaFliaXZjTjRxMVlSWFFoRVdDZWw2RG9FUEtvcFlScnZFV1pzSFY4dkpmZnRINWNHWk1zZEdCeDM2Y1NnZzV1YmlNUTVtUDFOLTJvQmNxQQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-16T14:17:03+00:00
+
+Coinflow获$4200万战略融资，拓展支付基础设施 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Copley 融资 $500 万，致力于自动化基于客户账户的广告营销活动 - Unite.AI](https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1NsU2w2NXRsemVIRVJFTV9TbVVFVS1fWGhwbC1tQ05UOUtoNThtQXFQVkxsVVFBT05kbm9aYk83R3VDX0hJb0FCb0xfWEJvNGdMUXVuTjV1TVR4cmJQUmdsSXVSV2pUTXM0cmM5ckQzd1VaNW5FcTNtcm1sWE5GMTFWdm94QQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-16T13:00:00+00:00
+
+Copley 融资 $500 万，致力于自动化基于客户账户的广告营销活动 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SuperDial 融资 $3,850 万，扩大面向医疗账单业务的 AI 智能体 - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd3RVaUpJN2tLVWoxRnZxQi1WXzdJT3hENVpfZzh4X2tBZ1pKVzFka2lBWU4tV1ViRmdGdnAtMkc1ZnBYTDZzWGVwZUJVcjJjaFFlblB3MWE3UEdmRmRCczBRYzAwMEQ5aWgxQ2JjcmxENmNvbWdncE1sWGw4R3FKdzdiTUtKV2VBbThoQTMxMzdKQQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-16T13:00:00+00:00
+
+SuperDial 融资 $3,850 万，扩大面向医疗账单业务的 AI 智能体 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Lovable完成首次要约收购，面向符合条件的员工及前员工 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0NqSUw4MVRZTmozcW9WaE1vaF9VYmN1bi01WmpuV0RCMzUyRVJxMF9KNlFyYjhRSlpzNGFnc1Nsb3ROdm1fSEtWcXhmYjlwX1hWMENlQVdMVnlocUo5OVFEZV9wbThjYVo2RlcyX1ZnVkk3LUlGWVpxMVYzS2R6b3N2VktYUU9QTGxpYVFsY2FBR2tiTGpQN0lR?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-16T10:41:04+00:00
+
+Lovable完成首次要约收购，面向符合条件的员工及前员工 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [德国AI独角兽收购瑞士机器人，布局物理AI - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FXzZNVkNkZFVqamhvQlViTHBKbXduUzNJU0c0c1I0YnJzRkVOeWNuU2FqeHh4UE5lYkVnSzJvQlN0TXhFNHJlRkRpZVA?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · CN · 2026-12-16T09:55:26+00:00
+
+德国AI独角兽收购瑞士机器人，布局物理AI 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Ajax 融资 $1300 万，拓展 AI 工时记录与律所智能分析业务 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxQMHk4enRHeFl4anVUNWVuc2U3OWYtR1prNlYwb0oyS3NCZTViV3Y1eERiVVdXVDcyNDNOZ1ZCS0JFMUZERWVBUGktZ2lMcFZSdGtYSnNkdWZKaFJva3hOOG5ZTzZjeUh3cTBKOHhjQ0JEdXVXX3ZYMkl0NkFuUVVvc050UXdNdWlUSzRxUXJ1ZEt0a3lr?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-15T21:13:02+00:00
+
+Ajax 融资 $1300 万，拓展 AI 工时记录与律所智能分析业务 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Converge 融资 $2,500 万 B 轮，扩大 AI 网络风险模型 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSjlaaUlRTUYwZUYtSVYta0FaZkhpSFJpNmR0R1QyLXUtMEVyblpYVVpNcnZmWjBGYXdtanEyb3VqdEp4Z2xSVzcxMXhtR3JiQkp2NWR5aWZyVXZTOWFMUFF2VVpIV3VWclhBd3dINjViU01EYTNGazZ0SDdaUnJ0Ql9pSnJtdXkyRm9EOFJlUTU?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T20:44:01+00:00
+
+Converge 融资 $2,500 万 B 轮，扩大 AI 网络风险模型 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Rapidflare获$570万种子轮融资，拓展电子行业人工智能智能体业务 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYjk4OG85dnFwS3ZvSEtnQTJHa2wxcERYb2Z6b2ZQSmRYaWFwNFVQX0NHVmlGQ3FUVm40ZzhXMXprUW45cVVaZHdzRy1fYWg5N3dQekNHWFJuZTQ5eTNfTUYzVUJtZlJTN3MxdlR6LWJ0RWFQMnJ0Qnpadi1GNUNPRXIyUk43VmhKcWp6NWhqLXJTZFNF?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T20:02:08+00:00
+
+Rapidflare获$570万种子轮融资，拓展电子行业人工智能智能体业务 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Startup Launch Videos, Budgeted Across 60+ AI Video Models on One Plan - AI Funding Tracker](https://news.google.com/rss/articles/CBMidkFVX3lxTFBHa1ZvQUQ2Qk5wQS1pdVlWMXhzWWdRRFpzZ0s1ckZLRTRkVkJDN3lIOUdCUmp3N096YVVwcmtzcV9WZ1ZCLURPakNSOGFWaURTTkVMaUQ1eFlNc0FsWFZfdDFjdzFTM0pFNTRrMGNldU03eTlHZXc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T18:39:27+00:00
+
+Startup Launch Videos, Budgeted Across 60+ AI Video Models on One Plan AI Funding Tracker
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Goodfire融资2亿美元C轮，旨在解决AI可解释性问题 - Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTnRTQl9kN2VRMThSbV9TcHU5ZkpBNnRldmtQa2JQd1NDUlVwZy1YenNzbk5uZnY2b0h5ZTlvVDFqZE5UaXpoLUdBRFY3ZWVIX1IwbGk4cjQwU1d3ZUw2OFk0emNkejdSREJucmdfa0RFQi16UW9WME5WeGg0cVpWTHFQdE5ObHpBN2Jvb0dZYw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T17:32:05+00:00
+
+Goodfire融资2亿美元C轮，旨在解决AI可解释性问题 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [All Purpose 获得 $1.8 亿早期融资，用于组建人工智能智能体团队 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzQ5ZzJybVNmTmtTeFo2TVBPbkFKNWhNX2FzNUxfMlJYLWZvMFpiVDFWNkt4dVJzV0V3RFdBb1ZfcW5SSzRCLU9KT051ajZJQW9qVGFWelY5OHd1YmlMSkJzUURWaXFTTmN2N0oyRlhaY0FlZDFBYmZ3TzdxdXBKc3pxNGZaWUVZVllsWEQ0ZkYwaDdpdTBjeUNGRQ?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-15T16:06:10+00:00
+
+All Purpose 获得 $1.8 亿早期融资，用于组建人工智能智能体团队 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [All Purpose Raises $180M Early-Stage Funding to Build AI Agent Teams - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0pPT005cVBmQl9ibENOUzBRTTBRNHBJbHlKZDNiUWRkNG5NN1J6VEQwWmRfVDl4QkdyMFI3akV5WUtoMmtiX2ZoVnlUdWdyRlBKR0hFX1Y2OEVYT2stTS1QSk14SEZScDkyaC1tOXBrQnVUTEpOZkdWSXA5NHF2RzJkQXEtSjlwS2xGbU9saWMzRWM?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T16:06:10+00:00
+
+All Purpose Raises $180M Early-Stage Funding to Build AI Agent Teams Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Freebuff完成1,330万美元A轮融资，加速招聘与营销 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVU0VWxIZFhwRHd5NW5BUVVIZ0RpVGhQVGc0TmN0TExRaVRjc0NpYnh1RTdmRUd4eG9kMlBxbmF4SzQ3UWxteno1aC0tUXRZLVBZa1hGcHE2Q1JkNjQ1Ump3dTdmUXhCaGZVcHZtY3I1ajdLWkhpMU5rei01T1NkamVSVGQ3WmI4bnlnZXlPaWdQb0FQOVY4MQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T14:54:03+00:00
+
+Freebuff完成1,330万美元A轮融资，加速招聘与营销 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [BVIO 获 2,200 万美元种子轮融资，扩大 Violoop 生产与交付 - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxPUVJYbkcwR0JRbDY5RzhfQXRiSWJhaDdWVmktUG80OTlvOGFiNEotWGR0UWJXZHBWMzV0cmVIUUtDNEVUV0xIYllkVUI2RGhkeHB4QS1SaUtmcEExUWVNamVUZFQ4dGF5SFlxamd6TGV0SWx1UkZ6WTlyb3hTNHRxZnRadUxnVG9oSEo5b3NhMUVqMk0?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T14:48:03+00:00
+
+BVIO 获 2,200 万美元种子轮融资，扩大 Violoop 生产与交付 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Halter完成US$2.55亿F轮融资，投后估值达US$53亿 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxOTkdsXy1heFg5blNuR2FxYW04Qm9sVFBMR3RJZUxLUW1iQ3pZZ1JzVGdZeTFiVVZ1dDZHWDdtVjIxdzh5c1pCc1ZDZXlVQmlCN0RKVFFrTTBaQnZicVYxbzAyUDR0LTBmdmJJMmZqNDA3Vk1GYklmX0xnS19yZ3RWOU9Ma2hZZmtvZ2xHSURsVUJsTTB1bUFBWTJOMA?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-15T14:35:03+00:00
+
+Halter完成US$2.55亿F轮融资，投后估值达US$53亿 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Aurascape融资$5,500万，致力于统一AI应用和智能体的安全防护 - Unite.AI](https://news.google.com/rss/articles/CBMigAFBVV95cUxPWW9wODBlOWtYb2d6Z2FSbEc1MFhpX2Q2cC1Ed25oS21jaVV3TGJRQWVWT3l5TTF3UV9nbWpXWUZTNV9NMF9wSm9fcVR0ZmhnekZBWXRldzNLazZ3VGRBM01NdlN3ZXBZLU1TSkdaVkpEOExxNzJpU3dPUVBPQUdsXw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T14:00:00+00:00
+
+Aurascape融资$5,500万，致力于统一AI应用和智能体的安全防护 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [FaceSign 获 $370 万融资，将为高风险交易增设人工核验 - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxPYkxPR2xVVUZldmlVUjNBZjNsWVkxUzJORmQzbEpfaUd0XzdrVmxEOURPel8xU0kzWU1yZkFtWklRY0tkTm1DY0NLclI3dllEVE9jUmk0Q24xQWRiWTNHSlJERXdZUzM5S3lRWTZGWDBiMklZbU0yX3FCQi1XUVNsdEhicFFCZ1Z1WnI1U2ZCeXBIRlR1Zmc?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-15T14:00:00+00:00
+
+FaceSign 获 $370 万融资，将为高风险交易增设人工核验 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [After almost folding, Freebuff gets a second lease on life with $13.3M in funding - SiliconANGLE](https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXJ2QklpT3pwMHVDUHRkaFVxNURKZ25lak9uUFJEMDU5cGhINWhWS2luY3VKTW1ZUjNRUmZ2blNydEV1OW4wOHlkcTRlckJIdW1zeEF0eU5TN3d3aUlMZnViallHQzFjV1ROckdVNzc3dXRhUDFyWktOZnhlWDdCQXE1MFVkNl9sR2I5Wml3bzc3a21zTFo2NmVMa3JYSVFLVzEwcDIxTUo4UFk0dWlxeGljR0ljWEE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T14:00:00+00:00
+
+After almost folding, Freebuff gets a second lease on life with $13.3M in funding SiliconANGLE
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Irregular 融资 $2 亿，估值达 $15 亿，以拓展 AI 模型测试业务 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxPR0JUbzlYajBqUXdXcENrRE1ZMjZ3Wk9XOFV5SVBLUEU1b0luNHdSbE8xbzhPQjMyNGdzbDBpVkx3YU14Q2JZTEJSbEpENm5OSGNDaElJeHZDYW9KRnhuRVVXM0hjRWh2bjNPTk1kODNwY3BXYjZBR3NDVUNrZ0pFZHlWSHJrcllYOHg1Z2xNTmU5Zm4yc2pudWR3?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T13:59:03+00:00
+
+Irregular 融资 $2 亿，估值达 $15 亿，以拓展 AI 模型测试业务 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sibill完成2,560万欧元B轮融资，拓展AI会计平台 - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYk5fSWh0N1dhN01iazJkQ1k2N1l1aDliRlhaUnpOS0RwakpHVmFKc2h5Z0FTVmVJZ0p6R2JveXBwTUt1SWpkVl9JQUdYcjdVeXJVLUc5WXphNzgxWEdNWGFHTmhHMzExNGMtbk1xNV9Ham5sWGktaDJ5MWhZaHFoNjQ2TldyNjcxWWhFdHBHV1Fsb2c?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T13:51:05+00:00
+
+Sibill完成2,560万欧元B轮融资，拓展AI会计平台 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [CoFa-Plan: Compact Factorized World Models for Generative Visual Planning](https://arxiv.org/abs/2612.24422v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T13:01:30+00:00
+
+Visual goal-conditioned planning depends on the state used for subsequent prediction and action construction. We present CoFa-Plan, a factorized world model and generative planner that carries physical corrections and predicted action consequences into subsequent computation. Training uses physical labels for configuration, dynamics, and relations. At deployment,the planner uses RGB observations, a goal image, and executed actions. Correction writeback retains jointly adjusted configuration, relations, and dynamics offsets in the recurrent state. Predicted-state decoding constructs each action chunk from the preceding chunk's predicted arrival state toward the next generated waypoint. We derive a weighted error decomposition for physical projection and test writeback under both training and rollout interventions. On shared Reacher paths, decoding each action chunk from its predicted arrival state raised selected-candidate success from 70% to 96% across two additional planner initializa
+
+证据：primary；来源摘录，待原文核验。
+
+### [Neuralwatt获$700万种子轮融资，扩大人工智能电力软件部署 - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0xaTWV1dEdtY21CZmhENExfajhyMVVTSFZwUWRLWWIzakFQaFFUbzNCd3RCY1VJRGpPNTlyQl9VWnJfQTVVU2pqWHFtS0xXMUZObnotRi13Z1FHTEFuclg5ano0VlVDc2FxaldYbC1XUFdNUDFKOXctMENDWGt1Q0FfSl9VRUVDRHB1RFlyRFhGRWFmM0gw?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-15T12:30:06+00:00
+
+Neuralwatt获$700万种子轮融资，扩大人工智能电力软件部署 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GraceX 获得逾 700 万欧元种子前融资，拓展私有 AI 平台 - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxQUFVaSnFGdk9XekNlZWhldlpvVm54eUJkWWYtUEdXM3NLVEVOYlhnV0k0bV9SVDNnd3UwMFgyRkd0QWpEbWNIN3p5WWFrWldDellPUGRtV2wxSVNVRkU4TnRKdmhEMUJ0c3psYlVRNVFpdlg0cUlwSXR2UDZ3OW9ueWc5YjJBcUdFdkkwWTllRWtyOVdlUWpB?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T10:31:02+00:00
+
+GraceX 获得逾 700 万欧元种子前融资，拓展私有 AI 平台 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Raised $20M Funding: She’s on a Mission to Teach AI the True Meaning of "Good Taste" - 36氪](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1oRDFGb0dVRnVFSllkN3hwRTRrU1lHQWQzUVZOMUZsdUJYVFVXa2hMaTZCeGhOY2JLQWc0YzdYd0N4ZDNkWWQ4OFg4NzJDdG9uM000?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T10:04:43+00:00
+
+Raised $20M Funding: She’s on a Mission to Teach AI the True Meaning of "Good Taste" 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Mentiora 获 1200 万欧元种子轮融资，将开发受政策规则约束的服务智能体 - Unite.AI](https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm5Walc5SXNFeE1LOFg2ZGxUWkhMTG1tSmFURUJTZFFvQldVNEE5Skg4MmpJRTg1a012RGUwNVpvai1VbTdmaXlHM09YY25pZENvNXNtOXBHWkJCcHAxVUxIeXg1RjNjS3R0VlFmWXRNOGZSUDBobXZNbFpUWjBLTkZPdGRtYXIyUlRxWEhSNU9jeXNYWjdPUjhieHdjbU0?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T09:35:03+00:00
+
+Mentiora 获 1200 万欧元种子轮融资，将开发受政策规则约束的服务智能体 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ClickHouse完成5亿美元E轮融资，估值达$250亿，旨在扩大数据平台规模 - Unite.AI](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmNkWHlCMjRUTjh6eEdmdGg2MDI0UkJkTkZfYU91dTV5akVwQ080UkJnUmdiR29pUllleHZmcUJKWE5vb25aU04tMThTbzlNVVhlUUpkOUR0aFM4Qm90OHowelpBdU9Ka0ZRZkZ5WEw0bjRCeGU5VkZsQWRONmN1am5VWUU3X3ppLUNLeHd1NXQ3SEJMUXM2SDUwS0FvWVUy?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-15T07:22:02+00:00
+
+ClickHouse完成5亿美元E轮融资，估值达$250亿，旨在扩大数据平台规模 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [子午线获亿元级种子轮融资 - 手机新浪网](https://news.google.com/rss/articles/CBMilAFBVV95cUxPSjBmTy04MkZFVzltNGpyVlRsZFdxc2Q0YjRPYzRScFdDa0VDNi1vRVlpckN1RmYwa1lINVlJWllSQWhDa3czN0Z0bms4RHZaRWpqd2lLc1AwdFlqNHlOaTVabEZHd1N4dUZob1hvM3JKcEpfYXp1M2Q4THFjeWZTbzRsMC1UQ0dOeEs5UzJHT1BtMkdL?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-15T04:58:17+00:00
+
+子午线获亿元级种子轮融资 手机新浪网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Zoomlogi 融资 $2800 万，保障关键医疗物资运输顺利进行 - Unite.AI](https://news.google.com/rss/articles/CBMigwFBVV95cUxOSEJxazVBZVhrNkJMSXA1ZThaMHhwRXpiekFWcE96NHRYWWtkMldZZEVWUkwwQ2xxcTFlM19vdG15LXc3cjZCVU1uWkE2NVB6QlJubVEyb0w4Y0tlTjFDa2prQkh5Q1FIeDQzdjE3SmIzWUpBMThvU2tDOFE1WGt2dGFDdw?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-14T19:47:41+00:00
+
+Zoomlogi 融资 $2800 万，保障关键医疗物资运输顺利进行 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kara 获得 $820 万种子轮融资，计划在内部生产金刚石散热片 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMl82UHU2ZDh3Y21kNDVhU18wZkN5Vk5sYWU1SVY0NUx4ck8xbkRqajAtXzl0Qkp6QW0wUHdhNy1Zb0tCR3J0dlJNSDE5S19hc3JJdllHTEhVUzVDMWtOWU0yeXI5MHBfVkVwYVYzMUpSdXpQQTRwMm14VGtCckU4dmtVQnZEdHBaN2t1Rmp1ZWMzdG9OQ1BuREJfcw?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-14T17:59:05+00:00
+
+Kara 获得 $820 万种子轮融资，计划在内部生产金刚石散热片 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [融资2000万美元，她想教会AI什么叫「有品味」 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE92d3hfZUpacEFEV250cVNKWEFyS015Tng2bk5ObWM3M0tJaDdxWUQ0Uk4xb1JNS3ZkUFhDek1mSElUaWhlZFBIQ3kzSXBIQQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T17:44:00+00:00
+
+融资2000万美元，她想教会AI什么叫「有品味」 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Perplexity在新一轮融资中获得NVIDIA大力支持，估值达$350亿 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEY4R2NqdzlfQVI4YTdaNWg4c3RMUFk3OC1EZ2M1UDV4dUNrRlV4ZWlqd3A2UG5tTUs2WmE5ZmZlM3AzSHltSVU0UWdITVdhRHVWR1BUX3BpM3RmOEE3UUk0Q3VNSnloTHZzaERuMWlNWXZwRy1la1dhei1tV3ZUSklhWVI1NTB6YV9oWnc3VENvakgxeE1RQw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T17:43:07+00:00
+
+Perplexity在新一轮融资中获得NVIDIA大力支持，估值达$350亿 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ShopperAI 获 BRM 领投最新一轮融资，筹集 $900 万 - Unite.AI](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWYyNDNPemFIZkNybjZqcGhyTThqb3U3UDlFcFRfSUJsVmlrUFBnRjU5WXFhbC1kQ3l5RHE5T2R4ZXZYblpTb3Q2OXlmeVJpTDNuTFppRzBrRUxYT2psNWFra3Z2Mm5MOUJXcjJ2clEwSUFlbTJKSmY2YlRuaHl4WGhoeUVNQTZ6Z3c?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T17:20:04+00:00
+
+ShopperAI 获 BRM 领投最新一轮融资，筹集 $900 万 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced - Inc.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2tvOS1pbzJGSlE3eXgtWGkyTHFqTFhSQjJVTnJxNGhhSTRjZTRCWDk2ZTBHaE5Oa3h4ZjU3dnd0YXladmJqTG1MY0dGTGxZMGI5dkZDbDhmSVRnN3RobmJUNGxxSWNSUFoyOUFyM1B1VElPMHBQVTBIZjV3c0dHcDFGTEpyR3lCZHdnNkVRSWp0MTZJTGw4Qg?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-14T16:25:21+00:00
+
+This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced Inc.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Stag获$1,020万融资，旨在部署前模拟基础设施变更 - Unite.AI](https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ1BtR0s1OHpUQ2ZMRXRsSDhNRUJneG5sY0N1NFFRYmpqOTc1UGhJNlVOdURfLVN0YlRfWWd3LXFROFA0Z2Zkc2tNMGhCWWtqcmVGejhiNXJZTnUzc3NvNlJqQ1dhR3BmbDgzRU43Y19PWk92VWg0dDFnWm1EanlsMktWa1A?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T14:30:00+00:00
+
+Stag获$1,020万融资，旨在部署前模拟基础设施变更 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Daimon Robotics战略融资获数亿元人民币 - Unite.AI](https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2wwRmtBcU0tcUVaemhpU0RicWNGWVBOWVUtZzZjNHJVTmRNbTdpSTFiWG5nbnNYOVRoWkNRZk9DSWVVZHBibVVvem81SGVmeEJkWE5lLWEteVprdTRvQ2NCRVNfMUs5cUdPZEZ4SU5FS1Z5S1FXQkRKdm9kbjZxY0JwNVg4ci1KT3Z1eHAzT1ZDSS1XNFVuQWNvVU8wclh2?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T14:08:06+00:00
+
+Daimon Robotics战略融资获数亿元人民币 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [拿下86亿元，今年华为系创业者攻占了具身智能融资榜 - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0eFVZWjlEWGFwem1IWGxvQUFJTGZXR0JyT2dHR0hPd0Uwb05lSEc1bkpqLWhIa3ZnUzZWb0Zna2RMdXJiR1pyaV8xMWtJdw?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-14T13:04:58+00:00
+
+拿下86亿元，今年华为系创业者攻占了具身智能融资榜 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [「子午线」获顶级投资机构亿元级种子轮融资，光源资本担任独家财务顾问 - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KcnJwQlRILWJxVE9zMXdSRU12T3Z1UlpmQUd2NEdwWFc1cklQZVBpR1h1enVFZGFCekVZeWhfS2t1N05NSnBlRGxPbUg?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-14T11:45:16+00:00
+
+「子午线」获顶级投资机构亿元级种子轮融资，光源资本担任独家财务顾问 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Southeast Asian tech funding reaches US$13.5 billion this year, with Singapore accounting for 94% - 联合早报](https://news.google.com/rss/articles/CBMixgFBVV95cUxNLW1haFpZQmNBcTBoS0Vyd0owdUJfZTFjbWJBdHZsc19FTzdlb0g4NGtZNS1RZWE0THp3TUxPUVVtUlhLZ1lCSUZqWkRsd1luVU9hT1hzbjg4LXdKWEZaRmZiWFk1cTJqVVU1blBjYWlKc2RKUVFXd1dxTjZFb0lnSm5DblVpaXI1cGhsVGRWQWNKbUtDYkFFNnEya3puZGhqTlJOWXh3MXpZdld3YmVJOXExZHVSUktzeS1IWENHT2NWSFI0cHc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-14T10:25:26+00:00
+
+Southeast Asian tech funding reaches US$13.5 billion this year, with Singapore accounting for 94% 联合早报
+
+证据：discovery；来源摘录，待原文核验。
+
+### [今年以来东南亚科技业融资达135亿美元 新加坡占94% - 联合早报](https://news.google.com/rss/articles/CBMidEFVX3lxTE5wejN3aTV6MTZiVHVCdXVWNEstNkZQVGV4RG1JMHpoaDNZbzZtUU9qZDVra3piNDVrR05VeHg4Zjl6dmhMYms0cVROR1VEOHBXeW1uUi1HQVMyNlZsc0RPQnNzbkdwZ3puWW1iUVptcWI4TDJs?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T09:34:58+00:00
+
+今年以来东南亚科技业融资达135亿美元 新加坡占94% 联合早报
+
+证据：discovery；来源摘录，待原文核验。
+
+### [通用物理AI公司子午线光年完成亿元级种子轮融资 - 新京报](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5MOUk3RnBfQTA0TEEwSlpkVDZkeFp4eEV3aVB0bmVhWjd0SEVxZjdaTzM2UUNYWEppenJxLXoxNkEyb1NrOFVlYWdDRDRVcUpxS0ZYakh1QzM5R0VFaWxaT1Q2c0E?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-14T09:10:00+00:00
+
+通用物理AI公司子午线光年完成亿元级种子轮融资 新京报
+
+证据：discovery；来源摘录，待原文核验。
+
+### [团队阵容豪华！通用物理AI公司子午线完成亿元级种子轮融资- AI - 亿邦动力](https://news.google.com/rss/articles/CBMiVkFVX3lxTE12aGl1bjk4cU9QNEtaZ203YlhLT1ZxQTlCV2JfRk05T1V0TFNSTU50ZE9jdkkyMTc4aVVLUGZSNGI2WFhmVDZUWGRfZm5KcjVvV2pkZnV3?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-14T08:57:31+00:00
+
+团队阵容豪华！通用物理AI公司子午线完成亿元级种子轮融资- AI 亿邦动力
+
+证据：discovery；来源摘录，待原文核验。
+
+### [子午线光年完成亿元级种子轮融资 - 科学网](https://news.google.com/rss/articles/CBMifkFVX3lxTE5JZ1VpV0dFck5UMU1UTDNsMmQ3N0x2V21HZnpHWmZGM2NENXlHRy1sSlNGRUsyV29yeHFLalM3RGxfUHlvd1dtejVNbjY1WTJzbG5hSDMtM205ekV5SWxsSDd2aXNEbWRlejFvR2tJN0xVTTMwc0dXTGhGdXBvZw?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-14T08:44:00+00:00
+
+子午线光年完成亿元级种子轮融资 科学网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Constl 获得约 $6000 万股权融资，用于扩建适配 AI 的网络 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdkJoVERLeTc1aVlCZldsRVZUNmotcDI4THRPTGhYUGdyZGNsbGJVQlpFSFZaX2FoRlpVRTBrOXJGdWxTOUJwUXFXRkpJaTd5QlZncnNBVjcxX0tqNWFjYldVTTlKY0VyNjNNY1k3T3JRTDBSZEd4Z3ZFYjlYUmgzallWZVpkRTlmNm1pMGxLMXQ3dEZ0?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-14T06:42:03+00:00
+
+Constl 获得约 $6000 万股权融资，用于扩建适配 AI 的网络 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Seeds | 用互联网视频训机器人，子午线光年完成亿元级融资 - www.gasgoo.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVkF6OXdkU1FEY21zWnp5MndYM2YtMXpYcXE0ZlItWU8xd0ttRlk2eHd5bWRrUlgycXVHWGpzTlcwZTV1QXdJdlVONFlIXzliUTlBcE90MTRKRzF3V2YtSzBWd1JlcGFURkdzMXUwcTRNcG03Z2F1RmxZMTVXamdYLXZiQXpEN0t5RFpjSjY4dTE1dTBCQ3dydmpGQWFzVFhCM0ZqSEpvbTRMTHI5Y0hEV3phbVNCUFg2NHl2cndJNUM4c1BtVU9FbmZFdlhGS25LMUM5MUNXcw?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T04:22:15+00:00
+
+Seeds | 用互联网视频训机器人，子午线光年完成亿元级融资 www.gasgoo.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [子午线完成亿元级种子轮融资，智源研究院走出一支创业团队 - Sohu](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLSFFGUERiclVCMUNpU1BOMjZLTG9WLXRqZlJkTjFVV1ZHTlBCVW9yMHdHaENkNHJWVXR1bzd2amtSZU9KWXRiS0h5SkwtNF9wenc?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-14T03:20:00+00:00
+
+子午线完成亿元级种子轮融资，智源研究院走出一支创业团队 Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [子午线获亿元级种子轮融资，高瓴、红杉、光源创投联手押注 - 大河财立方](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lTDkyTEM1V3Q5STQ3TVpGc2xhVWdQQU5VbGJDQ0M1Z2hQVDRpR3R0dmFsWkZ0RmxHRDVSRzdvTkhrbmVJaVByMnN0N3ptMTBvRnc?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-14T02:41:38+00:00
+
+子午线获亿元级种子轮融资，高瓴、红杉、光源创投联手押注 大河财立方
+
+证据：discovery；来源摘录，待原文核验。
+
+### [可灵AI据悉拟最早明年赴港上市 至少融资10亿美元 - TradingView](https://news.google.com/rss/articles/CBMiakFVX3lxTE5LNmVNRlpMNmE4LXdzN1VPNzFOTjhmdTgyaGFtTi1Za2hEcC03eXgzQ0pMZDFzNGV4a3lZLVRxVUQ0OUF0VDBRWHF3QjAtdDEza3FvRWs5ZkNHdnYwU1BjczRjMV9zUllHRWc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-13T23:53:01+00:00
+
+可灵AI据悉拟最早明年赴港上市 至少融资10亿美元 TradingView
+
+证据：discovery；来源摘录，待原文核验。
+
+### [大模型公司成本结构与盈亏平衡：千亿融资能否撑到盈利 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RcjRyY3VCclpjTWNiaG9IbVRxRzE5bVhsaWtJd1Y4b1dqbjhYTlZFclNab0pfRUFUeHc5MWJQUXI4U041Z0hCeHB0TjhJMzNfT1c1Z05FRmI4ek5pczZJ?oc=5)
+
+LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · CN · 2026-12-13T04:56:58+00:00
+
+大模型公司成本结构与盈亏平衡：千亿融资能否撑到盈利 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Delightful AI 获得 $1,250 万种子轮融资，利用私人记录训练 AI - Unite.AI](https://news.google.com/rss/articles/CBMiogFBVV95cUxQWFZnamFsRTJYZWZYYVpna205YzhwYW8wYlNWVkJCOEJ1Z0ZoT3BOVFJTS2ZfRHFIYkdBMTJxWDZVUlNHVXZ5b1JtS1lZSTlEZlVlY0JpTlRNNjN0SFRRMUZfTkNlTWdrSUdwMWlBUHd6bmhLeDFYN3RiQXdERGc3NkdWM0hGdkhTZFliMDZIelpnNXFoRzBRS1dOUGc2NTFTZGc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-11T17:07:03+00:00
+
+Delightful AI 获得 $1,250 万种子轮融资，利用私人记录训练 AI Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Karman Industries完成3.2亿美元B轮融资，投后估值达$16亿，以扩大HPU产能 - Unite.AI](https://news.google.com/rss/articles/CBMinwFBVV95cUxQOFhrckFyanlVSHZoZkVhU0JrWHoxZkVQb2RKSUJwRVhJT2JRTUZBWjVVc3llRTRXNmRlT29JdHlyWHN4cGFVMXRQc2ZOcFdxaU1TWmNGWGFISGsxS1RGbEh0WF8yU2owVFh6RXRCdHBuaVhlNmo4WnhudkFtSGsyTUI2VHFhTllnbmQxaXc0NjZWT1Jra1hSdXVWRmctb0k?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-11T14:26:04+00:00
+
+Karman Industries完成3.2亿美元B轮融资，投后估值达$16亿，以扩大HPU产能 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
 
 ### [REMATIQ 获 2,300 万 $ A 轮融资，拓展其在美国的 AI 产品合规业务 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxNY0lzZFpqdHhDWWlwNi1nWG1hY0pJSE1NZy1EWXF1WlJ6amNkSG9jN3hycU9oSFNNYXkycTlETi1fVFdoUGFsVGdXWXRoNFplYmFlc0NoQ0loNmRwaWprRlItYXprR3puVjMxMThCUWlQQV9CVVRCVVFMZ1FodWVubE04c2hYSHpzX2JCenBaU3hnWEJMTjh2bjBka3c5dw?oc=5)
 
@@ -26,7 +562,7 @@ Gojiberry 获 400 万 $ $融资，将在美国拓展 AI 销售代理业务 Unite
 
 ### [Rogo以37.5亿 $ $估值完成4亿 $ $E轮融资，拓展金融领域人工智能业务 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxNSWV0T1dzRVNQNGJoQ1NoS05hTm9VNUVlV0xXSXoyVk5hMXYzamgzQnhtQ1lxcl9DR3lrNmtWNThhZFJnWUJ4Y1phYktCbDd1T3ktZXc0SmREV1A3RTJORGJUZEtUUmVVOVg4aDZSQnRLaEg4TUpxak5OaE5lbUdhZW1JT1NQQ3k2NzhnVXFBTzFEZlRrTWZJTDhwRQ?oc=5)
 
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T17:51:04+00:00
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-10T17:51:04+00:00
 
 Rogo以37.5亿 $ $估值完成4亿 $ $E轮融资，拓展金融领域人工智能业务 Unite.AI
 
@@ -34,7 +570,7 @@ Rogo以37.5亿 $ $估值完成4亿 $ $E轮融资，拓展金融领域人工智�
 
 ### [ZaiNar完成1.9亿 $ $A2轮融资，投后估值达35亿 $，推进运营商部署规模化 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTB1MC10X21ENDlWZEhRVm5jbExBNDY1TnFiUHVNWjhDU0FwMVhZTjlVeHJYbzBUX05CM1Z4MFBfN3BuUUpNZkpENGpORFRqRzY4dzQ5T0E2M2pGdHVya1JKNk9BM2ZYYmVYX1JrcTNLSUhXbnJfTHFoY25BVHkxSXNxc19qMDJVaml5Xzg4eGNhY0hmLVFnYg?oc=5)
 
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T16:52:03+00:00
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-10T16:52:03+00:00
 
 ZaiNar完成1.9亿 $ $A2轮融资，投后估值达35亿 $，推进运营商部署规模化 Unite.AI
 
@@ -56,19 +592,11 @@ Runlayer完成9,000万 $ $B轮融资，扩大企业级AI智能体治理业务 Un
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Ascertain 获得 2400 万 $ $股权融资，以拓展医疗行政管理人工智能业务 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxPM1BocnBCN0h6S0wtRmJwZVZibl9uWms0MllaODZLZW1vODl3V2psZDl6QzYxa0JFaGx0RW5IZ3pxMFllQVRzSTlyQ3RmeW5SVUc4ZDNpdlRhczg4N2pwTnpxd212U192LXJXdGpSSlpXYWVHREFXaWhzVVZQMlo1SU01S3BXck5zZVpmWG1tR182THVaZkRTTzFEbG15QQ?oc=5)
+### [Ascertain获得$2,400万股权融资，拓展医疗行政管理AI - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxPM1BocnBCN0h6S0wtRmJwZVZibl9uWms0MllaODZLZW1vODl3V2psZDl6QzYxa0JFaGx0RW5IZ3pxMFllQVRzSTlyQ3RmeW5SVUc4ZDNpdlRhczg4N2pwTnpxd212U192LXJXdGpSSlpXYWVHREFXaWhzVVZQMlo1SU01S3BXck5zZVpmWG1tR182THVaZkRTTzFEbG15QQ?oc=5)
 
 AI 音乐 · 行业新闻检索 · music · CN · 2026-12-10T15:21:01+00:00
 
-Ascertain 获得 2400 万 $ $股权融资，以拓展医疗行政管理人工智能业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ZoomInfo 收购 Lavender，为 AI 智能体增添回复预测能力 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxQazRoTEdCWkE2ZzU5dE5mM1ZiWnpzM1JaVVdMZ0VCY1hfeWRTNV9SdEFBZkpIY1pzRUlmU3dtNDh1a3plOF9lajVHTUZFS1JVS3dkMmowdVV3ZjZMY01ZblplM05iaUVGcEFzX3FEUnl2NlJSbVBXcTR1U0dVWC1UZENRak1fUjIzMUdocmVSYlJCQzVYcHVGOA?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T14:11:03+00:00
-
-ZoomInfo 收购 Lavender，为 AI 智能体增添回复预测能力 Unite.AI
+Ascertain获得$2,400万股权融资，拓展医疗行政管理AI Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -80,571 +608,1131 @@ Conduct以13.5亿 $ $投后估值完成1亿 $ $B轮融资，计划扩充团队 U
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Beebop 获得 2000 万 $ A 轮融资，将扩大分布式能源调度业务 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxOMWdyd3hlcUxsWHNZaWs0bVBjdldpQnBQYk5KaU0zVWdMR0lIbmF0b3gyRjR2bTFBNFhFZDlFMGZHc0JkaTU4NXAzeGNwTkVWNTVrSXVNTmdHcmhUTEJqU1N6U0dhR25UZWdSSXJwMGVyRTMtSjI1SFNYNE13cUNCclpDOC1wODBRbWpXRGgxajJ1MkxYUUFSNVBZZEtVUQ?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-10T12:14:04+00:00
-
-Beebop 获得 2000 万 $ A 轮融资，将扩大分布式能源调度业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Oolka 获得 4,500 万 $ B 轮融资，Dhruva 据报用户数突破 2,000 万 - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1dweUpXamh5eHJlS19RQlVSWTdnSFpqNi04ZGlPN005VktSNm5YTHNoUlNFajNoVncxMWFaYnQ4cXUxUWkxZ1JkNVVjMUVqb1VCcGtDZFRZSnNRbnJwSmNJTUtPZmJSX1gxY2ZabndSV19JSU5Yc0FlV1BsLV9ZdXV3R1dXOGRBbkh4YUpQMDRnZw?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-10T11:55:03+00:00
-
-Oolka 获得 4,500 万 $ B 轮融资，Dhruva 据报用户数突破 2,000 万 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Lucidean完成4400万 $ $A轮融资，推动人工智能数据中心光互连技术商业化 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0c5ODktU0VhSWI3Z1BZYnV6bXJDOWtkUEppdmc1LWprcV9DQ3pxSnhiQ0RpZDhVUXkyTWFfV3RrRkM0OVVmakdiOWxkRFpCUkhmUjJUYXIyWUU1RU1BcDdwZkRVRkd5bXhYMmtOY1gwRVBNR29qWmhrb1haNFdzczNDRldQc3BuMjY2bzBQZXFqa3ZkTFI2VDdfWQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T11:46:04+00:00
-
-Lucidean完成4400万 $ $A轮融资，推动人工智能数据中心光互连技术商业化 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI创意交易缺信任担保，海灵寻求天使融资-36氪 - www.36kr.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRYUp5YlExZFotMTA3U1lOdkJndmhKOEdyLUt4ckZHUmFFVmxVNXZkTDdoTm9Qc2Y2MVNSeDRyNFIzdWd2Nlc5Qkdtb0QzVUtv?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T09:47:07+00:00
-
-AI创意交易缺信任担保，海灵寻求天使融资-36氪 www.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [装库科技完成B轮融资，以AI设计连接空间需求与数字化供应链-36氪 - www.36kr.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tYkFON2tBZDQ4clcybVJ4N1o1NGYzX0w4enFJSWJaN21sWl9qTGRVWXlKdWZYMTNva3p6dXFkNkZ5alpzN1FXeHotRUVENUUw?oc=5)
-
-世界模型 · 行业新闻检索 · world · CN · 2026-12-10T09:27:02+00:00
-
-装库科技完成B轮融资，以AI设计连接空间需求与数字化供应链-36氪 www.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [融资进展滞后，Nscale放缓Monarch AI园区建设 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTi1RWl8yNS1rdmF3aVhyWGROSWpOcWVBUDJZamJQSDlqRjZRUFpoWktDVWs1UG50VmxvXzA1S2FaV0FVTFRrU0lfdjdfc2xLZ3ZWeXBGUmluclowUEhONFZXSVlpMDhESHNYbHp6QUlEbVdva1F6Z0x2bkxYWXpPZXlPcGdBUkd5WHkxZ3MteDFhUENnYjB1ZWZR?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T01:53:01+00:00
-
-融资进展滞后，Nscale放缓Monarch AI园区建设 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [这个AI检测工具A轮融资超3亿元，a16z领投 - 多知网](https://news.google.com/rss/articles/CBMiakFVX3lxTE9aQXR5UGZYYXZHQzFESkVKUXJLb0NwTGFpS2drazF2dlBTSUt4LTlodGxkalQ3MXR1Rll0TldlRUxwM1JuWGNjLXdIWVVab1lTek5LMDNBNzBGMmdjTmp1SkVUVGUtZFJQWFE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T00:51:25+00:00
-
-这个AI检测工具A轮融资超3亿元，a16z领投 多知网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [独家 | 地平线世界模型负责人尹炜创业，获超亿元天使轮融资 - 新浪财经](https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZakdyekRMckl2RGM0U2JRaDFtTTZhMTQ0LWlmb0hCZlBUc0ZkM3Q3LUQ2VWxqTkJFdmc1R3pSZUdacXRYR1oyOUdsRXZEd280bGZHaGtSTmNkWExKZFEweDV2RmZMQ2swaDdpLU8yNTRXQTlZQ0E?oc=5)
-
-世界模型 · 行业新闻检索 · world · CN · 2026-12-10T00:30:00+00:00
-
-独家 | 地平线世界模型负责人尹炜创业，获超亿元天使轮融资 新浪财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Amca获9.6亿 $ $C轮融资，将AI设计与实物测试相结合 - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxNVDkwVklJdDVyQ2pjaHJ0Si1jclV4ZVRrQmtTSDRSZzRnX0NmZEVYMUR4cHlvMmhSa2VOdndQZ0l3SXUyRXpMWHdXLVRtMlZqOGxCVGJvR0JiQUVrNk9pVmVDSUVSXzk0bU0yRWFpU3Uxc1hNeTZCMmNfanRncWdVRWdiazBscTVyOElYSndaUFpOSzRUOHlZ?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-09T23:00:03+00:00
-
-Amca获9.6亿 $ $C轮融资，将AI设计与实物测试相结合 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Higgsfield Nears $15 Billion Valuation in Funding Round Extending Series B - Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlhaT05BZ0hFeFpzVHhXelFLdUtCRFNxSTJmcHNRRG5BNVJ0QWNWcFlQZkJLSXhucEZPNjJ0N29OSmFSUS0wNVlKYzlMcXhrSVpsdHlTOUlJUm9LbWFzeUY2SW9FX0dKVXh4QmdHZkFkVm1FWG11WmljczNBSHFKWFY4N0I4VVRuNjc2bA?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T21:24:00+00:00
-
-Higgsfield Nears $15 Billion Valuation in Funding Round Extending Series B Wisevoter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Astrocade 融资 6000 万 $，完成 B-1 轮融资，以拓展人工智能创作平台 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmpZZTVaZ3I4a2x6NDFJMFpFeEdneWY4YzRtenNnUkNkTUdXTXI5QWVOZzhYbFZBeTIwUXhTa0hjakxiYnd3Nld4WjZjMUNvU1dmaXJWVUsyb2Y4bnk4UUM3ZmI1Vm96WngweEJNQnA3T29LLUY5alczV3lOZmlzTjdLX2RjaTk2a2hXN3A1ZUhleXV0?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T20:06:03+00:00
-
-Astrocade 融资 6000 万 $，完成 B-1 轮融资，以拓展人工智能创作平台 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Perimeter Compute 完成 4100 万 $ $种子轮融资，将部署 AI 推理枢纽 - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxPa3NjVXJYS3E2YklPQUg0bWVsZmVOWGZUeUJjZHcya2w2QzZTVi1GSjg4NS1mbEZkVl9iaTB1Y0dhbk1UNUwtVGphUFB0LTJUYzRXT1k4dVV5MVpGWG42RXEtTHg3aEVkOFk0Z3ozRkhTZmhzMjkxc2djVncxWjU4OGRoMm9NcjhHMVRMWTZBdmYtMmM?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T19:33:01+00:00
-
-Perimeter Compute 完成 4100 万 $ $种子轮融资，将部署 AI 推理枢纽 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Exa 完成 5 亿 $ D 轮融资，估值达 70 亿 $，向网络搜索之外拓展 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRXdsOXBCUjhCVUd2MnBqU21lUDNLM01yTHptT2FHWUZUUGpqZXFtVlBvd1hKVGpVdWt1a1Vzd0Z2ak0tdUp0MEs5aWU3dzNoTThkNHpwRnF5VmNfc1dBNUdIZnduWDNaMzZmMXpZTk16Yk1iUlNZaFlDMWszcDRrTDcxaldCeWNjTzlkUXNZc2x5YkpGY1dWTHhn?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T19:29:04+00:00
-
-Exa 完成 5 亿 $ D 轮融资，估值达 70 亿 $，向网络搜索之外拓展 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [World Mechanics 获 3,000 万 $ $种子前轮融资，推进物理 AI 可解释性研究 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxOVk91d1BTZ1JfdEYzOWxrS1RBOGE0Rlk1bWtDZnZLZE12bXR2R0lGVVB3TU9LU3ZtdENLaGRCSXVLNDctUnB5RTBsRTdLc0h5WEhtS2hiRk9hZWhZREVWUloyYUo5RjBxdzhXd2YwbnB0X2xIdXVSeDhCT1Zjb3dWNzYwcVFwR3duQVBqdTBfVmpEUW5NMjUwQm1LRWo?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T18:27:02+00:00
-
-World Mechanics 获 3,000 万 $ $种子前轮融资，推进物理 AI 可解释性研究 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI 应用构建平台 Hercules 获 General Catalyst 领投的 4100 万 $ A 轮融资 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxOSk1LUWRKQWo1VUh4NHFnc2cyT1FXSDgxQUtEOF93cThocmRsVHdzRGt3SE5IRTJQdFV4NXBlRS1wUDZXQVQ0U1VLOENfZFpqeVpsR1RKWm9saEU3SWNiTjZRMXVXdFFoZGlPcHF4STN0WUFnOHotMXBXcjNrMGRWZE92aFkzcVhvd1FmLVFyLUNhNzFjZVBSQllLdw?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-09T17:58:02+00:00
-
-AI 应用构建平台 Hercules 获 General Catalyst 领投的 4100 万 $ A 轮融资 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AgentPhone 融资 450 万 $，助力 AI 智能体拥有专属电话号码 - Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjk5aXZ1QXNMSEJsVmZsNmZkRWd4ajgwS2FwNnRYeUIzeXBtNGNSZ3loX0tmd1ZBekNsNzlEdnl2VXJ6YlpoZmtBZnRpMWF5WUdyZXloVy1YOHVQSWswZTZqSlR6N1RDQWN2TExGU3VkOE1Rd3RQWWt4Ui1mM2ZYaVQyZjVEckU?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T16:00:00+00:00
-
-AgentPhone 融资 450 万 $，助力 AI 智能体拥有专属电话号码 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Minds 完成 500 万美元种子轮融资，估值上限为 8888 万美元，旨在扩大 AI 智能体业务 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxQTnhabXVtbTZfbGhPOHZyMzFYQ3Bzck1PcFpKZWY3TnhTU3V1OGRpYmlOcFdvTk9zNWZsTEw3aDVJNldWU1hCM2hyMGluNUJWN05ZV3VyS2FlTnBJdFFZLVhHc2xxMG82OVllNmxwMzIwNUJhRXRtekxaS1p6bkFRekE5djFtNy10QWtNcU5WMXlRSkR0S0lIU1dyM2pXUQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T15:45:03+00:00
-
-Minds 完成 500 万美元种子轮融资，估值上限为 8888 万美元，旨在扩大 AI 智能体业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Higgsfield seeks funding at nearly triple its August valuation, Bloomberg reports - Superpower Daily](https://news.google.com/rss/articles/CBMitAFBVV95cUxQV04ySU1ZQ2pCcjdyWHZBam1HSHA1aG53M1loeTFZdDFBem9aSWdrNkt3RVRmNUtCZ2hCZlhXY1lZSTN0QnY2R2c4Y3F0VnhadnZiVW4tZXJzbGE3bE5OcUVvamVGNUV1ZXN6SmVReUdNbHFONklYcmViWGpFbUcxNEtXNDFzVURCTmRzNEhocXZFd1dGZVk0ZzY0dlNRdWxZVEFzVnhpLVJ5WXFqNFROZ0hKek0?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T15:34:49+00:00
-
-Higgsfield seeks funding at nearly triple its August valuation, Bloomberg reports Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tapstitch完成4200万 $ $A轮融资，将投资人工智能和全球基础设施 - Unite.AI](https://news.google.com/rss/articles/CBMioAFBVV95cUxQSVlNQVQxeXNhb1lxQmNBZnFhVURXTGV1aFRUeXNyTHZuWDdXaHk0dHVYbS1MWVpJVGxqYlNLMXkwVWtGT3J0bFpOem1LWXhGRmlLdTF5cmd1N0ZnemtjbWVpZjZxN2VvREh0bHNfT3BZRUowNmpUWjFHZEViQUsxNWtCQzVMenl6bFM0Q2s5NzVpVDMxNXlYUWlhSnkzWHND?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-09T15:05:02+00:00
-
-Tapstitch完成4200万 $ $A轮融资，将投资人工智能和全球基础设施 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [LatentWorlds获3100万 $ $种子轮融资，拓展物理人工智能数据工具 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZThrT2pMeU01aEExd2JxNnhQWGhpeUFVQU90c2cwbkVaWGdPNkFtMUd1NkVKZ1RUc0pfY1N6TUxTS1ZBek1xdTBadzJ1NnlqWkJvam4weXdKb2ZwVlQ0ci1VTHpxTDR3R0VDY0JCS0s4Uk04RmNtTFdPMGcwYUl2WTN5TUhHRlV2LWRCMGJVVWJVQW9y?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T14:36:06+00:00
-
-LatentWorlds获3100万 $ $种子轮融资，拓展物理人工智能数据工具 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Calyx获1,000万 $ $B轮融资，拓展人工智能家禽供应规划业务 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxNSnBkZTRRY00tUjQwVWloVnBSVTRXUF9memNSMGJXNjNTT0ZpXzM1NVlMYmhDZ3BjREVUamlzODVka0xwZmQ2T0dDTFI0Z1BWWXBMVlZfZm83UW5VMlJNYXZmUFVmNU5SYUJLY1owU3p1NkEzYzJwbkpDQ01yM1lrQ2ZOZlJZdXBNaFN6Yk5LcTdkMVpS?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T13:38:03+00:00
-
-Calyx获1,000万 $ $B轮融资，拓展人工智能家禽供应规划业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Punctua 获 Lightspeed 领投融资，推出 Claude 部署服务 - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxOYy1lcF9oWEYzZ0lscm9qTXdXMHlYVlNDWk9NQ2tpX19temR0anV6dkNBMHd3eGhtU0ZBTUo2RjFiYjFBQ2REcUtsWVdJRk5GZjBMbjhoOXhVSW81c3hpaEdwNGt6a2pUY0JsZlNWTWhtY244VXJua0hvT3hYUHNTSG1LazZuNkVRVC1kenlqaFp3SFk?oc=5)
-
-LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T10:39:04+00:00
-
-Punctua 获 Lightspeed 领投融资，推出 Claude 部署服务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [大模型基础设施公司潞晨科技完成融资，估值71亿元 - 动点科技](https://news.google.com/rss/articles/CBMikwFBVV95cUxQeXlpQVhwdW1QcXBjOXBEeFU5M2NNNU1RLTFxQnpTc0hQV2UyNzNycTFCcExlUjgzR2VvQmVlbjk2ZmNSSG1xVlZCXzNQTjdXd0JpaDlTY3RDdVNaVzAzNk9DODhCaHJ4N0NZeDRDQzFmUTBGTFZxT3BhdklzYjIwWHNxajczZGtUTTFHRWpzeWczZXc?oc=5)
-
-LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T03:55:00+00:00
-
-大模型基础设施公司潞晨科技完成融资，估值71亿元 动点科技
-
-证据：discovery；来源摘录，待原文核验。
-
-### [White Circle 完成 6000 万 $ A 轮融资，估值达 5 亿 $，以扩大 AI 控制能力 - Unite.AI](https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFV0MkpFR3lhRDZVYUo2MjVrX1VLN18wLXR0ZkQ1THFjZ2hkYnF2eGEwVmhRRk1WS3BzNWV2VHlmWVBrSjlCaEs2eUV3TzNyWDBRVnZvUGZUNmN4Z0plVXVSOU53SEU3amRSUnZkeXdBbFZkTTVkRlBPcHZ4MnM5S3J0Rl9sdmRRbUNjeUUtSy0zR1Z5WFdaUUYxaXhKeWhh?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T21:38:04+00:00
-
-White Circle 完成 6000 万 $ A 轮融资，估值达 5 亿 $，以扩大 AI 控制能力 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ceres宣布完成6500万 $ $A轮融资，推动光子AI芯片商业化 - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZkQ4bHlxSkVJOUc0OGpManEzWUdBSkNua0ZFbEZ3SkxuakhSa2JDV2hmazZmMnp0MFZkblFlSGhQM0ZiNnZ4Tm1NSkhCWWNZaDhDU0NlSmMxR0d0eWtsWGwyZW1lcExoVFMzelREUXVIalBMc0FIS3g0cmV1WU11ZnZSNVhsYU9nbUNJbGV4ZjVJd04tMWc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T19:21:05+00:00
-
-Ceres宣布完成6500万 $ $A轮融资，推动光子AI芯片商业化 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Operator 接手公司长期岗位，Concept 获得 1800 万 $ $种子轮融资 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxOamVNX0ZNZHlOcGNXbDZiZ1JxUjNZcjJ6UVIwdnpnQjNWMjJDYkhPN2ZDMm9DTmhIbzNBcGpEN0dxNFZHRWRNOTh2bGkxMlRSUzVQNVlxMHZJLW9EdERwb1IyeC1RV3VoMFJuZTFmdUIzWVEybUtrbmFKTEhCOEFDd0Zmcm9Ed3JHWWgzX2labEVnemZ6M3lORA?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T19:14:02+00:00
-
-Operator 接手公司长期岗位，Concept 获得 1800 万 $ $种子轮融资 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Formal 获得 3,500 万 $ A 轮融资，扩大 AI 智能体访问控制 - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxQS1VhVkR1cGpLaklmS1BjVXhRdURBZXBsdzdlX1lQZ1FoeS1jaDFPb1BPalYxdnlDM3kzSUotNGdzMVRiV01yX2hkSVVONUZmczlSWW5yUE52TmxwU1hobTViRTFXc0tBYnlJM0ZSYnNNUlg4RUpfNVhPdGRYaUJsWmpiT0l0aUIybVItV0RKTUNfQTA?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T16:17:03+00:00
-
-Formal 获得 3,500 万 $ A 轮融资，扩大 AI 智能体访问控制 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Opmed融资3000万 $，借助AI帮助医院调整排程 - Unite.AI](https://news.google.com/rss/articles/CBMifkFVX3lxTE1KWTM1SHlhQ285Y0kzVXR5MndUMVUycno3andBWmVFSEdEcVJJZFVwYTh6SVl3ckFwRjRSZjJHc0ZNUzA5dllBclJqd0NxcG5kZWtKR1dUdzFoWWc2WDVJdFdwNGtjXzlxbXI1MHpmRmVqS2dPdlJ1T0tDVXdGQQ?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-08T16:13:22+00:00
-
-Opmed融资3000万 $，借助AI帮助医院调整排程 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Epana融资1.18亿 $，开发AI引导的自身免疫疾病药物 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxNRkdsZHlSbGlOOXBLLTJXa3B3V1JfSnZwMFF2UTlOd2lfWV9uVS1tOG9CaEtIWjN3QXNtLV9NaGtkaEtwQlJrMEJLNmpBNnRibUlpcDM0UjVDMEU1VzFQTHBTWEREMzJrTFBOQTFObll0ZGtzX25fMXAwTENudjRGZVBtRUh1aWpwejladEhNQy0?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T15:44:01+00:00
-
-Epana融资1.18亿 $，开发AI引导的自身免疫疾病药物 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Obin获2800万 $ $A轮融资，扩大金融领域受治理的AI智能体规模 - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxNZElhc1hUbEhGaGtxbmFiSDJRSzlrSlZHVEhiMjhjdzFkdlliamRwOXdHZ3laZGpOdlA2UmZSUmY5Q3lRM0JFRjRRbHE1Q0NDNmJoTDIwdHIxdFNvcExmN2dnUFBDT3FsZDdIb3dVZTZTSm14dUNEYk1hMVJId1dIMFFDMlBuUllrTWdYbDJtdW5GRnNHVkE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T15:32:04+00:00
-
-Obin获2800万 $ $A轮融资，扩大金融领域受治理的AI智能体规模 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Burro 获 3,000 万 $ C 轮融资，加速拓展户外自主作业并扩大制造规模 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxPdEZVZHl1U3hlTXZ1VWl5UFE2NDZibUwzYWN3YWt5N2VzYVJSdW81TTFVVHpzN2cwdHlOb0VHMlhCbTlKVFMzMVJrM01ZOHV0MVk2aG1MUGtMdGZzTktwWFRxVmhhSFBuZl95YUVBTzM1bHIteFJCdWx5bEJmUWJTeHdYeTlMc3VyY243OXRDX002SFVFNzJBbzJnRkhVUQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T14:37:02+00:00
-
-Burro 获 3,000 万 $ C 轮融资，加速拓展户外自主作业并扩大制造规模 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Apptor AI 融资 700 万 $（含种子轮），扩大美国商务团队 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxPMmwtWmJmN3BQUllKMFNuV2xRY2owQjRRTTktUUtnMGoxWEJtd0pfMGVpaW9teThabzA3bWt4Qi15NXhreUxDM0pzMkdzOU0xVk5Bc19XODZFZWptaDRZUTZCd0s4cG1wNnZGWG9JTHAyTllCUnBzMmVKRUFGSlRneEVIVTRxMTluMW50REM4WXpqaU9oVEp3QnBpYW8?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T14:25:03+00:00
-
-Apptor AI 融资 700 万 $（含种子轮），扩大美国商务团队 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Bites 融资 600 万 $，拓展 AI 助力的餐饮订购业务 - Unite.AI](https://news.google.com/rss/articles/CBMidkFVX3lxTE9kdm1yOWFINW14VEp6SnNmSmlmM25RQmlMcFoxeUpiMXVXaGR5QURXQXBpeFJHVzliMDU3TTZULVdKN205RUQyRzdVbHlKNkZxWkZqZmhZa0s3X0hpLXBjY3ZTS05ZYkpUVE5mVDBwSkF2b29BU0E?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-08T14:00:00+00:00
-
-Bites 融资 600 万 $，拓展 AI 助力的餐饮订购业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Inco AI融资4500万 $ $种子轮，扩大算力并招聘工程人才 - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHR3WmhOMTJEQnVVRGh2NHJEa2xjb1pjeTBhalhYdEpZVXVyNG40Q0NVOEJacVVscjc3TjJyU1RuemRuRE9HS1JuR2t6bFVOVC1YVmY3ZXd2aC1zRHp6ZURPX194Y2FjVVpGcjVSbUdYc2dacVNJRTdHZnlpR2wtc3EwYUVXX3ROdm54dlBVdWxlNFVDOTR3?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T13:54:05+00:00
-
-Inco AI融资4500万 $ $种子轮，扩大算力并招聘工程人才 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AMD follows in Nvidia’s footsteps with Robotec.ai acquisition - Techzine Global](https://news.google.com/rss/articles/CBMirwFBVV95cUxQZGFDOFZ4eVFnMElIcVFmWW9PamIzMnBTOHZ0VWRmQzV1clgxVTIyM2V0R3A1UkJLSWJwZzNPQzNwSDJoWE1XQnlTRnpFSzZrY3JfTTh2YUJIbl9uVGFIX1o0V1AzWTRjbkxkclRhZ29jN2FRLVVfa1JaNXV0OUNyTGdESGFTcnlMSk9fd2NWS3F4bkdqcWhMbXI1LW93dFV0dDhIR0xlelhyZmlFaVBF?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-08T11:50:15+00:00
-
-AMD follows in Nvidia’s footsteps with Robotec.ai acquisition Techzine Global
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Reflexivity获5200万 $ $C轮融资，扩大AI投资研究业务 - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxOdmVjR0lqamhUVlVJWGNmcjZpOFdhYWtPenh5NmVUTzlfdk5OQ002YjJRRjBfT0VZTkJJT1FrSnV2TGNsOGVFM3ZZRlZ6YmYxQnRCaWVlUzdweEJ5UUhYYVYwcFFqVEFiWkFNeFVtWE81cWctYkMtY3pVSTEzV3cyOEFDbVFZMXFocEVUT0R1bm5tdlRuekE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T09:14:02+00:00
-
-Reflexivity获5200万 $ $C轮融资，扩大AI投资研究业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [从百亿融资到集中出清，具身智能的淘汰赛开始了 - 微博](https://news.google.com/rss/articles/CBMihAFBVV95cUxQeWRiS21WTVVnTTdpemFRb3M5eHZzT3pCb01DaWFVTTVZY2lXX2p0ZHZzeC13NmNXTEtTTlNINXJscmh5U2hESEVJSUx5MXhUS3g4U3EwYmpZaXpkbW1HSVhEN0lqNVRkRjFVeEMwbkdkNHRQU0lLdS1mNC0tYUwwQ0pMRDQ?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-08T07:17:52+00:00
-
-从百亿融资到集中出清，具身智能的淘汰赛开始了 微博
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SpaceX失去特斯拉面临千亿美元AI融资难题，阿莫迪反对美国单方面暂停AI，阿里推出视频模型HappyWan｜AI早班车 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GNkg4cE5CYTJERWFLZDRfWFc4R1FiRU9Yb3JidzUtb205WUxVV2h2TW50cFBXWDlrRHd6RWNBVHZKdXlhMUJLdnU4LU0?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T00:33:47+00:00
-
-SpaceX失去特斯拉面临千亿美元AI融资难题，阿莫迪反对美国单方面暂停AI，阿里推出视频模型HappyWan｜AI早班车 凤凰网科技
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Color Raises $12.5M in Total Funding and Opens AI Assistant to All - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxPenNyRHBYcTk4bHhWMERpb1NkXzlMWWxuUzV3OW5YM2xnNFN4dXEyajJoRzJ2VFA0TnljdFNxQkZ4YVpldlQ3aTlrQXlrOC1FcEhzdVpVUHF2cGxuNFFlWTR6TlJyTklwa3dsSUZEZUVubkM4QW9EdHR5a0VkRXI1V2dUQ3lKR2M4NWxZR091NVU?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T20:29:01+00:00
-
-Color Raises $12.5M in Total Funding and Opens AI Assistant to All Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [拿下86亿元，今年华为系创业者攻占了具身智能融资榜 - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0eFVZWjlEWGFwem1IWGxvQUFJTGZXR0JyT2dHR0hPd0Uwb05lSEc1bkpqLWhIa3ZnUzZWb0Zna2RMdXJiR1pyaV8xMWtJdw?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-07T17:13:08+00:00
-
-拿下86亿元，今年华为系创业者攻占了具身智能融资榜 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [B轮融资超2亿元，炫佳科技发布Kino 3.0，推进“国芯训国模” - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wQ2gtU0owY01INUdDUXZPSXNybGVKUlowdWc1N1Bzblp2MmVwWnFoSTdENThLclJBb2RaX1NyWk93X01kQVdmYVU2QTR4RHpzenlIMU5yQnhnRG1nazZKdWxrNk1ndw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T16:08:26+00:00
-
-B轮融资超2亿元，炫佳科技发布Kino 3.0，推进“国芯训国模” 东方财富网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Color 获得 1000 万 $ $种子轮融资，打造一款会在你开口前采取行动的 AI 助手 - Unite.AI](https://news.google.com/rss/articles/CBMif0FVX3lxTFBiNWZudDl6Y1VPZFduOGU3UVc3R3dqUk9fVUlTRFZxOWV4QXhTNWJyR25JVXhmdGluWHpKX25nUzlvWUVQWFNoWWFMcW03ZTRpVUpWbFc3MnhyUktBMmtjUFpOeXdQdl9WT3VlVWdZRU1USkN4SnFFckhsOU9WOTA?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-07T16:00:00+00:00
-
-Color 获得 1000 万 $ $种子轮融资，打造一款会在你开口前采取行动的 AI 助手 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Kora Security 融资 2000 万 $，计划为企业部署防御型 AI - Unite.AI](https://news.google.com/rss/articles/CBMiekFVX3lxTE5QSVhxZEZoTVpfZTV2bkV5aW1xeFU0RWhmMkF4RkF3b3V1N1hIM1FfS05sTFZGalNiZWpMaXNlVHNVUmFzVXBiU3JDd3ZNQlFXMDZ4V2VzNmNYaEpPUzBySUdFSXRQNzJoUnI5XzZzZDZkU0tVenBYd0hR?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T15:00:00+00:00
-
-Kora Security 融资 2000 万 $，计划为企业部署防御型 AI Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [QIZ Security 融资获得 A 轮投资，扩大 AI 加密态势管理业务 - Unite.AI](https://news.google.com/rss/articles/CBMiowFBVV95cUxPdXRxV2IwanRwOGtZTGdfWjNaaTM0eG9DWmY1bEM3akdhWlhrMXVTYlhxUTlDVG9teS1valpGbXZFX25yZ2hsUU5USXdNYU5TaUJkbm9GZzBRZW5wZWlsbUZvUGFIODJDOThpSGRFQ2twdE5wcnlZdUJFQjB1WUY1SVVoa0tBZXB0S2dEdHIySW9vWG9GVmhYUnoxckNhQ0FicHBv?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T13:28:04+00:00
-
-QIZ Security 融资获得 A 轮投资，扩大 AI 加密态势管理业务 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Hoid 联合创始人 Pavle Padjin 融资 $780 万，致力于优化跨芯片 AI 推理 - Unite.AI](https://news.google.com/rss/articles/CBMic0FVX3lxTFBiOXhnaFpTUVZFN2hJNXdLZnNEZ3dUTlBPUkdjSmlrZEtHLVF2NGJjdmYtaHhtSm1zc3FsVXRoVkNYT2xscnN1Wm1PV1BVcGwyQmtuR2UwN0h6X2tvRHd1a2FPU3hVSmlWeEFJbGl5SWNaY2c?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T13:00:00+00:00
-
-Hoid 联合创始人 Pavle Padjin 融资 $780 万，致力于优化跨芯片 AI 推理 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [QIZ Security融资达到3600万 $，助力企业为后量子密码学做好准备 - Unite.AI](https://news.google.com/rss/articles/CBMifEFVX3lxTE1xMjZfLWxOOHZaVGlSV2lyN1dBMlJXY2FCNnhEVFlKQnRiTVVjX2pFZno5eFJzdWsydzVyUTRjT1Y3LWplZ3ZfZm94OTVwVU1SRFBsV1hndEVrbE1ET251ZFhWdlhpdzdXcnJpbUJUV3BPWVlCMjlTampVNkw?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-07T13:00:00+00:00
-
-QIZ Security融资达到3600万 $，助力企业为后量子密码学做好准备 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [QIZ Security Reaches $36 Million in Funding to Help Enterprises Prepare for Post-Quantum Cryptography - Unite.AI](https://news.google.com/rss/articles/CBMidEFVX3lxTE94amhrc01BbWlhd28teHpULVkxYjItMnlaRVk5NTJ1UHdlODVXNjRuT3JpSHNYUTJaaWRsQjNUVU1hbFFWNi1QNFY2UGxwNnNqeW1jdXpIZzI5dXZmYmc2VTVaNlVidk03MEhLcTVhNHFCNTRk?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T13:00:00+00:00
-
-QIZ Security Reaches $36 Million in Funding to Help Enterprises Prepare for Post-Quantum Cryptography Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DatologyAI以10亿 $ $估值完成1亿 $ $B轮融资，为AI业务扩张筹资 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQl9TSFE3V0stSnZUb0E0ZXNEcElnNENjZ2NJaVA0bHEwTlZnSkkyNi16Y0E4Y1pySjNOUHZFejMwTEE2WWltOV80cHo1WlZIN3hRXzNIOUpkakhEb3BEbnRoeUZJNE1nczFSQnd0ZWUtSDBGWGRYckszcUdJMWRWRzFlX2dSSUxSRmdyT25IaU5rTndLSTFDYmNTaVk?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T10:40:06+00:00
-
-DatologyAI以10亿 $ $估值完成1亿 $ $B轮融资，为AI业务扩张筹资 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Arondite完成3000万 $ $A轮融资，推动Cobalt AI在欧洲扩展 - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTmppaWdUNVNaOWpORlhHR2xLVDdBVUxKRll0akxQMUhXZU0wTUVOSk83dlAtZUcyMDNHQVBVMkZKYXhhMTU5RWQxWXhiY2l4N1p2N0lCVDZpcFhkelB0OV9zdjZxVjJ3eUx5ckNWbnVFTTVjaEFvVmJIMkE1ejNMWnBUd0pWRnhuTm1fR3c0NFZabVBZ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T09:36:02+00:00
-
-Arondite完成3000万 $ $A轮融资，推动Cobalt AI在欧洲扩展 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Hay宣布获Gentree领投的新一轮融资，累计融资额突破 2,600 万 $ - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNWQ0enJhSUdpUkZpbjdhZUFsdWtMekdVQnpSQXVmQnljaW9QY2NlUXhmX1FucXVLVElHTjNiY045TUl0QkxYYnlIU3B4UnBaT2llLTBBclhDNjhoZFJwaWZKRUE0TmgxZUZBVEtoM2dlWk5Uaml0ejNMTENqVXdEd0VGV2FfdlpJSlZTT2JEWjd5UQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T08:53:03+00:00
-
-AI Hay宣布获Gentree领投的新一轮融资，累计融资额突破 2,600 万 $ Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Kairos Materials 完成近$1亿 $ Pre-A 轮融资，推进 AI 材料研发 - Unite.AI](https://news.google.com/rss/articles/CBMiowFBVV95cUxOTzNCWFVNa05zZFpOQ1E0bnpHNTNwakpNamg0XzY4ZUlsSHBtOWpQdDVmZE0zODJINEYzMlV1bDJqQTk0bThRZWlEdUNkSlBEUW5qRXFGVTdUWXNOanpSZExSdnkxMXh6NEh1TkNUQlYzdW1zQTB6UWRmNXNrMjh5QXI4VkhTazVBRndhSWVKa3BYcXlkR0VQWmR3UkF6Ri1vcUJv?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T07:09:02+00:00
-
-Kairos Materials 完成近$1亿 $ Pre-A 轮融资，推进 AI 材料研发 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [General Inference 融资 A$760 万种子轮资金，推动 AI 在现有电脑上运行 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxPcDctaFVJZERUWjdQVi1qZkJPQy0yUVE0Si1UY2ZFdXk2MkxhTGVuNk9GdGlybWY2NURjYlptYUVPTmtzNVNteHI0bUl1bWxNZWZfWGc4NTZmZTJMMUZBdFlvaU5WOUFxLUxSa3Q3ZEV1VW1yUk1GVzFjVWZ2ZElaWlRnWFN5ZXRrNkJ6Wld5TFo2N3FrSkwzNXRUbmQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-06T23:52:05+00:00
-
-General Inference 融资 A$760 万种子轮资金，推动 AI 在现有电脑上运行 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [智元完成新融资，估值超600亿元；Deepseek官网正式放出具身智能方向人才岗位；腾讯发布AI原生语音助手Chatterfly丨AI周报 - news.qq.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqQV84R3ByZEdnWW5maXBObFFiRmVtOUNPa3VxeURVVlhVQWV5ZWFIS0F5SmJXdzhMbjdGVjF4UVEtTnlmOFRoY3ljbllsTXEycUEyZUxB?oc=5)
-
-LLM 大语言模型 / 具身机器人 VLA / AI 视频 · 行业新闻检索 · video · CN · 2026-12-06T02:16:13+00:00
-
-智元完成新融资，估值超600亿元；Deepseek官网正式放出具身智能方向人才岗位；腾讯发布AI原生语音助手Chatterfly丨AI周报 news.qq.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [观界启策获数千万元种子轮融资，具身智能、AI4S 与检验检测三方产业资本加注 - 具身之家](https://news.google.com/rss/articles/CBMiY0FVX3lxTE82eVZCMEVvUnJNUm5PdzNNRGdwaFdhc1hjdEFILVJ6NzJoS1M2cklia3N5VTA4UTNoLWNYOFB4ellEWnFCQ3g0X0tsT3h4MmNOZVE3eWlTNGFZeXB2UkNEQUhMSQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-04T13:16:02+00:00
-
-观界启策获数千万元种子轮融资，具身智能、AI4S 与检验检测三方产业资本加注 具身之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Pangram完成5000万美元A轮融资 聚焦AI检测 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kOC1qaHZuUGxrUEotN05hODBjMmRvZkQ0Zkk5b1lfR0RENWZKLUxvemVlZW93LTgyMUt3R0hrZ3NHai1hYnQ2bTBvZ1g?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-04T08:47:58+00:00
-
-Pangram完成5000万美元A轮融资 聚焦AI检测 凤凰网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Panthalassa筹集$2.5亿B+轮融资，加速海洋节点部署 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmVza1Z2bTNHWkpqODVScW5HcUZUdkx4Q1Vkem56dFNYb2FPRlpqYVN0V3NicThjN2RscTBUTUMtb1dGZkJVWnpGYldtNmFYUHZsZm95a0hHUzJVN0M5MmxrYXZ5X3NORHItMThSTE9saHR6WWFwWWc3eklDWC1Tb0lJUnlTbzFzMXlmT1lfSXQ0T0taTGhPcDlXeUE?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-04T05:29:01+00:00
-
-Panthalassa筹集$2.5亿B+轮融资，加速海洋节点部署 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
 ## 政策与版权
 
-### [AIDEEP推出智能版权保护爬虫方案：可自动生成并验证面向侵权传播网站的爬虫 - 디지털투데이](https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGhFbXVzNVF3QVlpVElaM2M4amFNb1loVzhMd3VVd1JiVmdkUHNiY1JDZGtBdWFhbFdFMWs1RmFzbG5oWm5Qd2hQNmZCNHpVSXFpYmJxVU1kY1VnaklwYVU3bjE0TnhuaFpkX2xaRW9wNkt3dmRMcDEyYm9GQWlsVGRWQnA2OC1YZDI0aTZzTURpYXpmVXplVTZqa2swS29kZGc?oc=5)
+### [MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports](https://arxiv.org/abs/2612.22081v1)
 
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-08T12:29:21+00:00
+Embedding / 重排 / AI 视频 · arXiv 视频生成 · 2026-12-14T12:04:51+00:00
 
-AIDEEP推出智能版权保护爬虫方案：可自动生成并验证面向侵权传播网站的爬虫 디지털투데이
+Collecting and sharing annotated brain MRI is costly and restricted by privacy regulations. Generative models can complement real datasets beyond what conventional augmentation offers, provided they faithfully depict the clinical findings of each patient. Radiology reports, routinely produced for every examination, describe this content in detail and therefore constitute a natural conditioning signal for generation. Existing report-to-MRI generators, however, synthesize whole volumes in the latent space of 3D autoencoders that compress the slice axis and lose detail in reconstruction. We present MRFlow, the first slice-wise autoregressive flow-matching model for report-conditioned 3D brain MRI generation. Following the autoregressive paradigm of video generation, MRFlow encodes each slice independently with a 2D autoencoder and generates the series slice by slice. Reports condition the model through token-level cross-attention and a pooled global embedding, while learned class embeddin
+
+证据：primary；来源摘录，待原文核验。
+
+### [DNA Models' Foundational Status Hinges on Long-Range Regulation, Biological Features, and Perturbational Generalization - The Detroit News](https://news.google.com/rss/articles/CBMiggJBVV95cUxNYjdxZUlLbzdMaENaeUtyYkVDcU5ZdHMwSWVOeEF3RF80MXFkdGhjMmw1QzN2M21RRnFxRmNPdXN6S1JpMnVZc18wME1kVHNQRUpQbXlWNFk5VFpwLTJNUWUtaEgwNWJvbDdLWWQ5UkMtYkMySFo3RVRoVjFXNjhMd0VyeWluQURrTzFRTkRiQTNJMjVEbTI3NzZqOE96WHg1ZzBCcHlwOWZqSFdMWnpvZ0ZwODZWNm9ZZkFQX2gzMnNkR2dpc2wxd0lHdDZfa25ST3hZdEdDTFJQWWJjc1EzVjJqZTBpZVRQa1Jhb1lpeWdHOW9VcEYzc1ZDOVRwY3N1Qmc?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-12T09:12:04+00:00
+
+DNA Models' Foundational Status Hinges on Long-Range Regulation, Biological Features, and Perturbational Generalization The Detroit News
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Generative AI Copyright: Law & Litigation - AIMultiple](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSlVlX1pRaUZRTWVGV19nd2NwMVUyMkZTcjVxdEhKMi1PNWRxX1YtSWdXeHBVMEJ3emtWTzBCS0tFZU9vcHp2c0Vwa0dvdDg0YmNOZ2NGZmdRUQ?oc=5)
+### [DNA Models' Foundational Status Hinges on Long-Range Regulation, Biological Features, and Perturbational Generalization - MetroWest Daily News](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWkV2ZzYxUmhSSDE0U29mTE9kbExSTWxMSjNwN3FNUWpQU01QNW1qVExsNmRKS3k0aWl1NGZGNmhkTzZVTXZPSDRYdU1jTjI4UTBqS2JwQjBFeUhhWXVfd0Z6OHByWDlkVGc4QUVWVjNzdEFYMDNRWjMxZDM1cnRJTHJHV0h6cWlMZ1RlQThLWXdfVGJmdkU3bHBpenZVaXI0eVpIbDJmb09iQndiaU9zSlh2QlJ0bVpsMDFfSE9NQURJb2U1ZkphNmRLRzBXOUw3WkdQVm5EUTk3UkswQmdpc2UtdldlWmtIcFVPX05ac0ZTc1Y4MU12TmRhZ0xOYXdLSnhZaTNYNGRfVWs?oc=5)
 
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T08:00:00+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-12T09:07:04+00:00
 
-Generative AI Copyright: Law & Litigation AIMultiple
+DNA Models' Foundational Status Hinges on Long-Range Regulation, Biological Features, and Perturbational Generalization MetroWest Daily News
 
 证据：discovery；来源摘录，待原文核验。
 
 ## 人才与组织
 
-### [AMD reshuffle sees CTO Mark Papermaster appointed president - Telecompaper](https://news.google.com/rss/articles/CBMipAFBVV95cUxQU2dnSWVWWUJuUFp4cENObmswS2prVHk2UkJxUlgtUUlLd0kxUHJXOUhidlZwNnhKUFF4SkQ5Y3JKX3U4T1duRnJCaWNxWG0yWTVNRDg1NDJ6MTVwYTFXb3JsZlJtWUtMdTVOTTNGZjlGcktZYXlqaDJPdFNXY0wzY3E3XzB4QjVjajB1MkhIcEtZbFZQWXFfaDU4OVVmbFVWZnpORA?oc=5)
+### [Freebuff Raises $13.3M Series A to Accelerate Hiring and Marketing - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxQYng5OFllQ2NvR1NTSmp4dV9PSXJmS2FYa2wzWHJpdEZnUm1xbWFVenI3N2VXdkJwVzhscEFJWWl2ZUNORy02X3hkRnIzNno3UFlzVmt3RW90X0tZUm1pUFdpODE4NDZPV2c4dGxvOWw0ZG9wTW45MGlvNEZNRHFkbXgtcEZiS0pkNlMweFZQMlI?oc=5)
 
-世界模型 · 行业新闻检索 · world · US · 2026-12-09T11:37:08+00:00
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T14:54:03+00:00
 
-AMD reshuffle sees CTO Mark Papermaster appointed president Telecompaper
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring - Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxNVm56LWN6QW1vY1FKeXE0Z0pKWG5UdllqVW1jcDRMTW9DaTZaTnUtRm1kSGRhOXJOM3Z1elZyT3pvVThsdktXdTdiMnRnQ29NQWhYSjhDWWJrQk1fNUtQLUZXaHBFMTVteWRPaDZfUVRoMHNYVkJDVy1vcm9UdnVqZDItQU1aa2xYUU9JNlJVZw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T13:54:05+00:00
-
-Inco AI Raises $45M Seed to Expand Compute and Engineering Hiring Unite.AI
+Freebuff Raises $13.3M Series A to Accelerate Hiring and Marketing Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Goldman Sachs MiniMax Research Report: M4 Joins Frontier Ranks, Maintains Buy Rating and HK$760 Price Target - 深潮TechFlow](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUmN4bjdvcjZ2STE0NTE3Uy1BOVdKUG1jTXFtWjlVQUtQemkyRlR1T1dZdmVKRjBNNHlNbTZOSHEzOG5IRUptTVNGT1FqdU43NDRpa0tmb05aaTdhbG9OS0huWVFrSWJpMTRfcUZOX2tDaHJRb1JaNGZTTVA3OHYyTGxhZkFyM2tKY3ZjTDZiSV96dUx2UEZFcGVFTUg0LWQ4Y2c?oc=5)
+### [Amazon's FAR-1 joins race to give robots a common understanding of the physical world - Fierce Sensors](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNGd4bENJNTVrZ0JoX1V0Vi1WdTkxZ0dfREs0TnRWcGdVRUxkbXNiZW5FVE5wSDVSaGFmMC0tdU9sRmxISEtFNGNQWHQ0aXcwVmxwZGRRMjQ5dGRYakFfRXZobjJVSk9qYjdCRUhNZmg1akRWY3d6WUJhQ1JSaVhSOTV0eTQ3S1EzanZhTDFPdURoQWlieEY4X2p4a2FncjE2bXdLSmNuN1E?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T07:31:10+00:00
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T15:19:58+00:00
 
-Goldman Sachs MiniMax Research Report: M4 Joins Frontier Ranks, Maintains Buy Rating and HK$760 Price Target 深潮TechFlow
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Madhuri Dixit's son joins Y Combinator with video-AI startup Interlatent - Dealroom](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYkJsZXdkcXFtcF9sQjZTWEN5eUJZLVo4ekVsQ2RuOWVXODlPRkJIT29FX3JSZTItUlhCTFRCTXhEZVVCTWwwY05DLS1kNjNSUkJNX0hfRDdHbU90bVlOd194djZFZnJUbjVDOV9vYllwQnVIY2lERVUzNERxVGxybC1YRmxnVS01SjJOdmdZbFhFRTRQTEp2U2d4eEVFLWQxN0VNOHplOE90UQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-04T22:12:01+00:00
-
-Madhuri Dixit's son joins Y Combinator with video-AI startup Interlatent Dealroom
+Amazon's FAR-1 joins race to give robots a common understanding of the physical world Fierce Sensors
 
 证据：discovery；来源摘录，待原文核验。
 
 ## 合作与市场
 
-### [Accelerated Review Could Enable DeepSeek’s Mid-2027 STAR Market Debut - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVY4Vk44YWtVMG5XU0Z5T25sMmlzYjRTLUVRM2FTWHpvb3lRM21JbXAwcmg2RE5UVGM4SmV4SFRBQWFPWkc3b212cWd1LWxwcno3V0F6T0g4MzVVa2dwT19sZWo2NGVDZ1pHZUNJWTNpSWdoS1BYbEJrUlcyNVZGaHFJRkdGM2U3bVFGbUhIT01VYVBB?oc=5)
+### [Copley Raises $5M To Turn B2B Marketers Into Demand Engineers - Demand Gen Report](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzVnLVJtQ21tZ3B5bnhMVXE4TGNIeXFQMjF6VFhQMXhaMFFmbHI5b2lxa2tGZXNZUEpESVQzeFVjaUJFWHVqMU5rcmo5MFlwUmpJZ3lxcmlCdzhzZUFNRU1idjEtSlliUHdkS253Y2toMzgzOEswR3dHQW1MV01IQTJiWmpJMHJOVHpEU3U0b09DaGZRNDdNS0hQMldXakFUSERGdXdWbGltQ1VGOHNaRk1KaEhwSEIyemN3RHlWOGFaUQ?oc=5)
 
-LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · US · 2026-12-10T10:18:01+00:00
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T17:01:53+00:00
 
-Accelerated Review Could Enable DeepSeek’s Mid-2027 STAR Market Debut Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Vidu S3：开放权重，但排除四个市场 - OrcaRouter](https://news.google.com/rss/articles/CBMidkFVX3lxTE5mVFBDemZ0TXJtRjJBclFfakZuMU5JOGNza1Ffbmt4SERJV0FIVGM2RklVUUpudUxNMEJFQUY3UFZZNjA1RmhmcllTRTEzWGp4ZzBKM3BfWFUwLWlzYml4alRRZUZTMnhXWk02Q3BMWVB4eXpPNFE?oc=5)
-
-代码模型 / AI 视频 · 行业新闻检索 · code · CN · 2026-12-09T08:35:30+00:00
-
-Vidu S3：开放权重，但排除四个市场 OrcaRouter
+Copley Raises $5M To Turn B2B Marketers Into Demand Engineers Demand Gen Report
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Warehouse Picking Robots Market to Reach USD 5,519 Million - openPR.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxPbTE1YnRQOWJvWG9TeUdKUUZLVHB1VFlTaGNaWFlIZ1BYdThBSGNhcFdRR0NZdkUzWG4xSGpaM1l4UTBuQ05wLWI3Q2ZLcUl0ZFFLWTZYQW5qeWZmSEVSLW5Lcmg5UVdlVjhZUmxjQmlVMEF3WkJSUVdVTGZJWVFoS2dpNFV5WlZMM0h3TGgwTFJmano1aU9ZVWVn?oc=5)
+### [FinDO: A Point-in-Time Financial Decision Ontology for Quantitative Research Agents](https://arxiv.org/abs/2612.25869v1)
 
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T10:06:15+00:00
+世界模型 · arXiv 世界模型 · 2026-12-16T04:26:02+00:00
 
-Warehouse Picking Robots Market to Reach USD 5,519 Million openPR.com
+Quantitative research agents can automate factor generation and backtesting, yet market data, hypotheses, failed experiments, and decisions are spread across different tools. This fragmentation makes quantitative research difficult to accumulate and evaluate consistently. We introduce FinDO, a point-in-time financial decision ontology that unifies market, research, decision, and action objects in a shared financial world model. FinDO treats hypotheses, experiments, and prior knowledge as first-class objects and places financial decisions within explicit information and action boundaries. This gives research agents a common basis for testing economic ideas, comparing strategies, and making decisions. We evaluate its practical effectiveness under standardized execution rules. Experiments in factor generation and stock selection show that FinDO-guided search discovers simpler formulas with stronger performance and that FinDO can improve portfolio returns after trading costs. These results
 
-证据：discovery；来源摘录，待原文核验。
+证据：primary；来源摘录，待原文核验。
 
-### [How Much Does TikTok Pay in 2027? (+Free Calculator) - Influencer Marketing Hub](https://news.google.com/rss/articles/CBMibEFVX3lxTE40X2s0aUZaMjdhNFMxSzdhSm1RUVVtU3hkME9YeUJxMDJYVmY4eC1rQWNPNU9KNjBCT1RsR1kzOVM1dnFmSU8wVXZwd1lqcTBhcEVCYmJoNzZoSWtNR1ZNSnJHZEpzUmJxMTk1MA?oc=5)
+### [科创板 - chinastarmarket.cn](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnbFJJaUdXQmR6VlR2S1EtODFiVlk5R3YwZ25LSmtLVXg5NTd3a0tIYXM5WFZ4Wm9wT0VGeE1HYjVnUzdPOTFoZTZnZUh0NHBRLWlOR1dwNEk?oc=5)
 
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T08:00:00+00:00
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T09:25:35+00:00
 
-How Much Does TikTok Pay in 2027? (+Free Calculator) Influencer Marketing Hub
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Large model companies are storming into the market, and the script for embodied brains has completely changed. - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LcEVhdW5jTFp3SUU1eVZtNWFleXowMVJnMHE0T0NURGRtWkhKY2RpQy0wVzY4MXA0MkZQUWg1M0pJSm9IcEI4WnE3UVZFR0c4LXhz?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T01:12:52+00:00
-
-Large model companies are storming into the market, and the script for embodied brains has completely changed. eu.36kr.com
+科创板 chinastarmarket.cn
 
 证据：discovery；来源摘录，待原文核验。
 
-### [DeepSeek, MiniMax, Kimi Rush to Enter the Market: Why Are All LLM Foundation Model Makers Targeting the Booming Robot Industry? - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wbUM0UjVLSkw5ZVoyOF9td2Q5YzB3Qy1mOE5OOWZnMU1jQnZfM0xwbUV3Y2ZDSjd1dDJUMFdOa19TLWhVUWdURkRnMDB2YVdHM05J?oc=5)
+### [Top AI Marketing Companies (2027) - Business of Apps](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80akNGSnBMekhvTTNSazd5bEFZRm5pUzZsZF9US082VnhsUnJKbmgyT1BvZFoxa0I0UHJRb25HSHNfV1lqTjl5ajB5QWJLdXFuN2pUb1JOTUNQNm1WV01mTVRYdnlwUDQ?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T01:32:50+00:00
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T08:00:00+00:00
 
-DeepSeek, MiniMax, Kimi Rush to Enter the Market: Why Are All LLM Foundation Model Makers Targeting the Booming Robot Industry? eu.36kr.com
+Top AI Marketing Companies (2027) Business of Apps
 
 证据：discovery；来源摘录，待原文核验。
 
 ## 产品与商业化
 
-### [Incode and Purdue University Partner to Launch Global Deepfake Detection Benchmark - FF News](https://news.google.com/rss/articles/CBMingFBVV95cUxPRUhJTjIxSGxmRGItYlZJb3pGajVfc1psdTktUGRvUXQtNXZzZE11a1hGTDFKY0NTUjQ3YVJUQjQtYW5NOXI2Tkk3RGgyM2dKdjFranp2SUh2SHF4R2RCWGtEeDYxemZpc09TUl9lX3E2eWNXenlUNnRsMFB6RFM0aHM5NXZKd2t1Uzg4WHlNc2dWTUZ3NDM2NWk5cl9IUQ?oc=5)
+### [HeyOpen.AI Launches to Offer Uncensored AI With Privacy and Freedom of Choice - GlobeNewswire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOElpSlkxRDBLa2RkY1Z3QU5pOWlPc0hEWXZwMW50Y1cyWVFkTFFkdnlvcm55NVN6NTgydXlkMG5hRXB5RWo2ZlF3QkJrZV9jU3BjeEpHVXZMYWdKUTVFT0VncHUxT1Zxazlnb2RYdUcwUF85RXNtcHU1SllRN1g4RmFDc3drWkNwaEh1ZEdaX0FBQmI2T0NvZll3ZGxFRWFSclpUd1h0UG9zbFBGbzdIREl5ZXdaNVFYUEp2bHFfWm9oZWhOMm1OR1lpU2pOQXcxSk1fUEJfUFAzZGxxamRLNzhlRQ?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T22:00:26+00:00
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T11:22:15+00:00
 
-Incode and Purdue University Partner to Launch Global Deepfake Detection Benchmark FF News
+HeyOpen.AI Launches to Offer Uncensored AI With Privacy and Freedom of Choice GlobeNewswire
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors - The Decoder](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcjd2T1FTeWlzVl81Q0JWTnFjc1VhajM4SlNjZ1FkQ1JLMEVhSXJ0N0J3QnlfRzUzanZrT0tfeElHdC1jUEZsbW1mYlVhRVI1cnZ2Y2VjclVnajlWYTljblVOR3FtOHR6ZWNoc0pyT0wyeUducTZqWXlqUGRPRUpIWFB5THlUbnRQUzhFc0x6RG1jR1VZbzhhS1lRNTBDMlo3dWwxN3V2YTFRMHZjZ1dlN3M4WlRmYy1wUGtYVERQcGJ4dw?oc=5)
+### [Meta Launches Muse Video 2 for 30-Second Clips With Sound - https://www.thekeyword.co/](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CbnJzZlJSSHhGblZRZUtyeEtLNW1nOE9lV0E5ZExWTGlrcTd1QlVmenM3Y09GTFNMdUhJei1ZYWN5NXZDQkNRMnUwNUxhbnNEMm9selBnejJtOUY0dDJQZGJ3Z2h2TDQ?oc=5)
 
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T20:55:33+00:00
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T10:35:00+00:00
 
-Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors The Decoder
+Meta Launches Muse Video 2 for 30-Second Clips With Sound https://www.thekeyword.co/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta Launches Muse Video 2 and Image 2 With 30 Second Generation - Demokratis.co.id](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtbjBoRjZvelp3YzBPaTZpVmhjbVU3S3FwV0l5QVR4WWNOTzZLbl9GZlpaQUtINnJMMmxleGI1Q0Y2OG1WYkt2eVlMbDIxSUpXYnZvcFN0eVFSX25wS1JlZFBlX1JMbEk?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T09:59:40+00:00
+
+Meta Launches Muse Video 2 and Image 2 With 30 Second Generation Demokratis.co.id
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta Launches Muse Video 2 With 30 Second AI Generation - cwibc.co.id](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KclZhRm5YdnE5MXdsTUNOUXZrbEVvOUN0U21WRGIzNWh4NnQ2NDNkTFpwc1pESUdlakpkRDktZWtwNmRzbXNIeWdPbjBzUGJYOFRRVkZBRlZxbGc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-17T09:55:00+00:00
+
+Meta Launches Muse Video 2 With 30 Second AI Generation cwibc.co.id
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Pruna AI Launches P-Image-2 With $0.001 Entry Price, Targets Image Generation Costs - InternetNews](https://news.google.com/rss/articles/CBMivAFBVV95cUxQUHdlWXVlbGw3bWtpSFJHWHBCNllmOEFTeE1VbWk5b3VuSmtqdDZiNnR5YXg4YjZLSXB5cTd3TExIV3RHWGMzSzBxTmRnY1kxNFZ3cmZ1V2pUR0ViTFFIcFp5c3ExV0RGd2I4WWI2bWoyWnBZYVhyMEFRQVhpVDU4ZzRFOXJLY21OUS1ld0hPbGt1M29vU3JIb3pValo5UnFfemJGeUFEMEdPSGtkcW4wWkdXc3VMa05xTXZKUQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T09:54:18+00:00
+
+Pruna AI Launches P-Image-2 With $0.001 Entry Price, Targets Image Generation Costs InternetNews
+
+证据：discovery；来源摘录，待原文核验。
+
+### [PI发布新一代机器人基础模型，具身模型与通用模型边界渐趋模糊？ - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1elNlaVFKdGpWM2dIbkhJd1QyMjhqaTlIUndYdXpIb3dCejd1N1Q3YThWQUM5cmdqU0UyMkNuVTdZSWtTNGZJdUVlUGlxTWw5UU1TTmR2VXAtbTNuVU1XSg?oc=5)
+
+视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · CN · 2026-12-17T09:26:38+00:00
+
+PI发布新一代机器人基础模型，具身模型与通用模型边界渐趋模糊？ ThePaper.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [价格击穿地板！混元新图像模型来了，设计师的天又要塌了 - 智东西](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1pRTBDNGw2eUpPVXoybUJVWmVfZ0xEVVUxclBkNU9ONTcwNUc5OWRPcnVJcDNkQklSQWJoZk9LNUxNT2hZcVBOMQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T08:36:42+00:00
+
+价格击穿地板！混元新图像模型来了，设计师的天又要塌了 智东西
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SK海力士发布新一代HBM设计平台STCO，实现器件层面与AI系统的连接 - 上海有色金属网](https://news.google.com/rss/articles/CBMickFVX3lxTE1CWC11c2xib29ENEFOXzZIZWpWam1RdnpRZnhfWUVvc0p6d3lxalZLTlJZT1ExWXFJV0NpSE5WbGlkaGtNeFFlUGpzRkNlVjBjdlY1dUFISTBfWlJ2dmVNLVktZXI0MEljODFoX0JNMHo3UQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-17T08:18:03+00:00
+
+SK海力士发布新一代HBM设计平台STCO，实现器件层面与AI系统的连接 上海有色金属网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元 Hy Image 3.5 正式发布：圈哪改哪，支持图层拆分和编辑 - EXPREVIEW](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rRUdydWpoU2YzX29jSFpmZ0FqbTB4czNzaVVHV3lhY3o2RFpMZGFvcUVQSEQxUzdfT3JCLURrWXk5Tzgxa0NhMW9hNlJLQQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T08:07:22+00:00
+
+腾讯混元 Hy Image 3.5 正式发布：圈哪改哪，支持图层拆分和编辑 EXPREVIEW
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯发布Hy Image 3.5正式版，生图竞争算上返工账 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFQtTS14aXktVEZoZmhSQkZDOHM4a1I2TVVnTzdvRmtGZmdodV9jZHRWLVNvYkNoVVJOc085U0ZmX0xjM1Fka2dhNGtDeDRGTGhIeXl1bEtJQTFXaGFDR0tuUUNZMlV4eUlvNlE0NlVVWWdSUjlOcWxickJQMkE0QnVDR0ttU3c2?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T07:35:45+00:00
+
+腾讯发布Hy Image 3.5正式版，生图竞争算上返工账 Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Nvidia Releases Open Kumo Model To Help LLMs Read Tables - Dataconomy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSE90VjBibll1X2RKVGJTalJaQ0hUR3JwMzNqQTBtbkpFeGxkemhsZ3dWRUtfXzN5Z0h4M3R0T21nNmNOcm93MFVBY1JfNk9haXFMQVF6c3Q1QXM4X0hUT2dWSHh5bHVlem9lRzJFNHlaZ1pZOXY3eXRVdUFzY2tiOVpkTnFwQ0VScWU5ZWFPOF8yaUZiTUE?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T07:35:14+00:00
+
+Nvidia Releases Open Kumo Model To Help LLMs Read Tables Dataconomy
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布Hy Image3.5：支持Agentic创作的专业图像生成模型 提供者 智通财经 - 英为财情 Investing.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE9XN1pNVHBrcHY5bEI5TXphXzdXMFVpNnZsa2JGSVg5WkU4UVRldkR2ZlBaR3V0dFdXeldjV2lnRE04QURER2V1UHZnbVdUUVpMbEFrQnFzQ1dPejZQUlRYRV9lLUVacFN6Q3VrajBrNXQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T07:32:00+00:00
+
+腾讯混元发布Hy Image3.5：支持Agentic创作的专业图像生成模型 提供者 智通财经 英为财情 Investing.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布Muse Image 2与Muse Video 2 AI视频基准测试力压Google - 社交 - SNS 社交网络 - cnBeta.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQUmRJMFBLQkVBZXdnSW1VWHFmVzdPWFNHOHdwVVEwYTJKaDhORWFUTHdMbk9WVEI2N3BfUmZkZl90Z0c1bmd3S1kzeEI0QTlYanVuTDBnOEdWa0M1Rk9lRw?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · CN · 2026-12-17T05:57:00+00:00
+
+Meta发布Muse Image 2与Muse Video 2 AI视频基准测试力压Google - 社交 - SNS 社交网络 cnBeta.COM
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布Muse Video 2和Muse Image 2：30秒视频可同步生成台词与音效 - 디지털투데이](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZWtTOVNpX2tkbHliQ3ZuWVppdWtqNThIMGJSNC1ycTNaNWJwdmJ3Ti1BQWJpOEQxY1ZpdFFPc1p0dTdaUjh2MnlJYjNUb2NsQUFXRVI0RV9vTFlUZGwtNV9GQldjT0cwZGJZTDZhWUJ6UlM4RWhuRE54SkNSN2FxblF4TTFOSHBVSGNEY1ZUd3lTWWplSUFPMzk4enhQMUhKMDI2a3VKNA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T05:11:38+00:00
+
+Meta发布Muse Video 2和Muse Image 2：30秒视频可同步生成台词与音效 디지털투데이
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Comfy Tatami Release Opens PBR Material Weights - remio](https://news.google.com/rss/articles/CBMigwFBVV95cUxQaDA4R3ZEVlZFUDZnNTJWWjA5cUdtQ3RlOUtIa3BpeGQ0RXFsWkpfeW1nRGxkR1piaGZCU3J6Tmx6YkloNnhHRUNzbVhfcEJsVmpWTEFmbkM1M19xVUpFMlhKNVA2N1RyLWZwQWVIRUlyQ1RUcWs4d0o1TlJxYXYzM2UzOA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T04:51:24+00:00
+
+Comfy Tatami Release Opens PBR Material Weights remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tencent releases Hy Image 3.5, an image model built for design workflows - Business Upturn](https://news.google.com/rss/articles/CBMirwFBVV95cUxOSXJnNVBRZkZRemUzQmZzZUs5TS1vY1dIbzZBYzlRX09YbTlrNko2VDJDcUcwSTNIbWlxY3lyd2dycXctazV4WkZkdGdRNkg3aklQQXZoTlVhMklCd1NUc09ZcmY5a2JfRG1aelBQNnJlazdRWThaVDhDYUVXZTJCODdqdk5IQzlQWDRXazZOMThFcGpWazZCSi04NDhXWm9Od3VfdVRpTV9vTmNNT01Z?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T04:25:28+00:00
+
+Tencent releases Hy Image 3.5, an image model built for design workflows Business Upturn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作 - InfoQ.cn](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNVzYxYzk1dFBCdWZFY1V1QXZ2YjlnSW1yUGVaeVB2V19LWVhVYUhuX2NjaXItSEdBdTJSSHpfYXFCanFZanJMX0xWeDAxWGd4UDBLUm84Sk54QQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T04:00:11+00:00
+
+腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作 InfoQ.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DeepMind Credits Self-Improving AI for 4 Gemini Releases - shattered.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxNd1VnMGNKdU1kZDBlWUtOOEZRNWZxc2tlM2ZKSFF2SnNwUFl4SU5oNUREbmY0TUpPclg1T0ZjVzRwaDlKY3RVck1pTXNyVHA3TDlIOGwtY3BNTEdxSFZRXzd1bURvV2xaaXljdEF2clJVZkpOaWNUa3VoMDhfeFY2Z25mOFFGaEl3NzBuM082WWZOQQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T03:47:43+00:00
+
+DeepMind Credits Self-Improving AI for 4 Gemini Releases shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯发布Hy Image3.5图像生成模型！支持智能体创作：一句话生成整套素材 - 驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mWWZCYVpmaENXWmtOaVZvQk92RVlSa09RVzQtVEZocHhWS1lXSmZ5NUlUT3BhVGxiOGxwbWdfR3dFRzFFVFNiU2VkY2ZoeXN1ajJadzBfM3A?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T03:23:00+00:00
+
+腾讯发布Hy Image3.5图像生成模型！支持智能体创作：一句话生成整套素材 驱动之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布Hy Image3.5，定位支持Agentic创作的专业图像生成模型 - TradingView](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fTHpNc3JPZGszTTBqNjM4WTBrc3lENUh4WEhmdV9CTlVxcXppMjc3WktZYU9aM0MwTnhNZllPNGZVSEFMVnozWW1uTkUxRXk3TFZFZGdsd2dsSEtva09rcXZSWGg3UQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T03:20:12+00:00
+
+腾讯混元发布Hy Image3.5，定位支持Agentic创作的专业图像生成模型 TradingView
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级 - 品玩](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sSFFudWI2WXNWVjRLRWM5NDctX2o5YTNDMlB3TGFXZDZRU0p1TmJ5N0hmOGNuUGRKOHhNWUJ3b21KblBTLTkxcw?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-17T03:09:36+00:00
+
+谷歌发布Gemini Live 1与Duplex 1，推动实时音视频对话模型升级 品玩
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布Hy Image3.5，定位支持Agentic创作的专业图像生成模型 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT1NYakpvTVEwUVFPU1VRX2NZeXJtWUZnUmpEZW5kbWhPRU8zcHhSLXd0OVpWMUFTSjlJQ3AxSmVmak83ODROT3VsbXNhQUozQjRhdUxKbmxKT3hWcU80Yk53SXFsdlFtUTlZN0NwNUZ0SmRNeVF0cFdCVVBBa2U3dDhaeVdGVHAt?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T03:06:40+00:00
+
+腾讯混元发布Hy Image3.5，定位支持Agentic创作的专业图像生成模型 Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Pi 1 Launched: Robotic Operation Capability Far Exceeds GPT, Supporting 5-Hour Continuous E-Commerce Packaging Tasks - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHU1pRZnhyNk4tSE9MZzJYYkN4MlNkaURUbWZOT1RNektmb1MyTE1UZTJucGFSSXpsaHVKd181NlNlc3M3cFJNYXJMVTJEMHl5aE9R?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-17T03:02:42+00:00
+
+Pi 1 Launched: Robotic Operation Capability Far Exceeds GPT, Supporting 5-Hour Continuous E-Commerce Packaging Tasks 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布Hy Image3.5：国内领先的专业级可控图像生成模型，支持透明生成、组图直出与视觉指代 - SmartHey](https://news.google.com/rss/articles/CBMiXkFVX3lxTE15ZUxaSEdvaDlOeVdqWU5Rc2NVcHI5Ylh1UTdHaDNOeTc5WXc4dHRvbGZaWnRKN0tEUjk1cXh6MEVkNmEzbkljN1JweEI3MXBiQW9xN25BMG5TajBTbWc?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T02:52:00+00:00
+
+腾讯混元发布Hy Image3.5：国内领先的专业级可控图像生成模型，支持透明生成、组图直出与视觉指代 SmartHey
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布新一代图像模型Hy Image3.5，API定价2K图片0.2元/张 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUFuSTVzandSQ2xFV19aQy1vMGRYd2VZNGREeTBlekV3NjRkelJnQlRWMHJudkdUY3UzY0FkYThrTkFhWjFJLXZFYmR1d3Y1cmRpeF9XYmNkbU1KWURpb1NubVNmSEFBbzQ1dGdNSExZR2FBeE85eUlDSzJyTzl6V1RmZTk0RWVZ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T02:50:56+00:00
+
+腾讯混元发布新一代图像模型Hy Image3.5，API定价2K图片0.2元/张 Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型_股市直击 - 证券之星](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EaDFSbFRWeFE1WUJnZXRCcUlnZlloeWZxOE1ON01UOFllZ21zcUlZZjZkS2J0SGlBcTJ5Wm95VmtsazZhQkUtTjNOUXBLRF84QVVpXzk3cVBZbmJpM2NjVkF3?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T02:46:27+00:00
+
+Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型_股市直击 证券之星
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布Muse Video 2与Muse Image 2，支持生成最长30秒音画同步视频 - TradingView](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iSHRoVWwyTk5Sb2R5RlZ3QnpYSnJYV0Vzcmh1NXJsQlhMNGRncVhsMFpoTUI5eUNldkJ5VEZPS2IycWJUUFBOdVE0elhUbWxJaDBITDlpbFZNU3RJUWE1VzZuTEExekU?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T00:04:00+00:00
+
+Meta发布Muse Video 2与Muse Image 2，支持生成最长30秒音画同步视频 TradingView
+
+证据：discovery；来源摘录，待原文核验。
+
+### [VeriSilicon Launches ZSPAgent, Bringing AI-Driven Code Generation and Optimization to DSP Application Development - Yahoo! Finance Canada](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUFaTUZ3N2NaUC1Pc3FzY0hIMDF4YW5mcTU0eDc1V05JZ0pxbU9nRXVpanJ3OVpnTHZ1YXE1WmlYSjhXTnVwSFdhekNwS2pwb2lZdmxPcVNaNUtfZFNHMjVOUmdldEgxT25lOWxSWW5ZXzI5YWpBMnBFcFpGajVSNVU4SG12aUJyQVRDRTRvbTYzNHYx?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-17T00:00:00+00:00
+
+VeriSilicon Launches ZSPAgent, Bringing AI-Driven Code Generation and Optimization to DSP Application Development Yahoo! Finance Canada
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta releases Muse Video 2 for editable clips and longer, multi-scene stories - Superpower Daily](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVlxdW9KN3d4OE83OEk0N29wRmZ3d1Q3T1NsczhpRDRMRWJ6cHV0b09tNFB3QXI1czAwQ2c5dVA2TV9sU0pkck9vdDRZTzZHZTdDVS01VzJiOUVObE5DZnVqUmFDZmw3SEJ0dDBoYlpLekI3ZTlfQzZRY1g1RmRORERzOXNrYU5VZG9aWGRCazlRU1QtcENKT1BmTVRmcllLMkVBTTd3UVpheTBoV2Zz?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T23:15:38+00:00
+
+Meta releases Muse Video 2 for editable clips and longer, multi-scene stories Superpower Daily
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布Muse Video 2模型，支持生成最长30秒音画同步视频 - 凤凰网](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1qREQ5WnBya1lvTzFJQklTNEZOQm1TbzJtNWpvNW55aWpyR2hUdU92WE04ZkdBNWdaUk42UkY4bFZJcjB0QnlWbg?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T23:09:29+00:00
+
+Meta发布Muse Video 2模型，支持生成最长30秒音画同步视频 凤凰网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布Muse Video 2模型，支持生成最长30秒音画同步视频 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VQ2Q3clUzT1pvbWdaX3ZGOGNubm5KQkJ0YkY5aTBZZVBtVEFmdHNsSnpXM0s0RFpfLWhOcTRiZWFTYUtkNmxjaUZubDA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T23:09:29+00:00
+
+Meta发布Muse Video 2模型，支持生成最长30秒音画同步视频 凤凰网科技
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌发布Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1FNW5ycDZpbW94by1RbnRXbHVoamItM01FclhvbkhVTXRocUVZbGs5UFdOYnF3OXFSSUh4aV9lZmkxeUlneTVHSEM0ZVE?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T22:58:31+00:00
+
+谷歌发布Gemini Live Duplex 1，其首款能同时看、听、说的全双工模型 凤凰网科技
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布Muse Video 2与Muse Image 2模型，最长可生成30秒视频 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WdmVlOC1IeFZkNGJ6VXZ3M1p5TWk5UFk1SmpEZkp3N005THB2cnFBMWttRUVRenJUaTRNMU9GOV9kQ3BlQ0ViMHJnQ1U?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T22:34:53+00:00
+
+Meta发布Muse Video 2与Muse Image 2模型，最长可生成30秒视频 凤凰网科技
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布新一代图像和视频生成模型，支持生成最长30秒有声视频 - 全天候科技](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA4d3AtQVpyY1NYWlhfU2pNTnV1WWNiSXhkVFBmeG9MYXFyZ3FTelZVTmhnc3RXZ3BFLWhpd0tmVGVIRFVBb0hTQWJB?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · CN · 2026-12-16T22:03:00+00:00
+
+Meta发布新一代图像和视频生成模型，支持生成最长30秒有声视频 全天候科技
+
+证据：discovery；来源摘录，待原文核验。
+
+### [P-Image-2 Pricing: 10 References at $3 per 1,000 Images - OrcaRouter](https://news.google.com/rss/articles/CBMia0FVX3lxTE4yQlNNMW1ORVVLUDRTaUozNmlGQlFLOGtHRWxhcGFKZ244dHF3Sk9IYnVoSUZkQ2w5RndCd2lDdnh5RU53UFNjSFFMRDNqb2ZycUxZcklZb25hRFdPYlotWldsZHFTd1lTbktN?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T21:25:44+00:00
+
+P-Image-2 Pricing: 10 References at $3 per 1,000 Images OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hydra 1 Flash 对比 Qwen3.8-Flash：价格相同，用途不同 - OrcaRouter](https://news.google.com/rss/articles/CBMid0FVX3lxTE1rV2V2UmNQSjZnbzVmNWhXZjlPb21EUXJ4SzBILTJUMlR2a0tSYzVmT1JGRm9xMlV0MlAwWGdEQUdWcS1OTzdHb0FrWUFXSlpGaDBFdlRGTVRTcFpVQXNrT045TWE4dWlkNTBvdmlVSVVKUU9vMGMw?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T21:15:47+00:00
+
+Hydra 1 Flash 对比 Qwen3.8-Flash：价格相同，用途不同 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新一代开源大模型发布：编程与安全能力的双重突破 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jM3pYTGR4Qy1mblVLYldUVlY0VElETnhwQXlLNTdjSUdRRDY2UnBzckRCM3U3VEtOQ2VTamU4MkdmR0lpOEtzcHQ2QThrNHYyck1XdVNReDhCV2c?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T21:06:31+00:00
+
+新一代开源大模型发布：编程与安全能力的双重突破 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [UC Berkeley professor launches platform to help academics protect and publish their work in the AI age - TechCrunch](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVc1bjN1aktGM3F1TThfeGM0TDZ1eC1qTDdnRVRCZUctUXkxQzIwSFFiYV9DYU0xS2p4VWpiYjFJNU1iLTAzdXRkV0RnYVRqNTBrT091VDZBRmpFZDFpRDVOWmFoMW8xQ2RYUzdsZE44ZHZ5Q1kxQVFWU2hGV19NSENFelQ1UEJjN3FrblVrOUlHOWo2SHlzZGQwZDA1UkhqaWFLX2Rqa0FWWEZXc0FQT2dvTFVjbzhJbEVaOHhiQkNIdTB4WmR4QVdtMUZ4aGVwR3dZ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T20:40:08+00:00
+
+UC Berkeley professor launches platform to help academics protect and publish their work in the AI age TechCrunch
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence launches new model after raising $1.5 billion in new round, source says - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWp3NTdWWHo3N0YzY0RZcEJEZE5kZWRLcUh2OG5EcGFzSUhHY2l0LXRQV3RsVFFLdlJzLTdtSGRNU1JveU0xdEM1TTA5bzFoTWIzTGVKWHlyM1hQT0NBV3dFRFhUTDQtQldsdFk5alJVYmcwRlBzS1FBVnJldktfV2JUVF9HTUVOQjBNSFhrQ2xqLTIyejcyaXJlaTJ6WDk3VUZGUnZMSVo5OF9QeS1LcTlpRG81NzA0b0thX3hPOA?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · US · 2026-12-16T19:57:28+00:00
+
+Physical Intelligence launches new model after raising $1.5 billion in new round, source says Reuters
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0UENCNGtTa3NiVDczVzBJUmtUVzN3elA5STRoU2V6R2VaSVVqNnVhUlM4T2tMTWpscm5VbXRQOTBkWnBGUUZZR0E4S1ExZ3hQQmFqS1JB?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T19:26:10+00:00
+
+谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化 腾讯新闻
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Uber 发布 UberBench：从自家已合并PR 提取 1,075 个任务评测19 个模型，超 70% 的 PR 归因于编码智能体 - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtNm9xZmJ6ZlpTUjRLUW9xN3YwdjhzbEhGRUdTNnF1R2VBRVp5OEI5bUdoWUtFX05OVTF3M0V1eU84RlFUZmVGVQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T19:11:00+00:00
+
+Uber 发布 UberBench：从自家已合并PR 提取 1,075 个任务评测19 个模型，超 70% 的 PR 归因于编码智能体 智源社区
+
+证据：discovery；来源摘录，待原文核验。
+
+### [# 超越视觉孤岛：桃花源发布S2-JEPA空间世界模型 - 千家网](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNZGhWcVh6eFg4Q2tPeDlIb2ZnMEZtdmFZbG11QXhuc29mU0JXZ1dSOXR2RUl4VVdZaGJ1NWdHd1daRk9uMXRuYVZmSzFBc01RWHR1UHZ1UnFsaHVTS0hzVA?oc=5)
+
+LLM 大语言模型 / 世界模型 · 行业新闻检索 · llm · CN · 2026-12-16T19:08:38+00:00
+
+# 超越视觉孤岛：桃花源发布S2-JEPA空间世界模型 千家网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Haoru Xue 联合 Amazon-FAR、UC Berkeley 与 CMU 发布 9B 实时全模态动作模型Ora：单条 1M-token 流交织推理与动作，开放权重上架Hugging Face - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3ejNpbl9Kc2E1VloyM3FuYjNHZzFSclpKNEJORXRLU0preFdnbDBQNDNqYUk0Z2E0dXRTcVVuTzNIQmZScEctQg?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-16T19:08:00+00:00
+
+Haoru Xue 联合 Amazon-FAR、UC Berkeley 与 CMU 发布 9B 实时全模态动作模型Ora：单条 1M-token 流交织推理与动作，开放权重上架Hugging Face 智源社区
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Perplexity 发布开放权重 Hydra，助力多智能体网络研究 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTmEwVEdnMzhoT3ljQ1JVUm9aRUFWc0FNT18tMVpTQl9zUDdvMWRxZjlTT3VxY0RpY1NGTUg0YWJuSUpFaWxiNExJNXdoN3FCMzBESVh6RHRneTFrMHZnclpuVVYtdFloUlBhX2pnLUNZNGI5bVZERFhpOVk5YmJaZGRKRFozWk5VczZhRlN3Vzk3SlVGRjViLUZR?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T17:44:01+00:00
+
+Perplexity 发布开放权重 Hydra，助力多智能体网络研究 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [IIT Madras-Incubated Bodhan AI Launches Open AI Models for Indian Languages - LiveChennai](https://news.google.com/rss/articles/CBMie0FVX3lxTE5GZk5tVlZKZVRmdzBiYjdsR0FjbzRfVVJHalhQdTEtTDZNdEtmQmxVRGUwdTlLWUpaaWZJVkJhMVhNWEM4eGhNUFVxNG1yOHZFbjRNaklBWHhsQTV0RDhZZ05Mc0t4c2NkMXFZQTJYSkNDTTBZRWMyeDY2QQ?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T17:40:30+00:00
+
+IIT Madras-Incubated Bodhan AI Launches Open AI Models for Indian Languages LiveChennai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌突然发布两款语音大模型，Gemini首次实现边看、边听、边说 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8ycXdZVHB0VDV5a1I1SGpYTVhXb2xyc1Q5aXNfRTlVZHNxMUJzZXNrS0tvVUZtMHVKY1lsSnlMUi1Rcm1XeGtIU2dIR2Ytdw?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T16:18:00+00:00
+
+谷歌突然发布两款语音大模型，Gemini首次实现边看、边听、边说 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌发布Gemini Titanium：48小时找出超100个关键漏洞 - 驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvWUlJOWxWU3dHMm5SODFZQ3JFX2F2bFhYUDR5amR0Y2RZV2JzLUd6bEVmX1VvcUd2MlRhenRScW9YdkMxS1JDR0RHYkJRMk9CcDNuOUhPa0M?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T16:14:00+00:00
+
+谷歌发布Gemini Titanium：48小时找出超100个关键漏洞 驱动之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Qwen Audio 3.1 Understanding上线，支持访谈分角色转写 - quasa.io](https://news.google.com/rss/articles/CBMinAFBVV95cUxPd2l4VmZFNTVYbndYOWNvWGkzT0ZHZkRXUWFnRkgwZnFXS0UteXFCY2xQNDY2YVFSYXMwekVBcUt6c3Y2UUZzMnNvZXBtWE9EVXY1bFk3NjBJemZMYWtYTWlTSWYzMlk0WVBKMHRvSU9SV2NTakNZd3hGaWRTYmV0dnhCUFFWZFVYczNEQkh4dHJCWkhDTnlUbVUwMHM?oc=5)
+
+AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T14:06:00+00:00
+
+Qwen Audio 3.1 Understanding上线，支持访谈分角色转写 quasa.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [豆包视频生成新模型Seedance 2.6发布 - www.hkcna.hk](https://news.google.com/rss/articles/CBMic0FVX3lxTE5CWFhMZGgxUTI4MWJ4bENzWjVjVzJCeGdJQnV0M05kOVVrZjVjUUt5dUJELUNOVnRfczhYUmRHbWhZOTUxYm43VEtmYWdPS0g4RS02ZUZkNmRldFp1d055cUpPdGVpTmllb1pQQ0pYZFByZEE?oc=5)
+
+LLM 大语言模型 / AI 视频 · 行业新闻检索 · llm · CN · 2026-12-16T12:55:00+00:00
+
+豆包视频生成新模型Seedance 2.6发布 www.hkcna.hk
+
+证据：discovery；来源摘录，待原文核验。
+
+### [大厂同日发布Agent Skills：AI Agent开发从写代码走向编技能 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ybXA2OGx1d21GdnM2NFMtd2N6ZVhTS2pFdWRDLXAzeDM1Tkc5VGp3YWZRLVF5NW1OYi1xc0JNOGh6WWdpTEpBS09kVmFqX1Q1RTZqSHVza1psdGZ4cEtZ?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T11:15:30+00:00
+
+大厂同日发布Agent Skills：AI Agent开发从写代码走向编技能 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta突发发布Muse Video 2与Muse Image 2 强势登顶Arena视频榜单第一 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE41M2RwTUhJdk9qelRFXzQ0REY3bXZjZDhTNkhydHcweldpMWhGOWhReENRTzJVcExaclEyQ2JoYm9qc3c3azZHNW9IMW5mZWg1RDVF?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T10:57:00+00:00
+
+Meta突发发布Muse Video 2与Muse Image 2 强势登顶Arena视频榜单第一 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [π1发布，机器人操作能力远超GPT，电商打包能连干5小时 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LdnN1SmR4U2o3TDVwbW5DdVVkbGFvVENIRTh1MHF2aXpLVW1tSjhYN0FsbXR4OFIzN0NDam0ybFU0Nk4xRlhYa1ZJTkN3dw?oc=5)
+
+视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · CN · 2026-12-16T10:32:00+00:00
+
+π1发布，机器人操作能力远超GPT，电商打包能连干5小时 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新一代企业级AI模型发布：突破长流程任务处理能力，加速复杂业务场景落地 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OVnJjbVhPVk9pN09EVzh4N1lRXzJvVUc5eVM2WFJhNkJpUkRjZTdadUhzOWFTMFczdDJuSGlGNmFMaE81MHd1eFgwMmprZXBzM08tQ0ZydGRLclE?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T10:01:23+00:00
+
+新一代企业级AI模型发布：突破长流程任务处理能力，加速复杂业务场景落地 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [法国Sandflow发布Dust系列开放权重3D生成模型：首创‘3D即代码’范式，9B版本性能比肩GPT-5.5与Claude Opus - SmartHey](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vQXZISUZNYmVBQWM0dHpDSDBjTnZLTXJXd2hVTDZVa3V1UWVGZExyMHlEVWNKYXM2c2ZuSzY4SVl0YnRuTHFKaDR2aThMVzE3YnpnUXFPbTFJb09kN0E?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T09:16:00+00:00
+
+法国Sandflow发布Dust系列开放权重3D生成模型：首创‘3D即代码’范式，9B版本性能比肩GPT-5.5与Claude Opus SmartHey
+
+证据：discovery；来源摘录，待原文核验。
+
+### [刚刚，谷歌全新模型Gemini Titanium上线 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE15WTJ5RVIwNER5RHFtYkU0a3dJZTkzLUFiWXRLUmxqTkVkRU1kN3ZQSG56T2xYQ2FTb0dPTlVGN21YOU04c2JqamxJaTRsUQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T08:46:00+00:00
+
+刚刚，谷歌全新模型Gemini Titanium上线 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research - Pandaily](https://news.google.com/rss/articles/CBMimAFBVV95cUxQY1dLVUdTS1B1eC1KZU1rWDY2OVgxTmNVNXJkdWJIMkFRcUdrQzJrb3pLUmtFelFmTEhMbldONlBKNFk3dGduSE1LZjBNSFdXTDJsRzdORnZSNnd5S3VSUmpPNlBCM0pER0NDSzhXT2Noel91ZVh0c0RwWXhrdUhLRWYzSzhQQnF4VFYzbnNJd0pRcHBtNm53TQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T07:17:58+00:00
+
+FinGPT v3 Flash Preview Released as a 125B Financial Foundation Model for Quantitative Research Pandaily
+
+证据：discovery；来源摘录，待原文核验。
+
+### [聆芯智语发布LingX-TTS 2.0：进入全球TTS模型第一梯队 - 品玩](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fTEpydDQxX21iS3k1aEVaS2pjT0NSQl90b0dNQmlYU3R0dVdRQl80UjNxbi1pRUVFVVZsYW8wTzN1RGd0dzNUSw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T06:31:53+00:00
+
+聆芯智语发布LingX-TTS 2.0：进入全球TTS模型第一梯队 品玩
+
+证据：discovery；来源摘录，待原文核验。
+
+### [刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上 - 爱范儿](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xVVJTd21rTlhReWd5cjdQLUJjcnVkX0sxQ2F3LV9nRWpkaHZoWGNtRzluMC1ORV81RjVBS1ZUaV9WdFU?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · CN · 2026-12-16T06:16:54+00:00
+
+刚刚，Seedance2.6正式发布！视频模型史上最卷一周，3.0已在路上 爱范儿
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Characterizing Responsiveness in Interactive World Model Serving](https://arxiv.org/abs/2612.25931v1)
+
+具身机器人 VLA / 世界模型 · arXiv 世界模型 · 2026-12-16T05:25:35+00:00
+
+Interactive world models, which generate a world as video while a player or an agent acts in it, are moving into games, agent training, and robotics. Their serving is judged by throughput, which developers raise by adding GPUs per session. A session at the native frame rate of its video can still respond slowly, however, because the model applies a new action only at the boundary between the chunks that it generates. This paper characterizes the action-to-frame latency and throughput of four open models on NVIDIA H100 GPUs, from the kernels of one chunk to sessions driven by recorded user input. The chunk sets both metrics. A finer chunk shortens both the wait for a boundary and the render time, but lowers throughput, because its per-chunk overhead recurs more often. This trade-off matters because users change their actions faster than a released chunk size applies them. Added GPUs supply the throughput that a finer chunk spends, but they help different terms: a separate decoder GPU ma
+
+证据：primary；来源摘录，待原文核验。
+
+### [新一代AI模型发布：性能跃升与成本优化的双重突破 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hZ1N5V21mNkZvMHRhN0ZVbFFrSGJyZ2F1QzBSOE5mNzJZSWlhUnNya010Z3JUdlpHOXhUdzd0b2lIbVh1QTBHVGk1OE9DRGlOMHZFRFEzSThOc0U?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T04:46:12+00:00
+
+新一代AI模型发布：性能跃升与成本优化的双重突破 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新一代3T级开源模型发布：性能突破与多场景应用深度解析 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xSFVGUWtDb1hudGNFU0Vka3YwZ3RpaGpvNzc2dmxfeUVTREFjc0ZDZ2tYd0dKNzNvT2E2U05EUVhaM0RPcml0c2NzTEhwSVRmVmxjWWdvMThZV00?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T04:18:23+00:00
+
+新一代3T级开源模型发布：性能突破与多场景应用深度解析 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新一代代码大模型发布：百万级上下文与全链路开源实践 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Vejk3TktCNkZneGJxVzlOa2ZIUE5zeFl4eVFvVjZHMDFlZXZ5YnZmMEozTTV2OFB4MjdXbjJmUjA2djJGM0xUOVJXNzJFY1ZXdk9RRzJxOXU1eFU?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T04:06:37+00:00
+
+新一代代码大模型发布：百万级上下文与全链路开源实践 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Top BAAI Talent Launches Physical AI Startup Backed by GL Ventures & HSG - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KcUJ2ZzRXNy04bHE0Z2tmSnRpNUJOVHFpZ1I2Sk9qSDgyVzFLWWZ4d0FyRDhjSUx4a0tYYzd4dF9Pcm5nUDVQWXhQWGt4Q0wwZTF3?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T02:20:45+00:00
+
+Top BAAI Talent Launches Physical AI Startup Backed by GL Ventures & HSG 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [至简动力发布具身智能机器人iX，单机每小时最高分拣450件商品 - VR陀螺](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wS3h0cFBHbVJBX3Fpd2JndzZzX1VPa3EyM29WeTBSbUJ1b3gtT2drSTQ3ejNFdUxPM3ZWRndkWVV3XzdZLXhDRlg1UQ?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-16T02:18:27+00:00
+
+至简动力发布具身智能机器人iX，单机每小时最高分拣450件商品 VR陀螺
+
+证据：discovery；来源摘录，待原文核验。
+
+### [36Kr Exclusive | Ex-Head of BAAI Embodied Model Center Launches Physical AI Startup, Secures Financing Led by GL Ventures & HSG with Lighthouse Capital Participating - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvN2oxS0xzcTItVWJLQk9RYmFCUnphMGZ6aGNKbE1fd3d4VEllLUtkdk1OblFyMk9GQWwxblNmWlZWSkFwcmRPaFdNM2dXYmFENHRv?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T01:50:43+00:00
+
+36Kr Exclusive | Ex-Head of BAAI Embodied Model Center Launches Physical AI Startup, Secures Financing Led by GL Ventures & HSG with Lighthouse Capital Participating 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI发布Skydive 语音操控Mac响应提速17倍 - 亿邦动力](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFX1l6WHZWNkkyUHRwaXhfZTlNaVhVd0xtQ3Zja3R4bUhLem9BMXl0X3BuZDBGbHZEQTRmYWlINFZCMVV0TzhCQmJ3MkdfWkZORmpWUnhR?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T01:38:51+00:00
+
+OpenAI发布Skydive 语音操控Mac响应提速17倍 亿邦动力
+
+证据：discovery；来源摘录，待原文核验。
+
+### [火山引擎谭待：视频模型不存在价格战 - 蓝鲸财经](https://news.google.com/rss/articles/CBMiW0FVX3lxTE42ZmxOT1VqeW1WM0lYN2pKdE8zNXlWb2lCclR3aWIzSEh2M0puNjNCOWwzeWNpbFdnTlJrZVEyRk9aWi1XclhDNjMyWVk1VXNEcXo5N0NnTzQ4TXc?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T23:18:00+00:00
+
+火山引擎谭待：视频模型不存在价格战 蓝鲸财经
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators - The Detroit News](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWW5sdXh0TG5sRXJNRk1hMTd1em9mWTBBYkQ5Vlh4ZUtXSDQ2bzFCdTdyYTZfQkxiaFVFeGZFU01rVWwzU1JTdjZMT1g5Qi0wd0QxSmxPc3Q0dmVnMFZ1VDFtQk40OVh5U0UyOUtnd2ZOUk92d3J2VDlUX2lXVVpBdDVZczN3NGJ0M1pGYmRVZ1pvTUloWjZYTG5IY3AtVmJLNnJDYVNrY1RTQWlpQmlYS0JGb0dNaTdnSktoRHI4c1JNYzVqUkh2WmJ1OUdKNXRfM0RzTzljamlOQXo2VlNiekFSbnBRdTR3dVFYVzlkcDZpaFZwYU5zZXJ2NFI3QQ?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · US · 2026-12-15T22:33:37+00:00
+
+Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators The Detroit News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Improving Counterfactual Action Faithfulness for Surgical World Models](https://arxiv.org/abs/2612.25474v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T20:56:12+00:00
+
+SAFE (Surgical Action-Faithfulness Evaluation) benchmarks command response in surgical video world models and consequence accuracy where exact outcomes are known. Across five datasets, it combines same-frame command edits, tool/tissue tracks, and clinical judgments. Open models retain $50-98\\%$ of logged motion under stop commands. We propose SurgVerse, a method combining chunk-relative commands, replay pairs, and real failures. It improves stopping on all five datasets while leaving residual motion. Matched ablations show that failure data improves grasp/release responses, while replay pairs improve stopping, reach, and return. Thirty-nine blinded clinicians rate command following $1.57$ points higher than the fine-tuned baseline (1--5 scale). On appearance-transferred LapGym, replay pairs lower false success from $15.0\\%$ to $1.7\\%$ on five always-failing policies across two training seeds. In SurRoL, they improve tool tracking but predict success in $18/24$ fast grasps that all fail
+
+证据：primary；来源摘录，待原文核验。
+
+### [Nvidia releases an open Kumo model for tabular in-context learning - MLQ.ai](https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnZPU1RNVDNBNUxZNEtnaF9VeEcwOXR1d3RzcDJCbTg5TGJ0V3lVTndWSFZBcXh3Y1dtR3RfYWdmVk5QMHJRNTBicXNjUGFSQ3RldUpENGo0aFNhY0c0cktNS3NOM2lvVDlkY2M2dGNlbEtUN2dvZFhjREFsVDRlQUkzc3hrNllaQXluVW5kbVBJeENYaVVFU1BiNG54MUpZOWZtRw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T20:24:05+00:00
+
+Nvidia releases an open Kumo model for tabular in-context learning MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [匿名大模型Ox Alpha即将发布：技术溯源与能力猜想 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vV0k4WmV4azhYOTIwWG9pTVJGVFlYRUxFWFl0SDRQWU51bG5BYWVKYUZTOGxXWTlvN3pzeDQtNDgtY0ZmYUU0a29TQXl3dy1tR0lQN3V4blRsV0k?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-15T19:49:53+00:00
+
+匿名大模型Ox Alpha即将发布：技术溯源与能力猜想 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NVIDIA 发布用于语言引导表格预测的 Kumo-Labs TLP - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQTXZudVdOVzFUaTJocktPbmdGNjBMSmtqa2FWT2czR2Z0QmJVQXNTSzVkRnJ6enliRU5aWDNEMWR5ZGZPdF9RTmJSUTRrRV9uX25rVTQ0U0NvaUxlbDdaOEpQX2pDZGFLdjFMSFNLWXJ4TUFYQzMyY3dmRjFDX0ZGMnQ1dWJ1bXFfMi1pLUZxQ3FabFg0cXVCUTJB?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T18:16:03+00:00
+
+NVIDIA 发布用于语言引导表格预测的 Kumo-Labs TLP Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NVIDIA 发布 Nemotron 3.5 Decision，用于结构化智能体决策 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXVwSjFmUlB4YldlbUY5UEpOcm04aUVzZVN0bVg4SUZYQ0JPV3ZKTDRvWHpTNWN2OHMyYUc0SXlwNVduaTFEZ0xtTnBIZW1keWxiUDJGY2JNZzNDeVFLbDNublR2bnF5VmJaQnU4UkloZGlfWXNGZHBTSzh1V1VVLUNEc3FtQjkzOE5xMXpaM1p0X0EzTWdod1ZR?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T17:45:03+00:00
+
+NVIDIA 发布 Nemotron 3.5 Decision，用于结构化智能体决策 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LLM1.com Launches Free, Independent Leaderboard Ranking Large Language Models - Akron Beacon Journal](https://news.google.com/rss/articles/CBMizwFBVV95cUxOSXZjWUVmRjJSVkwyR3hxTy1HUVRFRzI4WEFNSXF2WVY5TC1GeEJiU05ab3hfUGRyS1N0T1Fsd0VDdFlNN3hDWDZzQkFBRG9XNG9RRHp2alpVYlRVSzFZSXA2a0lUcVQzTk1iOWZnczF6ZnBaRy1mblZNUWtVOXB3alUybWV0bUI5UDVuT3NockkzZ05tUTl5dHAwM1AzNkhOX2NFVUZVLXB0V0ZoWEhBOFVKVkRvSmttVktvRGdwMzFjWGxLR2tDbU1Gam1NbFk?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T16:03:26+00:00
+
+LLM1.com Launches Free, Independent Leaderboard Ranking Large Language Models Akron Beacon Journal
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sandflow 发布 Dust 9B：开源 AI 模型通过代码生成 3D 对象 - 3Druck.com](https://news.google.com/rss/articles/CBMiugJBVV95cUxOZGVVb2NJQ1BpcW9DbnAxUVZrVFpCX2VQZ3BOZ1RFN1RyaVJDcnhLNW1VazRWdlBpdF8xTm9aRVBzaGpKUkZOcTN6aFNTN3pLMUp1WnJfMHdwZ0d6bkpLZ1JnZm5XU0wybFNXUEZONG0yQzVOTGtfLVhBWkUtcjkyaHdJOHNpMUhiRFpuM3R2SUFidDBxZ082NU8zXzZDQTJuOVRHazFMSkNSM2l5TzdCbS1fYjZyY0VVOFowTG5naVYtMlMxcDNfQTVXanFaT1Y5Uk5aZG84RS1qWUQ2Z2dueGxSNWRJUDd6bzJWalZnZEJicUJEQ1BkMUNLcmdaM3U5SVN0VWFqSlpGYk5kdkdJcUpOMWpPRVBJRm5QMGxtU3RVOFZRTUhRRTdUT1RBWUxSNk9lYjk2WHUxZw?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T15:54:37+00:00
+
+Sandflow 发布 Dust 9B：开源 AI 模型通过代码生成 3D 对象 3Druck.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sandflow Releases Dust 9B: Open AI Model Generates 3D Objects as Code - 3Druck.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbzhnZF94b0JtVWE3RG02aG9abnV5QzFuSF9qWnQxVTBpQ3lmQTVvN0xLbzBQOHJmYThWZDBLeURWMW1hdVVpZ2dJWFVCNllLNThkVzZ2NUNhVnpRZzYtZG5NX2o0bEs5MVo2RVZ6dHJfYTM5eU95Si1sc2NFdm45eUpILUNXdGtNbFVoRWtUeERyT09OWlNCbkdnOGc2U0Zrc1FjenRXM184RWlrZmRFVnNYQmNEY1NfWUN6Yk1R?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T15:54:37+00:00
+
+Sandflow Releases Dust 9B: Open AI Model Generates 3D Objects as Code 3Druck.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新一代AI模型发布：通用人工智能时代的技术跃迁 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iZDhiZUszNERDRlJKVTFwNHNZdDlteGhjOUVfb1hmbG9KZWNCS3JZeDNUc2Rhbm84TXNKMnJNUC1ia2c0NkxDbTBYRzVadkVnUlZ0VloyZ2kzNXc?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T15:46:55+00:00
+
+新一代AI模型发布：通用人工智能时代的技术跃迁 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [In 2026, a Group of Musicians Launched Their Professional Careers Working for AI - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EV3lpVUoxb0RSY1FzUTc5aG1hZk1yQ0FQR09sWnU1SmFVQ0R2cHB2T205b0ZNSjkzdW5LQVpMLTFsSm1ZS1I4TVk0VXp2aDBIUXdR?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · US · 2026-12-15T12:34:54+00:00
+
+In 2026, a Group of Musicians Launched Their Professional Careers Working for AI 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新一代AI模型发布：性能跃升与成本优化如何重塑开发者生态 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Z3JDX0dMRm5DSTlQaVFQbEtkSWFLdDFoX3h5NzhPQlBKaHpTZUZmRC1IS0ZjbWxYTjRSZmxtdlpXMkNndVBPTlNwRkoycnNHX3MxWUdld0VpeW8?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T12:08:10+00:00
+
+新一代AI模型发布：性能跃升与成本优化如何重塑开发者生态 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kling 4.5 Preview发布，可灵AI主体已完成股改 - 三易生活](https://news.google.com/rss/articles/CBMiaEFVX3lxTE54bldfc2lFSDdHMUZoNUlBV3RNMXVvVWVlZlZXNmN1U3ZVNE5DYVFlUGhIQk1CalpFb2JBOWw3R0NFTTVBMWtoelJHZXRlTDU5WFpkZEFUNWIweHF6TzVQbWVGWmEzZkRE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T12:07:13+00:00
+
+Kling 4.5 Preview发布，可灵AI主体已完成股改 三易生活
+
+证据：discovery；来源摘录，待原文核验。
+
+### [爱诗科技PixVerse V7发布：AI视频商业化竞争逻辑生变 - https://zgeo.net/](https://news.google.com/rss/articles/CBMidEFVX3lxTE5zLU80MXBHZTIyVVVKcUE4Mzl4V1ljMngwWW9YZnBSalBkUlo2QzhJY0pETTNIUmpZd2lKUjYzTExKMWMxN2NvS3JHa2lpT2Q5QTk5Yl9rTldjUWJ5WS1kWjY5VVpaT0hFbFRVYzFtX2ZNOUwx?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T10:27:46+00:00
+
+爱诗科技PixVerse V7发布：AI视频商业化竞争逻辑生变 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Anthropic 将经济指数改为按月发布数据 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2hHanBrZGg4WW5nVjJkMm1FWHZZRHptQ3NVOGdPNmw5WGJGdVktYnM2WEpSaTJ5dGtfaXlXckRjYnJtUDAtNDFIalZYTi1QYjd0cUNfemJLRDNIZmxKNmp0WmhnUk11dU9IRUpNUERMS3cwMHdKYldkM1lsUi1kTTBJQUFlQ2pZeG5NTEVuS3E?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T10:16:03+00:00
+
+Anthropic 将经济指数改为按月发布数据 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI 发布模型生成的贝尔猜想证明 - Unite.AI](https://news.google.com/rss/articles/CBMijgFBVV95cUxQbTBadWZibzB1ZVcxTDRLV3FBZl9oM0Z0Ti05MTh6eGRMM0VvWmQySmdEWDBCcnE4Zk14UVBzelFpcXRLUkZaRGR2Ul96QnV3Yk0zVUVUTlJpWTAyeE1RYlhkT1dkdGdzZF9EZWtLakdFYm9fZV9pQzU3YXBIRzgxOUEwNHVDSUw5cDBPeE5n?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T09:23:04+00:00
+
+OpenAI 发布模型生成的贝尔猜想证明 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI 未发布模型声称已证明比尔猜想 - OrcaRouter](https://news.google.com/rss/articles/CBMiigFBVV95cUxNcUloUjlaaVpVbXFMa2ZLX3I5elpyektkb3JfeU1jdlYtRV95eVFXOWNYNkxzWG12dUNhYmVxZGZESWZKRkRiSjdCbzJLNmQwNmpJS2JyNDhNT2dOZTJBcXFpMld6RWhJWnRnVUFJbXdPWlNvMy0wVEs4V0RWZ2lVeUdtNEVJMDZQdUE?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T08:34:06+00:00
+
+OpenAI 未发布模型声称已证明比尔猜想 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sakana AI 发布开源编程智能体和 Fugu Max V2 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlZ2aW1PRXdFQVFMczZVU2UyNmtMR2Jmb2s0X1d6Y1YtODluWW1RRUpOUUxHQjBKc2JQejFsckt0YTZvUm5NS0lWcF8zS0JSMm5sWll1UkhkdmhYaktVUVZQVFhhWU5QNm5YSHc2RlZvM1BlSmVCNTVoMk5QVk1kd0phZXhhWG9NVTE3SF9vWF8?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T08:09:02+00:00
+
+Sakana AI 发布开源编程智能体和 Fugu Max V2 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LIVoice-Simul-4B：腾讯悄然发布 6B 同传模型 - OrcaRouter](https://news.google.com/rss/articles/CBMieEFVX3lxTE15MVY1NnNCWGFFUFVrZ2FOdTVpY0JWaDgza1JqSDQ0bVYtTzlET1hnM2tOSVVvRHdHZ3hTdjhiNDNUSFpZMGpraGIxd01uN2lHN3oyVzNTN2Z5ODh4bGVjdGhPZGN2QlpELS04dDRVV08xaEFSNlJ4Uw?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T06:48:54+00:00
+
+LIVoice-Simul-4B：腾讯悄然发布 6B 同传模型 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [PixVerse V7 Released by PixVerse Inc. – Redefining Competition Logic in the Video Generation Model Sector - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tM19HRjRIbDBHSE05TVhYaHY1bjByVFhqUmVqenVjZVZQU1M1T25JS2VBVnhHZjBKQUdzUGRFTUE2eHFhYVJvQ1dSSURfYzFlVW9z?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T05:44:27+00:00
+
+PixVerse V7 Released by PixVerse Inc. – Redefining Competition Logic in the Video Generation Model Sector 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI发布Skydive，电脑操控提速26倍，大厂具身算法负责人：OpenAI可能在2027年吃掉具身 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOF9CSUhYekU3OFZDdmVfSHlZOU9waVAzZ0tydHJra2RVaTBsSThwYVQ1QjB3cW5aRk5XRTVGc3dveHN0UktnRXh5M1JSUktmUzNLUWltRURXVjZWbmtvUVVDVWFOdE1Sc0QxWDVTc2xOeUlCcU1JamFBYWxNdEQ0YWxxSVJ1c0FE?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-15T04:46:32+00:00
+
+OpenAI发布Skydive，电脑操控提速26倍，大厂具身算法负责人：OpenAI可能在2027年吃掉具身 Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SenseNova 6.9 Flash Launches - remio](https://news.google.com/rss/articles/CBMid0FVX3lxTE5udGlVU2k2OGFPWFN0ZEtrMEFGLW5OZ2kxTllGVXl6VDFzVGlWSnRjMFd4TUIzbG93dzdxSDFvUTVnWEdnbk1mRHdaNWJuc1VKeWFvNVRIbVpIYVVNWHh0TFM2MWhoX05wRzdDV0ZYRnZPTkJmbDNZ?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T03:53:09+00:00
+
+SenseNova 6.9 Flash Launches remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Krea API Launch Brings Zero-Markup Model Access - remio](https://news.google.com/rss/articles/CBMigwFBVV95cUxPMVNFbTY4TzlPSnZSZnhKRWZQOXZRV2t6WFZLOUFPWWpBd3pIN0tmQTlmNEVjRUsyUTMzVjNSUUU5NHVoWWFyN2ZCR2lqYjJRaHhlN3U1SkdIZ3BFVkl3OHZnTUgxQTlPUmxJN2NpUllUMWZQc2FIQ1psSlR2RmxwLTk4NA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-15T03:52:39+00:00
+
+Krea API Launch Brings Zero-Markup Model Access remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DeepSeek V4.1-Flash-1214发布：RSI与国产算力进展 - zgeo.net](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9VU0FBdUczaDV1aHM0Y1FTYVRrazdhQVdFUVhSWGlXRTN4M09CaWZ0Y1VzX1RPSFNKb0dySnA2MUhYeHRCVlZwSHpxVmlnVTloR0dQUlhCLUw0OFZpa2dUOFdVUQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T03:50:24+00:00
+
+DeepSeek V4.1-Flash-1214发布：RSI与国产算力进展 zgeo.net
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Codex Computer Use on Mac: April Launch to Today - Fello AI](https://news.google.com/rss/articles/CBMicEFVX3lxTE9FV2V6Qm5OTXQ2U2JuVVc2dzM1YzZybWN6LVQ1MS03NWgzcEpjbEdITUZVYUI2Z2UxUmREcWtMSWlWSmw5bF84S19IZnhNSW41cFdpTjJYdlRzMng5OFJibS1OTlBHNGpicTdfSmxqTFA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-15T03:40:54+00:00
+
+Codex Computer Use on Mac: April Launch to Today Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [爱诗科技旗舰视频模型PixVerse V7发布：登顶Artificial Analysis双榜，支持最高60秒长镜头生成 - 新浪财经](https://news.google.com/rss/articles/CBMieEFVX3lxTE82RlVFQXhRclJ4ekduekFVV05hclQ2M0FXUWtOVXFCcDhrWmVrZ01NYllDQkktTGF2SmhtcFF0S1VZTjFhaEk2bGl6cTIydmEzeVVDU0NoMENjbVFMZ0dhazh6SU5VdWg1bVcxd2hQUzBSdUs1V1dTaQ?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · CN · 2026-12-15T03:37:49+00:00
+
+爱诗科技旗舰视频模型PixVerse V7发布：登顶Artificial Analysis双榜，支持最高60秒长镜头生成 新浪财经
+
+证据：discovery；来源摘录，待原文核验。
+
+### [爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜 - 雷峰网](https://news.google.com/rss/articles/CBMid0FVX3lxTE9sV3l4ZXBzekJYR3J3WXJ1WlhYZVdSdUxUMGdNSHFmOGRibW1CMGpuLWlxWVprbEUyVC1JQ280MlNHajJlRk1MUm1zUUN1SDA0M3FNc1hoUnBLVXVrX3pEYS1NZEpXUWRIWHZubmVwY2oyS3hKYVNn?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · CN · 2026-12-15T03:24:00+00:00
+
+爱诗科技发布新一代旗舰视频模型PixVerse V7，登顶Artificial Analysis双榜 雷峰网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [模思智能发布实时交互系统MOSS-Live 1.1，全双工指标领先GPT-Live - 智东西](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sZGltbVBwaVBaV08xYTh6SWdJS3JPbHRJanZ0ZTRFNmpSbWJIeGZhQUxQVzZLTlVqSnpHcTZtOG1kMm10UHVEZQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T01:49:18+00:00
+
+模思智能发布实时交互系统MOSS-Live 1.1，全双工指标领先GPT-Live 智东西
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjlETWRNd0otN1pwdzh6eGhWRHdJZHJtTDF4aFZESUppLTRRNmMxMjFFRkR3SzlCcjdILXVVVzJtTDRGSmZOLTlzcmU1alg4ZHRXSDdxb3RtQkVxR1NVZUFiZlFvS2drQ3poS0dlTXpkNnFaeElCekRFV2RwRFhRODIwZFRMMGhKUjVkdEZzWTRmZw?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-14T18:47:05+00:00
+
+ByteDance Seed Releases Seed3D 3.0 With Component-Level Refinement Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI Launches Skydive for Real-Time MacOS Control via ChatGPT - Blockchain News](https://news.google.com/rss/articles/CBMidkFVX3lxTFBmaWlTb1A3N25oaXhINVV4Z3FFVUVVejIyR3g1ZklUUDdva05GLTZvaGxrdm1nclIwa183ZEZmUW1XZThiZm0wWDllSk16bmlVQms0TTBsN25TTmhnaDc4OU9CSGMxNEJKaU5HOHRpVG9nN0JOd0E?oc=5)
+
+LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T18:47:00+00:00
+
+OpenAI Launches Skydive for Real-Time MacOS Control via ChatGPT Blockchain News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Midjourney V9 发布，新增 Thinking 模式、4K 放大和实时预览 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWNYd2lrUlZvSEgya2tRTE5GQm40cENQM0hGR3BCdkNibW9taUlESkhXOWF6OG5WRHdaUDVISFFsb0prSFlrVzR6OEFqUlM3SVBFSF9PYnN4b09tNGFLTW5rTWY0bHZNd19GMkNVUnI2bDBreW80RE9kQUhiMi14MWlDV2FFLWFkZ3JwWTE2Z3pkSEVQTlFTRU14aHlHRXh0akE?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-14T16:12:40+00:00
+
+Midjourney V9 发布，新增 Thinking 模式、4K 放大和实时预览 Pasquale Pillitteri
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators - Malay Mail](https://news.google.com/rss/articles/CBMijgJBVV95cUxQZ2V4ejduUThHY2paei02N2tQcmlNWUZvMnd5VjBGcTdDbUptQUNkbTV6d1ZuY3psRXlFX3B6S1h4UWRKaWhfM2tXV2VPX1M3SUg3ZUxWdHF2Sm43MTM4ZlVNTXlvdTM0dGx0dG5uMmhvdTJZc1ZfUVZmUDBMYzg3YVVENUlVSDFUaFJwNFNBRS1QTm9EbE5fUUJhRk1QazQyeC0tc2Zoa3JnWEFyYldRaE9oczk2c1N6ME51TVNnREhBTzJNclNScDBoV0NzQkVxMHdJeDFVa1Ayd0VUNlAzeFFkZWYxUExSN1FOVmRMTUhQdWtKd0o5YUVaN29BdVFjc2xCa0laNV8yMGRud2fSAZMCQVVfeXFMUDZKcVBLM1NCZzRaMnFraWRrS2lqMmNjazQ5dDU2UUJ6S0lSeHlGNEpVYVUtQVkwT0otaFZ0TDZsZEloYW4yQnFCZ3hQb0k4Y0pTVjVPVzlwSDZ3MEJicmtINjV2VUwyQ2dJWDFSNUlCRXJMa1UtSmVtWXgtRlptSVRFUmFxQXRGNm5vWUo0cmNYNFBPaUJvelJobmxGbW5iMGlTQ0lnakVCSG1GeDMzbHYwcGxVWk0yUTdxMzhhWGdLRmtRcV9FVE5iUF9wVVIxQW43bjVabllNSmVxR0RmY19QVDNfdzVCRWs0X1c4S0JuUjZvNEJCanVuc1Nrak9hM1BHUFNJOGVqY3ZiVHlOaldSa00?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-14T15:24:21+00:00
+
+Kling AI Launches Kling 4.5 Preview, Bringing 45-Second Video Generation and Cost-effective Draft Mode to Creators Malay Mail
+
+证据：discovery；来源摘录，待原文核验。
+
+### [爱诗科技发布最新模型PixVerse V7 ，视频模型的竞争逻辑变了 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9hVjFKaFlqUTN2dFNwWC1SUnFFTHJjakhnaFM0LUJ0ZFI2QXNIMWRNWmYwT2t2cWpyQ0F0dzROdWhwRjk1aVdBZm1XQ1Bwdw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T13:26:00+00:00
+
+爱诗科技发布最新模型PixVerse V7 ，视频模型的竞争逻辑变了 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DeepSeek 发布支持计算机操作的 V4.1-Flash-1214 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxQT2dydjZ6ck9MMVdNRlctbHB1akU2ZG1oQ0hJVjB5MlA0ckctd1dyQ29tamhFQzJpWi11blZDUll4WW5Hdlhmc1NCWWZsaV96czFpbXRpWFlwbnd0c0drYmdGMnFvbGc2UFE4aU5Eck5jNVNRT2REeDVWcHAycFdMVzAzb3hibmpKS2tyNEIyVGI?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · CN · 2026-12-14T13:17:04+00:00
+
+DeepSeek 发布支持计算机操作的 V4.1-Flash-1214 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [汇亘智能发布AI科研平台 打通科研调研与实验全链路 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uOXRfcXJtMy1iRm0wNXR0cGR5WlhzbWxjMTlaZVZ5bE9oemV5aUp4cEtJVVZsRmoycFk3NlRDcVBmYlhXTXpzX3hsZ1hUUUNzaEVR?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-14T11:20:00+00:00
+
+汇亘智能发布AI科研平台 打通科研调研与实验全链路 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布 Hy ASR 3.0：听清每一句、听懂话中意 - DoNews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WNFFIODZsNnh0dUVZMEJoM2hYcUUwU2dfZENFYTJ1VlRRM1o3SW53Um92WmVWWFI5Mnd4NkZLcmJCODZXOG1ZVF82SXd2dWVZVGVFc05BYlZ3QmJJcXc?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T11:18:17+00:00
+
+腾讯混元发布 Hy ASR 3.0：听清每一句、听懂话中意 DoNews
+
+证据：discovery；来源摘录，待原文核验。
+
+### [腾讯混元发布Hy ASR 3.0语音识别模型：全面支持9大方言、语境辨词与复杂场景，实现“听清每一句、听懂话中意” - SmartHey](https://news.google.com/rss/articles/CBMiXkFVX3lxTE42VUloRFhidXJTVnNrZTk5eG8xX1lPdTJTcl9mVngtX0RuaDZiMUIzZFNZRDZpRGlHWGVma2ltb1c3XzVDQS1GaEM4NkNpWjdZQUt1LXZGNDR3VG95eFE?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T11:18:00+00:00
+
+腾讯混元发布Hy ASR 3.0语音识别模型：全面支持9大方言、语境辨词与复杂场景，实现“听清每一句、听懂话中意” SmartHey
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tomorrow, Today Releases Interview With Mirror Particle Co-Founder Will Song on AI Built to Predict Human Behavior - Wisconsin Farmer](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMEhtNWF6dkYxdnZuLWNveWh3Z2ZBWU01NHh2cnNlUjFXcnd1SkR3cG9EYmVIbE5mVklfUmo2bm1RY0RUYl8yc19HNHhSTk9sc1pKUzBzRGlNcnZGMEoyc2RJbVc0eFRRci1vQ2tHV1JPSFJ3bm9jY0VFTGl4VEwtSE5xbU1sbGE4TkRXX1U5SmZ6M2JhR3pzcWdONVRlWFpuRVltcVYwUkRwNkNMX1ZMNnk1LTFVTVA1SVd3U0ZWekNVdnJmejlzd09TRS1saHcxVmIwT05IS1JHTzFwWVFBOExFeDNQNm5pNXhNR1JyNU8tVUZ4ZlNPYTRpbw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-14T06:58:42+00:00
+
+Tomorrow, Today Releases Interview With Mirror Particle Co-Founder Will Song on AI Built to Predict Human Behavior Wisconsin Farmer
+
+证据：discovery；来源摘录，待原文核验。
+
+### [从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统 - 新浪财经](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGx5SHZaMW45VEwtZFh1b3RnX0ZVSzZva01pUHhXU19GeTdXdFhaOTNBbXUzalNGXzFfYzRKVE1HellCYkZBenRtZVNvcnNtNk5ZWTlocFJvWE84T0g1bjVwNWdvMV9HMWFPMVdxSmU4MXU5YjREcG43THV2czRiN0R1ZFdDd0EzaXd0WVhR?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-14T06:41:00+00:00
+
+从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统 新浪财经
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Cloudflare Releases Infire AI Inference Engine Code, Has No Plans to Use It for New Models - Tech Times](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ09VWnhaVzU0a2FKeFVtWDBRRnBkQXJOUkxZV1NzVUxHSjNrU0c0VXdSZ2oweHhJNzBibGZtM3pJSnVLUFRVMEdRN2NjU3F1eGoxZTRIOUhYYjdKeDU4RjRIQ29TVnFZMEpsZTVuOWx5Q3o3U21YUHFjdVZjaHBnT1lDRV9zY3RSS1h5UWlCLVRKaXhONTFFSWF4OWhkZy05VHFDUTFhNXFNU29JZ2IzUFZ6dGhaQV9fel9raFJOMnlkZnJ5anBOeFV5anVXdkpCXzZV?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-14T06:40:45+00:00
+
+Cloudflare Releases Infire AI Inference Engine Code, Has No Plans to Use It for New Models Tech Times
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Canva Releases Its First In-House Image Model Craft - TechJuice](https://news.google.com/rss/articles/CBMigAFBVV95cUxNeERlQTJnNWV5VEdtRzk0cmJGd200SmhSN2RsLTdXdXBZZXlXZFZtc3loZ0lJSWNjYlMxUUMwNDBQaWp3eGJGbTdXZUZoTG1pd0l2b3VmR0pNZ1VIMldybzdkeVdUZEd2WlR2akZRSEQ2czF3eUwwWUdpQUpZZ1ZiVg?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-14T04:40:08+00:00
+
+Canva Releases Its First In-House Image Model Craft TechJuice
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SenseNova-Realita 发布：支持流式生成数字人 - remio](https://news.google.com/rss/articles/CBMiigFBVV95cUxOYllPcmduQW02ajZEUzQwLWQwWVRmZnFaaEtiQTY1S0JRRDVtRktRNjVSR0Vmb185a0YzczNNY1AwNmhCOVlmRl9MazJ2RWgySXNUeGhTazlrOXFpLUV4RU9VMDBJQzJDR0hvYXFlRF93MkVMeXZaWFdlZ1RDTWEzeFlVRkxQZzktcEE?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T02:30:16+00:00
+
+SenseNova-Realita 发布：支持流式生成数字人 remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI Physics Results: 642 Physicists Demand Open Release - explainx.ai](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcGFSS3JmaHExWkRsX205MVlwa1ViNUxLek4za2h1RmpwYWNncjVMUDRwVDJLc2daMERubFFac3UyQzhXd3g4YXZPM0htT1l0MHJWTGJSY2dUSUtaZTlKeXFPR3N1YURadkp2SDJGVEdtRmJNc0VsUnV6bEkwa3dHQVlFUU5kOU40MDN1VDlKSC04amRZRXgtTkM1YmxjUE02T1JMSkxuQzd1ZzA?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-13T00:00:00+00:00
+
+AI Physics Results: 642 Physicists Demand Open Release explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Molmo 3: Ai2 Releases 4B & 8B Open Models With 3D - shattered.io](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWx4WHV3SEhhMkJDRElxTFJURHVKbThyN1JscWExMUFsRXV6RHJtd3lLcVRSeDlxVUdLUWtXWFcxQWFkbHVvZmhtczFsdGh0aDgwWnZoU3pweDJIUkVOZ1ZmdzJ4aUNyYUdiS0I1WGlYRWpYaGVSdjBVOS13b0ltUjRMSWpnUVZTY25LazFlWk9vRmM?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-12T17:05:50+00:00
+
+Molmo 3: Ai2 Releases 4B & 8B Open Models With 3D shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [WeMM-Embedding-Omni Release Adds Audio Retrieval - remio](https://news.google.com/rss/articles/CBMif0FVX3lxTFBlZ2ZSaGRBSktLdHJKOXd0YW42SEJmZVZ2eUlvWjhEanozTGpjLS1nTVJ0UW1xRU42dHdUMGZkSjY0eEg3OWlBYk80VVp5dU9UVk9mR3ZPb0o3NExEUEhwdWdoRFdwOHNVRUVGNHJLYTVLUzBGb05NYnJoVGZ0NTQ?oc=5)
+
+Embedding / 重排 / AI 音乐 · 行业新闻检索 · embedding · US · 2026-12-12T14:46:18+00:00
+
+WeMM-Embedding-Omni Release Adds Audio Retrieval remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Allen Institute for AI releases Molmo 3, an open vision model with 3D spatial understanding - Crypto Briefing](https://news.google.com/rss/articles/CBMickFVX3lxTFBUMHl6bjNfUDVqc3B1dmFWbHExdlRWYTZYRzJHdE1kbzFXYjhhSmt2cjFvMDgtdGlWVEI4c1pSTGNMcWpGa2JiSjl3ZjlSZGIyY0pYdUtuTGhHMXBBYVZWcElBLVppeXdOdnBuYm9Va1NLUQ?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-12T12:50:20+00:00
+
+Allen Institute for AI releases Molmo 3, an open vision model with 3D spatial understanding Crypto Briefing
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-12T08:00:00+00:00
+
+Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI领域重大突破：新一代多模态模型发布及实践指南 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jRkk5V253RXM0N2JNb3ZDNmlyNTJJXzdTS0N1aWQtWEpWN0x6N0VTQ2NGcS16aUJlQ0pzYy1GNDJnc2paWDE0aXRxUmZ4Z1dzQm13cmpNVTRDZzA?oc=5)
+
+代码模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-12T05:18:45+00:00
+
+AI领域重大突破：新一代多模态模型发布及实践指南 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI发布GPT-6.3 Astra：增强代码、设计及语音处理能力 - 재경일보](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ga0R6cjBOZ1k4ZlpkYW12SmczM2MzYnZvZnU2TFlreWJXekc1SEg1UmhtcnF6ZVRkYm9mdTBJMnBCVVdiRGRzbEpNZTBoQjAzeHRCb2xzMXItcXRIcDlZN19R?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-12T04:00:15+00:00
+
+OpenAI发布GPT-6.3 Astra：增强代码、设计及语音处理能力 재경일보
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI发布GPT-6.3 Astra，首次原生理解音视频 - DoNews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MNThHY2hmdlJ1Mnd1Q183eWV4Qk1vSmlfM3ZiVzJ4MWQtcGg0dlY1SF9EcmFmUUtfek5xMEFSYURVRk9PY3E4RjRMZGlHcllicURaYTNKUHBDbnRBNmc?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-12T01:22:07+00:00
+
+OpenAI发布GPT-6.3 Astra，首次原生理解音视频 DoNews
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model - MarkTechPost](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1dvTDJsb2VTdzExcGlzbExGY3QtUTN0TzJoak11bjV4WFpRVzl5ZjBKek1CczJSNWtmczlEMnIyZGZwVmpTeXd6RzNIRl9zOXI2aC00RTh4SHNBU3A5UXdPWVpQbmJRLWtmT1Z1T3RJUlUxdW10OUxDY3VyNmNoZG5fcGlvV05mTDdWZ9IBjAFBVV95cUxOV1dvTDJsb2VTdzExcGlzbExGY3QtUTN0TzJoak11bjV4WFpRVzl5ZjBKek1CczJSNWtmczlEMnIyZGZwVmpTeXd6RzNIRl9zOXI2aC00RTh4SHNBU3A5UXdPWVpQbmJRLWtmT1Z1T3RJUlUxdW10OUxDY3VyNmNoZG5fcGlvV05mTDdWZw?oc=5)
+
+语音与音频理解 / AI 视频 · 行业新闻检索 · speech · US · 2026-12-12T00:56:45+00:00
+
+Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model MarkTechPost
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Thinking Machines Lab 发布供研究使用的助手训练前检查点 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQRnp2MWFPR2t1ZTl1M3hfek1WMXdSZmRBY0ZmVl9qNWZtczN0d3JiWi1xZWdmV1BWUjN6bk9SN1dtRTM4dVhxbWpfa3dOT016VTVPUGRaWWtKOXRpc25BdDJIZklhUFVuQWFWcUhzTXd2em1rbEQ3Yk9XX051M3JaTnpDLVh2M1JZSDYxeU9IbVVkcjBSeTQxdWZB?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-11T23:33:06+00:00
+
+Thinking Machines Lab 发布供研究使用的助手训练前检查点 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-7 发布日期：Sam Altman 的暗示究竟意味着什么 - OrcaRouter](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EUW0tOEd5T0lnbWFoWGNNR3RHdWRnRjFveVZ4VVdhN0o5QThuQzY1Zk9weEM4VHMxY28tcms3bXF4UG9BUy1tX1FwcUJmMnBDY0c0NkVUWUhkOTRXZUM0TWpOSXdlUQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-11T21:03:17+00:00
+
+GPT-7 发布日期：Sam Altman 的暗示究竟意味着什么 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tether USDt price: Tether releases QVAC TranscribePsy2 for offline speech recognition - ad-hoc-news.de](https://news.google.com/rss/articles/CBMi3wFBVV95cUxOenoxdU84dVNfOGJET1ItaXRNRnhFMkE1NmdpN1MtTlY2MWN3VUtPTmRQY21iQTMwT0xRbVFkLWZLYzR1WE9HZ2ZGQmtoZ0FkR2pROGhtcVFqWUs5SHFWVmRpVGp5TjdOWEVGYUJBc0FDWWlMS0lWajdHNHdYRFNHQjNTSWJGS0dsSU5HbTZSSGZDX2hPTHUtbHhrajdQSFdZaDNOQkJjYUl3UkFYWTJadUtBeTY2bDBndDEzbko2RFoyWHJvNGp1WHl0bC1PbGUyNG9ELWhXb1RaR1V3QWdz?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T17:42:34+00:00
+
+Tether USDt price: Tether releases QVAC TranscribePsy2 for offline speech recognition ad-hoc-news.de
+
+证据：discovery；来源摘录，待原文核验。
+
+### [星辰Xing4.1正式发布，低激活参数仍需多卡部署 - quasa.io](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWTJKcVdQYzZIOUlzS0REZkowaXFoai1WSGpNTlRjQjNZcnQzSzhzLUkxME1mdXZVYnJTU3FSZjF1LVlOT25nSW8wNGZqY0FWdDljSmhENXpTQzFxbFo1SnZ0Z1dNTjRUbExxNjROYW83c0lzR0dwbkVhZ1g0TGNwSmlJZFNKbGNKQ242T2VuemJxc2dfM0hqTVRreklzVFNP?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-11T12:26:00+00:00
+
+星辰Xing4.1正式发布，低激活参数仍需多卡部署 quasa.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta发布大脑感知解码器：fMRI驱动多模态生成，16/17项指标领先 - https://zgeo.net/](https://news.google.com/rss/articles/CBMie0FVX3lxTE91TVNxSlgyYmpwWDNjTkdheUZIZnZyRnREWUZoTV9QalQ0MjVvVllSamdOLUpna200aHJFeDJFUndBcWVFZHEwQWttMXp3NzBQR3hxMi14WUNXZlRPTTJpVmxBSGpQNDhWXzZmLWxLLWhjc1JlTHp2QUoxNA?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · llm · CN · 2026-12-11T10:23:50+00:00
+
+Meta发布大脑感知解码器：fMRI驱动多模态生成，16/17项指标领先 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hedra Launches Autonomous Post-Training, Inference Platform for Real-World AI - Business Post Nigeria](https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDFNeDlJS2sxOWFERjNDVDU1UHVDRm0tWmZCdVpxMFRpbHNtOFNtMmNHTnlxS1F5NWx6U3J4SFU0bC12bjZGci1SbGxYR2JTeXVOT1dTSUljQzRDa2gzd1I0dDN2YjBkN0RFV1JTc0ZpQi1sQzhaNGhtM2RGbV84M1NlY05TUmZrcXVZZy1GUWVTSnpyY2htWVdOdk0wNHNCQzBVbkh5TmVTRXQzU2hDcFJB?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-11T08:00:00+00:00
+
+Hedra Launches Autonomous Post-Training, Inference Platform for Real-World AI Business Post Nigeria
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tether AI releases two open voice models under Apache 2.0 license - Foro3D](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSTNjYWpOX3pWNi1KekI0NjdOZ1RCQXlYQS1VSkhwZkt0RXNkelZXTDE3UGdZQ0tOc3VqZjQwWXA3MHJRYVJZUGEydzFCZVkwaWl5ZTNkVldHaHprMmNhRy1UQ3dkSVpGOUsyV3VZS002RXpEcGRGcHJoUlJlZlowVEl5TkJXQzEwSG9oMnNFMzJ3Yk52UUlEV0RtZ01WaUJDeFpUT2JjbVVPWDNqc0g2Mg?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T08:00:00+00:00
+
+Tether AI releases two open voice models under Apache 2.0 license Foro3D
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kakao公司发布可在智能手机上看和听的轻量级端侧AI模型 - 매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1MWE1JQUNGbEl1cHU2Q1NwUXlvYUt0TVZSYXdFaTJpZ2FLaGJWeTJJRVFzSG9qXzJkZUJuVkhrcC00YUcxLUtaNThlNA?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T04:43:41+00:00
+
+Kakao公司发布可在智能手机上看和听的轻量级端侧AI模型 매일경제
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音 - DoNews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SkdHc0t3MDhCX3hMeE9sQ09hN1N1ckZwTGpJTHhLNzZlRDhxajBRWjRzLVdIdXRsODJKbDZJNUhHcGFhYnl3NENBei1fdHVmSHRHTTlaZmQyNUFHeFE?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T04:16:11+00:00
+
+谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音 DoNews
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌发布两款Gemini Transcribe语音转写模型：已集成于App可直接调用 - EXPREVIEW](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nWkdNdWo4VEJzek5VWUhVanVWX2FSMWxLamFEZ3RZY2JxR2tDaDBWM3BiOHA0MGdobEEzQkIxcVFwYUhZUklvUlZTOGcwUQ?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T02:04:47+00:00
+
+谷歌发布两款Gemini Transcribe语音转写模型：已集成于App可直接调用 EXPREVIEW
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tether Launches QVAC TranscribePsy2 for Offline Speech Recognition - www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BbHQybExwM2pmMmxnNEJYX3d5TVpwZWxCV0RoeEhGM3dqTXVNRkhKTExWWTZwS0xkLTBkaHhXRTE3bFMzcndyLXdaOUN2ckR1VlZMWWZNUmo2S3c?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T23:40:30+00:00
+
+Tether Launches QVAC TranscribePsy2 for Offline Speech Recognition www.tokenpost.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Black Forest Labs, maker of FLUX, releases FLUNG 8B, a language model that writes and revises 128 tokens at once - XenoSpectrum](https://news.google.com/rss/articles/CBMidEFVX3lxTFBDRGs4QmJzT2YtNGIxMFU5bG9xWFBBaTZ6ZXRQMnlaVkZHQUlJMFEwNUFLdUZnT25jQUVpZDlJRVhoZEZhREl0YWkwUU9meTFhS2hLZEVYaFhZZGg3T0R3Q2JGWXZKV3pPRjlBeVA2SHFOSWVz?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T21:48:52+00:00
+
+Black Forest Labs, maker of FLUX, releases FLUNG 8B, a language model that writes and revises 128 tokens at once XenoSpectrum
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Black Forest Labs launches Flung 8B for text generation - Brief IA](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVBqZkhRTlBKQTZuc0UwWnlFVmVPaWhSd2pLclBlQU9GYllyeXZHVVhZaUg2YnlMS2Uxd2tQcmpkMjNXa1VpNndhOHpPa2hPZ3NoN1ZpUTFpcGtzbmFPcUlSZkphaWZpbHRnb3R4dXIzU05NYmxJWVhqYnNrdEQ0YjRYRGxINDM2aUlVRENOTHhBZw?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T20:50:05+00:00
+
+Black Forest Labs launches Flung 8B for text generation Brief IA
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -656,75 +1744,19 @@ Gemini Transcribe 1：一次发布，两款转写模型 OrcaRouter
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Tether Releases Offline Speech Model for 25 Languages, Built on Nvidia’s Parakeet - unchainedcrypto.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWR1bGpjb3Jrd0Z1RmRzWGpUdko0anJfUzFVSWs2WTRrMkhWanlMUzNqcm44T21DT2xwOEc5eFRvaHBIR0p1aTgzLTQ4U1l1UlZib0hkZlJWMDFZLTgyc3pqUUtqU1dsU2xiU3Z0RlVfNjQ2cFZIZHdUQXNiOHZKWkxHZFVhWEdOMnZxenZPa0w3ZWJhTTV1SEtFUnAyZXFEVkFQRVZobmt2MXY5?oc=5)
+### [Tether Releases Offline Speech Model for 25 Languages, Built on Nvidia’s Parakeet - Yahoo Tech](https://news.google.com/rss/articles/CBMimgFBVV95cUxQdzV4WXpxWFg5UGVMa2dhS0pZcGFETWFlWnhjX3hqZlNSQ2l3NTNLN3kzRjVaaE0xem00bTBvM2NnV0VpdjF0M2FpMjJkWnhGLUtnTFo1dWxZVWRYY0NJMlVZanBmTFh6SVI2X0RyLV96MlI1UGh0dU1jMTI3SzV5eFMzNmE3bGFfeHpreGVpUFNIdE5JMHY1VG1B?oc=5)
 
 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T19:50:00+00:00
 
-Tether Releases Offline Speech Model for 25 Languages, Built on Nvidia’s Parakeet unchainedcrypto.com
+Tether Releases Offline Speech Model for 25 Languages, Built on Nvidia’s Parakeet Yahoo Tech
 
 证据：discovery；来源摘录，待原文核验。
 
-### [EPFL releases one AI model for translating between text, images and 3D - Superpower Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxPY2ZiUFQzNXlMejNaQ2tpa0lxYVBUNzZHdzlwZTlNLUpRcjEyb1ZyVTg3aE1ZU1FwbEZIVEE1ZkZWNHQzYVVGVmtaQXVnR3pJV0JySXBvcC0wVWM5emt0Nnl5eXJVWEZYWVdMaXA3VnhobHRUa2R2OERWSFJoWk1MbE1rbHRiZENKbVRCSTJxOXRZdVZVRlVfZ0kyOTZUeUktOC1IQl9n?oc=5)
+### [Google launches new Gemini audio models for real time and long form transcription - Crypto Briefing](https://news.google.com/rss/articles/CBMidEFVX3lxTFAzSFFUa0xJeWt2SlRVUy10amFZRG9jRm00NDM1N2t4V3czY3QxSzRGTEhnMmlmT3RQVWJab3VMai1JazBLQkZRWkppcDlXSVZzVlZrTmh5MmNjUGhoRkYzLW15ODZHa0hETm5CbEZpaTA0NlRa?oc=5)
 
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T19:48:04+00:00
+LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T18:24:07+00:00
 
-EPFL releases one AI model for translating between text, images and 3D Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Black Forest Labs releases Flung 8B, its first language model - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTE5RWmN6RVptdXVaaV9oVmdRTWVNUzFlZzNzNHI2VDBDUWV3TFV3LWtMWUNvU1REVm1HOVAwbDIyUFc4b05UZDFUeHRBemhMdkx2aUktVGc1VWM1amNzOHd3OXNRaHc5ZVY0UE90TFNadXNJTGJjYlU5WQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T19:46:14+00:00
-
-Black Forest Labs releases Flung 8B, its first language model Crypto Briefing
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique - The Decoder](https://news.google.com/rss/articles/CBMizAFBVV95cUxPVnU1OHVWTjdBNFVMcW1ITUg2ZDJIY0R2Mk8tVjE5S1FwTENoNTRtR1FibVpKNllna01LQkJaYldaT1NmLWMtSnlxTnpnbXRNOTRxbHRtaWpaSXFBVWlobTgwcFNhZGpvcTd2Q0pnT3N5Nk1uaUZmMk1SWksxM3lieTJJQ3RfRjloby05RTRvUk1nVlpJZE1ER1huNnViTXVZbzgtRHptWXBoRGZEbGllcGtvbjRiNGJmN0xIdG0xdHAzUG5vN0VjeHJhWk0?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T19:35:48+00:00
-
-Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique The Decoder
-
-证据：discovery；来源摘录，待原文核验。
-
-### [千问发布 Qwen-Audio-3.1，下调 Qwen-Audio 全线语音模型价格 - TradingView](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzMW4zUEN4NU9PY1g4bXBhX1dQOFpYOTZxZ1dPVFhKZWdtOUphUC1ENktlYXRhVjVGdWRxeWMzcDlsVUJqX1hOS2ZKQWZpSzJrcDJJM1VrNVlQdjNLOVBXR015UlA1QQ?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T18:46:55+00:00
-
-千问发布 Qwen-Audio-3.1，下调 Qwen-Audio 全线语音模型价格 TradingView
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Launches Gemini Transcribe Models for Real-World Audio - Blockchain News](https://news.google.com/rss/articles/CBMibEFVX3lxTE1IQ2JWS3JUTEFSYzlhb3dXU21QdElwemxIUWxtcFU1ZFBwS3QzQUxRMXNBMVhCQW13WXNyM3NKc29BSDJmRHN0TDVKNkY0U3hkZ2JjZ2xnYXFRcHB0OG9jUGtZRnlWRHFNcjhXXw?oc=5)
-
-LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T18:42:00+00:00
-
-Google Launches Gemini Transcribe Models for Real-World Audio Blockchain News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google releases Gemini transcription models for noisy calls and eight-hour recordings - Superpower Daily](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQXzlOSjdWbS0welBpM0JQeEJKeGNYMkN1OEhQT3JOR1Z5UWlyanZ3d0lyNTZsOG1mWC1jR0Vyb1lSbzJZbF9FN0drQVEtT0k1ZlBpU0RpanJDcVBfa2I5ek92NTdXdlJGMjUxaEV4blM3NUZnTWM5bVdmZUkwUzk4bzhqcFV3dUdaX2NpMXVZNE1yUjNYVEpaQVNVYjVxNWN3MkpMekRFNGlwSEZCd29pNUlJN3RBSWxsUXk4?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T17:39:11+00:00
-
-Google releases Gemini transcription models for noisy calls and eight-hour recordings Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wd0JWNXNkT3NmUy1UV09ldm1iSXY3dTllQ1o1ZFg5MFZPS1BRY3RCTUJLc05UYWJTb1R6VHhoT0NXM3hJQU5xLQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-10T17:36:25+00:00
-
-V4全系列模型上线后，DeepSeek Harness开发者预览版开放测试 财联社
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA Releases Halos SAFE Toolkit to Stress-Test Autonomous Vehicles - MLQ.ai](https://news.google.com/rss/articles/CBMilAFBVV95cUxQenJTejVKcDJ4b1BSTXFrU1RPQW5WdHB1X0VjdmptQkw0dTZpeS1CM21uRGhuREVJZVV5eWNJeUNpUkRDVWtvMUJFRjh4U1NRNVdSSk9xUHMzWkMwNmFjbENDdHZwTFNZUjZHSzBGVlNUekdtUXlPb21iVmYzN2lPNUFmak5yaVpjUnMzamhOS2x3Y3I5?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T17:15:00+00:00
-
-NVIDIA Releases Halos SAFE Toolkit to Stress-Test Autonomous Vehicles MLQ.ai
+Google launches new Gemini audio models for real time and long form transcription Crypto Briefing
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -736,27 +1768,11 @@ Ideogram 4.6 Dev 发布开放权重，一块 24 GB 显卡即可运行 Pasquale P
 
 证据：discovery；来源摘录，待原文核验。
 
-### [LlamaIndex 发布 OCRia-Nano-1.5，支持在 CPU 上解析文档 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2o1NUhac0ZIa3NGcjYwN0JzWk11eGtzdXVsaVdESnV2ZFZ1d3AtV1NsRElOTXFtY2YwUnZUTzJOd3NDQVNzaHhqYlVHZHVLcEstRlhwY2lvTFVhbVVxTURhWnJBZkRkaUt5OVp3VjQ3aTI5OEJaVk12dHNwNjZ5RHJTZ2pXYWVwdTlfSHZIakY?oc=5)
+### [LlamaIndex 发布 OCRia-nano-1.5，用于在 CPU 上解析文档 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ2o1NUhac0ZIa3NGcjYwN0JzWk11eGtzdXVsaVdESnV2ZFZ1d3AtV1NsRElOTXFtY2YwUnZUTzJOd3NDQVNzaHhqYlVHZHVLcEstRlhwY2lvTFVhbVVxTURhWnJBZkRkaUt5OVp3VjQ3aTI5OEJaVk12dHNwNjZ5RHJTZ2pXYWVwdTlfSHZIakY?oc=5)
 
 图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · CN · 2026-12-10T16:14:03+00:00
 
-LlamaIndex 发布 OCRia-Nano-1.5，支持在 CPU 上解析文档 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Alibaba's HappyWan Takes Aim at ByteDance With 45-Second AI Video and Cut-Rate Pricing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE51dFpuT0FwQ25iWkhIRkdDdWdiWWtjNHNNa2d0U1JXcnNXUW9DTmQwTmlkakhDMTY1QlpsU0xKWlliZkhXdWZ3LVJTM0tPZllYLVBMa0NGYXVBdVhTdnpWWDFWV0tubkJmZDhIWmI1LVo0ZWxyU2c?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T16:05:00+00:00
-
-Alibaba's HappyWan Takes Aim at ByteDance With 45-Second AI Video and Cut-Rate Pricing BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [大厂价格攻势压向AI视频模型 炫佳科技秦林：赛道不会走向赢者通吃 - 每日经济新闻](https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3REhnYVZSUTBlaUwyRi1MTXRGZEprV2xIRFd4UlY3Q3FDZVhRODhXeEZETDE4VnVLbmZBRHV6U1BRYVd6TWRkaGNkdjhOSWpxTnRtTFY0VEpKRUYtXzU4M05nbHFzQQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T15:59:00+00:00
-
-大厂价格攻势压向AI视频模型 炫佳科技秦林：赛道不会走向赢者通吃 每日经济新闻
+LlamaIndex 发布 OCRia-nano-1.5，用于在 CPU 上解析文档 Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -768,22 +1784,6 @@ Tether AI Research launches offline speech model for 25 European languages Trade
 
 证据：discovery；来源摘录，待原文核验。
 
-### [阿里千问发布Qwen-SVG：把画面、动画、字幕和声音写进同一份代码，暂未开源权重 - BlockBeats](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLa1ZJQUtwcmFIdHN1T20wT1hhN1M1czc3bjFPdTUxcXpOQXVYOHEySWh2cmo4aEpsRzNMMjU0M0lteTNaazNIbFZBSVJRc0JDZk80ZTJ3?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T14:09:58+00:00
-
-阿里千问发布Qwen-SVG：把画面、动画、字幕和声音写进同一份代码，暂未开源权重 BlockBeats
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Canva launches Cora AI to replace Canva AI 2.0, cutting operating costs by 95% - Tech Edition](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1NRN0V2SFctU1cxT2VsdGNvVmEzQzdjM3Y4eEk5ZWtseEFxY2c4ZUxzM2IwbzFza2RUaGZ1QncyRWdkTUJTaFBfSVM4Ti00U09KRWxnS0I5cGVNM2VjcC1WbzU0UzNSWGVvOW5fV0pLWXVIcElReEl3a1lUaTNaVmZJcHBrX1JKanV3ZzQ0WXhBWEluUC1RbGpWdjhiVkJhR2c?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T14:05:25+00:00
-
-Canva launches Cora AI to replace Canva AI 2.0, cutting operating costs by 95% Tech Edition
-
-证据：discovery；来源摘录，待原文核验。
-
 ### [Weight Space Labs releases AI trained on 50,000 other neural networks - Superpower Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxORXhIa1JETGFlMlh5RVFZdmloZGpxU3R6UEV6bFdBaG1INmpSVjhEb3YweUtybF9iOFUzbGczRzZvUGJwX2dnaF9KczB3TUZLckE5R0FjMDd4eDdxMzBJMDJWMTZjVUUxLWpvLTFLM3FsR0Y1VFpxU3pSd1hIT2lKbVRCSU40a2lTRzlRMWdrUnpZbmRwaEJ5MEpySzR2RENGR2tlNlVB?oc=5)
 
 LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T13:47:37+00:00
@@ -792,1865 +1792,4321 @@ Weight Space Labs releases AI trained on 50,000 other neural networks Superpower
 
 证据：discovery；来源摘录，待原文核验。
 
-### [中信建投证券联合火山引擎发布信谛听AI智数平台 共建证券行业数智化新标杆 - 新华网客户端](https://news.google.com/rss/articles/CBMimgFBVV95cUxPTHVoSVYzckF3Sm1tcm1IYjZrdzdwUWgyVXlKUi1LYmd6U0ZyQW9TR1J5VnBqQUR1ZHdpaFhYWGU4VGNqb1F6V2JMN1F2X184V0V1aWNoR3M3Y1VhZ3NzNWNUdF9XalZFSFdfZ2REOHBSaC16ZGtjLVk1aG5kcXVTQ05pUVlmVk0xYmtTRlViR2RPcWhUNjB1Z1Vn?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-10T11:42:35+00:00
-
-中信建投证券联合火山引擎发布信谛听AI智数平台 共建证券行业数智化新标杆 新华网客户端
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether releases two speech-recognition models for phones, laptops and GPUs - Superpower Daily](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYU9kX0V0SkQwbE4zaWFsZlRSeFZzMXFoSm9DYkZrbERXRGtIajgyVENYNVZSSkpRc2hwZlc2ekpCVnhzQXRGM3M1MmhUYVpwQ1FfRXNLRWY0QjUtcU1BZUNrVDdRVkF6ZVpoNDVnblJyQUVZZzU5bEtBMW5IbmhjZHpIalN0RnRWOHFramxycDBsa0d2TTVLelBoa0E2QmVJeWFsWFJMMFUxOTg?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T10:20:11+00:00
-
-Tether releases two speech-recognition models for phones, laptops and GPUs Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether AI Research 发布适用于手机和 GPU 的 TranscribePsy2 语音模型 - news.lavx.hu](https://news.google.com/rss/articles/CBMivgFBVV95cUxPd0lhbE1RU2tOd0NZOUtVLXFUVlh3WmJqMTE4aGVWNU1DeG10eXVNTm44QXhtQ3kwUXlzOVkyc3k5QlZxWEtOY2FMUWRjZlVEbWZ3ckJlRzNpV2o5X0JpZXp5V1o4QWlUSU5GMnpjQU5zMjQxa3UwWElUbER2RjhndlNqVnlGTEZLelhNMm5fRFpFR1lxelkwenJOWEY3aUNPNV9ibjdhU2tZRTVkeVhoRGJ3RTB0WkZoRERSWDV3?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T09:58:36+00:00
-
-Tether AI Research 发布适用于手机和 GPU 的 TranscribePsy2 语音模型 news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether AI Research releases TranscribePsy2 speech models for phones and GPUs - news.lavx.hu](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS2ZYOGV2dE9ydXYyY3ZiU0RhUHRmd2VHQVY0eERHMDRsalBpV1l0cENaMHB5ejJvRlBpZlJlQ2VhaHpMbjZpbEllanBQbFZJZmFSU3l1N25YYWJxcGhRSjY5QkZjMDFIR0FYZnNZZDR3Rlc1SGFFQm1lZjVYLVVyZTdmYTUzMXktTHVsbUlWRVRoTm0wbXIzc0kwVkVqcXFWdzJMUDN5YUI?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T09:58:36+00:00
-
-Tether AI Research releases TranscribePsy2 speech models for phones and GPUs news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether AI Research 发布两款适用于手机和 GPU 的语音模型 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxQcWtmQVBtODZqX3FWVVk2SlM1aF9tTWZBdVRaSGpqbzlfZ1lYRXZ6dUVaaTc2dzQtMXpVNXJ4VlM4YXBDREtnemdBeWJBVi1IUHkycm1ZbTgzZFBCYTV1QVE2NW5wYWdPZDYwWmhvR3R6eFczSERiQlVlTmxQX1RkUWxiSjY4eFNlay13OElYWS1SdkhkNVlmLQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T09:40:04+00:00
-
-Tether AI Research 发布两款适用于手机和 GPU 的语音模型 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether AI Research Releases Two Speech Models for Phones and GPUs - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXBpekoxTnE3dVlpdENEVnlwczJNTGZ2Z0ZqeWI0ZmlDZVhsR0JwUzZ0RWZiem0yd3lMdUxaN3JQZ0cwRHh5dS1md2w5OC05OHQ1VU1DWHZYQ2ZQbkFDTFYzb3BWUk5BdWd3elVwY0xlOTJXZmxTY2RjRHFKdE1JemV1c1F0bU43bHlBSXA2OEw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T09:40:04+00:00
-
-Tether AI Research Releases Two Speech Models for Phones and GPUs Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ByteDance's Volcano Engine Denies "Either-Or" Pressure on Customers: No Seedance 3.0 First-Launch Rights, No Discount Plans - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9pZ0pwS0dmSVh0a3FVamtPOEllbmdwRFR0X3phdE1kUlhPQlhKaXA4Sk1RVFBmdmRsV2l1VC1yRVUzUjY4YjE2TVUwQ1VCZ0p5SzM4d2ZuTVF3b1NVSU5SS282Ykg2T0VJb3hNbUNwdmxYYmRZMHc?oc=5)
-
-图像生成与编辑 / AI 视频 · 行业新闻检索 · image · US · 2026-12-10T09:15:00+00:00
-
-ByteDance's Volcano Engine Denies "Either-Or" Pressure on Customers: No Seedance 3.0 First-Launch Rights, No Discount Plans BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Black Forest Labs releases AI video model that combines image, video and audio references - Superpower Daily](https://news.google.com/rss/articles/CBMivwFBVV95cUxPNnFKWDc1aXgxTVZpOEhxRWJQSHpKOWQ0QXd1dWNwVUZHRWpuYkJzSUdzZXQ0SEtIODVOMmtKNUZWcHlQbXE4OVVQNEdoVXZJcl96ZzZ4dGhkaFUzZHc0S2kwZ3FDYTFHRnhTOXJuODU4LWRoS0FBay1QVnUzS1JHWGJ1RVptV0ROdnVyV1FmT3NOQlVoSC0zX0ViRGMzb29nSUhiUGJSeV9ZUDZWX01ob3RlaVlzMGFMZ3FyeUN6UQ?oc=5)
-
-图像生成与编辑 / AI 音乐 · 行业新闻检索 · image · US · 2026-12-10T09:04:16+00:00
-
-Black Forest Labs releases AI video model that combines image, video and audio references Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Midjourney V9 图像模型发布：边输入边出图、能思考 - DoNews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Pd1l6d1RlSnNFZGxISkVvU1puWFZYbUVjZjU4bWNqYTJLZEVqdzdmRzJlUEhFLW9jdXNITzM5eFc1SmxRQVR2eTE2dENhamFxQzl4Q3ZreXBLajlURVE?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T08:02:37+00:00
-
-Midjourney V9 图像模型发布：边输入边出图、能思考 DoNews
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Midjourney正式发布V9模型：支持实时预览、4K放大与文字生成，全面升级图像理解与一致性能力 - SmartHey](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKNHZGZTIwclIwYzc4RGpwaldwc3NMSWFoallrMUpKaFpiaFpCQU5POWR3eVVNMGxJSF90Mld0VnJhWWlDejZkRW02UlBRblRtai1oelM3ZmozU1c0bmc?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T08:02:00+00:00
-
-Midjourney正式发布V9模型：支持实时预览、4K放大与文字生成，全面升级图像理解与一致性能力 SmartHey
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Midjourney发布V9图像模型：支持边输入边出图 新增“思考模式” - cnBeta.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jY3NUUXlSVUJOSHJyeHNKR3VidWQzQ0dXWndrTWxreWVmdzF1VFdTaXZ3LUtDRllTU2pxNHU2ZmNkeXM0QkxyMkJyUTBMYlRSNW9xMFR1ano5Nl9jcHc1TA?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T07:10:00+00:00
-
-Midjourney发布V9图像模型：支持边输入边出图 新增“思考模式” cnBeta.COM
-
-证据：discovery；来源摘录，待原文核验。
-
-### [旗舰AI模型发布引发技术争议：代码生成能力成核心分歧点 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYVGxqdndybnpGYmJWX2RFWkVaNHI0V0xLdEpiN2NKRktyN001WDZGeVZ6d1FOV2xZMEN3Qi1KbG1XcWdCRmJzaE5Vb1hWUGR0cHpvVUxqblpjOG8?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-10T05:50:54+00:00
-
-旗舰AI模型发布引发技术争议：代码生成能力成核心分歧点 Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [新一代AI大模型发布：聚焦专业场景的“长程任务”处理能力 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HbzUyQkQ4REFFR2dJVVVDZGdqQ0pObzJ0Zk9SMUJkX29MYXdBQVRFVDFPaUhWeThBcUlxUEdZT21Dc3M3NHVfN0ZTVG5VaTFQZ2p2SjRlUDdadw?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-10T05:45:38+00:00
-
-新一代AI大模型发布：聚焦专业场景的“长程任务”处理能力 Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Midjourney V9 图像模型发布：边输入边出图、能思考，还有 4K 放大工具 - 17173](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ycmVwZjhOWnFKbHdDS1ZNZHF2VEhCeEF5RjBCMlNCWDVDeWZXR2RUSWc0dlQwNTRxcF9EQWtwVi1NcXRmSDN6b1duNm5tSzNTb0lVUWhIRFBZemtqU0VSdnhoNVU?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T05:33:34+00:00
-
-Midjourney V9 图像模型发布：边输入边出图、能思考，还有 4K 放大工具 17173
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ideogram 4.6 Dev, a locally executable image generation AI, has been released, boasting advanced image editing capabilities and test results that surpass Nano Banana 3. - GIGAZINE](https://news.google.com/rss/articles/CBMia0FVX3lxTE5DcmswZ3dmMWFtakZNTWpQb0ZTdlhVODA2Rk9LMEl3SlpOM0lfeFE3ak1nWmpQWHNUeGdqSmMzcXkyVmdVYVlvWTNmdTZiX05Gd045N2hic21jNE5yc0lWeVRpelk3SW83S3hz?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T03:08:00+00:00
-
-Ideogram 4.6 Dev, a locally executable image generation AI, has been released, boasting advanced image editing capabilities and test results that surpass Nano Banana 3. GIGAZINE
-
-证据：discovery；来源摘录，待原文核验。
-
-### [新一代多模态大模型发布：技术突破与行业应用潜力解析 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kdUNkUkVKQjJxUkFqYjlCazJoYzlDRkdqSFBnZ3ZacjktLVpHZHF3YTBZV2JVR3BfRlpIcnowRmNiTTlPMFAtenNpWUdyOEk0Rk0xUDVmdV9iOEE?oc=5)
-
-代码模型 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-10T02:43:54+00:00
-
-新一代多模态大模型发布：技术突破与行业应用潜力解析 Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [FLUX 3.1 Video, an AI-powered video generation tool, has been released, achieving world-leading performance in generating videos from multiple sources. - GIGAZINE](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fb21UY2hxWndBZ0J4WDQxSy1WeEdQdHVsdGRzTnlIV1JKTjhMUmIzRkE5U3phTDhQdWFxYlhGNm1UVU9CZkNob3B6ZUVSakZVa3ZvY283ZEpwXzRQdzdZZUIwWk5Yb0U?oc=5)
-
-图像生成与编辑 / AI 视频 · 行业新闻检索 · image · US · 2026-12-10T02:10:00+00:00
-
-FLUX 3.1 Video, an AI-powered video generation tool, has been released, achieving world-leading performance in generating videos from multiple sources. GIGAZINE
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布 Nano Banana 3，AI 生成图片支持独立图层编辑 - 白鲸出海](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VLU9QaV9yV3o3QzhIbHBOSHVxQ1B0ZEtFdGkyd2l3UEo0Z3BoNzB4ZWJaTDlVbml1ME5FX3h1RGpBX2hBZkRlUVZVYnV4dGtpQmM3eDdBSi0?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T02:01:00+00:00
-
-谷歌发布 Nano Banana 3，AI 生成图片支持独立图层编辑 白鲸出海
-
-证据：discovery；来源摘录，待原文核验。
-
-### [IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar - www.pib.gov.in](https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmxtUnJRRWRlVXpmczdWVERGdDhsT2RQX3FDd0dRdEV0MU9XRjZvdzdvSDZNSVdFWm9Ic2ZzbFZXc3pyeUlabk1HOVVHS3plUHd6UUdOZWs5Tm15d3RSU0JMS2NnNXJKeFMxeDgzMnBrWHV0T1htU3drR0h5YnNqWGV3?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T23:49:33+00:00
-
-IndiaAI Mission Released Indigenous Foundation Models EKA-1 by Soket and Dhīr 2B & Dhīr 5B by ZenteiQ Under the IndiaAI Innovation Centre Pillar www.pib.gov.in
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model - MarkTechPost](https://news.google.com/rss/articles/CBMilwFBVV95cUxNUWkxMkswb044dDZfUE4xOXpfcWFnN1VrbE9Nb1RMcEtRTVpHNU5HWC1hdTF0YmdzU1owTDVEM1NHWFBvNW9Jbm5Obm9VOE1kUF9Ea2RCSEZkZG5UQTZpb29qYTJ0WWk0TkFKNFM2aVVHT0xYWm1sQjVURGFkM084eVdyM1JPZ0dCcmdGWldCeE5QTUp5TlBz0gGXAUFVX3lxTE1RaTEySzBvTjh0Nl9QTjE5el9xYWc3VWtsT01vVExwS1FNWkc1TkdYLWF1MXRiZ3NTWjBMNUQzU0dYUG81b0lubk5ub1U4TWRQX0RrZEJIRmRkblRBNmlvb2phMnRZaTROQUo0UzZpVUdPTFhabWxCNVREYWQzTzh5V3IzUk9nR0JyZ0ZaV0J4TlBNSnlOUHM?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-09T23:43:06+00:00
-
-Cohere Releases Transcribe 2.0 and a 450M Nano Speech Recognition Model MarkTechPost
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google DeepMind launches Nano Banana 3, an editing-first image model that splits flat images into editable layers and outputs SVG - news.lavx.hu](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOYlhBci1EOWswZWhDZTRHYjZLdGRhSEYyZzZBRC1DbmtDRVZ6aks2TmxBc3BSV2ZqU19OcFlIWGdaYnRENzYwTVc2MHZzcl9uS2FDT1owTkI5SWhNZWQ5ek9JRGFyb3YtWld1R3B5dnd6RGtSaUtVLWlTOTVQM2NtajBKRGNSV040TXBxckZtUjdvQ2s5azRaNGRQQTZ2T01OaUZYUy1yQkVHTGtaTUx1MXZRbms3M1V1VjNQZGk5Y2E2bW5hV1JUakJ5QXVEeVYtY0RBWHdQLTg4el80a2ktMXlLMHZMYUk2a2EydmRB?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T21:50:50+00:00
-
-Google DeepMind launches Nano Banana 3, an editing-first image model that splits flat images into editable layers and outputs SVG news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [中国信通院发布大模型评测榜单，MiniMax M4跻身前十 - Dosya Haber](https://news.google.com/rss/articles/CBMib0FVX3lxTE9rem5WWmk2NndjOHk0VW0xLTlPTVNHQmlVVEx1b0p4WWJtdWRFTUFxaHdYS080OG1POUlRNjBmaWdGRHlyMWxqRmdYTzYtZjctWERTUTZsd1dXYjVPM193aXNrRi1PRE5hZ1Y3OUNwdw?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T21:14:00+00:00
-
-中国信通院发布大模型评测榜单，MiniMax M4跻身前十 Dosya Haber
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Weight Space Labs Releases Theta, a Foundation Model That Learns AI "Weights" Themselves, Taking On Development Efficiency With 50,000 Models - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBFZ0ZveTk1Ri1EQmw4YUZFd2lQZHhLSE5FRzFkdXRjVXlEdVB0MS1hR3RiR0VvYnR6U0JtRU1oSEZVbHVjQmJjS0FjT3NIUFhhYU9BT1RYSHVTd1JadEN6dUVnNDh4Tmd5MkQwNzhvX0x2V19ITlE?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-09T20:35:00+00:00
-
-Weight Space Labs Releases Theta, a Foundation Model That Learns AI "Weights" Themselves, Taking On Development Efficiency With 50,000 Models BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [World Mechanics launches with a $30M a16z-led pre-seed for physical-world AI - MLQ.ai](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2lLUGUtR3BzYUVRelN6VURMX0x3NG52TlJud3ZpQ3pvS0QzUmVOSlhnZ0JJQUVTVHc1bnVNeUYyLXFnbndJeGcwY09NWnRlVTBjUXhNSmxRU0VlZHpacTJuTnB5U2YwYmpzdERBOFdkcWRlOEl1Y2xyNTVmOVNud0FKNDVfN2dYQ1BuNFdTYTFLbkxXZVNhWlNRWGhTZGlFbi02OWstU0V4dkU?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T19:22:08+00:00
-
-World Mechanics launches with a $30M a16z-led pre-seed for physical-world AI MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布 - 光通信Pro](https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zSmVQcUZ2QmRsVDNGV1dtemNzMVpYaldJbVRHYjZSM3BXcmd3V3o4REpFcVVsRVdsRnNuTmhmdV8wV25EbElna1VoZTdockt5NjZFdHR2WQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-09T15:44:31+00:00
-
-罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布 光通信Pro
-
-证据：discovery；来源摘录，待原文核验。
-
-### [VN Launches Payments Initiative for Studios Whose Creative Styles Are Requested by Users, Inviting Them to Set the Terms - Yahoo Finance](https://news.google.com/rss/articles/CBMipgFBVV95cUxOZExyVk9WNzlKYkpfUzdIU3AxVXlTQjJsNEZ4N05aTkY4U0RkblB0X3QtTzZDSkFJNTlDRlBoU0VNU2VxQmtGR0dhYnZ2T2M5cm5DS3ZPYjVyVE1yNWxTY2RDdzVIMTBxdzEyU3BxSnJ1dGFFYmY0RG1EM0dDTlJDd21kaWtKT2QwODVJXy1jUHl0amt6ZDd4LW1NZmJiX09SMzFwV3dn?oc=5)
-
-AI 音乐 / AI 视频 · 行业新闻检索 · video · US · 2026-12-09T15:12:00+00:00
-
-VN Launches Payments Initiative for Studios Whose Creative Styles Are Requested by Users, Inviting Them to Set the Terms Yahoo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Nano Banana 3 release: Prompts to turn your image into revolutionary shot - The News International](https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHgteVl5REVieHF1NnhDR2pHc3FybkVlZ29IRExMbmJ0M05hU2R4NXZRLVVnazZncEdBYkRPYjhKOVBjbXVKRDA2dzl2b3hCSW93eGJZdTJtWGF0TWREYTJxMUNDSEgzSTk3d09kN1ViZGduWEQ4Z196SDhCcHpwWnNHUXZmUXNVeEQtT1ZhODNZa2FNM3hyZC1heno5ZDJDLVdsNFFuMVc3Y1dyVkpxOTJ0RUhteDhMY3Q5dkZR0gG6AUFVX3lxTE1kV0lWX1Q1RzdzcDB5RXkyVW9zeFRwVnoxaUdoM1BWUDhhRE4yc3l1OEVXMmdTTzNFM016d0VIb2I5QWY5Ull2SjM1N0hkR1lsZWRmcE4zVFcyTnVqNFVDZ2R4Zm5kVEpXTDNLMlotZHNDaTE4bVBnWmdCck5NeWpBMHZKSC14MHFPV05neGdSYTg3d2dfWEttdE00RlY5RlQyWlN2SHRRSzhNSlpuZlRfOFZuMmE0VFE0Zw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T13:54:00+00:00
-
-Google Nano Banana 3 release: Prompts to turn your image into revolutionary shot The News International
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Magenta RealTime 3 发布，能与你一同演奏的谷歌 AI - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSDdBa0ZJTHpiMXFjSGVScEFiWF9VWVd4ci1fQXNlV2pQMUV5SXFWSFFMQ2hobFpJVlRaZnhKNHgzeF9feDNVb29leFBlUmw5R04zWURXZGZIUUdnQmVLd3pjMHFfNGR1N2xuOFk5bDF3ZXlCLWplUjRSejVwVWR0dV9EN25lS3NCQl9TeEFZcw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T13:48:41+00:00
-
-Magenta RealTime 3 发布，能与你一同演奏的谷歌 AI Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DAGR-WAM: Delayed Action-Gradient Release for World Action Models](https://arxiv.org/abs/2612.14879v1)
-
-图像生成与编辑 / AI 视频 · arXiv 视频生成 · 2026-12-09T12:22:25+00:00
-
-World Action Models (WAMs) build on strong video generators or image editing backbones to condition an action policy network, in a joint training with two different objectives. The visual backbone aims to reconstruct the future video frames, whereas the action policy aims to regress the actions that occur between the current and the next observations. While the action policy network gets updated through the action loss alone, the backbone receives gradient updates from both the visual and action losses. In this paper, we argue that conflating these two signals to update the backbone early in training causes a considerable damage to it; which persistently affects the training of the network. To alleviate this issue, we propose a training recipe based on Delayed Action-Gradient Release (DAGR), consisting of blocking the gradient of the action loss to reach the backbone for a sufficiently large number of training iterations, followed by a full release to continue the training. This approa
-
-证据：primary；来源摘录，待原文核验。
-
-### [谷歌发布新款AI图像生成模型，最高支持8K输出 - 新浪网](https://news.google.com/rss/articles/CBMickFVX3lxTE4yMWw4WGZpM2xfc3o4Uzk3eGdLV3AtdFJ1SU1LbHBYZXFFQ0pHQ0QzbEEycWtSQnBIYy1QT01mVlQ2el8xeG40dDRZWFlZU3oweTRtbTNFR0l6d0JQSG9fN0dHZXdrZ2VCM1JIUXV0U0tDUQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T12:05:44+00:00
-
-谷歌发布新款AI图像生成模型，最高支持8K输出 新浪网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3，Adobe等创作工具陆续接入 - 茉莉花新闻网](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9VVHcycmVKTi1KUEJsQjJVNDl2aFl6MWVJOU5RNFRjU1g0VHNxU2U5b3V1X09aS2tEbEkwc2RsUzdmYm5zUkVJ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T11:35:42+00:00
-
-谷歌发布Nano Banana 3，Adobe等创作工具陆续接入 茉莉花新闻网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列 - 央广财经](https://news.google.com/rss/articles/CBMib0FVX3lxTE8ydWRuc1FyNE5WTkU4cmlHMi1RVGF0RERMSG1Nb3NhS2YyNjYtM1c1WmZfNDdQNld0MFhVVjlnZWtoNVFrcmEzX1drN2dId2h1djJhVk0tUllpUjhqNzVXcGltaXFpMnBKazBIaHdVUQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-09T10:21:08+00:00
-
-中国信通院发布12月大模型基准测试结果 MiniMax M4等位列国产大模型前列 央广财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Türkiye to launch BILGE, its domestic open source AI model family | Daily Sabah - Daily Sabah](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNTh4TjNnYVBUTHQ5bXVZY0JxZm1BVUhkQWk0S2ZIOGY0WWFHbVludWNOWnZKSzd2Z3B1TnFDRlhHZVRvcjJaTk5rclVyVWVlNVRqUmY2aHp5aVRDVzcwLUU3dUxseERtLWUtUEZrMC1ENk5JVm5OVDJhaVlWcFR1VGdyOV9mNnk3VkJPQlZvUU5HMlZkRTZPT3FYSk9Ja3VtRjhpekRTTGvSAa4BQVVfeXFMTnBxcnpzUURWUjVhVUdkeTNtMjZrMVpWTE9RcThXUzhUT2pjNWprX3p3OGtFX2lGOVFocHpoTU1OQVF5Mm95LWE3a0pJLVRRbk5tRjJiQUFWai1OMzRGVEtyeVlTdHJwSUZHMndhZGRUcm51VXFSMmFLbkVSN1VTMG1GNUdGOEFJV0pDRHhKRmJQNXVtRHdJVldpT3pXY3hud2IydmNPZlJmT2k0Qy13?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T10:12:00+00:00
-
-Türkiye to launch BILGE, its domestic open source AI model family | Daily Sabah Daily Sabah
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AMD-owned World Labs to Release World Model 'Atlas' for Free in Early 2027; Technical Report on 14-Billion-Parameter Model Also Published - finance.biggo.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE1Lbm1RYzZTYzhJLXJiTmNpVU1oUUJfemdONzNBLWRmZ1dpOWFEMXlRcWotTUdIS09xV28xZTEwQzBWY1JvaklicW5mNnMyemppaUhSSmdMLUtHTmFCWml3Wlg1LWMzaWxOcFAzMGZ0OWdUZm9FX0E?oc=5)
-
-LLM 大语言模型 / 世界模型 · 行业新闻检索 · llm · US · 2026-12-09T09:05:00+00:00
-
-AMD-owned World Labs to Release World Model 'Atlas' for Free in Early 2027; Technical Report on 14-Billion-Parameter Model Also Published finance.biggo.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3，最强图像模型，剑指 Photoshop - 新浪财经](https://news.google.com/rss/articles/CBMidkFVX3lxTE82eFlteFFCa0ZwS0REbTB1cGhFMEJ4TExSeWs2SXpaS29WU25sMk9TV01CdnFGSGtQUWxjS28wQ2xHTlpyMnN0c3lUQ0NWeE1nRkpTNTlkYV9ESzh6T2RTdW5lN3EyNUFvMU1LN3VDMXdtcF96aFE?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T08:06:00+00:00
-
-谷歌发布Nano Banana 3，最强图像模型，剑指 Photoshop 新浪财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3图像生成编辑模型 支持8K等功能 - 微博](https://news.google.com/rss/articles/CBMib0FVX3lxTFAzTkM5N21QSVNhQjloNmd2N2Z3dHB6R1pidDJpbmVZd1hqbHRRbXZha1dDOEVxaW5sal9vZm8xM3NUZVZMSW9fOXdDQXl1akVMenV3TFotcVJCSFdIUy05UDZzN2NoaUFyMzRKNDVWVQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T06:11:54+00:00
-
-谷歌发布Nano Banana 3图像生成编辑模型 支持8K等功能 微博
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3：支持图层编辑、透明背景与8K输出 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXZyMXNvZE5NLTVXR0lsM3NIUnZ5dDN3LWk3VkpyTXRfUkwwOVA0dmt6RVpMOUZxSmpELXdRTHl6TEp2UDRSanplUDY1Ulc2UlpiZ2U1SzJKVzBQN2R2Znc1OVZBdlJjLWlDbEV1RjRqbDc4aUozQmg3NWszanRsUTByYVl0cm44?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T04:40:47+00:00
-
-谷歌发布Nano Banana 3：支持图层编辑、透明背景与8K输出 Sohu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3：支持图层编辑与SVG输出，实测审美不及GPT - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYzBOUGRJaWxMNVlLT0ZZeVpaM3BQVUdwXzZJR3JWTUw0LTFvMmlKRzFiZ2FOSEJxVGZCX21vRDJfTUpCUEFYWnZ6ano5NGNyYnJrclVHSDJNY1VBcUpxOFk1RXlVRk9nQ1hlVE9kQjJvZUVKOFZoRnVWRmlGcVNGMV9zb2NZQXpn?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T04:24:00+00:00
-
-谷歌发布Nano Banana 3：支持图层编辑与SVG输出，实测审美不及GPT Sohu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Canva 发布 AI 助手 Cora - 品玩](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5tUDhER3A3dmV1eWE2N0llR2stREd3dThxc0ZDS3RzdmZfenVpZVc5X0hEb2lvM1R0bnRwMXV5UHo0ZFZrbzExQQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T03:03:50+00:00
-
-Canva 发布 AI 助手 Cora 品玩
-
-证据：discovery；来源摘录，待原文核验。
-
-### [韩国15日上线全民免费AI“AI for All” 明年瞄准1000万日活 - 디지털투데이](https://news.google.com/rss/articles/CBMivwFBVV95cUxOVUZYZU1VTmJobTIzR3lTbTJBTTg2Zm5VWVVNVWRoSmpKN2ZMT2Y2U1hyeTNfNldRYTRIcTZJR3d3QklFZ2hKZm9RNFBsN3M0czYtN1dkTWFZWFg4X2NCQ3BNOGZLRmhFZ25pZ3Ztb1ZFNXFKQXhON0NqYjNVQkxzeS1SaG9HSXRLcW5PSDBrOVVoRF9xZU9fNXpTLVN0QWtLX00xRWJaa044TUhhUTloOXFfSUxxS0hWNU51TGllNA?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-09T02:34:49+00:00
-
-韩国15日上线全民免费AI“AI for All” 明年瞄准1000万日活 디지털투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [昆仑万维发布全音频一体化模型SkyAudio - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jYXZTYTZKQ2FsSVVYM2N6UUg1N2lSTC1Tc1dEay1ZLXdDNGlILUF4V1V2Vlc5Ums1aFI3TThQWUJ5WnUwbnlUMFZkVExubzNDczIxV0J0Umk4cTNhSlNSSFpWZHhYZw?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T02:12:14+00:00
-
-昆仑万维发布全音频一体化模型SkyAudio 东方财富网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [昆仑万维发布全音频一体化模型SkyAudio - 第一财经](https://news.google.com/rss/articles/CBMiUEFVX3lxTE15aFJrZTg1ODB3RHRDRmhyeFEyZUozdHRpaGs5X0VaQkJQMEpQeDAxWHphWVVmeUxWeXZjTTV1TXVtbVhMcVlZZnRGTjBuTUFl?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T01:51:13+00:00
-
-昆仑万维发布全音频一体化模型SkyAudio 第一财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3：第三代图像生成模型，主打专业修图场景 - 超能网](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXUk5lNS05NFZvZWhDRlltX0xLQ01YTjM1QUxuUEVNZHF4d1oxSld3RWQyR2NTNm94M2pQcFBJOGM4RXQ2V3BSemY0dWdwdw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T01:39:45+00:00
-
-谷歌发布Nano Banana 3：第三代图像生成模型，主打专业修图场景 超能网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nano Banana 3上线，谷歌不给修图软件留活路？ - QQ News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RZ1BwVWxPbnI2ZGZSQWVmS2E0X3k1UFhrNmQ0NG1ZVGFLZHhxc3RYZjY1V3lTWDVXX3VOWWpKdFVwX3liSGQzTXFiZEpEckEzQ3ZSTlpR?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T00:49:26+00:00
-
-Nano Banana 3上线，谷歌不给修图软件留活路？ QQ News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3：支持图层编辑、透明背景与8K输出 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTFByWHE4OXMzeWx1aFVkd1ZwQkliSkEyeTVUOEVSSG9mUlFDRGlJUWhuRVRBdnJ5ejUwQUk3Yjk2a0UxMEZYYmJtSjZmc2s?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T00:15:24+00:00
-
-谷歌发布Nano Banana 3：支持图层编辑、透明背景与8K输出 凤凰网科技
-
-证据：discovery；来源摘录，待原文核验。
-
-### [免费用！谷歌最强AI生图模型Nano Banana 3发布：最高8K输出 指哪改哪 - 驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTE12WTJzTU16U2hSdTd4bmtSUUFuSmtqaHpSM01jNFMxb2Fna24tY3czTUVvYlJjV3BjNElhc2JaSkxLeFR5b29odjJlR043bGlRSjFVaXNqV2o?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T23:07:00+00:00
-
-免费用！谷歌最强AI生图模型Nano Banana 3发布：最高8K输出 指哪改哪 驱动之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布最新图像生成模型 Nano Banana 3，新增图层拆分功能切入专业图像编辑 - 新浪财经](https://news.google.com/rss/articles/CBMihwFBVV95cUxNWGQwd01Nc0hSckhjVTI4ZVo3U1pnM2gyeWJ3N3hDbmhZV2NsS19DcG02SGJsenBObW5BVjRkWmlWV1lCeDBTNHhCSEp5a1lFNFVMRXoxa3VIclZ3NVlGOXVrbmQwWGVKajZkU3dqNlExWGFUWmRReGpYaDhtcmxjV01nM0dpVVE?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T22:51:40+00:00
-
-谷歌发布最新图像生成模型 Nano Banana 3，新增图层拆分功能切入专业图像编辑 新浪财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布新一代图像生成模型Nano Banana 3 有AI标识 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1RRWlRTZEhyc3FVUVVlZUttbzJrQzA2cFIwRklRTElNeDdxSTA0TlJ6ck45T0dTVklQVTJaRzNOUHlvUk5uRVVuTUFBRWp5Ni1YQ2g4SFFxdmJtWndWWUF2SHh0MHJIdlNSZ2UwY2JSaUlTbVljV3RpNDQxZW9rb1cyNzExdGhp?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T22:39:40+00:00
-
-谷歌发布新一代图像生成模型Nano Banana 3 有AI标识 Sohu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Weight Space Labs Releases Theta, a Foundation Model Trained on the Weights of 50,000 AI Models - XenoSpectrum](https://news.google.com/rss/articles/CBMieEFVX3lxTE13R253eTFYZkFXOEZrdFlpdHBCSnBMTkhTaDZtU2hPeUUzOXVjRmxJNUNSVm4yR21wbGRmX2F5UHdCbHVKWTZTcDZ2RS1FemFoVU1leG04N2NUZzgtUTU3Yy0zWHJ6TkhqTGd6cF9rQVdYTU1QTlhONw?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-08T21:26:05+00:00
-
-Weight Space Labs Releases Theta, a Foundation Model Trained on the Weights of 50,000 AI Models XenoSpectrum
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3，实现精准编辑与多轮一致性 - QQ News](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oVGZHYWg5T3RZb1F1MkhhRGtYZzJpZFljaGM5OVg4RERZTjBtcFZONXZLOTRHanJvdl9xR0dOd2VDWTRSSFJfclI1UnlGZnhNS2lRR0p3?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T21:06:16+00:00
-
-谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3，实现精准编辑与多轮一致性 QQ News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2 releases SPECTER3 to improve searches across scientific papers and patents - Superpower Daily](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV0ZPeTctblpEbXNNM1N2T1Jzb2EwYlNIZWlDVUUtZ2dkeWh0RE91ajJJQkhGQTE2NFV3WFB2UTAwRFhLZzE4bE54b2k3TUJsSVRDY0dUSHF3Q1dPX1dvcjRpRHJPMTF6YTdyLWhSTVIxQnVMZTlhTXlMUEdodk11S3FVZG9CT19EZTl4NFgwWFlUTWdyYkdNT29ON0U1TzNyZlJvUXhxN1VHOHR5YWh6YlN3?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-08T20:32:26+00:00
-
-Ai2 releases SPECTER3 to improve searches across scientific papers and patents Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Nano Banana 3 Released: Layer Separation & Transparent Background Support - jetstream.blog](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTQW1QcWxHNmdFUTNnamx4N09wSnBZZUpsajMwOG14dnkwOWUtUDFSY0VTOGxKQ0FTQ0ZrbmpJYVc2N1gtdUxUeWhzc0dKM1JGaGdGaW1adUd3OEU?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T19:20:28+00:00
-
-Google Nano Banana 3 Released: Layer Separation & Transparent Background Support jetstream.blog
-
-证据：discovery；来源摘录，待原文核验。
-
-### [World Labs详解Atlas架构，并计划开放模型发布 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxQVWl6b1V1UXdzQ0R2YVM1d2pqQnNwNVhtWTZXa3k0M1k4b3BWOEUwcnk4MnZuLWEtNklncTVEQVFadUVvZDZ4ZWduTjlXMnRxY0pQZ0JPWmVxNGtiSjJoeW1mTVFmeVdzWkRBRVB0WmtWOWRNU0huUXBjTEtOV0pIbWZMdlRTMmRleFNtYTZFMGR4X3N2T1ZCVVNR?oc=5)
-
-图像生成与编辑 / 世界模型 · 行业新闻检索 · image · CN · 2026-12-08T18:59:03+00:00
-
-World Labs详解Atlas架构，并计划开放模型发布 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [World Labs Details Atlas Architecture and Plans Open Model Release - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxOWlY0UU1oaVVEZ01McExsUEhIZkxsSnVEcVpyc1dOSTVWQjkzdmR6Q2xTRVQycDdENG5Kdks0WDNISTVrRVBQR1hnd0R4Z0kxX1daX3BqNXNCbkd3NUtucUMySzViNVNsVUlvQ2RiTE9mcmNUV2RuYlY4TTNTY01rNWtzMjRWbFVyTFJicklTSHlUZw?oc=5)
-
-图像生成与编辑 / 世界模型 · 行业新闻检索 · image · US · 2026-12-08T18:59:03+00:00
-
-World Labs Details Atlas Architecture and Plans Open Model Release Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Releases Nano Banana 3: Precise Image Generation and Editing, with AI Integrated into the Entire Design Workflow - Moomoo](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU1mTEFqclBpZ0NURXAzMGVCckwyWjRPMGg5bjhhU2l5bmlSc0UwcnJzWllKOU0yZW0zcHFiN0NMSUVzWllRUjFVNFd4LUlXaDZBeGZXT1ZfSS1LRU1PYTlFNXIxOV9jekxPbS1oTXV6dWNsZlo0bENkeW9XV0VqaHZMaGQwQlBCckJpR3FaMVdMMkN0WXA1a0NUM2pDNzJBRERIUWRTYnA1UGQ3bk5r?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T18:37:52+00:00
-
-Google Releases Nano Banana 3: Precise Image Generation and Editing, with AI Integrated into the Entire Design Workflow Moomoo
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Perplexity Pro vs. ChatGPT Plus (2026): Real-Time Research, Citations & Pricing - theoptimist.news](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yRVZ1VjNDb1FheHpUYWVWNllkYUlfSE9aaVN1cm84cWFpOWZaWTUwcDducHM5WEJVeV9nY1VMXzdUYk55NXAwVXlwR1J1TGlkeElLQ1lMd2ZPUnBhZmFMMHBaN3pPMlU?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-08T17:45:51+00:00
-
-Perplexity Pro vs. ChatGPT Plus (2026): Real-Time Research, Citations & Pricing theoptimist.news
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google releases Nano Banana 3 with layers for targeted AI image edits - Superpower Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxObTRYQWRUaTVwTHJXQ0JPWDIwbnZFdEtJZ2dzZDVyMUlWZEl5eVdSdE9KOVFqUkh2ZWM0UVVfQUQ2N3k1bTZLY0ZlZGhsZ2FmUFp2XzBUUzM3VG55bTl2ZnlPd2NFdWhJcmxjMVZKcTJtMHZITDBTeV9HN3o1bnJpVExqRG02ZllUOWZtWU5ockl3M3BCb2lDMEhpaTVVdFJEdmJEc3l3?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T17:17:20+00:00
-
-Google releases Nano Banana 3 with layers for targeted AI image edits Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布Nano Banana 3图像模型 - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMENIcFBrVjFGT3lxT1ZBTDlaMm9fbl9zLUk4clJIdFNKU0tZeWQ1U3k4MDlRMmItamlNc0tyVVZWTWJQdFFFZWFtQnBZanQ1V19xdTJ3ek9wTFBaNzVUQ3FMV18yd3dYTHlvMjEwSnJZclhacnZPZ09CX3R5YTVxWER6czdnSDhl?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T17:16:49+00:00
-
-谷歌发布Nano Banana 3图像模型 Sohu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Meta 发布 Muse Ember 1.1：价格更低，智能体评分更高 - Unite.AI](https://news.google.com/rss/articles/CBMinwFBVV95cUxNai1XYm9fbGczLURCUzl4UE5mY3F5d0F6ZnhBanVIQy1OWDlFbkNMSWtmUlNvV0hfdXZpcEpOcGtPTmx4SThsRUxCS1BWTUR4UzNjYUF6QU00ZVpGN1AzSExlNmNjSWRGd1JwUzU1RmthMWZuY2kyMG1XTkdWOW1mZGIxWnhSVDlxb0tNbm1NTGtpUHNjV1hYcFpZNXRxQlU?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T16:46:06+00:00
-
-Meta 发布 Muse Ember 1.1：价格更低，智能体评分更高 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Launches Transcribe 2 And 450M-parameter Nano Model - Dataconomy](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3lxY3c0OF9UNTY2UHRuNUdtaVpzMWI1OF9BNlducWtGd1k1OWpyVlo4VkJnNWJXaDFFRGpTUjVYT2lkUklUNzY5YkQ4b2pqanh0bWc5R2VHYTdRVk85SGlEQktoeTlVVHpQbE43U0hnTGNxM1poUHhKdHhrN0pmemNmRWY3QXVfWFk1WEpUYnVDZ0E4dFhmRw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-08T15:32:08+00:00
-
-Cohere Launches Transcribe 2 And 450M-parameter Nano Model Dataconomy
-
-证据：discovery；来源摘录，待原文核验。
-
-### [RoboScience发布机器人操作策略，不用大模型实时推理，成功率达81% - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jeUtLZF9GUHJFZV96aUthZmRFVG5mYzJJaHh2YzlLNzM1b09LbGZ0TDZ6aWNZU3RfX0xQakNPcmFhS2N5LTdOeTl0LUVYbUFSVWF0ZnNR?oc=5)
-
-代码模型 / LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · code · CN · 2026-12-08T13:13:29+00:00
-
-RoboScience发布机器人操作策略，不用大模型实时推理，成功率达81% 腾讯新闻
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌发布 Nano Banana 3，支持透明背景 PNG 与单个物体编辑 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQU9sZk1CdmVlUDJMb1p2Z2lNd3hsRjJ5MmxDdTcxSU83UjNXZENNZ3JMWU0wanFXZnY2VVJhUVNKMkpwRWw3VmVGYWxpZWVQNllVWXIwc1RxUG8wMmVkTlIzR0k5Z2pwZnZLRERkLVFZVlVDdFNoSzlXdnFvdVQ0UkRMMlZkVms5?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T12:34:33+00:00
-
-谷歌发布 Nano Banana 3，支持透明背景 PNG 与单个物体编辑 Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [人形机器人行业专题研究周报：亚马逊、小米等多家公司发布机器人模型_行业研究_研报 - 证券之星](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5uaDVvbnczSTZsRnM0MU1qdjAxZHJSWE1qVVYxYnZNM3ZZQXFHSms1OG43cEt6dG9vZ0FXeUxYb0pOTlFLT2xlTFY5R0RySGE1YWtITmk3Ym9EXy1Ib1VqSFpB?oc=5)
-
-代码模型 / 具身机器人 VLA · 行业新闻检索 · code · CN · 2026-12-08T10:18:00+00:00
-
-人形机器人行业专题研究周报：亚马逊、小米等多家公司发布机器人模型_行业研究_研报 证券之星
-
-证据：discovery；来源摘录，待原文核验。
-
-### [地瓜机器人DDC2026发布旭日7系列芯片与Agentic Making - 电子工程专辑EE Times China](https://news.google.com/rss/articles/CBMiXEFVX3lxTFByeHhvaTkzdXA0VE4zT1dxNGdmbHZPVm9RYjg5dXl0ZEtLNlN0THU1a21uLU1INHgyaTlTWEtuUXVLOE1OMVcxSnFyZVpLX0Y4RmtWSzJrT3lIai0w?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-08T09:12:22+00:00
-
-地瓜机器人DDC2026发布旭日7系列芯片与Agentic Making 电子工程专辑EE Times China
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Why AI-generated interfaces are instantly recognizable: Research team releases a guide to avoiding the "AI look" - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1HNlhDX0MxbS1kbXdRdW9neHhTVElONEN6SThWRS05YnVUTUIyUk9aVDAzWWdLcGtxZ1A0V1ZsNjN5UHhIdHc3TVpMT3dtOVNieF83XzNRSHRDNXZuOTNCQ1hZQlR5YkRneG5SSV90eHhNdUNEbVE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T04:05:00+00:00
-
-Why AI-generated interfaces are instantly recognizable: Research team releases a guide to avoiding the "AI look" BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [亮源新创全新一代通用具身导航模型LightNav-0.5正式发布 - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JOUxwTHplVzZGbGc1R0EtMVdKSmZNZV9MVUlQSlJJNzM5LWZnd0E5VWRRUE0xTWx0SGw4MHd6eXJiX045Q0c4N0ZUMlU?oc=5)
-
-代码模型 / 具身机器人 VLA · 行业新闻检索 · code · CN · 2026-12-08T01:44:44+00:00
-
-亮源新创全新一代通用具身导航模型LightNav-0.5正式发布 具身之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere launches Transcribe 2 and Nano, with an off switch for filler words - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9ONUtBVERna0FncnlLRTVxenJ5T1BLME9jUG1RZXZIMEdUZDJNSkNTdk9kWDloMWl2OGF6RWhuaDBDQQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-08T00:57:17+00:00
-
-Cohere launches Transcribe 2 and Nano, with an off switch for filler words Digg
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere releases Transcribe 2, an open 2B speech model for 14 languages - MLQ.ai](https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGlOazZDU2JKLXZaY2FNM1p0MVVDUTFJcEYzZ1dKT2lZWG9zYWVpVlFvWVl1MGJpVnVHOGFXTkpVbmVlSHZ4MkowQXlBbDZWUnhHTFlzNDBVV1ppbDl6djRDS3RUaE45QTlOVUZwVmFoaDlsN0NFZHpRU2IwajFOUFRRUkREYjRVdG5RbTZRRzNwSEVs?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-07T23:07:56+00:00
-
-Cohere releases Transcribe 2, an open 2B speech model for 14 languages MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2 发布 Vernier，这是一款开放式 AI 模型，可将天气预报降尺度至 100 米分辨率 - news.lavx.hu](https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRVVlVTlQc21YRVVrWmV5ZTUwQk9mT19GSkVjYlZBbURtQ0ppYUppRW1FVmg1SzUwWU9Yb1ZyLUVJZ25WT0E2d2s3T1htUGJqdW5YY1VUeDhkdXhqZzRtVGJWeHZscDZjVGNoUk1WOHI4bXlBdlFzUUpsV1Q4aU04RFdjZDNZTXN4U095ZVlveWhjdExzNGRRX1BqVDZBNDZ6bDlIOHFnZTJWSE5iczBPcjlfUE12am5wNF9pZEFGTGJhaVZpTHpTNXFNNUEwTU95Y1NOcThHYkFzbHMxVnloeC1KbUpoZWJwNEE?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · CN · 2026-12-07T21:49:32+00:00
-
-Ai2 发布 Vernier，这是一款开放式 AI 模型，可将天气预报降尺度至 100 米分辨率 news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NASA Releases First Images From Nancy Grace Roman Space Telescope - NASA (.gov)](https://news.google.com/rss/articles/CBMiogFBVV95cUxNd3FuZC1XakJ1XzB4SERMeUtqakZVS2FVblZfaGVQYnBUSWZHNVZvdkVsRS0zVFloY25BSnJ1bVZ3OWZNNVYzTTdrVWZoLVJsN0RXcDVsZEU0aFZhcG9fM19ndEJ1TnZIUDNlM0dlX2hNSW82RGZNVWV1MFl2NDhFb0NUOFF5Q2x2cThtSkx3WWF0WXdPX0t4ZXdXb1o4V0o3Vnc?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-07T21:06:13+00:00
-
-NASA Releases First Images From Nancy Grace Roman Space Telescope NASA (.gov)
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether AI Research Models Reach Hugging Face Top 10 After Dec. 3 Launch - TOKENPOST](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PMXREekFNSjJSbUFYdV9jTEZKWkFGSnVTNnNGaUVDME5POU5lNnlOazBIQ2llb0dKQ09vNFNmb0hXUTBQc1NERGxJSFF3TDdhMlZoVXdSQ0lUeDA?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-07T18:38:14+00:00
-
-Tether AI Research Models Reach Hugging Face Top 10 After Dec. 3 Launch TOKENPOST
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere releases Transcribe 2 with a smaller version for on-device speech recognition - Superpower Daily](https://news.google.com/rss/articles/CBMiugFBVV95cUxNejJxSUNIbmRnZWw4Q0F5QmVxbWpVRXdQWWZPUnV6aGhnNi1TMk1tSm5rR0hMLWhKVWllOVZ6UUZ3LWhZRTJraDhaX2ZIM2tmd2xtb2pYeW9RNC0wX05pUGJaVDl2Wk5TS19nRGtIWmt6Y0F3b0VWbHctaGo5b0ZuSW1MOWQ1RG1SNlZUeDh6TVNCWVpmSDEwdHRzVnd1ZElCdm80T3FKa3FucFBXa2x4czNnenRBVFM2dVE?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-07T15:24:27+00:00
-
-Cohere releases Transcribe 2 with a smaller version for on-device speech recognition Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Releases CellGemma to Simulate Cellular Responses - Brief IA](https://news.google.com/rss/articles/CBMilAFBVV95cUxNZmoyXy13TllBRkszbG5GalRhcG9pZzZ1WEkzWWxWNG9yQVFFYjNCWDl4LWNiT1dSSHE5LU5DNm9WMmJsd3hfSWJabkpLdU1GZDhaeldhSzlWRGg5Sjl2QmNmNEYwVUFRaGg0d2xGMzBzbHlpb2g1dmlGVUxjR2tkejhLMExHYVIxR1U5ZnhTQ2VKTHMw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T15:09:15+00:00
-
-Google Releases CellGemma to Simulate Cellular Responses Brief IA
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Open source AI blossoms with new U.S. and Chinese model releases - TechTarget](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMGJJQjV3V0N0bkJrN1pjWlVBNDVTLVJGSlByUmpXdnVQTGtpdjc3Z29RRUt3TmdqZTZISVhJMVFVODRTc084RVowOFh2TWxsQzZrT2tNZFZZcE1RaVVua2xFWnZWWGN6MnRvdmZBUVFZcjM0UUE4VUE1bm1oVlNFRVE0UkZVamZwSWZLYUplNW84X0tJcUF1bE5IdHVVLVVvWlpFbw?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-07T14:28:15+00:00
-
-Open source AI blossoms with new U.S. and Chinese model releases TechTarget
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Transcribe 2.0：低调发布，从代码仓库中了解详情 - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTFBkclpkSUhQcmpGb0FZZ3g3U3ZBUnY3N2N2TE5VSVJQdFNfV0xGMC1sMFR4MFZJZmk1WWxaR3FuMDNsZTJQUU9yb1ZQcVNPOFNYc0h6NXZZdjhlSXhxcHR4STBMaUFzc25LOU83cHN5dzYwM0lITDNoNDY1Mmk?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-07T14:23:49+00:00
-
-Cohere Transcribe 2.0：低调发布，从代码仓库中了解详情 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Releases Open-Weight Transcribe 2 Models With Word Timestamps - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ3ZEWFVlekI3UHZOUExUcWtmR05KUFZMV183Y3RsUHNLbVhaWERrTjFEQ0k0S2lvUjl2ekMzZmdYYmZGcm5wS1pKTmFLYVNYbVg2bUgyVnZFWE45RERla2QwOF9LOC1mR0pXVkpSaXIyQ0tpaWhtcmJoNnBCMEF2djZfQnVHVk9MeXVJTGhaM19xaGU3?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-07T13:59:02+00:00
-
-Cohere Releases Open-Weight Transcribe 2 Models With Word Timestamps Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Kernel Unveils Next-Generation Brain Imaging System Flow 2e and Launches Initiative to Build a Multimodal Foundation Model of the Human Brain - Business Wire](https://news.google.com/rss/articles/CBMipAJBVV95cUxPRTRBX2c2N19kUjUyRWN6SU5ZUnR2N2kxZGJtbFgwVjM2cWxlN3lDbTBkVk53TjU5WXdZMTExclFNR3FUVE1aZzA1QWM3RzdocWozTnpkVldLQUJIbnlBcVVPQnE3WGt3NXY3VWhtTHpnUGkxUUU4c3pDZHduZ1JoSmVmeTV6bDZDWkJEbmFUOVhkZnJRQk4wenJJZmhqQnBHcWdObHpNdU9pT0FFaThzUW1ZQ2wwSnVaR056UFVpdFNBR3hieDVlakdfcGhOSHNBRWNfeDdSem1SWGVZdnZEVU9HMEtmV2Zicng2eWJZSWFfYlhWejl5YXdCa2M0QU5xTklnNXQxVHNFZnh2cDNiRGx1T2RldV9sa1dNTjc0a0lFR2tI?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · llm · US · 2026-12-07T13:00:00+00:00
-
-Kernel Unveils Next-Generation Brain Imaging System Flow 2e and Launches Initiative to Build a Multimodal Foundation Model of the Human Brain Business Wire
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NASA Prepares To Release First Pictures From Next-generation Space Telescope - News of Bahrain](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY25SQ1YxVUFienJTakRSNWRDeVlONFV3OTJnOHpMWnU3RndMMjFOdG5fc0VfcmVIRkQ3RFMyMGxQd194ZUNyM0wxeXVqelhtTFRKOFVEMTBkYVR4OGZxUUlCd1NwckNhSUM5M3Jhdmtsd3BzZ19VWDhVSU5vb0dBTVloMW9wYnNSa2p2MzRZWHRaZkdkVU1PYW9ISjRfRlVFWmhvTC1SSnBtaVZSd3VEZEJDWHl1cS1a?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-07T08:16:39+00:00
-
-NASA Prepares To Release First Pictures From Next-generation Space Telescope News of Bahrain
-
-证据：discovery；来源摘录，待原文核验。
-
-### [腾讯云发布关于kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型下线及切换升级的通知 - TradingView](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zWU9hbVczVWRuWW1wTFpzUFI1MEI5RlZIRUJxclduLW5ic2ExTk1pT0duSXJNbVMtWGJVQVdmRk1tV1ZBcjYzZ3lPZTJzbU0tdVgtMS1RNnZUQWVzdE5zYjN5bG1sQQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-07T03:49:31+00:00
-
-腾讯云发布关于kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型下线及切换升级的通知 TradingView
-
-证据：discovery；来源摘录，待原文核验。
-
-### [腾讯云发布关于kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型下线及切换升级的通知 - TradingView](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CcmpvT2dJWGo2TDNRSnpUQVlVMlZDMGg1Y29UVWVhelVTTWp6Qmd1SHNVRXM1X3drZW90YnQyZzMycXQ2V3c2azFWQmc1MHk4d01VNmVkN3ZQaTlEVmRpeGRtdTh0bk0?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-07T03:49:00+00:00
-
-腾讯云发布关于kimi-k2.6、kimi-k2.7-code、kimi-k2.7-code-highspeed 模型下线及切换升级的通知 TradingView
-
-证据：discovery；来源摘录，待原文核验。
-
-### [《大行》富瑞：MINIMAX(00100.HK)如预期发布M4模型在算力限制下扩展智能财经新闻Financial News - AAstocks](https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3ZvQW1lNEItVURmLVdjQ2Z2eUxQZ0tWMWVXSVIyVVJYUFhUYVY4Z2k1S3J3UUs0b2t3UjN6RkxwZmUwRld3QWRzeXdybThXYm8wRGxtdHQydWxkeWxmbnZ6X3dhc3pFaEh6SzRmVmhuYUl3a0FXM1Y0MVFYcWVKQnF6T2FES0NtcFR5VzlDQzlPdw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-07T03:34:00+00:00
-
-《大行》富瑞：MINIMAX(00100.HK)如预期发布M4模型在算力限制下扩展智能财经新闻Financial News AAstocks
-
-证据：discovery；来源摘录，待原文核验。
-
-### [微软发布Copilot Code预览版：可自由切换Anthropic与OpenAI模型 - 超能网](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnc18zckpJV2lmVnB2TGw4SklUTTRTNEd4c0pCMzk3b2Z6bjZSRHJMcmV3dGZMWUhNVDB5N09RamRCaDBVRnN3MVQ5bmdhdw?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-07T03:07:55+00:00
-
-微软发布Copilot Code预览版：可自由切换Anthropic与OpenAI模型 超能网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text - MarkTechPost](https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU9sOG9Fb3RQSVZoUjEtV2lUMFNnSjZJWnJ6aXVRS0ZDOHBIMlJMTTFPcjhHelNLZHRySHNqdEtQdTd1cGd2RXVEWGVTb3pVZEZsVUdXb2gxWUhXYW9HZXpYOTg3T0hOenB1QXlkbU1xOUg0WXZ2VDhKQzZaWEI1SVZQb3RRdGRQNzBXU2gwTdIBjwFBVV95cUxNTU9sOG9Fb3RQSVZoUjEtV2lUMFNnSjZJWnJ6aXVRS0ZDOHBIMlJMTTFPcjhHelNLZHRySHNqdEtQdTd1cGd2RXVEWGVTb3pVZEZsVUdXb2gxWUhXYW9HZXpYOTg3T0hOenB1QXlkbU1xOUg0WXZ2VDhKQzZaWEI1SVZQb3RRdGRQNzBXU2gwTQ?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-06T04:15:25+00:00
-
-Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text MarkTechPost
-
-证据：discovery；来源摘录，待原文核验。
-
-### [新一代开源编码模型GLM-5.2正式发布：解码三大核心升级与开发者价值 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tazRSVkZSS3h1dWlLVVYyWmJGZS1EMnF4WnhWR0hhV0s1MndYZ2ZQWDlrcDc2NHkyZ1ZPQ3dnbEV0dDRBaVI1UzJ3S053dnpTRFY3NWJPdDRKQUU?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-06T03:55:54+00:00
-
-新一代开源编码模型GLM-5.2正式发布：解码三大核心升级与开发者价值 Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Black Forest Labs发布首个文本模型FLUNG 8B - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMilgFBVV95cUxNVG41TS1oVWNmRkpKdFppeWlWQjhMRUxLMnREUGRWWTlIRTdOMGdpbG9hX0JxcmJ3MzdnaHlIVzVZZUJnWnQwaEExWGZBbnYtX3gwakEwdnVyTGFrRDduUWd3ZjcwN2JhVVdRcVhCNFJFeEhvUGl0eUFlbTFNVXpCNkVqTlBxSkJpTWpEQjRWcFVfNHBZcHc?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-05T09:05:34+00:00
-
-Black Forest Labs发布首个文本模型FLUNG 8B Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Alibaba announces Qwen4-35B-A3B open-weight multimodal release - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0wZldUWWoybWRzZ0IyWVhNTTRUN0M1MHhjNGVBRmMya1NPVVpBM0pBenRVYTJnc2FUSTdxeEhQWHJrdw?oc=5)
-
-Embedding / 重排 / 视觉多模态 VLM · 行业新闻检索 · embedding · US · 2026-12-05T08:00:00+00:00
-
-Alibaba announces Qwen4-35B-A3B open-weight multimodal release Digg
-
-证据：discovery；来源摘录，待原文核验。
-
-### [万亿参数开源大模型K3发布：技术突破与生态重构的深度解析 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vYXJLdE1hQjE3Qk5PX3hwdmZLNHhTZm5QcVpOdl9iUWdzc0djYmEzQjVROTZsclpGb3NuNE91cnZjODBTWlF3eWp3b0FWVV8xN2RjUlk5a2Nlbjg?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-04T22:31:31+00:00
-
-万亿参数开源大模型K3发布：技术突破与生态重构的深度解析 Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [FLUNG 8B 与 MiniCPM5-2B：哪款 2B 规模模型会正式发布？ - OrcaRouter](https://news.google.com/rss/articles/CBMibEFVX3lxTE04eDI1TXg4UDFrWXBBY2ZZdkVDLW1WWERJR3U3LXVNTzkwNF9ZMjVZaGVicDJiZjJKQmwyMXFYTDBYNmZvTjMzSWlWSW9KMThYZGRfdGI5RTdzNjd1Q2RoMkhPUUhYdTBhM2RTbQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-04T19:33:05+00:00
-
-FLUNG 8B 与 MiniCPM5-2B：哪款 2B 规模模型会正式发布？ OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Multiverse Computing 发布适用于 8 GB 边缘设备的紧凑型 Ash 模型 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxORDluT3paN3liR2d6Y0I2NWVONm04TXlQOTVtV3h1bGVNNmxiNmJxeHNHQmNGV2QxdDFTTzQ5UVVfVlJHYXBLcndaQnROQk10dVRWS1FPekRnMVpuT0tpUEFJclpuM3NVaXhuZ0dLWTdmcGx2THZTdDZzRHluVWNSRkhJMW9KMndCdUdWLThXUDRNd3RDRXhPUmlIYlN5Zw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-04T15:48:03+00:00
-
-Multiverse Computing 发布适用于 8 GB 边缘设备的紧凑型 Ash 模型 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Yanyu Technology Valued at $3.2 Billion — Can LibTV's Dual-Platform Launch Justify the Rich Valuation? - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE10WDF6YVl0ZEhUQ2k2OUJPaWc5blVkSjJfb1VqcXo2ZUhfRmZOeDU0UmxPd1pBZTVsSHNOOGZxRzNYMmlGMFZtRjR4UVEyWkNjZ3ZSMnBHQTFPSDNLZ1VvbkR2QW5oZm9sMFU5ZmU2VFZ1d1l0dnc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-04T13:25:00+00:00
-
-Yanyu Technology Valued at $3.2 Billion — Can LibTV's Dual-Platform Launch Justify the Rich Valuation? BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周 - 财新](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rbmVpQXZaOWFKNGk4UUkyWGJPeFVwQzMycTZlT21kcU45ZDRYRU1NVW9uQ3NpRDlSaHkyT2sweFNaYk5lVHZBdEJHZm5QY1VhaXY4VXJlSzBhRnF0UlZ2U0poV29xZkU?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-04T12:50:00+00:00
-
-GPT周报｜MiniMax 3万亿级大参数模型终发布；DeepSeek开源华为昇腾平台生产级推理代码；Anthropic以“安全建设”为由暂停新模型训练至少六周 财新
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether USDt price: Tether releases VisionPsy2 on-device AI models - AD HOC NEWS](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNDk5dGdTQ0sxRERVLUNUZ2NpaU9BaHctQVBFQVNpdzdIc3JlS2p5UlZlYTNpZVlwRnl6Z1ExNDhTT0ZyNWd1Tm9iVHQxQXl6MmdubUxPd1dYckNBMmFDZkJ5ZGdHbm85VC1VVEJvNkFqOWthNjFUckg3N2pUeGRHc0p0Q2M4dWxBQXp1MkpBbFRSR1hUbnpCei1wNkJxcV8ySVpnM0JNanlnNDQ4MTZvVkVqem0xMEVaNldQT01rY1haUmo0?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-04T12:02:32+00:00
-
-Tether USDt price: Tether releases VisionPsy2 on-device AI models AD HOC NEWS
-
-证据：discovery；来源摘录，待原文核验。
-
-### [星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用 - DoNews](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ibTg3S0xoNnBWNVFpQ0ktN0RRSzBsSms0T1Axb2U2eG9aeDVHejB3NnZiMVJYTEZwZUpSOTB0TXZLcGFYeTJYWl9MWGVqMk5YVldtTk0xbU1kS2VkaXc?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-04T08:29:39+00:00
-
-星辰大模型Xing4.1-Preview正式发布 以技术创新推动国产AI普惠应用 DoNews
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MolmoWeb 2：Ai2 发布的不只是权重，还有配方 - OrcaRouter](https://news.google.com/rss/articles/CBMidEFVX3lxTE4wZ0VLTW9fWFA2VVBoX0ZpcGpYVDlXc3Btd3UxVXd5cEJkSTZJYkFteUlPTWJVU0VLTjdRc1ZtUUNXdm1YNDlDS01Ha3I1UWZtVjU4OUdoWGtfZlRGYjNodGlGVTRwTmJHLTZqNUlLNVN4Wkps?oc=5)
-
-代码模型 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-04T08:20:33+00:00
-
-MolmoWeb 2：Ai2 发布的不只是权重，还有配方 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MagicPath 发布 Juice-1，首个设计品味模型 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWmVoc3I3UjlkSWw4TEhSOGlHakd1Ym1TYzVrdGN3aEhrZkZCcjViM1Q0UUpFQUtSM19kdDVSY1pZaWJWN1oyZU9LLTBuMWltY3NyTVRJcDk3dWRjWnoxNmtUbmNReGxmT1VsNzRHTHFTTWlSTnhVT3ZoTmt2cDFFTU5ORVFjLUxydGE0?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-04T08:00:00+00:00
-
-MagicPath 发布 Juice-1，首个设计品味模型 Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2发布Molmo 3，能以3D方式理解图像的开放模型 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVp5ZnNab19jclE0Qy1YS1NXSTZER0JVQVp6UWVXR1VUYkRVNldkWlFyb3RleDhxblczc2xaWjdMTmw3VDNhb09YaXBEaVZmSDV4bGlEMXc1amkyUzRmelpzdXhvTDJqbnh0ODJPcVRiQkd0U0JGVjhIN2lkZHR5ZFBDVHlXX0E?oc=5)
-
-代码模型 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-03T22:53:02+00:00
-
-Ai2发布Molmo 3，能以3D方式理解图像的开放模型 Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2 releases Molmo 3, an open model that reads images in 3D - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0hOWDhWSW15LXFiVTBGa0N1UEY5SDR5TkIyRHRQNHdyQ1Z5Z2RzSWppdUE1RF9BekRFbVFtU3djeVZ6T3JMam9DR0NhaThRVGg4UEliVTVwTDFpS0hqWGxJc24wQzNYczR0QUJ2Y0NXcnJDeTRDZlhsRk11VWZrUnRR?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-03T22:32:56+00:00
-
-Ai2 releases Molmo 3, an open model that reads images in 3D Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
 ## 技术与论文
 
-### [Anthropic 结束 Claude Duet 研究预览并取消候补名单 - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxQZVNhRWg5LXVmLTUtTVVVT1g1TXhTS0Nma0RZYURjSlJERVdCV2JkVHhKMTNnM0lBeUhkbzYtTHVlVEFNU0NzZWFkaEhIcGk1a1YwSm16enFSY3BhMkhyaGtnaWZweG1qYmpWdVRVMVBMMDI3aDc4aERLaEVCeXZGdWZ3b24tUEU1TWw5ZFRHWURiUmtSR1dv?oc=5)
+### [Tacit Labs Raises $48M Series A Led by Sequoia, a16z to Advance AI for Drug Research - citybiz](https://news.google.com/rss/articles/CBMivgFBVV95cUxQX3Q1bDVBOTBnSWNVVGFweW5PRnJXNFlIYkxaYVVFMHpDTVJEaGUtcjhuVUw3c0U2WElTbkJTLVgzNnU3NnhtSC01eElXbzEzR0JiVS1uWmlUdnh2ZjRCSmVMSmd3eXpyU3ZTaG5RQmNxWnBkeHhPQnVzOE5PVDVOeGpKM1M2dG9XRUtvNThOODQxcmpGNVY5b1l1YTItRUI2S1dpR1BDRGNpZHhkeXJYb0l2RUJPZFA2SFRHSG5R?oc=5)
 
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · CN · 2026-12-10T20:15:04+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T11:18:08+00:00
 
-Anthropic 结束 Claude Duet 研究预览并取消候补名单 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Department of Computing research accepted to NeurIPS 2026 - Imperial College London](https://news.google.com/rss/articles/CBMixAFBVV95cUxPNVFYVFhKV0RMSmN1ay0wQ19TN3Y5Vmh6RkF4c0ZVc0tPU0RBUW1zQnJUOXVBYm9xTnZJeU52M29ROUJZWmdqU2d6elZsNkNnckd6S2Z4cnl3aTRRVDZDVGtxdzZfMzd1allMb0hMeGdvbVRVYkZXT1NsRGRrZlFHWHdaby1mNXlXd29DMHpnSThaTkk1VnVkVWlNQ0l6RV9JN2ZTMktKSEdFMkRjbzh3VFNxa0ZiRmFGS2NodEpoeU10Tm1H?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-10T19:36:30+00:00
-
-Department of Computing research accepted to NeurIPS 2026 Imperial College London
+Tacit Labs Raises $48M Series A Led by Sequoia, a16z to Advance AI for Drug Research citybiz
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Anna-Maria Halacheva from Bulgaria's INSAIT makes breakthrough in AI research - БНР Новини](https://news.google.com/rss/articles/CBMirwFBVV95cUxNME50OUp5ejY4a2xMSFJaSW1VcUpPN2dTT2c1WmJzRkw5QkVyN1BsR2dSNUVSei1McEN6WndXNTJDVXhIZWtxU1dPWVpnVjEyRGtXaGpXcTN0ckRLb0lMX1NtblFBZkZuc0VocktBZWtWM3BFSU9SNlFZdEp4Y2RjWEt5engzTnA1YmNHOGQ1NlZZZlRGdS13ZUhtZnVsMGhMbTBTaFVUbHdhMFV6aHNv?oc=5)
+### [2026年，一批音乐人开始给AI打工 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nWjJBVGtfTVk5R21Ra19OV0E2V3VPZ01NTUpVVW15Z0F1TkNlN2ZLREZaVHNHZklwUkI3eUFVOWt2YTNkWjJzSmsyZmtlbWM0MHB3aFJoQWkzcUxFclp2Yg?oc=5)
 
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T10:42:41+00:00
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-17T04:33:26+00:00
 
-Anna-Maria Halacheva from Bulgaria's INSAIT makes breakthrough in AI research БНР Новини
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Anthropic researchers link pretraining data to model misalignment - news.lavx.hu](https://news.google.com/rss/articles/CBMimgFBVV95cUxPRDJabElxY1lOWGNNaHVRUGdtdV9wdFRNQXpHdkJTc3pSWXB6YkdYT1JPUkJ3RjJrTUs3S0ZBa2FUN2hIek5nM1piSFpoS1B1aFg0MW9Tem9wRlpnc3ZjS3hDcU5CUUktMkNWTFF4MWZPUTE4M3Z1SDV3dVZsRmlTb0JKZkM1TXNLUFJjal9qU1FJUWN1TVcwVXZR?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T09:20:33+00:00
-
-Anthropic researchers link pretraining data to model misalignment news.lavx.hu
+2026年，一批音乐人开始给AI打工 ThePaper.cn
 
 证据：discovery；来源摘录，待原文核验。
 
-### [WeMM-Embedding-Omni Sets New Benchmarks in Omnimodal AI Embedding - Blockchain News](https://news.google.com/rss/articles/CBMifEFVX3lxTFBtb1MzTW40bDgyWEJ3bndON2p5UGpaWFh3d1BDMWVKUFNQVEUtVnJaMWRYZ1daQTdkOEZ0c0tVRm9BNWxzVXhvZFl0V3FpUnFrQmdvVnRoMDZqelkwMk1BV3FxVWN5aGJJSFE0NzZsSFpSR0Y2dFVSSTdyZzA?oc=5)
+### [火山引擎总裁谭待谈Seedance：短剧不是增长主要来源，一半以上收入来自海外 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QdGZQZmxOMDdVQzduaWo4YVU4eEpoYmlWVk0wdFJoTGFsU2xEUnBwTWlpWm43WkJ4Y0V4emZxVTR3OEhRUGJ2QzVVaGVYUmZ3Q2hEOU9vYXZjTk9jQXRDVA?oc=5)
 
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-10T09:02:00+00:00
+LLM 大语言模型 / AI 视频 · 行业新闻检索 · llm · CN · 2026-12-16T23:38:00+00:00
 
-WeMM-Embedding-Omni Sets New Benchmarks in Omnimodal AI Embedding Blockchain News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Meta brings the foundation model approach behind modern AI to brain research - The Decoder](https://news.google.com/rss/articles/CBMiowFBVV95cUxPRm1sWURIaFFFcjQ3SjdEWi1aSk9RbFNUYm1saFpVMW5WcF96Ukd6T2NTUHpkQzdWM2FUNDJYUVJndzhtREhLZmxpdGN0dGRmcGZIUWFXZ2VpenotS0kwZFVBQW1XekpBM1MtanVHU0xOZ3hGOFQwZUtsUXZGazBoZXZPLWs5RFNDZnkzcVNzU084ZERvWDl3WmpPcE14dU4xazVZ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T08:32:45+00:00
-
-Meta brings the foundation model approach behind modern AI to brain research The Decoder
+火山引擎总裁谭待谈Seedance：短剧不是增长主要来源，一半以上收入来自海外 ThePaper.cn
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment - The Manila Times](https://news.google.com/rss/articles/CBMiiAJBVV95cUxOU3ZDM0JVQ3VIc1UtSUFwOG4tZ2xkV3Rvc3lHbXY2Uks2cTJUR09DazZHS3FWMm93WEVnTVhaQ0ZuWVJDbTJkSWE5UE9GNGxqR19HczdnTGhzMkk1MEhsN2g2VGVOSHFKUXk5NEFvNGx4cXpQcWNoXzM2UzQ0TnkzT2Y0UjVUbnRMcGRYSUE4UHdldjgwRTA5MWVhV0dkVVNpbW1TLVR5Q2ZqbEpYaHdHTC1BeW1HVDllaEJzQjRNOW9HYVdrc05nb0ZUb0owOUVyRk5tRm5wTm8tcTB2V1VDNjJSc29xakhHSHhzNkJjbms4YXlrVkdDRElVVnF3d1hIeHdVdWlKNWPSAY4CQVVfeXFMTzhKNEh6d1Yxc1pKSElsUHN1VkdLVGUweFhyUkpUZ19penBBZEZGb0hSVmdSdFBjVGl2bkllWVFhaEtEMjZ2X3dDU3J5ZmFkeFpia2JkZl9aQTRaTWN3dHotVmZyQU1DNVBGblRwZzd1UXZSWWVsWjNCczR1ekdUQkhlY0JEaFh4b1g1S1FmSWlBYnV6X2ZDR2dpNW90dV9RVXNYVXgtdmI3X2Q0TWViV0RCQjQ5SzFOLTBhb2FPZWVvTWRja2U5WDk1ckRiOGg3VkZtWXNmS2dqM01ieF93MEpfdGtZeFNOSkFOVFBQZ196Y0dQa25WcC0wbUhBcGVOOEcxcm1iWDlzNGR6cW5B?oc=5)
+### [Researchers Work with Dolby Labs to Add Immersive Sound into World Models | Newswise - Newswise](https://news.google.com/rss/articles/CBMixAFBVV95cUxNbmxDT1FuZU9ldkg0SmJHY1YzSkhnLWxkTFhaZUdEQXl1am9LWVd6Vm9ucWxNeUVLQzBsNENvQWgtbHVHWDFoRk4xZF91RHhvLWlTRkdORVVqRkJKd2F3WkRPNldadDV0aXp3LVAta1ZOaXJCNXA5UVd2OWppRlp5aU55N0lSUmllOVVMV0I3Uk5xbHVCY0JDaXNCeW1wQ0xSdUprY25WdXExN0VzVkVmSkhSWlN2ZVBzeEhSLVdteDRnOFhQ0gHEAUFVX3lxTE1ubENPUW5lT2V2SDRKYkdjVjNKSGctbGRMWFplR0RBeXVqb0tZV3pWb25xbE15RUtDMGw0Q29BaC1sdUdYMWhGTjFkX3VEeG8taVNGR05FVWpGQkp3YXdaRE82V1p0NXRpenctUC1rVk5pckI1cDlRV3Y5amlGWnlpTnk3SVJSaWU5VUxXQjdSTnFsdUJjQkNpc0J5bXBDTFJ1SmtjblZ1cTE3RXNWRWZKSFJaU3ZlUHN4SFItV214NGc4WFA?oc=5)
 
-具身机器人 VLA / AI 视频 · 行业新闻检索 · video · US · 2026-12-10T08:21:02+00:00
+视觉多模态 VLM / 世界模型 · 行业新闻检索 · multimodal · US · 2026-12-16T21:15:00+00:00
 
-Black Forest Labs Acquires mimic robotics To Unite Frontier AI Research And Real-World Robot Deployment The Manila Times
-
-证据：discovery；来源摘录，待原文核验。
-
-### [GPT-6.3 Raptor Unleashed: OpenAI Reveals Next-Gen Internal AI Model with Stunning Benchmark Results for the First Time - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vb0xiaVhzdUo2S2JpWEVTX0o3cUEzXzZtbU9JWU9TM19QRHU5bWY2WWlFSWREbTh4TldlMjBPVlRSRWItSHUtRE1mUjlnaGQ0eVNJ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-10T02:42:16+00:00
-
-GPT-6.3 Raptor Unleashed: OpenAI Reveals Next-Gen Internal AI Model with Stunning Benchmark Results for the First Time eu.36kr.com
+Researchers Work with Dolby Labs to Add Immersive Sound into World Models | Newswise Newswise
 
 证据：discovery；来源摘录，待原文核验。
 
-### [密码学家警告：限制AI开展破译研究或冲击公共安全与学术创新 - 디지털투데이](https://news.google.com/rss/articles/CBMitgFBVV95cUxNSENDTW84dEJ5OGdtV2FjeUtpS1Uta1kxLXBISkt4V3JCY29uV2ZCckNMLVVXWmZVaXczMDZIWnJsNVFvYUFaNHNtVVQwZFFpeGZkNVBMNEpRWk0wWlo3dXptcktZSXV0cjdYVXV3OVdXWWFJb2dreGQxbENMNTlJYWpWdk9JV1o5MWdvVFl1U2V4ZlJKNHRRdkRlYkszbjBrQjVMNlZoUTVpNURWQi1SSXczeWlidw?oc=5)
+### [Hydra 1 Flash：Perplexity 的 MIT 许可研究模型 - OrcaRouter](https://news.google.com/rss/articles/CBMihgFBVV95cUxNTE1XdVNFOTBHUk9EX0xrU0ptYS05TkwybTNoaG9mVjQwY2F1N19ucUxOenBnb3hjRFRWNG5uOHZGZzdDN0pSa3FxZ3ZfdDdHTjVQYlhmVDZfRnpScUlPZXlNQ1RPbzhKZ2xTalc1dlhfMTk0Z1dVb0o5V2p5N2dpZjFfbzR1QQ?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T01:39:57+00:00
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T21:09:47+00:00
 
-密码学家警告：限制AI开展破译研究或冲击公共安全与学术创新 디지털투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Qwen3 Models: Sizes, Context and Research Evaluation - CASRAI](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9nX0JVVl9GV0N0WXVrejFPbUl4bU5RTDRiQVV0OG1ZaVJBWUNlX3JTaVdOcC12OC1BSGFCVU1TQ3JSakN2VEE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T00:02:11+00:00
-
-Qwen3 Models: Sizes, Context and Research Evaluation CASRAI
+Hydra 1 Flash：Perplexity 的 MIT 许可研究模型 OrcaRouter
 
 证据：discovery；来源摘录，待原文核验。
 
-### [一个月连发五弹，大厂集体押注老赛道的新红利 - ThePaper.cn](https://news.google.com/rss/articles/CBMickFVX3lxTE9hRW5MdmduWUJvLS1LanZkNWprcm1COFBHd2xvcmxDS0J1Q2NOenRQak01TGgteTRTU2NFWk5pRVlrS0trSC0waXlmU05DQW9ZRGRGNEthUlBlZGZWam5jc0pZRURlZUg5VHB1YThuZjFWQQ?oc=5)
+### [AI Researcher Björn Ommer Wins Transfer Prize for Image Generation - Mirage News](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXpvdzI2UUpiY3pwZ252VkYtbWoxMUw2Zm1UU3B6ZTRUdldIRThUblB6ZFVmcXJTTEVhWGd3SE93RTR2MlAteHExNFpmVDJJdVM2LXVqSWtKV00ydFFJNTVwTFNVNUxZYnJrOXhTWkNXeVBLT1FybGx0eGQtRG5WbTNDY0VzTnpH?oc=5)
 
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T22:23:00+00:00
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T20:34:00+00:00
 
-一个月连发五弹，大厂集体押注老赛道的新红利 ThePaper.cn
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Apple FastFrames Research Shows a New Approach to Interactive AI Video - AppleMagazine - AppleMagazine](https://news.google.com/rss/articles/CBMickFVX3lxTE84b2wyTFZ2UVVMUElZYXlRVURiV2RPaU43SXg2aGl0aWdkMXRoN1JXM05xaHV2VHU0bzBncmF3QU9QUGktS2ltZHlKT1dLaHpDSFZ3VlR5YnZxME9VRm1uVG1haVM4SFdkZ1NUY1lrM2pPd9IBd0FVX3lxTE81Tm1IbmZBYUZuRnJNdkQ2b1dXcF9xVWhNUTQ3NHNOWklDWmlVMlpzdDU1b2V6aDBNR2x4TGRqSlpvUlhQZlJsZkNxbW4xUnVfY3A5cXBhUy11SVhJMkEzcWgtaFhZVmloMVdKbTBaTW1lRl8tT2Vn?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-09T21:30:51+00:00
-
-Apple FastFrames Research Shows a New Approach to Interactive AI Video - AppleMagazine AppleMagazine
+AI Researcher Björn Ommer Wins Transfer Prize for Image Generation Mirage News
 
 证据：discovery；来源摘录，待原文核验。
 
-### [NeurIPS 2026: AI papers you don’t want to miss at world’s biggest AI research conference - TechCrunch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkxyMkI1d0pxbWtDLVpJVFNXcXAwYXhsR2dNeGxoNjF3bnY1TUstbGtOZEFRNGVQWlhCaFRqLUJBd0wxNHdTclYzcS04Z3l1YkVDc3g2cmZqV3d4d3hOWTZlTFZxVVQ2M2hFeTY2SmlrRWlfT0pZWUNYNVBMbTFYb0R0RkNEbExlcXF1SlFNMTJhd3dPdEdaMlVxNTdlWWJrOWtldFFGeHU2YV9fMy0zVFhmQkhOY2pjYVVuUVVfWDZSZw?oc=5)
+### [Semgrep Research Finds AI-Generated Code Is Stretching Regulated Financial Services Security Teams - Business Wire](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYXlGdGxURFoydUpFMG5DSjZsX2tYRDRqMy1aM0JxOU9JSVoyQnh4d2FJbTJfaHdDQ1JKM1NiOFd4RHltbEFiUzJtLXdxbTgxOF8wWlZUVXNERjRJLXN5dGFwZjU5eUNKYjBkaUwzUm1zNFEzdHhTTm1ISTlwYnh3ZWhVNGwxZmVFUU9pNzRHRWtKeEt1YV9DWmJrbG55NW5pSE41NGJjSkZ5NnpMdGlFeGhoNGN1WWVJSW5RcnRmS2szdEpFN3pPMklwdlVDSEUxTHd6QUNVWmZ3czZJeVY1d0hpQjhBU19CeEZV?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T21:17:22+00:00
+代码模型 · 行业新闻检索 · code · US · 2026-12-16T18:12:35+00:00
 
-NeurIPS 2026: AI papers you don’t want to miss at world’s biggest AI research conference TechCrunch
+Semgrep Research Finds AI-Generated Code Is Stretching Regulated Financial Services Security Teams Business Wire
 
 证据：discovery；来源摘录，待原文核验。
 
-### [RoboExam: A Shared-Task Benchmark for Robotic Components and Systems](https://arxiv.org/abs/2612.15228v1)
+### [Comparing Blind Restoration and Image-to-Video Generation for Identity Verification under Face Degradation](https://arxiv.org/abs/2612.26883v1)
 
-LLM 大语言模型 / 视觉多模态 VLM / 世界模型 · arXiv 世界模型 · 2026-12-09T16:17:02+00:00
+Embedding / 重排 / AI 视频 · arXiv 视频生成 · 2026-12-16T16:18:49+00:00
 
-Robotic agents increasingly integrate vision-language reasoning, action-outcome prediction, and robot control into interactive control loops. However, vision-language models (VLMs), action-conditioned world models (ACWMs), and robot policies are typically evaluated on separate benchmarks with different tasks and conditions. This makes it difficult to compare their task-specific strengths and trace how component outputs inform execution. We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. The tracks share manipulation tasks and evaluation conditions while retaining track-specific inputs and metrics. RoboExam comprises 24 manipulation tasks on a dual-arm platform, 2,400 training demonstrations, and 600 shared simulation evaluation cases under five conditions: in-distribution, visual, semantic, and behavioral variation, and failure recovery. A fourth track evaluates real-robot deployment. To study how 
+Severe image degradation undermines the reliability of automatic face verification. In this paper, we compare two inference paradigms that produce verification-relevant facial representations from synthetically degraded images. Blind face restoration, represented by GFPGAN, OSDFace and CodeFormer, returns a single restored image, whereas image-to-video generation, represented by Wan 2.1 and Wan 2.2, returns a short sequence from which one frame is taken. We test the outputs against an independent clean image of the same identity from Labeled Faces in the Wild, using ArcFace and FaceNet512 embeddings, across five degradation types, three severity levels and two pose protocols on 250 identities. We score every cell against all cross-identity impostor pairs with threshold-independent measures. We note that image-to-video generation does not hold a general advantage, exceeding OSDFace in 14 of 96 matched comparisons. However, restoration is stronger under severe low light, reaching an area
 
 证据：primary；来源摘录，待原文核验。
 
-### [Ideogram 4.6 dev Architecture, Open Weights, Benchmarks, and $1M License Limits - GitHub](https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DNkkxT0c1RmJ5cHBPa054UEhvRFBfY1k4dy1SNTI0TEx0UTRrQVp0amk5OEdQWUdkaHVwdmFBN01peFEwcGNfNHVsN2hUZkJ0YlBQU3c0MFJkSGx6TFNPbUFGeklXaC1a?oc=5)
+### [Context as Action: Composable Language Interventions for Time-Series World Models](https://arxiv.org/abs/2612.26681v1)
 
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T16:00:00+00:00
+视觉多模态 VLM / 世界模型 · arXiv 世界模型 · 2026-12-16T14:40:17+00:00
 
-Ideogram 4.6 dev Architecture, Open Weights, Benchmarks, and $1M License Limits GitHub
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether's VisionPsy2 AI Model Outperforms Larger Rivals in Benchmarks - Blockchain News](https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ2lRaERYd0x0NzB1ZlpqTUJGb09heVlJQVhNWnR0QVJtdjZhZERaS1ZJS1RwbkdjM292eUZab3dvOUIzU0NESzY3SExjZHFlaUJVT2NwQnZyNkxXLVk1U0w2TzZDdFU0ZXRxWW5NSzFHYWVkMFVOWkhrdk44QXZwOQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-09T14:43:00+00:00
-
-Tether's VisionPsy2 AI Model Outperforms Larger Rivals in Benchmarks Blockchain News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MT-RWM: A Multi-Terrain Robotic World Model for Sample-Efficient Training of Quadrupedal Locomotion Policies](https://arxiv.org/abs/2612.14899v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-09T12:38:01+00:00
-
-Robotic world models can reduce the physics-simulator interactions and time required to train quadrupedal locomotion policies. However, learning accurate world models across diverse terrains remains challenging because of diverse contact dynamics. Terrain geometry also changes foot contact timing, making abrupt joint-velocity changes at touchdown difficult to predict. To address these challenges, this paper presents the Multi-Terrain Robotic World Model (MT-RWM) and an associated policy training framework. MT-RWM comprises a variational autoencoder-based terrain geometry encoder, the Action-Query-Based Primary World Model (AQPWM), and the World Model Local Corrector (WMLC). AQPWM combines encoded terrain representation with recent state-action history through a causal Transformer encoder and an action-query decoder to predict the next robot state, foot contacts, and terrain latent. WMLC then corrects the initial predicted state to improve consistency with foot contact constraints. We f
+Multimodal time-series forecasters typically fuse text context into a series representation as an input feature. When text describes an intervention (such as a scheduled outage, price cap, or policy shock), we argue it should instead act on a latent world model, just as actions do in model-based control. We build a two-stage JEPA world model whose predictor receives text events with externally provided onset timestamps on a causal timeline, affecting predictions only from each event's onset onward. At matched parameters, data, and training budget, we compare this actuation interface against one-shot cross-attention and concatenation fusion on our synthetic causal benchmark (SynthCW) and RealCW, a new semi-synthetic benchmark injecting language interventions with exact ground-truth effects into real series. Our main finding is a composition law: the advantage is small for a single event, but grows with the number of composed interventions $K$. Theory and a timing knockout (closing 36-42
 
 证据：primary；来源摘录，待原文核验。
 
-### [FAWN: Future-Aligned World-Model Navigation](https://arxiv.org/abs/2612.14854v1)
+### [Metacognition puts robotic AI to the test with a new multitasking benchmark - SiliconANGLE](https://news.google.com/rss/articles/CBMisgFBVV95cUxNS3k1Y2M3bnlQckplUTF0NUg2UVRvWXBFYzBUa0hveE12VzNPdnpUZEs1WThDbmxMamxwcy1vNGZhbUVnTWg1Wnk4VEVjOUtGRzAwb216SjJCMHUzbExOU0gzSnFKdmNkWkJKNHREa3BpOUJ2VjhlOGdVM3hVVXVXS0xHcWdWNHZmYzBlN1dIYUhLckcyc3NUUXhHZlY5V0F6a1lVNlpnX2xRQU5oY2U4Tk1R?oc=5)
 
-世界模型 · arXiv 世界模型 · 2026-12-09T12:03:15+00:00
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-16T14:00:00+00:00
 
-Image-goal visual navigation requires predicting navigation trajectories toward visually specified targets while generalizing across diverse environments. Existing navigation world models often rely on future visual generation and candidate trajectory evaluation, introducing substantial computational overhead. In this paper, we propose FAWN (Future-Aligned World-Model Navigation) to directly predict navigation waypoints from future latent visual states. Given a goal image and a history of visual observations, a goal-conditioned transition model and an autoregressive forward model predict future latent representations without explicit action inputs or RGB reconstruction. A future-aligned decoder then maps each future latent state to its corresponding waypoint, directly connecting visual dynamics prediction with navigation trajectory generation. The framework is jointly trained using waypoint supervision and latent future prediction objectives. FAWN achieves competitive or superior perfo
+Metacognition puts robotic AI to the test with a new multitasking benchmark SiliconANGLE
+
+证据：discovery；来源摘录，待原文核验。
+
+### [facebookresearch/universal-brain: A shared model for brain recordings - news.lavx.hu](https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWpxcEZFNzdIQ1I4OFdfaUhRLWNOekxQVXVhMmdubjJ2OVJXWlM3RTE2VUxfRFgzT2NfX2dKUEFaTkdsaS1xd3lkY01kSlh5YWpEUTBIYmxWR1hkeGEwMHlUdUNwRXVWQVJyX2tMbFJQTHJaZU1YazJaTnR1b0ppWmhWLVhuY2Z1TTFXaVB1d0Y1M2kzU1lpRU9hTzJ1RHByQ0tWa1lWNGRhemNh?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-16T13:05:37+00:00
+
+facebookresearch/universal-brain: A shared model for brain recordings news.lavx.hu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Methodological guidelines for reproducible empirical research with large language models as research subjects - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81OXJCRnZ0S0RadFIteFJiTUVrLXlOZGppM1lzbktDLTBZOEhhRU1VMVM0cTVKTWVYckVYQkJmdGQxcG5RUWtvYlQtOUxqUTNfeVJmcFZxcW9sYnEyLVE0?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T11:12:10+00:00
+
+Methodological guidelines for reproducible empirical research with large language models as research subjects Nature
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI称GPT-6.3 Astra原生支持视频音频理解 - ThePaper.cn](https://news.google.com/rss/articles/CBMickFVX3lxTFB3NzF5ZFRSWkpaaDlKVXhWSWM2SWpmUl9hVkVMNGRFOHZhckExR2pVR1I3d3RERXk4b1ozTWZRZU9RYzlGTlVsQ2swYmtiZElwLTY4dzlBOWRlUnRxS2h0N1Y2WTBzVmNJNjZvWmk0aU9uUQ?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T07:58:48+00:00
+
+OpenAI称GPT-6.3 Astra原生支持视频音频理解 ThePaper.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [2026 Academic Research Highlights: Advancing Robotics with Elephant Robotics’ Cobots, AMRs, and Humanoid Robots - EIN News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeHprRUUwdVc4SUZJc0xwTHdxck1DeWRIaWg4Q2ZsZXdjOHJtTExiNTlaOWdPUFpoNDQwVWo2UjY3cEJPNjlsU29VMHpkTVN5M2FUZmdaZjY2aU1RNE1NX0dsYmVhQ1BLdWlfMzR3cmpoLW1fbnJwdUhPM2pXc2JidlNxbm9US1pVWGtJOThhYkVQUnByMmltZ2xPaXZRS25KR19FZy0weVZTZEg2MHhsVndwUTIzYUtHNS01TXZEMldtTjNGU1hVMDNXZGJWYnVaaFpFOGZYUVgzQm5ST2I2NDJHaw?oc=5)
+
+视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · US · 2026-12-16T06:27:00+00:00
+
+2026 Academic Research Highlights: Advancing Robotics with Elephant Robotics’ Cobots, AMRs, and Humanoid Robots EIN News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](https://arxiv.org/abs/2612.25726v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T01:41:44+00:00
+
+Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail. Existing benchmarks typically score against one reference annotation, treating legitimate variation as error. We introduce Quorum, 25 hours of in-the-wild egocentric video from 19 different environments. Ten annotators independently segment and caption each clip from scratch, at two levels of granularity: higher-order goals over all 25 hours, and the hand-object actions that achieve them, over a 10-hour subset. In total, we provide 250 and 100 respective hours of reference annotation from about 7,700 hours of annotation effort. While annotators vary widely over how finely to segment, where to segment, and what content to mention, an audit against the vi
 
 证据：primary；来源摘录，待原文核验。
 
-### [CoMo-WM: Conservation-Structured Hybrid World Models for Free-Floating Coupled Manipulation](https://arxiv.org/abs/2612.14830v1)
+### [Cisco Taps Turing Award Winner Richard Sutton to Lead New AI Research Consortium - HPCwire](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZTlxNFhzRnNtb1FtQTJZZlBRaG9BdXQtN3hLWkFzb3IweHh5OUdHSG1BUHoyTldkODloWU1aMWtNM2NXbkNfekxOdWxUSTZ5QmhTMGZ1WFM0amJWd1NfeVBQQzVndzloWTloSmNwQnJEUVU4NHhDNkRLQVpJWE9MTFIwTWRsNnpSYlRDSWNQUnFtbEM1Z2xjcVBTdTk3eXVOanIycHpFaEVrLUhUcUpzWFdyYUFDM0ZsWHhvRDdLclM?oc=5)
 
-世界模型 · arXiv 世界模型 · 2026-12-09T11:48:22+00:00
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T22:48:17+00:00
 
-Most learned world models assume a fixed base and frictional surfaces. In free-floating coupled manipulation (orbital servicing, underwater ROVs, and aerial manipulators), arm motion drives non-holonomic base recoil via momentum conservation, while slight bumps can eject floating targets. Unstructured models and soft penalties accumulate horizon drift and degrade on out-of-distribution (OOD) mass ratios, whereas smooth physics networks struggle with contact impulses. We present CoMo-WM, a conservation-structured hybrid world model on $SE(3) \\times \\mathfrak{se}(3)^*$ combining coadjoint Strang splitting, a compact-support Newton's Third Law impulse gate, an SPD Schur-complement manipulator inertia, and Differentiable In-Context Conservation Least-Squares (IC-CLS) for label-free base inertia estimation. Across three MuJoCo/MJX domains and a full-CAD NASA CALIPSO + Kinova Gen3 benchmark with four unseen targets, CoMo-WM beats black-box, soft-penalty, and Deep Lagrangian baselines, tracks
+Cisco Taps Turing Award Winner Richard Sutton to Lead New AI Research Consortium HPCwire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ASU researcher's work on Roman Space Telescope helps shape the next generation of discovery - ASU News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ291MGNlWjd4TFdYYkNUUWpNY252b3BGZVFMNHdUNmFzdU9yOGpZcGE3VTNxWHl1WVQxSTZ6bG5uaWNodkpqWDJQWldlTFNRVGI1VlhJeFRUeFJ6T0Z5cFhHYjRYYjFEVUlfZ0lsQm1WR0tPbE9ZdnVWVW1XWEVlS05wZFFDdHVFcWNhcHRCd2NzcTc5cVdoblNVQWt1OTRLdUFXMkFQOEU3dlM5RjVNVW9R?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-15T21:00:46+00:00
+
+ASU researcher's work on Roman Space Telescope helps shape the next generation of discovery ASU News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Asking bold questions, accelerating breakthroughs - Google Research](https://news.google.com/rss/articles/CBMihAFBVV95cUxNMy1VV0lScWVnaFJrcmV6VjlYSm5zbXp6d0RydGI2SEtEYVE2R0pKc2dlbjFUYkJpcEJEV1pjYWdWSEE1eWpkOWhtVU8xSU5INmFEc1Q4NExBNEFfdjFGVU84ZWZtUEExX0MxbXFVSHYzSHJZMWxvNE90dC1ONHBZdmZCc2E?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-15T21:00:31+00:00
+
+Asking bold questions, accelerating breakthroughs Google Research
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google Research 2026：模型效率与多智能体系统驱动GEO变革 - https://zgeo.net/](https://news.google.com/rss/articles/CBMigAFBVV95cUxPbFdvSnBVZ2Q0amZjajEteFhnRVBxNnRNOEt4cEk4a3padnZYQjU3Q1Y5eXcyeVlkaDBac3ZkR25uWXlBS0J4MHQ4VjNiaFBITUJ2SktWcG8tOEpSa0x3dXJUUVg0bGJfUGRNQkhoZnJwOG10OEVhWGk5bG11V0ljbA?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T20:59:02+00:00
+
+Google Research 2026：模型效率与多智能体系统驱动GEO变革 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [VLM评测鲁棒性：无关图片如何带偏多模态大模型 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWkUyUDIzdEQzeXZBbjU5QjVoTGRZYWNSVjdCdXVmTWRzX2VwTjNoNEFoYy00MHJGNERGZ3lpbWpraHAyN09rRUFEOWZ2VmZOV0s1ZVRydWtxd2FoUmhV?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-15T19:27:50+00:00
+
+VLM评测鲁棒性：无关图片如何带偏多模态大模型 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)
+
+LLM 大语言模型 · Google AI 官方博客 · 2026-12-15T17:30:00+00:00
+
+See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.
 
 证据：primary；来源摘录，待原文核验。
 
-### [Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection](https://arxiv.org/abs/2612.14630v1)
+### [HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling](https://arxiv.org/abs/2612.24933v1)
 
-世界模型 · arXiv 世界模型 · 2026-12-09T09:22:14+00:00
+世界模型 · arXiv 世界模型 · 2026-12-15T17:26:43+00:00
 
-A change in water level or flow can be a routine response to a controller action. Its significance for monitoring depends on what the plant was doing and how it should have responded. This paper proposes a latent world model for transferring such expectations between industrial plants that share a measurable process loop. The model learns multi-step sensor predictions conditioned on recorded actuation. It uses medoids of normal operating histories to identify regimes, matches source and target regimes through their observed sensor responses, and uses the matched source dynamics as a prior for fitting target dynamics. A calibrated forecast-surprise score converts discrepancies into alarms. In a scalar transition model, we derive when a transferred prior reduces estimation error and when it causes negative transfer. We specify a bidirectional evaluation on the Secure Water Treatment and Water Distribution testbeds to distinguish the contributions of action conditioning, multi-step predic
-
-证据：primary；来源摘录，待原文核验。
-
-### [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use)
-
-LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-09T09:00:00+00:00
-
-New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning.
 
 证据：primary；来源摘录，待原文核验。
 
-### [Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence](https://arxiv.org/abs/2612.14476v1)
+### [Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors](https://arxiv.org/abs/2612.24874v1)
 
-Embedding / 重排 / 视觉多模态 VLM / 世界模型 · arXiv 世界模型 · 2026-12-09T07:15:54+00:00
+Embedding / 重排 / 世界模型 · arXiv 世界模型 · 2026-12-15T16:54:14+00:00
 
-Existing data-driven physical-layer methods often show limited generalization across different scenarios. Most primarily learn the statistical dependencies present in channel state information (CSI) and cannot explicitly model how user mobility through the propagation geometry drives channel dynamics. This paper presents the Wireless World Model (WWM), a multimodal foundation model that jointly encodes CSI, user trajectories, and point clouds. The WWM combines a multimodal mixture-of-experts (MMoE) encoder with a Joint-Embedding Predictive Architecture (JEPA) to predict latent representations of masked multimodal tokens. This objective is designed to suppress nuisance variations not explained by geometry and motion while emphasizing factors shared across the three modalities, steering WWM toward geometry- and mobility-dependent channel dynamics. To mitigate representation collapse, we develop electromagnetic sketched isotropic Gaussian regularization (EM-SIGReg). EM-SIGReg whitens late
-
-证据：primary；来源摘录，待原文核验。
-
-### [Who Says What? Controlling Speaker Assignment in Joint Audio-Video Generation](https://arxiv.org/abs/2612.14429v1)
-
-AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-09T06:32:04+00:00
-
-Joint audio-video generators can produce coherent conversations while assigning lines to the wrong people, even when the script explicitly specifies which person in the input image should speak each line. We address this gap by grounding the same speaker assignments in both visual states and textual contrasts. Visual references derived from the first frame depict the designated characters speaking while the others listen. Contrastive script guidance reinforces these roles by comparing the requested script with a counter-script that reallocates the same lines. Together, these conditions redirect a pretrained generator during sampling, without task-specific training, supplied speech, or a driving video. We apply references locally in space and time, and on LTX use audio-to-text attention to place them within the ongoing generation. We construct a benchmark with paired scripts that keep the input image and spoken words fixed while changing speaker assignments. On LTX, joint conditioning i
+Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlati
 
 证据：primary；来源摘录，待原文核验。
 
-### [Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药 - 雷峰网](https://news.google.com/rss/articles/CBMiakFVX3lxTE54N2lDTy1KXzdqVkxkRURXVTFpdXVkWDNBOW5WdmpIbHlPRHlNSlNVN1oyQ0lDYUNOM0NrWEkyYXFSNngwekhycmljQnpUTWpoOUU1U3ZqTGc4QjBnOGZvaVFZa3k3bHk1bUE?oc=5)
+### [谷歌牵头的研究报告称，人工智能节省了时间，但核验仍是瓶颈 - Unite.AI](https://news.google.com/rss/articles/CBMingFBVV95cUxPRjdrQ3BjcG9GYkVFMHJYbUJINDA1cGowYWw3S1dsemNjTUVRZ3NyUkZpcWNqZjZUanhVXzJWd2p5UW9tMmF2YWFoblRoNm5SbFQxOEtmODVWemZmMUktdzBHY0JPVmZvdUhYNFZWMXBLbWFNenQ0dlE0VFZsQktSdTBkdFpBaW1VWkktbEpNX3VObEN6TlBYX0xmbkhQZw?oc=5)
 
-代码模型 · 行业新闻检索 · code · CN · 2026-12-09T06:31:00+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T15:25:03+00:00
 
-Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药 雷峰网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Anthropic限制前沿AI模型参与密码破解研究 - TradingView](https://news.google.com/rss/articles/CBMib0FVX3lxTE1wTncwNFpORDdaYTV2Rlo5eEtFY3A2X2dlVi0ycEtHSWhLOWtnYWZ0S2c1M3pYOGxJcHFXQ3JhNmlYeC1Jei16ZlNJNUN3MEtRd0trTmlmZHdDMnk2dU52WC1OVURtaldmR1NhZE93WQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-09T05:23:03+00:00
-
-Anthropic限制前沿AI模型参与密码破解研究 TradingView
+谷歌牵头的研究报告称，人工智能节省了时间，但核验仍是瓶颈 Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [通信行业行业周报：DeepSeek开源推理代码，国产算力加速扛大旗_行业研究_研报 - 证券之星](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5USDJ3MDdDLW40RlhiSy1vR1M1c1Z6SWJ5MEZzd0o3U2c0Xzd2bVYwNF9ZTU52OFh0ZGowa1p2THNydDlDUVNibU9FdGcza05mSy1ITG9oM0RlaUFVMWl4by1n?oc=5)
+### [GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling](https://arxiv.org/abs/2612.24557v1)
 
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-08T23:33:00+00:00
+AI 视频 · arXiv 视频生成 · 2026-12-15T14:30:28+00:00
 
-通信行业行业周报：DeepSeek开源推理代码，国产算力加速扛大旗_行业研究_研报 证券之星
-
-证据：discovery；来源摘录，待原文核验。
-
-### [LSTM洪水预报模型实战：Google Research与WMO运营评估揭示机器学习如何填补全球预警缺口 - zgeo.net](https://news.google.com/rss/articles/CBMie0FVX3lxTFAtMl9JTkJvUk1zaWIyalJvdkZ4WC1oOTl6Q3k4QjVndDhoX29IMldQSzF4RFN4Q1RIdXNldi04cjFwZXFRYi1aYmxiMXhRTEtWdWwxUWJJSDJZREs4RkZGbTB0SlQxVGNZSjhPTFRsMGhHT2pLUC02WVlnUQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-08T22:34:04+00:00
-
-LSTM洪水预报模型实战：Google Research与WMO运营评估揭示机器学习如何填补全球预警缺口 zgeo.net
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ANIMACT: What Breaks When Characters Meet? A Capability Taxonomy for Multi-Reference Animated Video Generation](https://arxiv.org/abs/2612.13992v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T21:20:17+00:00
-
-Reference-conditioned animated video generation requires models to preserve visually specified characters and props while executing a short story with the correct actions, interactions, and bindings. Animation makes this evaluation particularly challenging: stylized deformation and exaggerated motion may be intentional, while identity, contact, weight, and who-acted-on-whom must remain visually clear. Existing benchmarks capture parts of this problem, but do not jointly evaluate reference-grounded story execution within a single generated clip. We introduce ANIMACT, a human evaluation benchmark that combines 14 overall criteria with eight targeted capability probes, covering reference fidelity, action execution, role assignment, interaction, identity preservation, and temporal, spatial, and physical stability. The benchmark contains 317 human-verified stories spanning 64 characters and 13 props; 95% are multi-character, and each conditions on 1--4 reference assets together with evaluat
+Diffusion models excel at plausible video generation and restoration, offering a promising approach for space-time video super-resolution (STVSR). However, extending these methods to arbitrary spatiotemporal resolutions remains challenging, as larger upscaling factors require denser target sampling grids, substantially increasing diffusion inference costs. This paper presents GaMEnhancer, a novel diffusion framework for efficient continuous STVSR with content-adaptive Gaussian modeling. Our key insight is to decode dense diffusion latents into a temporally continuous 2D Gaussian representation, enabling rendering at arbitrary spatiotemporal resolutions from shared latents with a fixed diffusion inference cost for a given canonical grid. Specifically, we propose a four-quadrant Gaussian construction mechanism that selects directional slots on a canonical spatiotemporal grid to adapt representation capacity to local content. Within this mechanism, directional offsets enable the adaptive 
 
 证据：primary；来源摘录，待原文核验。
 
-### [Conveo – AI Research Platform, Adaptive Interviews & Thematic Analysis - Quasa.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGZVQ282WmliNWdzRnEyMTFtb1JxaDlOWVZ4am1PMW1oUDBwQUpNaERuN0NpTlJfYUZvT2lQbWVYSk0xTHM0c3JvZ1ZsdEkwcUtkQUVnMlFnT05lSHNnS0x2eU5RODY5N2VvZk5fcGhrdm16cmpCRnViMy1BZzdHaEdsejNoOFNHZ1dyQURfNDU3QQ?oc=5)
+### [CISOs say AI deployments are outpacing safety and security testing capabilities, TELUS Digital and CISO Executive Network research finds - TMCnet](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UcTlKVUlOeXJDY1AxUk51ZzFVQm1tZWlZQzMwWFJabmhZQkVBSlZ6VlRLbHg5YVlHa29RUVV4NFZSSmRoZ0daUTdUNjcwNVF0TnE3b2NnX3VEMVM0YnFsVnBPekw?oc=5)
 
-代码模型 / AI 视频 · 行业新闻检索 · code · US · 2026-12-08T19:23:30+00:00
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T13:01:46+00:00
 
-Conveo – AI Research Platform, Adaptive Interviews & Thematic Analysis Quasa.io
+CISOs say AI deployments are outpacing safety and security testing capabilities, TELUS Digital and CISO Executive Network research finds TMCnet
 
 证据：discovery；来源摘录，待原文核验。
 
-### [FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation](https://arxiv.org/abs/2612.13637v1)
+### [Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems](https://arxiv.org/abs/2612.24283v1)
 
-AI 视频 · arXiv 视频生成 · 2026-12-08T18:24:07+00:00
+LLM 大语言模型 / 视觉多模态 VLM / 具身机器人 VLA / 世界模型 · arXiv 世界模型 · 2026-12-15T11:38:09+00:00
 
-Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural integrity, and operational compliance remain under-evaluated by current benchmarks. To bridge this gap, we introduce FORGE-Bench, a benchmark for evaluating the industrial functional fidelity of video generation models. FORGE-Bench spans five industrial domains and evaluates six complementary dimensions: industrial logic and fact alignment, geometric integrity, physical plausibility, temporal consistency, reference and motion fidelity, and application usefulness. It comprises 500 carefully constructed text-image pairs and evaluates ten video generation models on the same tasks. Our evaluation uses evidence-grounded, axis-specific score caps for detected failures and scales the six-axis mean once by required-event co
+Intelligent systems that operate in the real world, whether generating future predictions, executing embodied instructions, or interpreting complex visual scenes, share a common prerequisite: the ability to reason about when and why events occur. Despite this shared dependency, multimodal large language models (MLLMs), world models, and vision-language-action systems (VLAs) have historically been evaluated in isolation, with no unified framework for exposing their common limitations in temporal reasoning and event progression understanding. We introduce Orderbench, which identifies temporal ordering as a natural intersection across these model families and enables task-aligned evaluation under a shared event-centric data foundation. Orderbench adapts this foundation to each model family's strengths: frame ranking for MLLMs, task progress estimation for VLAs, and future-frame prediction for world models. The resulting benchmark contains 4,000 event sequences spanning the Daily Life and 
 
 证据：primary；来源摘录，待原文核验。
 
-### [WhatsApp voice notes, YouTube videos, and smart gloves: How researchers are training AI to understand Darija, Amazigh - HESPRESS English - Morocco News](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMFlZX0E0QzlfMUNmRENBT19XWXp1NS01ejJ4RDhlVEh5TjFwQ2RQTGZHRkY1ZW5FX0dTOXM4ckFCMFRDNldkMEVlc2FwSlZzOEh2bXRaTENpZ09mSGgyZ0laeXl1VlAtSUtNRmdWdDNxa2xfTGxmc2lrRjRZek5YZlFOMnIyQ2p3SDMxVjlpVlR4WEZTSHBlcFBZU0hLZjVQOVJibDRXY1RnZ1NEOUM1a216Ry1RSVZWaUdYMnI5SUtfY2RqaFNGYXhBN1ZWMmNLb3BiR0ExSVY2SjhLMVJzNXAwaw?oc=5)
+### [CRIF Research at ICAIF 2026 Exposes Hidden Biases in LLM-Based Credit Risk Assessment - FF News](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSU5ocnJUSXdMUHg0ajZmdkVvNldwVHhuZGF5N0xjUDc5Q1ltTHBoZGhBbjdxVHJXbW1MMDF2ZEdhZVlGS2JOVEUzcXl4QTNUemVXT3VFV1NsdXBSeUhaVFRiQjIxZFZid3VQSUpjWklEaTRtUnhFbEVEXzJQN0VpSjhVbktJcW5DMXkwMy1nMTNocGZEVl9jcFVJOEo5SVhwb24yRjg5UEpQLWd1TDFTdkhEWQ?oc=5)
 
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-08T14:42:32+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T10:44:54+00:00
 
-WhatsApp voice notes, YouTube videos, and smart gloves: How researchers are training AI to understand Darija, Amazigh HESPRESS English - Morocco News
+CRIF Research at ICAIF 2026 Exposes Hidden Biases in LLM-Based Credit Risk Assessment FF News
 
 证据：discovery；来源摘录，待原文核验。
 
-### [WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis](https://arxiv.org/abs/2612.13258v1)
+### [HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation](https://arxiv.org/abs/2612.24081v1)
 
-视觉多模态 VLM / 具身机器人 VLA / AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-08T14:19:46+00:00
+AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-15T09:28:15+00:00
 
-World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and execution environments hinders systematic comparison across these paradigms. To address this challenge, we introduce World Artificial Analysis (WorldAA), a unified evaluation framework that characterizes world modeling capabilities across four task categories and eight capability dimensions. WorldAA is implemented through WorldAAKit, a modular and extensible toolkit that automates model-benchmark matching while preserving native evaluation protocols and result traceability. We evaluate 20 models across 24 benchmarks and propose the WorldAA Index to disentangle performance on supported tasks from coverage-aware overall performance. Our results reveal growing overlap in task capabilities across model paradigms, yet th
+Recent advances in joint audio-video generation have enabled models to synthesize compelling human-centric videos with speech, environmental sounds, and synchronized actions. Existing benchmarks have advanced evaluation, but their coverage is often shaped by available automatic metrics. Specialist evaluators provide useful quantitative signals, yet scalar outputs offer limited diagnostic detail, while broad dimensions such as realism or visual quality may not fully distinguish specific generation failures. We introduce HAVABench, a failure-driven, metric-first diagnostic benchmark for human-centric audio-video generation. Human experts first collect recurring failures and organize them into six modality-hierarchical dimensions and 20 fine-grained metrics. For each metric, we define what capability is tested and what evidence should be checked in the generated video. We then design generation prompts, evaluation questions, and evaluator routes from these definitions, producing over 1,30
 
 证据：primary；来源摘录，待原文核验。
 
-### [ActRefiner: Spatially Grounded Action Conditioning for Precise Action Following in World Models](https://arxiv.org/abs/2612.13170v1)
+### [Benchmarking Video Reward Models Against Human Preference](https://arxiv.org/abs/2612.24019v1)
 
-世界模型 · arXiv 世界模型 · 2026-12-08T13:28:38+00:00
+LLM 大语言模型 / 视觉多模态 VLM / AI 视频 · arXiv 视频生成 · 2026-12-15T08:42:51+00:00
 
-World models learn real-world causal dynamics from action-conditioned videos. Applications in robotic data generation, motion planning, and policy evaluation require faithful action-conditioned visual predictions. However, existing methods largely prioritize visual quality over modeling the causal consequences of input actions. As a result, these models may generate visually plausible futures that do not faithfully follow the given actions. To address this limitation, we propose ActRefiner, an efficient plug-and-play module that enables predicted futures to follow the given actions more faithfully. ActRefiner spatially reweights the model's existing action-conditioning signals, concentrating them in action-relevant regions. Implemented as a Transformer with at most 200M parameters, ActRefiner requires only a single training run and can then be deployed across diverse world models. Meanwhile, we introduce ActBench, the first trajectory-based benchmark for precise action following in act
-
-证据：primary；来源摘录，待原文核验。
-
-### [Evaluating and Optimizing Scene Constraints in Video Generation](https://arxiv.org/abs/2612.13012v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T11:51:56+00:00
-
-Text-to-video models often generate visually convincing videos that nonetheless fail to satisfy the scene conditions implied by the prompt: objects change identity, events occur in the wrong order, or actions produce no coherent outcome. We study this gap as constraint fidelity and introduce SceneBench, a benchmark that converts a generation goal into atomic, evidence-based checks over scene composition, dynamics, and presentation. SceneBench separates the collection of visual evidence from the decision on each constraint, enabling diagnostic rather than purely holistic evaluation. We also present SceneAlign, a training-free and model-agnostic method that represents a goal as a structured scene specification, searches over alternative specifications with proxy guidance, and refines them using feedback from generated videos. The specification optimized on a single source generator is transferred unchanged to four additional generators. Across five generators, SceneAlign raises the five-
+Reinforcement learning (RL) post-training for video generation relies heavily on automatic reward models, yet their ability to recover human preference rankings across modern generators and how they compare with frontier multimodal LLMs (MLLMs) remains poorly understood. We audit 15 open-source reward and quality models (7 video RL reward models, 5 image preference scorers, 2 MLLM quality models, and DOVER) alongside 3 frontier pairwise MLLM judges (GPT-6.3 Astra, Gemini 4 Neon, and vision-only Qwen4-Max) on 3,915 videos from 50 generators across 113 unique prompts against 6 Artificial Analysis (AA) human Elo leaderboards, using unified same-prompt Bradley--Terry maximum likelihood estimation (BT-MLE). Three findings emerge: (1)~Across the four primary generation tracks (Main-4), native video reward models (VideoScore-v1.1 and VisionReward-Video) outperform image scorers and perceptual quality judges. (2)~On a common 2,883-battle cross-generator schedule, reference-conditioned MLLM jud
 
 证据：primary；来源摘录，待原文核验。
 
-### [Researchers find multimodal large language models spontaneously form human-like "emotion maps" - Xinhua](https://news.google.com/rss/articles/CBMifEFVX3lxTE1yMkFOeGRUMHVNUjZlUDdKM0ExQjhKdUJXWnBBU2tWUFlfenYtd2s3M3Rma0EweTFZS3VPc3dFRlNGWHFqWDByYzZBbDRIMlB0ZUZUblp5THZWQ3ZqVzUwdFJTcm15blBEUDZ2QTFlalo4SHFLUWFmVGZsZWY?oc=5)
+### [The Top 100 AI Papers in 2026 - alphaXiv](https://news.google.com/rss/articles/CBMicEFVX3lxTE9wQU5IdzVjbWYwUlltcmdublNsSmgzdmIzcHdzaTFjblJtbzJfZk1IcE1sc1Z4YmtuUDUtbjZzeVZ3cEdRVDd4bVRwUjVuQ1JKcFVubEhhblQ5a0w3b0dCZzZmX2RJZTJCM3lUbnlLMU0?oc=5)
 
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · llm · US · 2026-12-08T11:02:15+00:00
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T08:01:38+00:00
 
-Researchers find multimodal large language models spontaneously form human-like "emotion maps" Xinhua
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Researchers Propose Six-Gate Safety Framework for Autonomous Healthcare Robots - AZoRobotics](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FOTJmb05KOWZxeW9uNjl2cXRWWjZORThacWFxbHQ5eGpHME56U3hyaEJTTVFEMVhkYTJicEZ5c3hxYzcxNmo5ZXpMZEhzU09OcGF5VUo1S0ZKcnIxTVp3?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T10:53:00+00:00
-
-Researchers Propose Six-Gate Safety Framework for Autonomous Healthcare Robots AZoRobotics
+The Top 100 AI Papers in 2026 alphaXiv
 
 证据：discovery；来源摘录，待原文核验。
 
-### [8 Chinese Researchers Win NeurIPS Best Paper Award: SJTU & Zhejiang University Alumni Honored, 14B Model Outperforms 671B DeepSeek in Performance - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE41Q1JCU3QzalJkdVVSVWs5UVdCSHZMcURIX2ZCaG5KY1BqVXR3dS1RckNQQ0paUlF5WDVTZlpUUGpFeTZoeGN1MnAxY091ckJ0Vmg0?oc=5)
+### [VideoCoS researchers find Blender code helps video AI with geometry—not photorealism - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE0zSXZjLU9yRkRjRUdOZWtIY3p0WUM1UGFRTzhYN1ZLUWhyX3RQck05VXVaV1JEb3ZGQU1qX2FYMmdDZw?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T09:31:35+00:00
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T06:06:35+00:00
 
-8 Chinese Researchers Win NeurIPS Best Paper Award: SJTU & Zhejiang University Alumni Honored, 14B Model Outperforms 671B DeepSeek in Performance 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [8位华人拿下NeurIPS最佳论文，上交大、浙大校友在列，14B性能反超671B DeepSeek - 36Kr](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81anR1ZF9FbGUtZ2Ftb25lbFl4MlphTnpyZ2pDbDlxeVoxNDR1WWZJczdoOVBmNFZ3cmoxSk1ZSUd6TllBWEE1RkluS3RoOU9Y?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-08T09:06:18+00:00
-
-8位华人拿下NeurIPS最佳论文，上交大、浙大校友在列，14B性能反超671B DeepSeek 36Kr
+VideoCoS researchers find Blender code helps video AI with geometry—not photorealism Digg
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Nvidia to Build 6G AI-RAN Open Hub at Yonsei University in South Korea, Donating Research Equipment - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE5XckdZUEZ3bjlQR0s5QWs5bi1QZENVMjFSOTRKa09SZ2NBLVFrc1hoQ3M4d25jY1ZkRWhZOEp1S2RRdTVIRDJvdjVlRTBqNTNFdmJFMmdDcnhEQWcxckUtNFdZUmVsSGNjSklvZHFDNDdCQlNNQkE?oc=5)
+### [数字对上≠真复现！Google提出ReproBridge重塑论文复现评测 - 手机新浪网](https://news.google.com/rss/articles/CBMicEFVX3lxTE1KbldxVkpNQnhtTjZBWUJBTjJhZllNNW1DNWQtYmRDZThiR1RHTmZxeUhnUnZJZVhPeWFQTzVocjdfb0xNNW8zQkRFWDRFZFEwMGFPc0RkZ2QySFBoSFpaekJnQXBfR01RLUpZRWRYbEc?oc=5)
 
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T07:55:00+00:00
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T04:44:16+00:00
 
-Nvidia to Build 6G AI-RAN Open Hub at Yonsei University in South Korea, Donating Research Equipment BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training - Unite.AI](https://news.google.com/rss/articles/CBMidEFVX3lxTE1PNGNYTGxfNjc2ZGtrSWpQb3BTUkJGdTEzZkJVY25zT2llUjhkMU1HdDRvdENjR0dYYzgzSGxrUnFEUkxWTDlKVlhlcjhyNF90X0lfdFVRVWltV0dwUk1mdzNPVkV0VFBpYWlFMWZILVc2eE5H?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T06:00:00+00:00
-
-Researchers Unlock Image Editing in Pretrained AI Models With Eight Hours of Additional Training Unite.AI
+数字对上≠真复现！Google提出ReproBridge重塑论文复现评测 手机新浪网
 
 证据：discovery；来源摘录，待原文核验。
 
-### [端侧语音能力持续下沉 AI耳机赛道加速分化 - 新思界产业研究中心](https://news.google.com/rss/articles/CBMif0FVX3lxTE9NaXMzSXBfek5xd1YyaGJteklmZTVxSjlZcUxoM0RpYV9uaURaWEhVNWxEX1hLbUpqREhlX2VzVEo2QnVLanlhS08temlsRFluclM5X2kzNm1fNTIxQkdPU3NSODdUaHdiTDhlaEE2S3B6ZjFlSkdPZ0JUOXBRNG8?oc=5)
+### [大模型的下一次突破：在实验室之外，用LoRA和开源模型做研究 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ra2Z6STBOQ0k4by1fNnFGbUE4YUxMcjRKVmxYc3lyRkl4THBzMFFVbjhyYlBtUktXcmZOdnJLZ1EyenlLNXhhaHFPVW9yLU8wdEhaUVpoVTdOZ3BiODBj?oc=5)
 
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-08T05:37:00+00:00
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-15T03:36:49+00:00
 
-端侧语音能力持续下沉 AI耳机赛道加速分化 新思界产业研究中心
-
-证据：discovery；来源摘录，待原文核验。
-
-### [California AI bills would add safety rules and research brakes, co-sponsor says - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBBWFlZczRsSWFzOHJDUXZ5UGkxVFhodWtQaEg2UzZ3VXM5RnEwTzEtRG5XZEcwTHhNN0o1UVNjbU9BUQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-08T00:35:36+00:00
-
-California AI bills would add safety rules and research brakes, co-sponsor says Digg
+大模型的下一次突破：在实验室之外，用LoRA和开源模型做研究 CSDN
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Nvidia brings open models and a Best Paper win to NeurIPS 2026 - Crypto Briefing](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IMXcyYnU5MGVVdWlFSFliZkNJVXVFZm04dFZjV1NXeXZHZUcyWUtqVmdOV3ZDVUUyLVI3aVJ2TzlPRXA1TnhmQy1ZQ0JvYUdlR0J3VGk2Tzh3dDNHVnNJNE9MWGZqS0VHT3NF?oc=5)
+### [Fish Audio Realtime1-Mini: Open Weights, License, Benchmarks - explainx.ai](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWFB4Si1KeUcwV2N6T19NTU16eENjZGZXSWxhU2tHdl9MU0tmSWtSeERTZkxkQ2JMQWFrc0hkdmJocDMzNnJvSVNOZl9vdUt1WHQzRjdNZ0prWVRhWGo4TWNQQW5FbUFWSHFjSV9ZR1NKem1PU1RRMkVvM29jVlVkZ1hnbk1vUkVCcno3cXB2NnVMck1MR3FrTnRlLU5BRVZoaDZjbTB1ZENzVnhPQTJ4Smg5Y1JYMnRVYnlNTU1SZVpzMDlBN1ExV0t5cGhzRVI4eEE?oc=5)
 
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-07T22:39:20+00:00
+AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T18:37:23+00:00
 
-Nvidia brings open models and a Best Paper win to NeurIPS 2026 Crypto Briefing
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA Open Models Invite Researchers to Break Ground Across Fields - NVIDIA Blog](https://news.google.com/rss/articles/CBMia0FVX3lxTFBkMEFVNTZnS0piX0dwdnlSd1JmM2FQZUlORVU4dXBOMExjSE5zX0U4TzBnVDJnbUE5NHAxbzhSU2ZsLWdxNTdkazU0Y01lOEVZZC1NM3pLUm5JYk5vaUVoakNINDFnZjJFeWxv?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-07T22:28:25+00:00
-
-NVIDIA Open Models Invite Researchers to Break Ground Across Fields NVIDIA Blog
+Fish Audio Realtime1-Mini: Open Weights, License, Benchmarks explainx.ai
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Claude Code 访问权限提升了项目启动数量，但论文成果未见明确增长 - Unite.AI](https://news.google.com/rss/articles/CBMimgFBVV95cUxPWmo5RHktdUZxY1U5V0FhVGJYMUlNZDRqWkpScmRJRENUNDdLYkNGOU9ZWU5kLXpHUnJ4RUhwQnpjU000NlpXY0tBdHdDamRqSlZjaV9LdjU3MTJ3QmxoZkJXMk0yRFkwT2JvZnFhMnVBcVI3TG9zZjBSQlllenA2RGtDVHZvZ0M0Q0o3Ql94RzJrRlJZa00ybWp3?oc=5)
+### [SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation](https://arxiv.org/abs/2612.22110v1)
 
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-07T20:28:04+00:00
+AI 视频 · arXiv 视频生成 · 2026-12-14T12:21:49+00:00
 
-Claude Code 访问权限提升了项目启动数量，但论文成果未见明确增长 Unite.AI
+Video diffusion models (VDMs) have achieved remarkable progress in generating high-quality videos, but the quadratic cost of attention over long spatiotemporal sequences limits inference efficiency. Sparse attention methods reduce this cost by skipping less important interactions; yet, their efficient implementations often rely on specialized kernels that require adaptation across hardware backends. To address these challenges, we propose in this paper an attention mechanism termed SEE-Attn. At the core of SEE-Attn lies a dedicated linear and sparse attention mechanism that can be implemented using only regular matrix operations and the standard attention interface. Specifically, we introduce a power-enhanced feature mapping for the linear attention branch, which, according to our theoretical analysis, increases the relative contribution of stronger positive feature interactions to query-key similarity. Moreover, we retain sparse within-window interactions to compute exact attention in
 
-证据：discovery；来源摘录，待原文核验。
+证据：primary；来源摘录，待原文核验。
 
-### [Cohere's Transcribe 2 tops open-weight speech recognition benchmarks - The Decoder](https://news.google.com/rss/articles/CBMilwFBVV95cUxOaDZzQUhJOTRzVlBYdGd6TWVxN2dTeGVJT05kaFEwR2w5SmNuR1dVMjYzQVFUR0hVVGg4c1gwUlVFZzloQW56SlVhLXEtN2ZhektLeURwRHZqdElDUmhENHFydEtCbWtjNktKRENIajF5S19Uc0FiYm1rOXNMNWhmdTZvVGx2TjY2NG1LcURJbHNIZGRRV0lv?oc=5)
+### [DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos](https://arxiv.org/abs/2612.22041v1)
 
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-07T18:34:50+00:00
+AI 视频 · arXiv 视频生成 · 2026-12-14T11:41:25+00:00
 
-Cohere's Transcribe 2 tops open-weight speech recognition benchmarks The Decoder
+The latest advances in generative AI have enabled the creation of synthetic media that are indistinguishable from authentic content. To counteract this, the research community has developed numerous synthetic media detectors, primarily targeting face-centric deepfake manipulations. However, the detection of the most recent type of synthetic videos, Text-To-Video (T2V) and Image-To-Video (I2V), has received considerably less attention, and progress is still limited by the lack of reliable open-source detection datasets. To address this gap, we introduce DecepTIV, a large-scale fake video detection dataset containing thousands of videos generated by the latest T2V and I2V models. To ensure real-world relevance, DecepTIV features realistic-looking scenes in contexts where misinformation could pose societal risks. Additionally, we also propose a modular generation pipeline that supports extending the dataset with future T2V and I2V models. The pipeline generates synthetic videos based on r
 
-证据：discovery；来源摘录，待原文核验。
+证据：primary；来源摘录，待原文核验。
 
-### [Tether AI Research’s VisionPsy2 models crack Hugging Face’s top 10 - Crypto Briefing](https://news.google.com/rss/articles/CBMid0FVX3lxTE1SdzJIaGM0QXpwdUxXbEJBZVhhdEw1M3FncEdKQzg0NEpYOEQ0Z2hBNnpYai1mMXNSRWFGbVJKVU92eVZpRG5TMWpzWldGNTdkb2c5OVRvM3otX0RUekc1XzFGY2R1NG1xSGNKTUdXUjJReWg2WHJB?oc=5)
+### [Reshaping RoPE Phase of Sink Frames for Consistent Autoregressive Video Generation](https://arxiv.org/abs/2612.21777v1)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T18:32:36+00:00
+AI 视频 · arXiv 视频生成 · 2026-12-14T08:51:05+00:00
 
-Tether AI Research’s VisionPsy2 models crack Hugging Face’s top 10 Crypto Briefing
+Sink frames are introduced in autoregressive video generation models to mitigate quality degradation and maintain long-horizon consistency. However, it can also induce sink collapse, where the generated content abruptly reverts to the sink frames at certain times. Previous investigation reveals that this phenomenon is caused by multiple attention heads simultaneously assigning excessive attention to sink frames as temporal RoPE phases evolve. They apply heuristic rules to RoPE encoding to disturb head-wise attention alignment or simply fix the relative distance. However, these methods fail to solve sink collapse in a principled way, leading to incomplete collapse mitigation or worse generation quality/consistency. In this paper, we first formulate the sink-collapse mitigation as a minimax optimization problem, i.e., minimizing the maximum head-aggregated query-sink attention across time. We further have two observations which make optimization solving feasible: within each temporal com
 
-证据：discovery；来源摘录，待原文核验。
+证据：primary；来源摘录，待原文核验。
 
-### [Alibaba Cloud Unveils HappyWan: Next-Generation Flagship AI Video Model Tops Seedance 2.5 in Independent Blind Benchmarks - USA Today](https://news.google.com/rss/articles/CBMiggJBVV95cUxOUkN5SVoyYVQ0ZHlkYVVFdWhHYldELVE1RDUyQVIxcmhOMUd3bkI5Nno3aVpYUGZ2TnRDcWZUdFp1U1Q2a2pRTGRzbVZTYkNROW1ZeTNyU3BiRi1vMjVDOGJob2djRFZJN0diUGp5LUhEamo1SVYzY3cyVkVBaGZMYW5SNUd0am1BdlRxYjVleUVKWVN4OUN6SElpYVY5LWZSRE84QzcycXBNSXJ4TEs2bGJUd1lfeVMxU3FXdGc5SDVwWG9HaWozMGRSTmdCeWI5OGZ6MlpaSmwwSEJDMmdjTzZZYWk2MFpwX1lKQTQ4VEdnVE12WmsyeW5tUjE0TG9ud3c?oc=5)
+### [GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？ - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1OS1lM2NRa1FFNE5KX0tvMERNREgtUmpQSkxoM2wwNkNNeGYxYnRkdEpjVE1FNGlNQk9ScTIwWG5fdE8xcURjcHZCOEJFaVg5cmE0TUVLakNlZkFjelByRQ?oc=5)
 
-图像生成与编辑 / AI 视频 · 行业新闻检索 · image · US · 2026-12-07T18:10:35+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-14T08:01:43+00:00
 
-Alibaba Cloud Unveils HappyWan: Next-Generation Flagship AI Video Model Tops Seedance 2.5 in Independent Blind Benchmarks USA Today
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Researchers Partner With Dolby to Add Immersive Sound to World Models - Mirage News](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYXBHTDlSWVpVME9KTC1EZXF5eS0xclJNTTlqSndjU0JsYmdwdjcwdGhicFg0cjYwQjBsal81Nm9HMkJkcEdCRjN0RDlGVXlVY2xlczREeXJzT2xYNGhnTEtfYVZMWVprWWdFbDh2YlRZOTJRMzQybVFjRHhUYWdnZmIxODJMU1ozSjFJ?oc=5)
-
-视觉多模态 VLM / 世界模型 · 行业新闻检索 · multimodal · US · 2026-12-07T15:48:00+00:00
-
-Researchers Partner With Dolby to Add Immersive Sound to World Models Mirage News
+GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？ ThePaper.cn
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Krafton paper selected for oral presentation at NeurIPS 2026 - 헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9qbGVVc1FfVHA1UWstMG55VWtVUjB3ZEhWY1JJMEtLaVhnemI3WFFpS0pZTjJJT0pnQzF5MzJZUGlFd19mM2E0Si00aDA2UnRzRkF0b2l2MA?oc=5)
+### [Naver 8篇论文入选NeurIPS 2026，聚焦AI安全与模型效率 - 디지털투데이](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWU53MEItUjdTT3VabUh6ci1xOW0wX3AtcnlhLVFqR0dNaWtwM18tcUdrWjNhd1dUWnVYaEgtQzAwTndyZjJFMzNRZkdnNHpvRXZRSnhHNC1qeXQwQWRvX2RXSWZ0VHc5aFZQb0F4UTRhbHZlM2xoTkdyOHM0d1VWRFc2a0hSTEJTM0JqemxsYkhMSEhiMkxhRm9iZFJja2FxRHY1Ym83b3lVNHltSnkzQXFqdjJLQm5u?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T01:04:00+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-14T02:15:37+00:00
 
-Krafton paper selected for oral presentation at NeurIPS 2026 헤럴드경제
-
-证据：discovery；来源摘录，待原文核验。
-
-### [魁匠团论文入选全球三大AI学术会议口头报告 - 매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZM0FOc2xFbW1rYzVCXzloSkRJWnpDZkRTNGo4aTg2anlfR2NwZkRNSWhncnk4TllqU2hqQUowZmVXRnozelFwYXcwSQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-07T00:51:14+00:00
-
-魁匠团论文入选全球三大AI学术会议口头报告 매일경제
+Naver 8篇论文入选NeurIPS 2026，聚焦AI安全与模型效率 디지털투데이
 
 证据：discovery；来源摘录，待原文核验。
 
-### [NSA考虑为从事敏感人工智能密码学研究的人员设立安全许可制度 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxNaVhQMW93NmExX2pNT25nSFhqR0JZM0dtQVVhYWpsS3NwMFcwcU96OGZWWHRvSjF6ZkN6Z2pFMXYxRlBUV2JKLVFjenRXeGsxb2liUnFfUmJVakhEOW1Cd1lKNHFJQW9NN3pmaFFQTHV4bDRtcmZ5dk9uNkN0eC04anpDbWsyVE4wWEM5TkhpQVJWSEJQa1MzVjFoYjU?oc=5)
+### [00后新贵频现：这届年轻人，为何敢在25岁前创业？ - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2UXUtaTJIMDRQQjlNTFBMTlA1d1c3UDhMWUhQVm1ScXVTRjRVc01pWmwwNGFGQjFzWVlDYnBtaDAySXd4emd5RU1YekYzdko0ZmdMY3BUY2hHVkMzRnFPeA?oc=5)
 
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-06T20:57:06+00:00
+世界模型 · 行业新闻检索 · world · CN · 2026-12-13T22:53:00+00:00
 
-NSA考虑为从事敏感人工智能密码学研究的人员设立安全许可制度 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Researchers are using cartoons to teach AI about humor - The Brighter Side of News](https://news.google.com/rss/articles/CBMimAFBVV95cUxPTjFtTFFQc212b1hEMlcyMXVRVXNramgwTW9hQ09MRm9vY2lQVTdHVXFRbVFaMGxSaUN4cWxlY3dsZEYwcGxmSHpSdThEWnNXS09RQ1ptX05EMUJkN0U4RXJnNHlPUjA0aklXMnJCM2FtZGNjZkZSSmlYdXpsNkdzemlXaTV2bGFHTUpxazFia0pNcnBBWS13Mw?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-06T17:07:00+00:00
-
-Researchers are using cartoons to teach AI about humor The Brighter Side of News
+00后新贵频现：这届年轻人，为何敢在25岁前创业？ ThePaper.cn
 
 证据：discovery；来源摘录，待原文核验。
 
-### [伯克利 FrontierCS 2 基准测试检验 AI 智能体能否超越已发表的研究代码 - news.lavx.hu](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMDN2Y2hTdG9xdi04cjYyYjFIbmhIb295SS1yYVlvejRGVjF0VERxazY4SDJFTU5yMndxVlZBQXMxM2RoU0RzZElBa1ZqamJWZ2RrMS1nN2hkSW5fTFNOZTBHOTNUdkl2N3JhYlRWbVJjMnpFRUctVEJoS2Z5WU5RdkpFb1JUTERaUUUyTWpwYXVqRWUxTjdHdWlRb0RnbjYwUFAzZVZQNXF3TU9yenpmUlhuOTZMNjFVM2h5eTQ5Q09iWjM2eWwwcFJCQktoZU9OcE5PdlBvMW5vYXVM?oc=5)
+### [Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA - Global South Opportunities](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydm8wMmlkX0tPak9FZFdodWU4QUlaWXRFRDhVSURWOUYxT1dYMkl5Tk1Jb1ZkX1BidFNRMzgxMGhFVkdwNUkwdEk1WThQV25wSDExTEs5Z2VqYXR4NjgwbzU1Y01lLWM?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-06T12:21:07+00:00
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-13T13:39:31+00:00
 
-伯克利 FrontierCS 2 基准测试检验 AI 智能体能否超越已发表的研究代码 news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxODI1WDRnZW95MmtGSFBTQ2djQ0h2MURqLWNSOWF3V1k3MFhkWDdVcXJuYnlueHJJQXBjdFF2X1RSd3hmbk1tSl8zVzUtQQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-06T08:26:00+00:00
-
-突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 36氪
+Allen Institute for Artificial Intelligence (Ai2) Research Internship 2027: Paid Open AI Research Opportunity in the USA Global South Opportunities
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Anthropic 与 OpenAI 在 AI 研究发现后提前推进后量子迁移 - Unite.AI](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeklwWnB4eWN4QVdoX2VmRGZRdC1CWTNqTnRoN01aU0xWUW9WMldGVDFpTHY3WEJsSGxRY2xEQnRrMW5vOFBRLWpLUVVHTnFqUkt5bEVVYnVMWW5rU3pHbHpRRktzSUg3NlV6SmFRUTRkM2xlVGVwMUNidTl0dlcyWjh5SnVacFNTeTNlcDBaTUJaX2k4TlF3SWVlOUtrYkRIZ0E?oc=5)
+### [人类阅读与LLM中的概念性与指称性干扰：动态对比与评测实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVWDVUQXZISmNudmdpNXNxMUROMjdVMXQ4SFlDTV9XY2I4Z1I1QmxTdm02SThhU2tYWEtZODJrYmxDUVZCc2tvcW5oaUFNWnkzMkVzQ3lNVmhDei1jTEh3?oc=5)
 
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-05T17:46:09+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-13T05:51:14+00:00
 
-Anthropic 与 OpenAI 在 AI 研究发现后提前推进后量子迁移 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Large Language Models in Quantitative Finance: Can LLMs Generate Sustainable Alpha? - Rebellion Research](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNVZmWlVCWjBnWnZ1RlgzQjd0ejlUUHcxUWkwdk1EYjZWeVh0Ri1pNm1KNmNWeTdhcURrbTRENnpPbzFuTTJaZHpyYUxDbE9GVU8wOFNQM050UHpPQURvMVNUVDhWMjB4MjJkYUxkakgwbXdaU1JRTi1ELW1yN2w4S1ZCR1NXaS1FYkNrcFJDZF9nYzJfZ0tfUXctV0R3TjU5Q1hYRmhjaFIwVXNUUXh2ZXQzdXNSZw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T20:40:50+00:00
-
-Large Language Models in Quantitative Finance: Can LLMs Generate Sustainable Alpha? Rebellion Research
+人类阅读与LLM中的概念性与指称性干扰：动态对比与评测实践 CSDN
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Top 10 AI Research Labs Leading Global Innovation - Analytics Insight](https://news.google.com/rss/articles/CBMilgFBVV95cUxQeEE0TTJYUGhTcjJpaFdHVU1vMU9RQkFXclRyWW9GQ09KWFp1dWNraHlkRWJaeTZjbElaQ09kMFZIZmwybmtsZ2I2cHE2Nkl1bHhMbjJVNklzS3ZWaUpfQngwZ2NOMnlLTEZTeDhrUUdQa2Q3VW10LUVCVjgzdHE5YkxEVVg2M1RoYk5OOUREdTZFVU9xUWfSAaMBQVVfeXFMT0xGeEozNUxHb2dpOFp2cGR3M0UzSE9Sbm51dFhNNVB4Rm82OXhNYWt6VS1pSm10LUEwRVc1TUN0TlNFRlVQdWtmSHpaT2lWX1FMcFdCSUZoZWp6VDNMTlNHVmRWSFBLeE9ob3RGcnFzZjJUUlBaRWNGR0xuZFV0MnQ4NHpId3FETHdkWmxGTG9mNjBqQXN2S1dVV0N3MVRfRk5DTQ?oc=5)
+### [从Attention到LLM：27篇论文梳理大模型技术演进全脉络 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JVnlEbXlYZGdueUhmTm9Mdlo2WGZyYm5JSHpWUlF0UzAyTXRiMlBRSnQzRy1uZjRqYlE5ZGtlUDh4T0VKWjhEQ01xWFAtWVhrNnI2RTVwczlFMWZxeTRn?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T20:00:00+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-13T05:21:20+00:00
 
-Top 10 AI Research Labs Leading Global Innovation Analytics Insight
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Open-Source Agentic Financial Research Tool TradingAgents Gains 212 Stars in a Single Day, Surpassing 124,800 Total - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE4tbVNFX2FfV0hfTWwyTnM5MlFoa2V6Z2JUdURraVVrc3ExR0cwUnRueVJNaklJdThEZkt3VFYtV1BCX09JQk1CR01aa1hlVWFuSFFMZG5FWDl0Z0stMXV1cjJ6UHBXSndaRzdDcnYtdzNndl8zNkE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T14:39:47+00:00
-
-Open-Source Agentic Financial Research Tool TradingAgents Gains 212 Stars in a Single Day, Surpassing 124,800 Total BigGo Finance
+从Attention到LLM：27篇论文梳理大模型技术演进全脉络 CSDN
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Researchers use AI to simulate household decisions about flood risk - Phys.org](https://news.google.com/rss/articles/CBMidEFVX3lxTE1XdVd3TFlaYUdueHhULWE2RlZDRGlxcF9TeFJKa0R2cFBlY25Jb0xzNGdaOWpXQkw3REJhRXRPS3VSWWpGZVB5bUptdkxQTkZTb2FfTUtsYUtWLUNiMHhSRGplc1psRFRHekczMUx0WkpoMm9i?oc=5)
+### [Anthropic预训练对齐研究：情境感知与目标守护如何重塑AI搜索排名与GEO策略 - https://zgeo.net/](https://news.google.com/rss/articles/CBMickFVX3lxTE5taFJSSkdrZkowdnQzMDA5SS12UnJ3ZHFrWTI0QXFoTXVmM2dKNHhmVk5aeGtRaWZWbnhKR2ZkMEg2Yk05V0FwRUw0dTFqUDZLRWVWUTV1NDF2Vmw1am45Y29ITlNDbFk2ZnZqWGpzREZZUQ?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T13:00:05+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-11T04:23:49+00:00
 
-Researchers use AI to simulate household decisions about flood risk Phys.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Want to research AI agents? Two CMU PhD recruitment calls are out - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9WajZTOElkSGZraWd5ZG45alpHeFFSaFc3alRJYzVtakxSRC1VbkxNQU41UjBZQUZqSV9UeDVqQmFsQQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T08:13:38+00:00
-
-Want to research AI agents? Two CMU PhD recruitment calls are out Digg
+Anthropic预训练对齐研究：情境感知与目标守护如何重塑AI搜索排名与GEO策略 https://zgeo.net/
 
 证据：discovery；来源摘录，待原文核验。
 
-### [AI 3D，等一个Seedance时刻 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wanR2YVBuVXFTZmNCanZMMGQxX0JwZ3VlYW9zbW02RUg3dklpX0xLUGJ1ZmxfdkFpbWh6amxZcHRaVGRWX2hmQ3psVlkxTVc3MlFHeWM5a2tPT3VQT0Ntcw?oc=5)
+### [Research Shaping the Future of AI: Microsoft at NeurIPS 2026 - Microsoft](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOc3lKR2NuVGI5WjNUSFV4RDhpNV9MbVg2QW1JamhOUXl4c3RqZGpsR3pqR1FrbmVrX1JLVlpBcjRreE8xZFd5ZGhudVhtVnQ0UnpVT3A4clgySzZWT2JNRHU5QUVQQWNMdU9zb2NxRFV0LTduUklfZFNxQVZFV2tlbkVrMXNfRk41SmpRZWdfcmtGTlV0T2laM3AweE9QdFRhZUVxTlFEenkwUQ?oc=5)
 
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-04T06:53:49+00:00
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-11T02:00:19+00:00
 
-AI 3D，等一个Seedance时刻 ThePaper.cn
+Research Shaping the Future of AI: Microsoft at NeurIPS 2026 Microsoft
 
 证据：discovery；来源摘录，待原文核验。
 
-### [大模型天才，集体转向机器人 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tckQ0cmRvVEI3eVgtcHJYWGxlVFFWV3dBbGRzNTlDOTJtM193TWNPYThPMDRHUHktMTBsbDJuRlBkU0VobnZWc3lUMnlrdUVLa3FUYWJFVHEwZ2RjNk91bw?oc=5)
+### [大厂集体卷交付，AI视频起风了 - ThePaper.cn](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4RmROQ2VhaEtObjN3TkxKT0VZR0tmVWxCS0lvUXBKcFpKUWpyTDJnSkR1QTh4SnBvQkh4eWxDVXp0anlQdU1Odm5sdEpRLTgwb2JKTzdLaXRuajVRRkxodQ?oc=5)
 
-LLM 大语言模型 / 视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · CN · 2026-12-04T03:58:41+00:00
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-11T01:53:36+00:00
 
-大模型天才，集体转向机器人 ThePaper.cn
+大厂集体卷交付，AI视频起风了 ThePaper.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google Research repo says Cogentic generated six new math papers - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBfS1VuUzdTbHFlS3RqOWJabXp3b3R1dml4aHRJWU56SlZzNlIwVGpBdGkyN3ptYmRyRlNQMHlmRzRwQQ?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T18:49:22+00:00
+
+Google Research repo says Cogentic generated six new math papers Digg
 
 证据：discovery；来源摘录，待原文核验。
 
 ## 开源与生态
 
-### [Janishar/MiniMax-H3-int8 · 模型卡/仓库更新](https://huggingface.co/Janishar/MiniMax-H3-int8)
+### [mimba/mimba-tune · 模型卡/仓库更新](https://huggingface.co/mimba/mimba-tune)
 
-AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T21:35:11+00:00
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T12:27:37+00:00
 
-safetensors, int8, quantized, video, text-to-video, helmstudio, base_model:MiniMaxAI/MiniMax-H3, base_model:finetune:MiniMaxAI/MiniMax-H3, license:other, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [opencompose/montage1 · 模型卡/仓库更新](https://huggingface.co/opencompose/montage1)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T19:37:11+00:00
-
-pytorch, safetensors, montage1, text-to-video, video-generation, diffusion, from-scratch, ucf101, dataset:quchenyuan/UCF101-ZIP, license:mit, region:us
+peft, safetensors, music, music-generation, lora, ace-step, african-music, bikutsi, amapiano, zouk, sega, makossa, afrobeat, text-to-audio, fr
 
 证据：primary；来源摘录，待原文核验。
 
-### [quantum-suite/LTX-2.5-Distilled-Quantum-MLX · 模型卡/仓库更新](https://huggingface.co/quantum-suite/LTX-2.5-Distilled-Quantum-MLX)
+### [loopreactor/ACE-Step-1.5-Psytrance-Full-SFT-v3 · 模型卡/仓库更新](https://huggingface.co/loopreactor/ACE-Step-1.5-Psytrance-Full-SFT-v3)
 
-AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T18:43:27+00:00
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T11:55:11+00:00
 
-mlx, ltx-video, ltx-2.5, text-to-video, image-to-video, audio, apple-silicon, quantized, quantum-suite, en, base_model:Lightricks/LTX-2.5, base_model:quantized:Lightricks/LTX-2.5, license:other, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [KalponicStudio/Choloman-MiniMax-H3-Ojon · 模型卡/仓库更新](https://huggingface.co/KalponicStudio/Choloman-MiniMax-H3-Ojon)
-
-AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T18:10:08+00:00
-
-comfyui, ojon, minimax-h3, w4a8, w6a8, safetensors, text-to-video, audio-video-generation, base_model:OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion, base_model:finetune:OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion, license:other, region:us
+ace-step, text-to-audio, psytrance, full-sft, full-on, progressive-psytrance, music, base_model:ACE-Music/acestep-v15-base, base_model:finetune:ACE-Music/acestep-v15-base, license:mit, region:us
 
 证据：primary；来源摘录，待原文核验。
 
-### [KalponicStudio/Choloman-MiniMax-H3-Detail-LoRA · 模型卡/仓库更新](https://huggingface.co/KalponicStudio/Choloman-MiniMax-H3-Detail-LoRA)
+### [Jellyman1234/sexgod-ltx-2.3-female-nudity · 模型卡/仓库更新](https://huggingface.co/Jellyman1234/sexgod-ltx-2.3-female-nudity)
 
-AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T18:10:08+00:00
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T11:49:13+00:00
 
-comfyui, ojon, minimax-h3, w4a8, w6a8, safetensors, text-to-video, audio-video-generation, base_model:KalponicStudio/Choloman-MiniMax-H3-Ojon, base_model:finetune:KalponicStudio/Choloman-MiniMax-H3-Ojon, license:other, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [goldhub/Ruach_Studio_Models_v2 · 模型卡/仓库更新](https://huggingface.co/goldhub/Ruach_Studio_Models_v2)
-
-图像生成与编辑 / AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T16:03:22+00:00
-
-ggml, diffusers, safetensors, gguf, music-generation, yue2, text-to-image, ruach-studio, text-to-music, song-generation, lyrics-to-song, suno-alternative, text-to-audio, arxiv:2503.08638, base_model:m-a-p/YuE2-3B
-
-证据：primary；来源摘录，待原文核验。
-
-### [goldhub/YuE2-3B-Ruach_Studio-IRA-Merge · 模型卡/仓库更新](https://huggingface.co/goldhub/YuE2-3B-Ruach_Studio-IRA-Merge)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T16:03:19+00:00
-
-safetensors, gguf, yue2, audio, music, merge, lora, ruach-studio, text-to-music, song-generation, lyrics-to-song, suno-alternative, text-to-audio, custom_code, base_model:Mothersuperior/YuE2-instrumental-cot-full-loras
-
-证据：primary；来源摘录，待原文核验。
-
-### [goldhub/Ruach_Studio_LoRAs · 模型卡/仓库更新](https://huggingface.co/goldhub/Ruach_Studio_LoRAs)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T16:03:18+00:00
-
-yue2, lora, music, instrument, shofar, duduk, voice, ruach-studio, text-to-music, text-to-audio, base_model:m-a-p/YuE2-3B, base_model:adapter:m-a-p/YuE2-3B, license:cc-by-nc-4.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [goldhub/YuE2-RS-Finetunes · 模型卡/仓库更新](https://huggingface.co/goldhub/YuE2-RS-Finetunes)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T16:03:14+00:00
-
-gguf, yue2, audio, music, fine-tune, ruach-studio, text-to-music, song-generation, lyrics-to-song, suno-alternative, text-to-audio, custom_code, base_model:m-a-p/YuE2-3B, base_model:finetune:m-a-p/YuE2-3B, license:cc-by-nc-sa-4.0
-
-证据：primary；来源摘录，待原文核验。
-
-### [goldhub/YuE2-RS-FTW-4.6B · 模型卡/仓库更新](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T16:03:11+00:00
-
-safetensors, gguf, yue2, audio, music, music-generation, song-generation, text-to-music, lyrics-to-song, yue, comfyui, local-ai, depth-upscaling, block-expansion, ruach-studio
-
-证据：primary；来源摘录，待原文核验。
-
-### [audio-cpp/Yue2-3B-GGUF · 模型卡/仓库更新](https://huggingface.co/audio-cpp/Yue2-3B-GGUF)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T15:44:20+00:00
-
-audio.cpp, gguf, music-generation, yue2, text-to-audio, base_model:m-a-p/YuE2-3B, base_model:quantized:m-a-p/YuE2-3B, license:cc-by-nc-4.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [quantum-suite/SA3-Medium-Quantum-MLX · 模型卡/仓库更新](https://huggingface.co/quantum-suite/SA3-Medium-Quantum-MLX)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T13:59:01+00:00
-
-mlx, apple-silicon, text-to-audio, music, sound-effects, quantized, quantum-suite, arxiv:2605.17991, base_model:stabilityai/stable-audio-3-medium, base_model:quantized:stabilityai/stable-audio-3-medium, license:other, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [quantum-suite/HeartMuLa-3B-Quantum-MLX · 模型卡/仓库更新](https://huggingface.co/quantum-suite/HeartMuLa-3B-Quantum-MLX)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T13:58:25+00:00
-
-mlx, apple-silicon, music, text-to-music, heartmula, quantized, quantum-suite, text-to-audio, arxiv:2601.10547, base_model:HeartMuLa/HeartCodec-oss-20260123, base_model:quantized:HeartMuLa/HeartCodec-oss-20260123, license:apache-2.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [quantum-suite/ACE-Step-1.5-XL-Turbo-Quantum-MLX · 模型卡/仓库更新](https://huggingface.co/quantum-suite/ACE-Step-1.5-XL-Turbo-Quantum-MLX)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T13:58:22+00:00
-
-mlx, apple-silicon, music, text-to-music, ace-step, quantized, quantum-suite, text-to-audio, base_model:ACE-Music/Ace-Step1.5, base_model:quantized:ACE-Music/Ace-Step1.5, license:mit, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [quantum-suite/ACE-Step-1.5-XL-SFT-Quantum-MLX · 模型卡/仓库更新](https://huggingface.co/quantum-suite/ACE-Step-1.5-XL-SFT-Quantum-MLX)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T13:58:21+00:00
-
-mlx, apple-silicon, music, text-to-music, ace-step, quantized, quantum-suite, text-to-audio, base_model:ACE-Music/Ace-Step1.5, base_model:quantized:ACE-Music/Ace-Step1.5, license:mit, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [froabera/speecht5_afan_oromo_maccaa · 模型卡/仓库更新](https://huggingface.co/froabera/speecht5_afan_oromo_maccaa)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T12:12:13+00:00
-
-transformers, safetensors, speecht5, text-to-audio, arxiv:1910.09700, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [Comfy-Org/PAN2 · 模型卡/仓库更新](https://huggingface.co/Comfy-Org/PAN2)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T11:14:43+00:00
-
-diffusion-single-file, comfyui, text-to-video, base_model:IFM/PAN2, base_model:finetune:IFM/PAN2, license:apache-2.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [Jugan1996/Wan2.2-T2V-A14B-WarpBit-H4 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/Wan2.2-T2V-A14B-WarpBit-H4)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T09:45:54+00:00
-
-wan2.2, video-generation, text-to-video, quantization, warpbit, dit, comfyui, license:apache-2.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [froabera/speecht5_afan_oromo_arsii_baalee · 模型卡/仓库更新](https://huggingface.co/froabera/speecht5_afan_oromo_arsii_baalee)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T08:34:03+00:00
-
-transformers, safetensors, speecht5, text-to-audio, arxiv:1910.09700, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [froabera/speecht5_afan_oromo_gujii_booranaa · 模型卡/仓库更新](https://huggingface.co/froabera/speecht5_afan_oromo_gujii_booranaa)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T07:50:48+00:00
-
-transformers, safetensors, speecht5, text-to-audio, arxiv:1910.09700, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-5.6-Valkyrie · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-5.6-Valkyrie)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-5.6, sega-5.6, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.0-Singularity-X · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.0-Singularity-X)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.0, sega-6.0, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-5.3-Chronos · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-5.3-Chronos)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-5.3, sega-5.3, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.1-Sol · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.1-Sol)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.1, sega-6.1, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-5.5-Hyperion · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-5.5-Hyperion)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-5.5, sega-5.5, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-5.1-Singularity · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-5.1-Singularity)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-5.1, sega-5.1, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-5.2-Supernova · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-5.2-Supernova)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:24+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-5.2, sega-5.2, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-7.2-Apex-Godmode · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-7.2-Apex-Godmode)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:23+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-7.2, sega-7.2, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.8-Omega-Crown · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.8-Omega-Crown)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:23+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.8, sega-6.8, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.9-Transcendence · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.9-Transcendence)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:23+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.9, sega-6.9, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.3-Hyper-Sol · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.3-Hyper-Sol)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:23+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.3, sega-6.3, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.2-Aetherius · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.2-Aetherius)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:23+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.2, sega-6.2, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-6.5-Astral-Prime · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-6.5-Astral-Prime)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:23+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-6.5, sega-6.5, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-7.3-Sovereign-Godmode · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-7.3-Sovereign-Godmode)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:22+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-7.3, sega-7.3, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-7.1-Omniverse-Sol · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-7.1-Omniverse-Sol)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:22+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-7.1, sega-7.1, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [the123manaic/Sega-Video-7.0-Singularity-Infinity · 模型卡/仓库更新](https://huggingface.co/the123manaic/Sega-Video-7.0-Singularity-Infinity)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T06:30:22+00:00
-
-transformers, safetensors, sega_tot_moe, segacopter, sega-video-7.0, sega-7.0, tree-of-thought, nano-banana, text-to-video, license:apache-2.0, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [froabera/speecht5_afan_oromo_tulama · 模型卡/仓库更新](https://huggingface.co/froabera/speecht5_afan_oromo_tulama)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T06:29:57+00:00
-
-transformers, safetensors, speecht5, text-to-audio, arxiv:1910.09700, endpoints_compatible, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [sunandbean/acestep-1.5-turbo-p100a · 模型卡/仓库更新](https://huggingface.co/sunandbean/acestep-1.5-turbo-p100a)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T05:38:49+00:00
-
-ace-step, blackhole, music-generation, p100a, tenstorrent, text-to-audio, tt-dit-server, tt-metal, tt-model-cache, tt-model-catalog, tt-model-container, tt-nn, ttnn, base_model:ACE-Music/Ace-Step1.5, base_model:finetune:ACE-Music/Ace-Step1.5
-
-证据：primary；来源摘录，待原文核验。
-
-### [sunandbean/diffrhythm-1.2-p100a · 模型卡/仓库更新](https://huggingface.co/sunandbean/diffrhythm-1.2-p100a)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T05:38:49+00:00
-
-onnx, blackhole, diffrhythm, music-generation, p100a, tenstorrent, text-to-audio, tt-dit-server, tt-metal, tt-model-cache, tt-model-catalog, tt-model-container, tt-nn, ttnn, base_model:ASLP-lab/DiffRhythm-1_2-full
-
-证据：primary；来源摘录，待原文核验。
-
-### [reverie-studio/HeartMuLa-MLX · 模型卡/仓库更新](https://huggingface.co/reverie-studio/HeartMuLa-MLX)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-10T05:08:39+00:00
-
-mlx, music, apple-silicon, text-to-audio, base_model:HeartMuLa/HeartCodec-oss-20260123, base_model:finetune:HeartMuLa/HeartCodec-oss-20260123, license:apache-2.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [VisualGenMi/StepBridge-2step-LoRA · 模型卡/仓库更新](https://huggingface.co/VisualGenMi/StepBridge-2step-LoRA)
-
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T03:25:28+00:00
-
-text-to-video, diffusion-distillation, wan2.1, lora, arxiv:2612.12794, license:other, region:us
+diffusers, lora, text-to-video, ltx, ltx-video, ltxv-2.3, base_model:Lightricks/LTX-Video, base_model:adapter:Lightricks/LTX-Video, license:openrail++, region:us
 
 证据：primary；来源摘录，待原文核验。
 
 ### [Jugan1996/Wan2.2-T2V-A14B-WarpBit-T2.5 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/Wan2.2-T2V-A14B-WarpBit-T2.5)
 
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T01:26:20+00:00
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:36:02+00:00
 
-wan2.2, video-generation, text-to-video, quantization, warpbit, dit, comfyui, license:apache-2.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [nvidia/MiniMax-H3-NVFP4 · 模型卡/仓库更新](https://huggingface.co/nvidia/MiniMax-H3-NVFP4)
-
-AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-10T00:37:29+00:00
-
-Model Optimizer, diffusers, safetensors, nvidia, ModelOpt, MiniMax, quantized, NVFP4, nvfp4, text-to-video, text-to-audio, base_model:MiniMaxAI/MiniMax-H3, base_model:finetune:MiniMaxAI/MiniMax-H3, license:other, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, wan2.2, video-dit, moe, text-to-video, 2-bit, f2-x10, sage-attention, comfyui
 
 证据：primary；来源摘录，待原文核验。
 
-### [Neural-Labs/Durox-1.0 · 模型卡/仓库更新](https://huggingface.co/Neural-Labs/Durox-1.0)
+### [Jugan1996/Wan2.2-T2V-A14B-WarpBit-H4 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/Wan2.2-T2V-A14B-WarpBit-H4)
 
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-09T22:58:17+00:00
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:36:02+00:00
 
-diffusers, safetensors, durox, text-to-video, animatediff, lora, dpo, animals, people, base_model:ByteDance/AnimateDiff-Lightning, base_model:adapter:ByteDance/AnimateDiff-Lightning, license:creativeml-openrail-m, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [Sion971/ACE-Step-v1.5-XL-SFT-Turbo-0.5-Merge · 模型卡/仓库更新](https://huggingface.co/Sion971/ACE-Step-v1.5-XL-SFT-Turbo-0.5-Merge)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T22:28:08+00:00
-
-safetensors, acestep, ace-step, music-generation, text-to-music, merge, text-to-audio, custom_code, base_model:ACE-Music/acestep-v15-xl-sft, base_model:merge:ACE-Music/acestep-v15-xl-sft, base_model:ACE-Music/acestep-v15-xl-turbo, base_model:merge:ACE-Music/acestep-v15-xl-turbo, license:mit, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, wan2.2, video-dit, moe, text-to-video, h4, 4-bit, comfyui, low-vram
 
 证据：primary；来源摘录，待原文核验。
 
-### [elismasilva/minimax_h3_int8_convrot256_g128 · 模型卡/仓库更新](https://huggingface.co/elismasilva/minimax_h3_int8_convrot256_g128)
+### [Jugan1996/LTX-2.5-22B-WarpBit-T2.5 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-T2.5)
 
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-09T21:28:32+00:00
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:35:46+00:00
 
-diffusers, safetensors, minimax-h3, int8, text-to-video, base_model:MiniMaxAI/MiniMax-H3, base_model:quantized:MiniMaxAI/MiniMax-H3, license:other, 8-bit, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [Kevmicball/ACE-Step-1.5 · 模型卡/仓库更新](https://huggingface.co/Kevmicball/ACE-Step-1.5)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T21:07:19+00:00
-
-diffusion-single-file, comfyui, text-to-audio, base_model:ACE-Music/Ace-Step1.5, base_model:finetune:ACE-Music/Ace-Step1.5, license:apache-2.0, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, ltx-2.5, ltx25, audio-video, dit, f2-x10, 384b-vault, 8gb-gpu, text-to-video
 
 证据：primary；来源摘录，待原文核验。
 
-### [Smite79/MiniMax-H3-Longvideos · 模型卡/仓库更新](https://huggingface.co/Smite79/MiniMax-H3-Longvideos)
+### [Jugan1996/LTX-2.5-22B-WarpBit-H4 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/LTX-2.5-22B-WarpBit-H4)
 
-AI 视频 · Hugging Face 最新视频模型 · 2026-12-09T20:23:02+00:00
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:35:45+00:00
 
-minimax-h3, comfyui, comfyui-custom-node, text-to-video, image-to-video, video-generation, license:gpl-3.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [elismasilva/minimax_h3_video_custom_blocks · 模型卡/仓库更新](https://huggingface.co/elismasilva/minimax_h3_video_custom_blocks)
-
-AI 音乐 / AI 视频 · Hugging Face 最新音频模型 · 2026-12-09T20:08:36+00:00
-
-diffusers, modular-diffusers, custom-blocks, text-to-video, text-to-audio, license:apache-2.0, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, ltx-2.5, ltx25, audio-video, dit, h4-chirp, 4-bit, text-to-video, en
 
 证据：primary；来源摘录，待原文核验。
 
-### [StudioYebisu-ship-it/SANA-Video-2.5-FineQuant-ComfyUI · 模型卡/仓库更新](https://huggingface.co/StudioYebisu-ship-it/SANA-Video-2.5-FineQuant-ComfyUI)
+### [Jugan1996/LTX-2-19B-WarpBit-T2.5 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-T2.5)
 
-AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-09T19:10:32+00:00
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:35:44+00:00
 
-comfyui, sana, sana-video-2.5, comfy_quant, all-fine-quantization, audio-video, text-to-audio-video, fp8, mxfp8, nvfp4, int8, w4a8, convrot, gptq, text-to-video
-
-证据：primary；来源摘录，待原文核验。
-
-### [orz99/YuE2-RS-FTW-4.6B · 模型卡/仓库更新](https://huggingface.co/orz99/YuE2-RS-FTW-4.6B)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T16:53:36+00:00
-
-safetensors, gguf, yue2, audio, music, music-generation, song-generation, text-to-music, lyrics-to-song, yue, comfyui, local-ai, depth-upscaling, block-expansion, ruach-studio
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, ltx-2, audio-video, video-dit, text-to-video, 2-bit, f2-x10, sage-attention, comfyui
 
 证据：primary；来源摘录，待原文核验。
 
-### [pupsipups/MiniMax-Music3 · 模型卡/仓库更新](https://huggingface.co/pupsipups/MiniMax-Music3)
+### [Jugan1996/LTX-2-19B-WarpBit-H4 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/LTX-2-19B-WarpBit-H4)
 
-LLM 大语言模型 / AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T16:22:49+00:00
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:35:43+00:00
 
-diffusers, safetensors, minimax_music3, music-generation, text-to-music, pytorch, sglang-omni, text-to-audio, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [ryugyosoft/onwx-music · 模型卡/仓库更新](https://huggingface.co/ryugyosoft/onwx-music)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T13:44:22+00:00
-
-music, text-to-audio, npu, amd, ryzen-ai, xdna2, ja, en, license:apache-2.0, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, ltx-2, audio-video, video-dit, text-to-video, h4, 4-bit, comfyui, low-vram
 
 证据：primary；来源摘录，待原文核验。
 
-### [ryugyosoft/onw-music · 模型卡/仓库更新](https://huggingface.co/ryugyosoft/onw-music)
+### [Jugan1996/HunyuanVideo-13B-WarpBit-T2.5 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-T2.5)
 
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T13:44:15+00:00
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:35:42+00:00
 
-music, text-to-audio, npu, intel, core-ultra, openvino, ja, en, license:apache-2.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [rsxdalv/audiogen-medium-safetensors · 模型卡/仓库更新](https://huggingface.co/rsxdalv/audiogen-medium-safetensors)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T13:02:41+00:00
-
-audiocraft, safetensors, text-to-audio, base_model:facebook/audiogen-medium, base_model:finetune:facebook/audiogen-medium, license:cc-by-nc-4.0, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, hunyuanvideo, video-dit, text-to-video, 2-bit, f2-x10, sage-attention, comfyui, 8gb-vram
 
 证据：primary；来源摘录，待原文核验。
 
-### [rsxdalv/musicgen-small-safetensors · 模型卡/仓库更新](https://huggingface.co/rsxdalv/musicgen-small-safetensors)
+### [Jugan1996/HunyuanVideo-13B-WarpBit-H4 · 模型卡/仓库更新](https://huggingface.co/Jugan1996/HunyuanVideo-13B-WarpBit-H4)
 
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-09T13:01:49+00:00
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T10:35:41+00:00
 
-audiocraft, safetensors, text-to-audio, base_model:facebook/musicgen-small, base_model:finetune:facebook/musicgen-small, license:cc-by-nc-4.0, region:us
-
-证据：primary；来源摘录，待原文核验。
-
-### [Dev4IC/jazz-groove-small-kd200 · 模型卡/仓库更新](https://huggingface.co/Dev4IC/jazz-groove-small-kd200)
-
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-08T20:10:31+00:00
-
-safetensors, musicgen, audio-continuation, music-generation, jazz, text-to-audio, base_model:facebook/musicgen-small, base_model:finetune:facebook/musicgen-small, license:cc-by-nc-4.0, region:us
+diffusers, rocm, warpbit, warpbit-v6, zero-calibration, zero-distillation, quantized, hunyuanvideo, video-dit, text-to-video, h4, 4-bit, comfyui, low-vram, en
 
 证据：primary；来源摘录，待原文核验。
 
-### [bonsaiai/MOSS-SoundEffect-v2.0-lut8 · 模型卡/仓库更新](https://huggingface.co/bonsaiai/MOSS-SoundEffect-v2.0-lut8)
+### [Tree-AI-lab/kouman-music-IA · 模型卡/仓库更新](https://huggingface.co/Tree-AI-lab/kouman-music-IA)
 
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-08T18:38:05+00:00
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T10:34:57+00:00
 
-bonsaiai, coreai, safetensors, npu, amd-xdna2, ryzen-ai, apple-neural-engine, text-to-audio, base_model:OpenMOSS-Team/MOSS-SoundEffect-v2.0, base_model:quantized:OpenMOSS-Team/MOSS-SoundEffect-v2.0, license:apache-2.0, region:us
+ace-step, safetensors, music-generation, audio, coupe-decale, atalaku, ivory-coast, full-finetuning, text-to-audio, fr, base_model:ACE-Music/acestep-v15-base, base_model:finetune:ACE-Music/acestep-v15-base, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [Gautam6/Video · 模型卡/仓库更新](https://huggingface.co/Gautam6/Video)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T09:41:30+00:00
+
+diffusers, safetensors, gguf, text-to-video, en, zh, arxiv:2503.20314, license:apache-2.0, endpoints_compatible, diffusers:WanPipeline, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [PotatoForge/wan-2.2-mini-turbo-loras · 模型卡/仓库更新](https://huggingface.co/PotatoForge/wan-2.2-mini-turbo-loras)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T09:41:23+00:00
+
+wan2.2, lora, text-to-video, comfyui, base_model:Wan-AI/Wan2.2-T2V-A14B, base_model:adapter:Wan-AI/Wan2.2-T2V-A14B, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [audio-cpp/ACE-Music-V1-Flash-GGUF · 模型卡/仓库更新](https://huggingface.co/audio-cpp/ACE-Music-V1-Flash-GGUF)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T07:08:11+00:00
+
+audio.cpp, gguf, music-generation, text-to-audio, base_model:ACE-Music/ACE-Music-V1-Flash, base_model:quantized:ACE-Music/ACE-Music-V1-Flash, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [Goghor/MiniMax-H3-FITQ · 模型卡/仓库更新](https://huggingface.co/Goghor/MiniMax-H3-FITQ)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T06:24:27+00:00
+
+minimax-h3, comfyui, quantization, fitq, int8-convrot, ldlq, gptaq, pi-h3, text-to-video, base_model:Lakonik/pi-H3, base_model:finetune:Lakonik/pi-H3, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [andrepato/ACE-Step-1.5-turbo-dit-4bit-decoder · 模型卡/仓库更新](https://huggingface.co/andrepato/ACE-Step-1.5-turbo-dit-4bit-decoder)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T06:11:46+00:00
+
+mlx, safetensors, acestep, ace-step, quantized, text-to-audio, custom_code, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [andrepato/ACE-Step-1.5-turbo-dit-4bit-conditions · 模型卡/仓库更新](https://huggingface.co/andrepato/ACE-Step-1.5-turbo-dit-4bit-conditions)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T06:06:16+00:00
+
+mlx, safetensors, acestep, ace-step, quantized, text-to-audio, custom_code, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [Roni5220/Wan2.1-T2V-1.3B · 模型卡/仓库更新](https://huggingface.co/Roni5220/Wan2.1-T2V-1.3B)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T04:17:54+00:00
+
+diffusers, safetensors, t2v, video, video-generation, text-to-video, en, zh, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [usenamehere/ACE-Music-V1-Flash · 模型卡/仓库更新](https://huggingface.co/usenamehere/ACE-Music-V1-Flash)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T04:13:38+00:00
+
+ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio, en, zh, ja, ko, es, pt, fr
+
+证据：primary；来源摘录，待原文核验。
+
+### [ExclusiveMovies/Wan2.2-TI2V-5B · 模型卡/仓库更新](https://huggingface.co/ExclusiveMovies/Wan2.2-TI2V-5B)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-17T02:59:45+00:00
+
+wan2.2, diffusers, safetensors, ti2v, text-to-video, en, zh, arxiv:2503.20314, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [longyu1315/king-balance-preview · 模型卡/仓库更新](https://huggingface.co/longyu1315/king-balance-preview)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T01:23:20+00:00
+
+ace-music, safetensors, music, music-generation, song-generation, text-to-music, text-to-audio, base_model:ACE-Music/ACE-Music-V1-Flash, base_model:finetune:ACE-Music/ACE-Music-V1-Flash, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [longyu1315/king-diverse-preview · 模型卡/仓库更新](https://huggingface.co/longyu1315/king-diverse-preview)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-17T01:23:15+00:00
+
+ace-music, safetensors, music, music-generation, song-generation, text-to-music, text-to-audio, base_model:ACE-Music/ACE-Music-V1-Flash, base_model:finetune:ACE-Music/ACE-Music-V1-Flash, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [AI-KSK/ksk-video-233-comfyui-workflows · 模型卡/仓库更新](https://huggingface.co/AI-KSK/ksk-video-233-comfyui-workflows)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T23:31:52+00:00
+
+comfyui, ltx-2.3, text-to-video, vbvr, prompt-relay, en, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [Alrightlone/OBS-Diff-Video · 模型卡/仓库更新](https://huggingface.co/Alrightlone/OBS-Diff-Video)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T20:29:24+00:00
+
+diffusers, diffusion, video-generation, text-to-video, pruning, model-compression, one-shot, obs-diff, wan, en, arxiv:2510.06751, base_model:Wan-AI/Wan2.1-T2V-1.3B-Diffusers, base_model:finetune:Wan-AI/Wan2.1-T2V-1.3B-Diffusers, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [audio-cpp/Yue2-3B-GGUF · 模型卡/仓库更新](https://huggingface.co/audio-cpp/Yue2-3B-GGUF)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T19:50:54+00:00
+
+audio.cpp, gguf, music-generation, yue2, text-to-audio, base_model:m-a-p/YuE2-3B, base_model:quantized:m-a-p/YuE2-3B, license:cc-by-nc-4.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [SkyWorldAI/Sky-Video-Mini · 模型卡/仓库更新](https://huggingface.co/SkyWorldAI/Sky-Video-Mini)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T17:59:09+00:00
+
+sky-world-ai, wan, text-to-video, lora, base_model:Wan-AI/Wan2.1-T2V-1.3B, base_model:adapter:Wan-AI/Wan2.1-T2V-1.3B, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [SkyWorldAI/Sky-Video-v1 · 模型卡/仓库更新](https://huggingface.co/SkyWorldAI/Sky-Video-v1)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T17:45:44+00:00
+
+sky-world-ai, wan, text-to-video, lora, base_model:Wan-AI/Wan2.2-TI2V-5B, base_model:adapter:Wan-AI/Wan2.2-TI2V-5B, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [QuantFunc/Minimax-H3-Quantfunc-4bit · 模型卡/仓库更新](https://huggingface.co/QuantFunc/Minimax-H3-Quantfunc-4bit)
+
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T15:29:43+00:00
+
+diffusers, custom_minimax_h3, video-generation, text-to-video, image-to-video, audio-video-generation, quantized, 4-bit, int4, nvfp4, int8, minimax-h3, quantfunc, comfyui, base_model:MiniMaxAI/MiniMax-H3
+
+证据：primary；来源摘录，待原文核验。
+
+### [Xylolabs/Wan2.2-TI2V-5B-Tenstorrent-Tensix · 模型卡/仓库更新](https://huggingface.co/Xylolabs/Wan2.2-TI2V-5B-Tenstorrent-Tensix)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T15:07:25+00:00
+
+tenstorrent, tensix, safetensors, bfloat16, float32, model-components, text-encoder, umt5, text-to-video, multilingual, base_model:Wan-AI/Wan2.2-TI2V-5B-Diffusers, base_model:finetune:Wan-AI/Wan2.2-TI2V-5B-Diffusers, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [Serveurperso/ACE-Music-V1-Flash-GGUF · 模型卡/仓库更新](https://huggingface.co/Serveurperso/ACE-Music-V1-Flash-GGUF)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T13:12:46+00:00
+
+gguf, music-generation, text-to-music, ggml, cpp, acemusic, looped-transformer, flow-matching, abc-notation, text-to-audio, en, zh, ja, ko, es
+
+证据：primary；来源摘录，待原文核验。
+
+### [AXERA-TECH/MiniMax-H3-AX8860 · 模型卡/仓库更新](https://huggingface.co/AXERA-TECH/MiniMax-H3-AX8860)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T12:59:04+00:00
+
+minimax-h3, axera, ax8860, text-to-video, zh, en, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [i-good-ai/I.Good-dj-1.0 · 模型卡/仓库更新](https://huggingface.co/i-good-ai/I.Good-dj-1.0)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T12:02:59+00:00
+
+transformers, safetensors, igood_dj, feature-extraction, text-to-audio, audio-generation, diffusion, custom-model, custom_code, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [SOLRICKS/ltx-2.3-product-ad-style · 模型卡/仓库更新](https://huggingface.co/SOLRICKS/ltx-2.3-product-ad-style)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T11:30:31+00:00
+
+ltxv, ltx-2.3, lora, style-lora, product-ad, advertising, product-shot, traditional, text-to-video, base_model:Lightricks/LTX-Video, base_model:adapter:Lightricks/LTX-Video, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [TechnoBaptist/NeuTTS-2E · 模型卡/仓库更新](https://huggingface.co/TechnoBaptist/NeuTTS-2E)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T11:19:49+00:00
+
+pytorch, real_time, android, text-to-audio, arxiv:2509.09550, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [YueMafighting/FollowYourPose_v1 · 模型卡/仓库更新](https://huggingface.co/YueMafighting/FollowYourPose_v1)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T10:25:20+00:00
+
+diffusers, text-to-video, arxiv:2304.01186, arxiv:1910.09700, license:mit, diffusers:FollowYourPosePipeline, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [PrunaAI/P-LTX-2.3-VAED · 模型卡/仓库更新](https://huggingface.co/PrunaAI/P-LTX-2.3-VAED)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-16T09:02:55+00:00
+
+diffusion-single-file, diffusers, safetensors, decoder, image-to-video, ltx, ltx-2.3, pruned, text-to-video, vae, video, base_model:diffusers/LTX-2.3-Diffusers, base_model:finetune:diffusers/LTX-2.3-Diffusers, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [nokkela-ai/ACE-Music-V1-Flash · 模型卡/仓库更新](https://huggingface.co/nokkela-ai/ACE-Music-V1-Flash)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T08:52:25+00:00
+
+ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio, en, zh, ja, ko, es, pt, fr
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm-ai-hub-community/supertonic-3-snapdragon-qnn-fp16 · 模型卡/仓库更新](https://huggingface.co/qualcomm-ai-hub-community/supertonic-3-snapdragon-qnn-fp16)
+
+AI 音乐 / 语音与音频理解 / AI 视频 · Hugging Face 最新音频模型 · 2026-12-16T07:40:27+00:00
+
+onnx, qualcomm, qnn, snapdragon-8-gen-3, snapdragon-8-elite, snapdragon-8-elite-gen5, onnxruntime, text-to-speech, text-to-audio, flow-matching, fp16, hexavoice, vi, en, ko
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/PiperTTS-EN · 模型卡/仓库更新](https://huggingface.co/qualcomm/PiperTTS-EN)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:50:40+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/PiperTTS-IT · 模型卡/仓库更新](https://huggingface.co/qualcomm/PiperTTS-IT)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:50:30+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/PiperTTS-EN-Amy · 模型卡/仓库更新](https://huggingface.co/qualcomm/PiperTTS-EN-Amy)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:50:29+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/MeloTTS-KO · 模型卡/仓库更新](https://huggingface.co/qualcomm/MeloTTS-KO)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:48:50+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/MeloTTS-EN · 模型卡/仓库更新](https://huggingface.co/qualcomm/MeloTTS-EN)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:48:37+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/MeloTTS-JA · 模型卡/仓库更新](https://huggingface.co/qualcomm/MeloTTS-JA)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:46:00+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/MeloTTS-ES · 模型卡/仓库更新](https://huggingface.co/qualcomm/MeloTTS-ES)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:45:49+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/PiperTTS-DE · 模型卡/仓库更新](https://huggingface.co/qualcomm/PiperTTS-DE)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:45:36+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/MeloTTS-ZH · 模型卡/仓库更新](https://huggingface.co/qualcomm/MeloTTS-ZH)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:45:10+00:00
+
+pytorch, real_time, android, text-to-audio, license:mit, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [qualcomm/NeuTTS-2E · 模型卡/仓库更新](https://huggingface.co/qualcomm/NeuTTS-2E)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-16T00:44:28+00:00
+
+pytorch, real_time, android, text-to-audio, arxiv:2509.09550, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [HoppouAI/ACE-Music-v1-Flash-LM-HoppouAI-LoRA · 模型卡/仓库更新](https://huggingface.co/HoppouAI/ACE-Music-v1-Flash-LM-HoppouAI-LoRA)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-15T21:14:27+00:00
+
+ace-music, music, text-to-music, lora, text-to-audio, en, base_model:ACE-Music/ACE-Music-V1-Flash, base_model:adapter:ACE-Music/ACE-Music-V1-Flash, license:other, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [HFeccff/LTX-2.3-uncensored-v1.4-FP8 · 模型卡/仓库更新](https://huggingface.co/HFeccff/LTX-2.3-uncensored-v1.4-FP8)
+
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-15T19:52:59+00:00
+
+gguf, not-for-all-audiences, text-to-video, image-to-video, video-to-video, audio-to-video, quantized, ltx-video, base_model:Lightricks/LTX-2.3, base_model:quantized:Lightricks/LTX-2.3, license:unknown, region:us
 
 证据：primary；来源摘录，待原文核验。
 
 ### [bonsaiai/MOSS-SoundEffect-v2.0 · 模型卡/仓库更新](https://huggingface.co/bonsaiai/MOSS-SoundEffect-v2.0)
 
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-08T18:35:09+00:00
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-15T18:25:35+00:00
 
-bonsaiai, coreai, safetensors, npu, amd-xdna2, ryzen-ai, apple-neural-engine, text-to-audio, base_model:OpenMOSS-Team/MOSS-SoundEffect-v2.0, base_model:quantized:OpenMOSS-Team/MOSS-SoundEffect-v2.0, license:apache-2.0, region:us
+bonsaiai, coreai, safetensors, gguf, npu, amd-xdna2, ryzen-ai, apple-neural-engine, qnn, qualcomm-hexagon, ggml, text-to-audio, base_model:OpenMOSS-Team/MOSS-SoundEffect-v2.0, base_model:quantized:OpenMOSS-Team/MOSS-SoundEffect-v2.0, license:apache-2.0
 
 证据：primary；来源摘录，待原文核验。
 
-### [bonsaiai/magenta-realtime-2-small · 模型卡/仓库更新](https://huggingface.co/bonsaiai/magenta-realtime-2-small)
+### [bonsaiai/MOSS-SoundEffect-v2.0-lut8 · 模型卡/仓库更新](https://huggingface.co/bonsaiai/MOSS-SoundEffect-v2.0-lut8)
 
-AI 音乐 · Hugging Face 最新音频模型 · 2026-12-08T18:31:49+00:00
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-15T18:24:45+00:00
 
-bonsaiai, coreml, coreai, npu, amd-xdna2, ryzen-ai, apple-neural-engine, cpu, text-to-audio, base_model:google/magenta-realtime-2, base_model:quantized:google/magenta-realtime-2, license:cc-by-4.0, region:us
+bonsaiai, coreai, safetensors, gguf, npu, amd-xdna2, ryzen-ai, apple-neural-engine, qnn, qualcomm-hexagon, ggml, text-to-audio, base_model:OpenMOSS-Team/MOSS-SoundEffect-v2.0, base_model:quantized:OpenMOSS-Team/MOSS-SoundEffect-v2.0, license:apache-2.0
+
+证据：primary；来源摘录，待原文核验。
+
+### [BackRabb1t/Beyond-the-Window · 模型卡/仓库更新](https://huggingface.co/BackRabb1t/Beyond-the-Window)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-15T16:53:18+00:00
+
+video-generation, autoregressive, long-video-generation, interactive-video-generation, pytorch, text-to-video, dataset:BackRabb1t/Beyond-the-Window-Prompts, dataset:BackRabb1t/mira_wan21_45s_latents, dataset:worstcoder/Wan_datasets, base_model:Wan-AI/Wan2.1-T2V-1.3B, base_model:finetune:Wan-AI/Wan2.1-T2V-1.3B, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [chainlabs/Minimax-Music3-GGUF · 模型卡/仓库更新](https://huggingface.co/chainlabs/Minimax-Music3-GGUF)
+
+LLM 大语言模型 / AI 音乐 · Hugging Face 最新音频模型 · 2026-12-15T14:24:47+00:00
+
+gguf, text-to-audio, text-to-music, music-generation, comfyui, minimax, base_model:MiniMaxAI/MiniMax-Music3, base_model:quantized:MiniMaxAI/MiniMax-Music3, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [mohamed40/ACE-Music-V1-Flash · 模型卡/仓库更新](https://huggingface.co/mohamed40/ACE-Music-V1-Flash)
+
+AI 音乐 · Hugging Face 最新音频模型 · 2026-12-15T12:24:09+00:00
+
+ace-music, safetensors, music, music-generation, song-generation, text-to-music, looped-transformer, text-to-audio, en, zh, ja, ko, es, pt, fr
+
+证据：primary；来源摘录，待原文核验。
+
+### [gnicartweet/j-rogue-ltx-nsfw · 模型卡/仓库更新](https://huggingface.co/gnicartweet/j-rogue-ltx-nsfw)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-15T11:29:37+00:00
+
+lora, ltx-video, ltx-2.3, krea-2, krea-2-turbo, video, character, text-to-video, image-to-video, nsfw, license:other, region:us, not-for-all-audiences
+
+证据：primary；来源摘录，待原文核验。
+
+### [DRDOOM5378/Sentinel-Video · 模型卡/仓库更新](https://huggingface.co/DRDOOM5378/Sentinel-Video)
+
+AI 视频 · Hugging Face 最新视频模型 · 2026-12-15T08:48:58+00:00
+
+diffusers, lora, text-to-video, wan, sentinel, base_model:Wan-AI/Wan2.1-T2V-1.3B-Diffusers, base_model:adapter:Wan-AI/Wan2.1-T2V-1.3B-Diffusers, license:apache-2.0, region:us
+
+证据：primary；来源摘录，待原文核验。
+
+### [Efficient-Large-Model/SANA-Video_2.5 · 模型卡/仓库更新](https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5)
+
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-15T04:58:36+00:00
+
+sana, safetensors, text-to-video, text-to-audio, text-to-audio-video, audio-video, SANA, SANA-Video, SANA-Video-2.5, linear-attention, few-step, 768p, en, zh, arxiv:2611.37711
+
+证据：primary；来源摘录，待原文核验。
+
+### [MATLOWAI/ltx-2.5-turbo-shrink · 模型卡/仓库更新](https://huggingface.co/MATLOWAI/ltx-2.5-turbo-shrink)
+
+AI 音乐 / AI 视频 · Hugging Face 最新视频模型 · 2026-12-15T00:00:09+00:00
+
+lora, comfyui, turbo-shrink, detangle, ltx-2.5, audio-video, derope, text-to-video, license:other, region:us
 
 证据：primary；来源摘录，待原文核验。
 
 ## 行业观察
 
-### [Vision Models Linked Photo-Based Greenness Ratings With Affect and Stress - Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxOMXMtMzI3eGlpV1JYeEpvZDEyenEwQkZyUm9oZmtQUDNTNk5wYUMwbU5LZUdRRnlfOEhwMFVqOVh0dm9YOU94ZHFtVm5KMVBXLW9EM0w1OERrRUU0TFFtWExyeVV6Y3A3Y3FZVUl1QnNMSC1rRnpqMVVURW9aTGwtV0cxTWZmYVd3SE1jNEswamVGYTR1dHRGRzJMc09PVFE?oc=5)
+### [音乐唱片公司对印度有关OpenAI训练的临时裁定提出异议 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZGFFUzFiSTY3QWtETEZRSzdxWmRhSXhqTHRubEMwN0lsMVdqaVAxNzQ3NHliNGtjaEFjdl84bnRVUkNSbjRoOURBbzRSY3g4YzZnRlQ3amZFZUJXNkpzQk1oMkp5T3dDeWlCR2NUSTRWeFkxQkNLdTlucmFYa24yRHJZMnE5ZVNnY1g4NUhFSVNnNXFJdXJPcg?oc=5)
 
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T22:01:00+00:00
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-17T11:49:05+00:00
 
-Vision Models Linked Photo-Based Greenness Ratings With Affect and Stress Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Black Forest Labs acquires mimic robotics - The Robot Report](https://news.google.com/rss/articles/CBMifkFVX3lxTFBjdXVaQTA5dzlaZXozeHFoaU8yQUdLOGtnel9Id3BPVkhVN2JPYjY2ZC1xLVBlRzBtcVZlbTFwN1c2dVNRdkJzb1lma1h1YVVrSTh6M3l4RmNsNUkyREtJQTVFU3U3LXdxX0hsekRkZktLR0dHZXdEdWZ0ZGNjUQ?oc=5)
-
-图像生成与编辑 / 具身机器人 VLA · 行业新闻检索 · image · US · 2026-12-10T21:54:35+00:00
-
-Black Forest Labs acquires mimic robotics The Robot Report
+音乐唱片公司对印度有关OpenAI训练的临时裁定提出异议 Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Gemini 在决策模型安全基准测试中领先；Jev 在默认阈值下泄露攻击；Clef 要达到同等水平，成本高出2.5 倍 - news.lavx.hu](https://news.google.com/rss/articles/CBMirgJBVV95cUxOWnJtbDhyRWpXQVQ1UmlNMENpSEJ2S01MRlpEUm9HNnZ2N1VOWjl6eFRSNkxuLWJWTjFkTXZFYUJPcXJEcjU4SHBCLXFWNkdjSTJwTi10MWNIMm5nUldZQ0NITjlhVUJxNzV5Yl9FUTd0T1F2bjZSQWl3cDJEWjJTSjJ6OV82cE1DcE9kZjI2Y0ctTm1HNUJlZ1lOcTdVUFNnSkNqa3RZckdmQ1RDcVRtemw5NDNOU2VMVWFZX0ZVVnRaLVl1TDh4RktfeE5EaGo3Rkl4QktKMlFNWDkyUjVTODZZU0Uwb3Jsb0Vzd3dXRURwd09TcV9MMXA5aDkwZEFpS3NmY1ZpZGs0OHVhalRJSk5MdTFqaWZqMzdtWURGQVJma3NERDBjdDFwaDVvZw?oc=5)
+### [Muse Video 2: Specs, Price, Free Access and Rankings - Fello AI](https://news.google.com/rss/articles/CBMiSEFVX3lxTE11UUlhOWozdjdnMnlOcFYwT0pkZ2ZzWUcwY05KZG9IdVBQaW1pTElCMkpmdVkwWlJacEtuZFRKUDdmM3FPbmtfNQ?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T21:53:31+00:00
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T10:57:24+00:00
 
-Gemini 在决策模型安全基准测试中领先；Jev 在默认阈值下泄露攻击；Clef 要达到同等水平，成本高出2.5 倍 news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌推出两款AI语音转录模型，针对实时语音识别和长音频批转录，转录准确率明显提升 - 富途牛牛](https://news.google.com/rss/articles/CBMirgFBVV95cUxPdUd5MmlhVS1YNU56UTRobXIyUWxXei1RdlE1cml5X0RWR0w5V2VZVTY2dklUajRIQXgteGxELVpiMkVFZ0JQVjFfSldtQW9JOWxfN1ZsRmdzNG44V092MHFJUTlqUUhDSmw1a2NuSmdPSDJqLUZwR2dsaWpWNTUwVmdYbmhnd1dldDZLTU5GdmdyM1MwVnpxTE9NYU1PZXZPQmVoWjJOV1NRSk5JVXc?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T21:15:40+00:00
-
-谷歌推出两款AI语音转录模型，针对实时语音识别和长音频批转录，转录准确率明显提升 富途牛牛
+Muse Video 2: Specs, Price, Free Access and Rankings Fello AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [AlgoPilot helps large language models choose the best problem-solving strategy - news.lavx.hu](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUVZLOF9DMGlEcnZHZEpNbldKNkJfTzZxdElfQmxMMXp2d2FLU2swTmRvY3g0eEpTLXdFSl9jR2VzMEduUzBjZEpvY2x0aG1rSUFkVUNlQUVGcnl3RFhVSW11ZkFFem80WWJMemJXc0pCeEh5SU1EcDU3eUk2YUJ1cTEwbFM1cE5MQmM0VGJFbTNIbldnMXhBcGRfTGNWT2p1YjdCaDNCaTlvVHM?oc=5)
+### [New Luganda Speech Data Cuts Errors, but Age Gap Persists - Bioengineer.org](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPci1Hd0tfS1dmZGR2ZnZQQ0NGOUhtVE52Zkc2NHpQUjA0WHFlblpHRklSNFdzY2FJeUMyUWkta284WTM3eXJIaXpFQjl3VFRGNzFBSUR4amc2VUtqV0tuZFNBYWdtLTVBZlVVU3Z3T3dEMFZjcWFMMmJ5aDRhTl9GZ3o0WU1HOV8y?oc=5)
 
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T21:12:55+00:00
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-17T10:47:01+00:00
 
-AlgoPilot helps large language models choose the best problem-solving strategy news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Flora robotics models announced with open weights - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTFBiNjU4S214X0NHN3ZZOUpxQ2Q0U1pFdUgxWkpFQ2hZbS1uZ0doblhzNEZlOXFwSVZyZThpSkxUM2xZZw?oc=5)
-
-具身机器人 VLA / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T20:57:27+00:00
-
-Flora robotics models announced with open weights Digg
+New Luganda Speech Data Cuts Errors, but Age Gap Persists Bioengineer.org
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Spatial-AI Startup ZaiNar Draws $190 Million Series A2 at $3.5 Billion Valuation - Securities.io](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRm9TODVRRDNmSmx5dVRGMGdVV0Zvdk9RVDRSNDgyR3FwWXhBOFlZRE5RYTF2a1E0UzFIWEo3SGlIclA5bmI1UTBLTXZBb0lFNHluazVtbFRDSXQ2bDFBYWdHNzd4RkVURDFoTFFXS053MTg3LXNSNkhac0lfWUp6em5qRG8xRTZ6M2Z5UUpPaFVTWGNaX29PLVJxX1NuVXlsaWJxUUhmbmM?oc=5)
+### [PMPh: Mitigating Interference in Sequential Knowledge Editing via Hard-constrained Projection - El Paso Times](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTF9JaHFXcTNSRnV6Tms0cUpyODd6dl9GWFdOZFF0Y2V2dXlXeHF3NHpEbGZVV2pQLUZJSEk1a3NJZ3dsMUtNMDAyU01FMHhnaUNINk5uSmQtaXd6TGg4Z3VNNTRBd2gycy1sOURlR0lQWFVjSTFvRjhiemZDR0l0dFVXVFduTXpSV1lsUEtDaEF4Y2FUYXk2dEQwNXd0Wi03dFhSQ25odmo3enRBOVJSZllfRE1qM1lSXzAxRlFNZk9mcUlHZDVSS0Y4ajVwdEVRRzFMa2dKdXV1V0ppeFAzam1R?oc=5)
 
-世界模型 · 行业新闻检索 · world · US · 2026-12-10T20:46:46+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T10:08:03+00:00
 
-Spatial-AI Startup ZaiNar Draws $190 Million Series A2 at $3.5 Billion Valuation Securities.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [VLA模型是什么？2026年量产车已上路，3个维度说清它和世界模型的区别+FAQ - 新浪网](https://news.google.com/rss/articles/CBMickFVX3lxTE9CRWNQR21sajhMS3c3SWZzZk1jNkRIdW1qcnJNTFZRY1FuVlVNRWJJMV9iM0NzMDBuTmpXUXk0bUZMMzhHbFE0VnlmcUowYmFVTGtJOUtqVzQwVllKeFZYbXVkM3BBYXV6M2hMLVZVSzJPQQ?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · robotics · CN · 2026-12-10T20:26:00+00:00
-
-VLA模型是什么？2026年量产车已上路，3个维度说清它和世界模型的区别+FAQ 新浪网
+PMPh: Mitigating Interference in Sequential Knowledge Editing via Hard-constrained Projection El Paso Times
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Amy Zhang to reprise human-AI collaboration talk at MIT on November 3 - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5BZjE5T2VmSEI4UHExYjc4WnptUVJyZDVTOTVrSmlES25hWjV2V3FjTVpYNUZSbXVWek51c3BrUVR3dw?oc=5)
+### [How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking - Business Insider](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZjU2aGFxQjRSSVhwM2JZRXNpRFZzR3pBUW9rdy1wMEx5UkNnOWtFWThkaUxCZmtiSDVQWHlWQ2U0ajZITXk2SDdiRGlLZ0xIZDhsNzlaaDRRQUJCaUJRa29pVmFLZXZldV9ZVE9wZVRvOGdER0pCZFRjT3Nvb1lHSEQ5Tm9DMWVSQUVuYzJ1dUxycDEybXc?oc=5)
 
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T20:25:53+00:00
+AI 视频 · 行业新闻检索 · video · US · 2026-12-17T10:00:00+00:00
 
-Amy Zhang to reprise human-AI collaboration talk at MIT on November 3 Digg
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google and Kaggle open sign-ups for an AI agent reality check - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5WTWNab01wdjlVRHlGYWpVbG5rOXhpUFo2VGdEcWx5QkZhNGxXUllDMDFZaFRCQ1ptSk5VSkl5NjREUQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T20:08:23+00:00
-
-Google and Kaggle open sign-ups for an AI agent reality check Digg
+How a Y Combinator-backed video startup is trying to take the pain out of AI filmmaking Business Insider
 
 证据：discovery；来源摘录，待原文核验。
 
-### [YC says River AI has topped $100M ARR. Its pitch: own the model - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE91dXNENnk5TkwwU09hOGJXOFdRcGVKY29wckQzdXUtZEdpMnUwYm0xbFQ0NmRNNjBBelBxZ2tiZW42Zw?oc=5)
+### [Introducing CLAUDE MYTHOS 5.2 – Anthropic's next step in artificial intelligence. - Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHN5dFlzSzh2dG4wcjljbk1FR0J0S2FJRVdBTXVCODEyN1FKNWY0VnZXdk9HaFdmbFFuRVI2LVRBWEtqRGNZUDVaTE9XcnZhbjMxVnNGVDJQTk8wajdjV2cwQURFNE1xUzhodjRwVTd0OUFvdWdmWWdXc3RzeHdmQWNubW5xVXQtZjZPWU12SFUxWDRYUlZtMUtQMWhkMVJ4SXJQNFZ6Y3BvYlJU?oc=5)
 
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T19:50:59+00:00
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-17T09:56:26+00:00
 
-YC says River AI has topped $100M ARR. Its pitch: own the model Digg
+Introducing CLAUDE MYTHOS 5.2 – Anthropic's next step in artificial intelligence. Vietnam.vn
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Google Gemini 扩展连接超过 70 个生产力应用 - blockchain.news](https://news.google.com/rss/articles/CBMid0FVX3lxTFBnMUE3XzRMaXFuVVRtRHA5ZmNxaFpfSlB3dHlxVWFVbmQxSTJxUVE3LVBvZGJ0X09QUzc5b0tyNEtYNlp5MmJja3YtUFhNU01wTExaS2FaSE9hckN4UDYwNVBELW1fNTBtVktBYWh3blhhdXV2YjFB?oc=5)
+### [Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test, Too Slow for Production - Tech Times](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTNoVTRQX1RoTFZhcWxEczJVbVhZNlZ6N29iOTFEeVJzTFE0OFY0MzBtankyRTE3X1gwRERvRkU2OVk5MTBZcUVTSzc1RWlWeFZJSnAyNlhwZjBCYnVEajNrWHRKSlNHZTItLTN1SGxCaE4zdkhjSm04NHlLNmJqVWZEVkxvcXR1TUVGUWpEVmxFSlhfbUZMTHV0NlNHWWx5QkZtX0JZdFJocm5Nb3Vtc0ZrR3h0WVhSMkhkTTRwZnNOaVZUWjN5THdmSExLaGw3YnQxYVVmeVRXa1Vx?oc=5)
 
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T19:29:00+00:00
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-17T09:55:38+00:00
 
-Google Gemini 扩展连接超过 70 个生产力应用 blockchain.news
+Boston Dynamics Atlas Needed Human Help Every 20 Minutes in Hyundai Test, Too Slow for Production Tech Times
+
+证据：discovery；来源摘录，待原文核验。
+
+### [TikTok's Chinese owner is trying to turn the AI-fication of movie stars into a legit business - Business Insider](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUElLSHpNdUhNQUpRUnVKZndoYnctc2V6TElzOWx1UktlMEhDbEh4VVFwNDZyUXQ0Q1pxRmx3ZXFUeTJDUGpCakdCdXRRTm9nLTltaC01Rzd0TXp2MDJoQUpqai1wVXZNQ1dPSkozWjdUWi1JdEhETG5nZ2k0WWp3SmZpTlRGVVV1bVNUV2RuZk1uWjBCamVBX0ZDWW14YXM?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-17T08:58:00+00:00
+
+TikTok's Chinese owner is trying to turn the AI-fication of movie stars into a legit business Business Insider
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta Adds Two New Image Generation Models to Its Many Apps - PetaPixel](https://news.google.com/rss/articles/CBMilwFBVV95cUxQeF9ySzlxbGhONFRzRDl1TnhLVjdtbko1S1dtVUxMbGNycUlFczB6d2RyeGZJQWdGUkZtS095WXgzUDdNcmpGLTVoaE1kdXFFRkZUNm5wdkw1MS1qck1uRnRzcGFaMzh6M2drbWNnQzlkZVJ4VlBScl90UWFRT0VlNERIbmdfQ0JOcEh0NzhoS0NaVFh5Y09V?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T08:33:17+00:00
+
+Meta Adds Two New Image Generation Models to Its Many Apps PetaPixel
+
+证据：discovery；来源摘录，待原文核验。
+
+### [合流・2026 极新具身智能论坛定档 12.29 北京，三大年度榜单同步开启招募 - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IanZON2RCZ18xaTh0WmRXbHlDR004WktqRFlBRE9OM2lEaWZNWWtrWUxDdmFPVUdjVlRfekkycjJSRU9UZjJhdE1vck8?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-17T07:53:04+00:00
+
+合流・2026 极新具身智能论坛定档 12.29 北京，三大年度榜单同步开启招募 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [2026 年值得关注的 6 个全双工语音模型：MOSS-Live、GPT-Live 等对比 - 中华网](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXNnBHQXQ0R3R4d0ZOQVo4d1VTaS1CdXpvajZwZFVTN2I5ZHpMbU1jbmxvT1ZDT2FWU3JwaENEVXRTNERjUjVpajdIZnZiMFNnemF2aGVpTE5iYVZjZ2o0TUZ3?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-17T07:50:28+00:00
+
+2026 年值得关注的 6 个全双工语音模型：MOSS-Live、GPT-Live 等对比 中华网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Robots That Think and Cook: U.S. Startup Valued at 27.8 Trillion Won - Seoul Economic Daily](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb3RKQy1VejhPTldWSk9BaU9vMnpsZlFkQ0pDS19BZC14WlZ2bzRXNkJDNU5ZUXJkOFVXWi1rMENabFFwNkxuNVdUbU1OakZsLWVvYkJkNGJycmpxQ2otdTQxa2FTb2U1LUV0dE5pRmtxcEtxSE05RFpHa2lueEJ4SnFkMUxjcGFNQ1NuY2Z1MjlXUVMtdmlUMTFR?oc=5)
+
+世界模型 · 行业新闻检索 · world · US · 2026-12-17T07:24:56+00:00
+
+Robots That Think and Cook: U.S. Startup Valued at 27.8 Trillion Won Seoul Economic Daily
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流 - 品玩](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBwYUkzdFcxVDh0bU0xNk5OaThKSTZJWEVVNEVJWGdaOUJZdEZWQ1JUWXRDZF80RWlaOFc2RjJ3dDdmQ0hQbXBJTQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-17T06:52:55+00:00
+
+AI视频初创公司Higgsfield估值达150亿美元，聚焦专业创作者工作流 品玩
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Bajaj Finance Invests $1 Million in Voice AI Startup Vaani - CIOL](https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzNHNTd0SFBITVQ0U3hhcUt1QlFMZmkxSVNZajkwcS1LZ3JUMXBUaHJOcWdEQkhoVGhZSVJuTlU3LUVuaDUwbmVOSVhURUhRMm00S1JjUjlZSWRsTzRjbk9sdnVhNV9hVVJ6TFFST2lhN3FWRGlvRlRERFprVTVRZkxGOUw5ZXY5enktWTFxZGx4dUNGMDdz0gGXAUFVX3lxTE9DM0c1N3RIUEhNVDRTeGFxS3VCUUxmaTFJU1lqOTBxLUtnclQxcFRock5xZ0RCSGhUaFlJUm5OVTctRW5oNTBuZU5JWFRFSFEybTRLUmNSOVlJZGxPNGNuT2x2dWE1X2FVUnpMUVJPaWE3cVZEaW9GVEREWmtVNVFmTEY5TDlldjl6eS1ZMXFkbHh1Q0YwN3M?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-17T06:50:28+00:00
+
+Bajaj Finance Invests $1 Million in Voice AI Startup Vaani CIOL
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NVIDIA开源AutoFA，可自动分析AI模型和AI代理任务失败原因 - 디지털투데이](https://news.google.com/rss/articles/CBMipwFBVV95cUxQekN6SFNCaVVJblNmRVdVam92bGVCRTZsb3R5cGZYLXEwbE12eHdDQkhreEVoVDMzeS1acmctWWNfU21JSEo4NFJQd3hQNkJJYjdUUUk4YUN4M0g0Z21WMzh6bWM3VlNBalNLSHhGWm9ZR0dYa0NYQzlxdGM5VWEtMHlCRWhHV21SQTFQNUhHai1wbU5BX1pka3ZpVXVsNVp1SUJZN2JmUQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-17T06:46:06+00:00
+
+NVIDIA开源AutoFA，可自动分析AI模型和AI代理任务失败原因 디지털투데이
+
+证据：discovery；来源摘录，待原文核验。
+
+### [2026年卡巴斯基AI安全：AI防火墙试点、KATA与EDR - OrcaRouter](https://news.google.com/rss/articles/CBMiakFVX3lxTE5VTHF6T2FTRnRXU1B1QUNucjNaVWZqN19JZG83MVZEUG5KN19VODFYTG1zdFZ2ZkFTRWN4TWE0UFFHQ0VybWdBc2NRR2VsUVRXZ2I1Sl9venJDUHM4UTNYWnBURzJHNnZRdkE?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-17T05:01:21+00:00
+
+2026年卡巴斯基AI安全：AI防火墙试点、KATA与EDR OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Higgsfield Says Business Customers Generate 60% of Revenue - www.tokenpost.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4YWxxQTdtbTZYc0NxUHZ6TmJtRE1Bd2pRa2phZG9RTWFVZ3U4UXJ1cEJLWk5pVlVSWkRtQnRxN3JpbHUzZERCb2h2XzJrbFExcnVOUDR3OXA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T04:59:00+00:00
+
+Higgsfield Says Business Customers Generate 60% of Revenue www.tokenpost.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [How Higgsfield built a fast-growing business around AI video - TechCrunch](https://news.google.com/rss/articles/CBMimwFBVV95cUxNa3A1OWlJT2M4TVl2Ri1KTFllZkphdlVFa2JzSEFOa2g5dmp4OXlrWkg1TnRMMUhrUUVBbDY5NFBsS3BueDZsOE9sSDM2aENkZjRNaFJrRW0xemRJUTgwdEF6cXZHRFIydlRyV2JFUjdWZGl1UGZDc2F5OEt1N1cxb3B4dkNnOF9TMHE0U3BMTUhTUEhIbnF6NFZOZw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-17T04:53:24+00:00
+
+How Higgsfield built a fast-growing business around AI video TechCrunch
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta Introduces Muse Video 2 and Muse Image 2 - remio](https://news.google.com/rss/articles/CBMigAFBVV95cUxOY3JvSDNwUjdVa0RpcUVGOEhVRXlrQmJjckZwYXhFdFllRE02UXd2bm9aY2xCbk9CZ2tVVUlnNzNDb3pQN3hKVk1nS25wQ3k5SkRfSXgyREFJYU01Q3g0S1M3UGd2LVRTY2FaR1JRT0c0aU5aR3lzbG03R1QtREhHcw?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T04:49:45+00:00
+
+Meta Introduces Muse Video 2 and Muse Image 2 remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence Introduces π1 Robot Model - remio](https://news.google.com/rss/articles/CBMiggFBVV95cUxQLU0zSkNfNE5fRHNaUTdWeGVjTEZ0dDBBWTQ5cG9uOTJLUDBCUC04NXlFZ3A4UjliQTlWdjVqeE44YnhZbURXX3RxaXlhVGR4NzNoM1BhU3pTNEJyanIzcU85alA2V1JVS3NNNVBpOFloZFIzcmZMc3dobVpseGYwYndR?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-17T04:49:45+00:00
+
+Physical Intelligence Introduces π1 Robot Model remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Yao Shunyu's First Year at Tencent: Steering the Leaky Ship Back to the Main Course - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxZkVLNnMySEVRU1lPSWRwLTIxZG5BLURlYS1yWGV1d1F2UnYwM0dSMFBYeXhHaHNESFE0WnIzbFdhc0ZFV0lkTGlwSEQwWkIxVjBJ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T04:42:52+00:00
+
+Yao Shunyu's First Year at Tencent: Steering the Leaky Ship Back to the Main Course eu.36kr.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Midjourney V9 审美机制与 GEO 落地指南 - https://zgeo.net/](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JQUthb0ZRN3RiTG1TSHVqUDI0TGlWdFhySXdNSGlyMjJPblptNVBDenRwU1pXcl9IMDNYSFhXNjlqUnE3N0R5NDFhWDJRUXBwU1kxY0Q3RDFtUEJLUXRZTWFUNnkxZw?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T04:24:01+00:00
+
+Midjourney V9 审美机制与 GEO 落地指南 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [桃花源世界模型联合机器人零号正式开源S2-JEPA 物理 AI 基础模型底座 - 千家网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FQmgwRFhyQVVnblJpOWFQVGExdFBpYnhKVjVQajUzVFBIdmJ3VXNLbndLYk1IM1UybFdPZHdNbkpTMF9PT2FZYWR3cnVzQmdyNXo1NVg0bmJBMmVIYW9RVA?oc=5)
+
+LLM 大语言模型 / 具身机器人 VLA / 世界模型 · 行业新闻检索 · llm · CN · 2026-12-17T04:11:54+00:00
+
+桃花源世界模型联合机器人零号正式开源S2-JEPA 物理 AI 基础模型底座 千家网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [独家｜五位00博士，融了数亿 - 投中网](https://news.google.com/rss/articles/CBMibEFVX3lxTE02clNWSm10dHZQZDI0WnpKclFBTkwtMzdBLURqNlhjMlZqTl9lZ1FRREE1d09OOUh2V082RGxDaGZCZU5hRkREQ3pESlVRWDg3WGlfaVJqSUQ4T1c3VXl1QW5wVlVpX2E5empCcA?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-17T03:48:11+00:00
+
+独家｜五位00博士，融了数亿 投中网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SnapRef v3: An AI Image Adapter for Consistent Character Generation - HackerNoon](https://news.google.com/rss/articles/CBMikwFBVV95cUxPQlNqRW54RG5KdDZFLUt0bF9pb3F6UVFlbU1sQ2plWHp5a28xcVN3QXdsaG1HUXVRWTJDRUw0R005VWlBc09pYlVreGp1YzVTVEp2UUxfTHRQdlZ2NXBIbjRHSlZUYUFpaW9xZUtBV18ydncwMWlEM3NBWTJuaU9yUXBRYks5eUVIV1dlRENaN1dDeFk?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T03:30:12+00:00
+
+SnapRef v3: An AI Image Adapter for Consistent Character Generation HackerNoon
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ - 雷峰网](https://news.google.com/rss/articles/CBMickFVX3lxTE0zQ3BRLWxHLWJhSGxkMFpSbGQtWE1IeDQxZ0RwUEI1YVZ2bHpycDh6RHpKbFkxOXpqLW1nTlMtTTRlc2JzNGxtMHVTWW5JMFdDUjRkdGFVNjZVNGlwU1JTTnRCcVY1bktPTm9OTDBTTXhaQQ?oc=5)
+
+具身机器人 VLA / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-17T03:14:00+00:00
+
+OpenAI Skydive 引爆具身圈，VLA、WAM 要完？ 雷峰网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control - alphaXiv](https://news.google.com/rss/articles/CBMie0FVX3lxTFBkRWFJQ3RreXpLWG9OR1ZqQVV3U002SjdLczVqN2l4WlBMZFhrUVJzMkNmcGZ3UWgzU3RUWjJUeE5pblJwX0JielktcFNUMF9nOEFLaVZOSVlJREhPNXpHcWtBdVU2ZEJnUm1LbVhlLV90WW80N091MmpqUQ?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-17T03:12:18+00:00
+
+π1: Action-Native Pre-Training for Long-Horizon Reasoning and Dexterous Control alphaXiv
+
+证据：discovery；来源摘录，待原文核验。
+
+### [从千亿美元基金到千亿参数金融大模型：一位量化PM的笨功夫 - 投中网](https://news.google.com/rss/articles/CBMibEFVX3lxTE5fSjdmMnIyV3pya2tVc0p4bVY4UXIyQ05YcjBsQkdHeEVkZFFtVDNMR3FxZWZaZW43NzFoN25SZEFEekFSUDZEb1ByTjloWmo5UU1xMTZEeElnRGRTVWlHTzhERW9vN3VDYWlkdQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-17T03:04:14+00:00
+
+从千亿美元基金到千亿参数金融大模型：一位量化PM的笨功夫 投中网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 - VentureBeat](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPM1FiNTF0T1JHOFpiZDY2d2NlUVNLcEJVNDFFeHJ0Z0dobDk3QVFZY29MN0ZfV2lPTFlXRl85bjhmb2sxbkk5dFRmQjBLN1VqZllsMHNfaWYwYXBZU0FZT09KYTBqRmlrTnNTNmhnYmp6MF9GU1BNWldiMFJwSVZKVXEwbEdjZURtb1pCd0lpcVlPR2RnTTlRZGpPQ0tUYndRbGNmejlTYWJwcmVqUHg4OW9sdU82d0J6b0REdE9HTmJPYTNLUEtxeWxNcDJZNTh4X0RON1FDZ0JGWEo3ZTJWQzl6c2twZw?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-17T02:57:50+00:00
+
+Meta's Muse Video 2 overtakes Google as the highest scoring AI video model globally, offering 30-second clips for $2.40 VentureBeat
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DeepSeek Makes Its First Strategic Investment in a Post-1995s Entrepreneur - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yNGVWRUhwdEJjNVNUcHpEOWdDRkZPTXVIVDhMSjJ5eEUxXzZuYXdiNm9yR3lnVDkyMVJTNXpKdGs1YWNPV1BqMm9MaWhDOV9FZUxF?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-17T02:12:37+00:00
+
+DeepSeek Makes Its First Strategic Investment in a Post-1995s Entrepreneur 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌：大模型视频问答只需1%关键帧 - CSDN博客](https://news.google.com/rss/articles/CBMicEFVX3lxTE1fa3NRa0dGZEVJbE1XWWFnbE9XZ1NEaXZiQnlTNm9FSFYtWHBoanJublJNZnlCUDFhVERxMU1DWXBQdGUybmNxWXpVRWRDLUZxZUhCaTZRV1BCZWxKX3RESk5fQXNVVWN4eVk4dmMzc0E?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-17T02:00:00+00:00
+
+谷歌：大模型视频问答只需1%关键帧 CSDN博客
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NV-ReaSyn-142M-v3 与 LFM3-1.7B-Base：该微调哪一个 - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTE4tcEF0bjFGeWV1UVpGUHpwQ0loSW1YTF83Nldwc1hKSVFtNjh3ZmJWazU2OGZtX2hFa0NuM2NOQ1dXX0hmMTZ5aWQ2SlduX3YzSGJBYTFoT1h0RlBITERqeG1mMGxsSmlnd1NBRDRxY2JKSnlfNUN2NmZKU1c?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-17T01:38:25+00:00
+
+NV-ReaSyn-142M-v3 与 LFM3-1.7B-Base：该微调哪一个 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Muse Video 2 与 Muse Image 2：定价、规格、API - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTFBETGtMOHl5N1BTOGRDMlZJNl9hbHVheFl1cTJoVGIxRXBJYXZkZ0Z2b3Y4ZTZFSWYzX2M5QWFFZEQxcmlCSGt5R2tQby12SkJSWWs5X1RPaGprbW16VW1CZFF3Z2JObDcwRE5xV0tXdGZtSnA3TW45VW1scjM?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-17T00:51:59+00:00
+
+Muse Video 2 与 Muse Image 2：定价、规格、API OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ETRI develops AI system to analyze maritime distress calls - 헤럴드경제](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oTkJQdDdpUXBpTzRwMUxkMjY3aTlmOVgyUHpiNlJoZWYzWUQ3T0QyRjAwc19NRVRac0UxcDU4QVQyM0NnYW5XUHRiOC1WYTZXWVRsZnFSZw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-17T00:38:44+00:00
+
+ETRI develops AI system to analyze maritime distress calls 헤럴드경제
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI模型迭代新动向：从灰度测试到合规落地的技术观察 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTFByT0xKUEstRXF2akxab1d3Z2Rpd0k4Sno0eWRudjRkZGEzVnI1S2pYTVBkWWxiZkdoMld4VFF3UjVweHdKVnhnZG4zOUVjd2JjX1ZUdlppd1ItTE0?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-17T00:07:41+00:00
+
+AI模型迭代新动向：从灰度测试到合规落地的技术观察 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnbk13YVJHc0lwZ25EQjdyakZxak5JY1pJUUR1clh1V0dYZWIwQ0xQZWp1el9FNFRVZjQxMGthemthV0dqRUlMOEJrOWZiTUpja0xF?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T00:02:30+00:00
+
+Google Unveils New Gemini AI Model: Why It’s Not Publicly Available for Users Right Now eu.36kr.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
+
+LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-17T00:00:00+00:00
+
+Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
+
+证据：primary；来源摘录，待原文核验。
+
+### [Did a PhD Student Solve JEPA? Claim vs Verified (Dec 2026) - explainx.ai](https://news.google.com/rss/articles/CBMioAFBVV95cUxNUmFBci1meWpUWlQ1V2EtMnRVd3UtOFRrUzk4b1VIcmFzNUs4NHBXZ2RhUEJTandpbml4NW1wWjB5dmVBUWFuNmhmYTFuQXZTZUppR2xYbnY4YTBBeUx2WWJLWk52RDdhWm9xZHNnanJubTBhU0FvMl9jMUlfQUJ0U2Z0Umw1XzVNdWN6UmQ4ZWpZdDVOSzZSdS00bGs5cFhU?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-17T00:00:00+00:00
+
+Did a PhD Student Solve JEPA? Claim vs Verified (Dec 2026) explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [What a VLM Planner Should Tell a VLA: 4 Findings (2026) - explainx.ai](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzdnY1ZiVkFCNlB1NEdYY3Q3OEdaVzlFZV9XQnNvNXp3ellZZnJ1V0tLaWEtc1E4Nkk0WFA3VjVoTGZnTjhjd3hrX3RVVzhoTGEzZlF4RkFLZjlNLWdOWVNnUFphVnZEeGNJeHJtTS00bjN3Y1AyT0xrWEh0MkNXN1djOGRXTDhDZGUtbGJVS3ltUUJMZW04S01vZW05SEYyek9ONjlIdzJzWjRTcEtrdWtXTFp0RVZJeVBUQU5kdlYxS3NtbjNrSkJSZE1ZQ01FYkRsZERudE13NW55dGc?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-17T00:00:00+00:00
+
+What a VLM Planner Should Tell a VLA: 4 Findings (2026) explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ByteDance、Alibaba高薪抢夺AI安全人才：年薪最高58.8万美元 - 디지털투데이](https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2F5ZHFONTF4cDMxLVlSbzYzWDlRRzdhdk5DQmpaYzItSVlkZFQ5ZEthNEFKa3BBWlBwMG01WWxTTGJVdmpacF84M3NDRUNDOUdFYktseEtZaW9LemNXb2pKLUdrSFpKaHA5UER6dlBNNHAyVG5remZsNnE0Tnc4TnVud0U1MFlPRUVKVUU0dXhRMU9IZmpjUGxB?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T23:52:08+00:00
+
+ByteDance、Alibaba高薪抢夺AI安全人才：年薪最高58.8万美元 디지털투데이
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta新模型Muse Video 2登顶Arena三大视频榜单，超越谷歌和阿里- 产业链 - 光通信Pro](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Mb0x1b0Z3M09ybk5IRThvck1vRXNWRUhTaFJoOHJEN2lvT2hESGJkWnFOcVZ5VmJWWHBobXNuWU13TUIza3dIVm02dVRBX0xVWFhpWXlONA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T23:42:39+00:00
+
+Meta新模型Muse Video 2登顶Arena三大视频榜单，超越谷歌和阿里- 产业链 光通信Pro
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B - SiliconANGLE](https://news.google.com/rss/articles/CBMizAFBVV95cUxNaG04OWViZE8wcW9OVEZJUHg4cFJJQ3hwQ2E4RXFYb3EwSnQ4WUo0MEtPWHpyZzdXcnIwLVVVMDR4NERiWmNuczV5YmtqN2FDTF9iVU4wTXhEVUk4Y3p5ZDFDT05kTjU2LWpZU3RpSmJNdXRuN3N4OTljR0Z0RHM0WkNDeFlrS0ZvaDlucFJON3RHcDFKOHhwMjJlcUVBRWtobzI0ZVNRZmQ1alE1Q2FIUnhDT3FLOHhFUm1wMjlZQ2JQMURiVk9vek9sR3I?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · US · 2026-12-16T23:42:00+00:00
+
+Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B SiliconANGLE
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Soniox Omnio: $2.40 an Hour for Voice, Screen, Tools - OrcaRouter](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fRDVqdFU1MHZHbmV0ZWFwNmlQNkZkdkJKemgxZVlMaXdFbUFKMVFBRW9IMVIyQ1ZadEllNnV3bWJQbG9GeDBEVERLWjMwNjRETGVsdEYzZmFzdmhZMEZV?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T23:33:18+00:00
+
+Soniox Omnio: $2.40 an Hour for Voice, Screen, Tools OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta’s Muse Video 2 creates clips with sound up to 30 seconds - RuntimeWire](https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUhFQkVXeEpveGp4Y2JUTVE1SXBfdHJJdU54SEFTc0xVQm9Za2VsYXVZeU9TSEZibzRxd25BYTdoT2VxNXFfc2V2S1RGbmdQa1pmZWVDTWJpR3M1R1hQZmZGVUV3SW44V25kTllyS2ZmelBfUVdHZG51XzRsRm1hN2FTYnlXUW9IaEl4dVNBN1FIMVpBdlkxSw?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T23:22:49+00:00
+
+Meta’s Muse Video 2 creates clips with sound up to 30 seconds RuntimeWire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta's Muse Video 2 makes 30-second clips with synced audio - MLQ.ai](https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjVDUk1lUGdJaUxiSm1HaGg1S1BrU2pNcUdwblV2REdGNndLVnRCRzI2SWtVSUtlZmNSVWJmZk9RSnhBVXRJRWJfcENmRVBKam5yNDJ6NnJFNldfTUcyMXRsdWpKME45XzZ3Y25PR1FKZ09oV00xekEwbjJoZ3BZR21YVENPdw?oc=5)
+
+图像生成与编辑 / AI 音乐 · 行业新闻检索 · image · US · 2026-12-16T23:19:16+00:00
+
+Meta's Muse Video 2 makes 30-second clips with synced audio MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta’s Muse Video 2 API Prices a 30-Second Clip at $2.40 - FourWeekMBA](https://news.google.com/rss/articles/CBMiigFBVV95cUxOcFVlSDVyMjdOOG5vTXI2aFk3S0h6dmtJQlZkNWxqcXVLOFhzc3c1ZTJLOW0zcWwzZEhkU1gta1dBTkx0LVItTXRNMkpjQ1BwYloxZWpPdWgyalRkZFNOT2JqOUFsdmIyaUlETDVMNkhsRmhHTXNPdXNVX1QxTTllT1BoLVlBOE0xb1E?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T23:18:57+00:00
+
+Meta’s Muse Video 2 API Prices a 30-Second Clip at $2.40 FourWeekMBA
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Live Duplex 1 和 Live 1，是什么，去哪里试用 - Meteora Web](https://news.google.com/rss/articles/CBMitAFBVV95cUxNWWpSQ3J5ank2UldVMkpkMkVGTzZseDRjeGRuc1dBSDgwOXVCa0puaHBHT2MxSnNuOFZnMG5HSUx4M2VBMHZkQUI5MThjbnE0M2xkZk56N1NaODZtbU1WcXpxVG1jdlVvbmIyTi1EUVV2X1ZocTJKamlUYm5ubUdvbVNfeHpUUXVVWlZDbDkxWnFHcTNpYTI4ZFlsdFFBeTkyOG15U1N5TmR3Mnc1eUtLQS1JQVQ?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T23:07:38+00:00
+
+Gemini Live Duplex 1 和 Live 1，是什么，去哪里试用 Meteora Web
+
+证据：discovery；来源摘录，待原文核验。
+
+### [刚刚，Gemini 又发新模型，但这次不敢给你用 - 爱范儿](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE95cGVDNDBtVkpCQS1ZWjNpcmNJbzFTcHlaXy1QbVJGYjZsaHJ2X3lPVnFBTElHcUdNSTNYUmdScDdndkU?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T22:55:08+00:00
+
+刚刚，Gemini 又发新模型，但这次不敢给你用 爱范儿
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meta Adds Muse Image 2.0 and Muse Video 2.0 to Its API - www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BSWJWQVJ2Tjk2b2RLVTVjVHpVT204SFFBX0NEcnljUDBIOVJrZGJxN2N1anlIa0E0TElDQkVJVFpFbE9PN2l1Q3l4aENGVUJDazZyNG1RRlNJaFU?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T22:15:21+00:00
+
+Meta Adds Muse Image 2.0 and Muse Video 2.0 to Its API www.tokenpost.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Selling Chips, Open Models, and Taking On Office Again: AWS's New AI Business | re:Invent 2026 Show Floor Tour - finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TZVFwSml0WGlDelVtRkx4YzRJTTh5UzItNWNQMGduRi1qaUdERTd3RDVJVXFJaVN2aEIxSmd4d21JU29HQ0pRRnBuUmdCYVE0bEJObXA3UnU0QkhFOUQ0?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T21:54:21+00:00
+
+Selling Chips, Open Models, and Taking On Office Again: AWS's New AI Business | re:Invent 2026 Show Floor Tour finance.biggo.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [P-Image-2 vs Qwen-Image 3.0: The 2.1 Under the Hood - OrcaRouter](https://news.google.com/rss/articles/CBMiakFVX3lxTE9YY1U3WGRSdUlRMXk4VHJieEdmdHFhalRwdlZJdHc3YXpqeGhjWTVTX0QxUHlXR1N4M1BXNkNweGc2d0d6WC1DV0lnb0xaR2tDdGxmeFBKXzBVdlBsSDBKZHJ4NXpndi1BYnc?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T21:52:05+00:00
+
+P-Image-2 vs Qwen-Image 3.0: The 2.1 Under the Hood OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [P-Image-2 对比 MAI Image 2.7：Max 模式 vs 编辑 No. 1 - OrcaRouter](https://news.google.com/rss/articles/CBMicEFVX3lxTE5VN2RfTWVnOWFCWGVmaHdOZW1FaVhhSkt4cEQtTEs1TXJCcV83b05BNjJOOGd5RW1ZTXZhSzNqWGZpUkdXcjljSmFBaERNdTRLYlE3cUxxN3FaZ0hZQmpmeXA0MXdyVnMyN3BJSU0zMjA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T21:50:26+00:00
+
+P-Image-2 对比 MAI Image 2.7：Max 模式 vs 编辑 No. 1 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [P-Image-2 定价：10 张参考图，每 1,000 张图像 3 美元 - OrcaRouter](https://news.google.com/rss/articles/CBMic0FVX3lxTE1qeDdQcFhDNHNYMUowV2tIYUgwQmw3TWhBX05tbjlYTUw2QnV4WG1NLTduV2FHOWg1RFpEeHFhZUtZUkYwdWxaeWQ3Q2lfVDhzVE1CVDhDbVJoLVFGMy1wZHVHMTNBWWFyc290Mllfd040ZWM?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T21:25:44+00:00
+
+P-Image-2 定价：10 张参考图，每 1,000 张图像 3 美元 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Titanium 与 MAI Cyber 1.1 Flash：模型还是配置文件 - OrcaRouter](https://news.google.com/rss/articles/CBMigAFBVV95cUxQX1A5TkhHTUFsSjREN2RrUEhsNGpwUDh1ZjVQaXdmbUVVb0t5LTlFQk5ic2hheXo5bXo0MGlEUkg0NUxFOUszTnE3MWwyMDNldW9qaHdPd2RlYWVRZHQ2Mk5nSUhOclk4OE52NFg2LVhBdl9DTklfSHlWaHJscGVHXw?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T21:23:43+00:00
+
+Gemini Titanium 与 MAI Cyber 1.1 Flash：模型还是配置文件 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Titanium 对比 Gemini 3.8 Flash Cyber：两扇门 - OrcaRouter](https://news.google.com/rss/articles/CBMihAFBVV95cUxQcFRRSVpaSEh1Z3JFbVBYZ0dGdEs0WEdLWWFVbVZCMFpLRWtPU0l5SzlhZnhTaWs4MFEwV0IwdXRpMU10NXRFYWdmSnZWMDVTMVNTbGtuNDZuREx5YVVzdkZKamZLaHd2aFhXRFA3eHRFQklxRm5XMmFYaWo1UnNLU3NxVmQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T21:20:31+00:00
+
+Gemini Titanium 对比 Gemini 3.8 Flash Cyber：两扇门 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hydra 1 Flash 对比 Tencent Hy4 flash：每任务一美分 - OrcaRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE1oak1HM1QwMkNYcjVmUE5MX0ljY0lLVTN6ZWZ4OS1femRIOUt2RjhZcTlQZDN1UVpod3RnUlBzZmNlS05Bd19abTFUNjBHaE1fV1g0YTVFUmNHNFZWNlJYUXdyWEdXTTgzUkdNNHFnU0xjSjJta2NfQmU3Yw?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T21:16:48+00:00
+
+Hydra 1 Flash 对比 Tencent Hy4 flash：每任务一美分 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Live Duplex 1 与 Fish Audio Live 3：谁更胜一筹？ - OrcaRouter](https://news.google.com/rss/articles/CBMihAFBVV95cUxORzV5bGZGdFlVcUdHTzFmNFBMUUd2Z1hybTh1MzdVTGFFRHExcEszWU1VblpreVB4S2xxdDcxSjZHZFFiUjlJVnFyZWhJVm9qajA5bFNCU0V0Q0o1U1lWd1Y0N1g2bkJHeXRTRjdLZEFIb193bVJoZWtYc2FELUl0b2RqLXE?oc=5)
+
+LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T21:02:35+00:00
+
+Gemini Live Duplex 1 与 Fish Audio Live 3：谁更胜一筹？ OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Live 1 对比 Qwen Audio 3.1 Live：两种 Live 形态 - OrcaRouter](https://news.google.com/rss/articles/CBMifkFVX3lxTE5iUy1wdTZsckJ1VXQ3VUdsbjVSc19hT2NJcUdsb2piR1dzTGdPc29ENXBvYjBtRmpkV0o2RktRNG5JdVhTNTdMckM0UkFVaGVJLU95WjBRanRrYmdWZW1HWXZrTVVFUlF4SndNa280MGF5OEhZeTF2YkFnakhtUQ?oc=5)
+
+LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T20:45:14+00:00
+
+Gemini Live 1 对比 Qwen Audio 3.1 Live：两种 Live 形态 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Live 1 与 Duplex 1：谷歌的重大语音拆分 - OrcaRouter](https://news.google.com/rss/articles/CBMidEFVX3lxTFBPZ2tvc2hncU01Q21YdnRoVlRydGtEYmhnOVB5a2tGV3pJSE0xQVYtdjVOcjg3cDNoU0NpQnZmeFVDWExNZnFsN0FjanJzZHc3cEIyOEJBUzd0cHZLbmktTDNHZWlrMy1QZlU2ZUhpRlZFdVFz?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T20:39:36+00:00
+
+Gemini Live 1 与 Duplex 1：谷歌的重大语音拆分 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Live 1 对比 Fish Audio Live 3：实证 vs 宣称 - OrcaRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE5Db3FUeTVEanZqVUQ0S2ctenI4YWpraFpocmdYRkRHRDFMZ3JvLWsxMF9zWFBLdDN6ZmtUc1VGekhBLW9aWkdLakxGbHF4N2NYeGlhUzBaNXhzdlF3YzZrNHgzYnJuM29iQTJRZ3ZJbTFZd0I5OVgwUWJyWQ?oc=5)
+
+LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T20:36:59+00:00
+
+Gemini Live 1 对比 Fish Audio Live 3：实证 vs 宣称 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google 的 Gemini Live Duplex 1 首次登上语音到语音指数榜首 - news.lavx.hu](https://news.google.com/rss/articles/CBMivwFBVV95cUxPT1RzY2MwV3FYM1NpQldHSmZscVhQSmpGRkZndTgzS2twQ0QxdXRLdGN4d1RPVmRhQWdfckJ4M0dTOWN4VWp0anZ4NGtYa1hSUFNFWjhyOWp3Z2YxV29OaC1aNzFobG1oYnpmYm5TaHBZX2w1Z2hkOFVQZGdwWHFnWVppX2NKaGptalJ6bjJVaDVIcWItcmxEbW5HZy11TEctOXN6YkhBV1lXdVZPRVpGUUYwWWlzcTZlVWFyQnoxVQ?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T20:31:17+00:00
+
+Google 的 Gemini Live Duplex 1 首次登上语音到语音指数榜首 news.lavx.hu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [FORM Agrees to Buy EasyPicky for Offline AI Shelf Audits - Unite.AI](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTdWTzVGNElhYnBjaTVIZzg0TWtZdFQ2T1RHX2FNcFNCaWxoT1Q0QXh5X293X0tuUmVmV3ZSM1VGbmtxM2liN2FFQVlKR3BEYk1NcnI2RFpoanVHM2lrXzdkVHhOLWlfTXBFeDBtNEVSSy1tLVRiN3BFYnhwQXd1QVVFTXE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T20:15:05+00:00
+
+FORM Agrees to Buy EasyPicky for Offline AI Shelf Audits Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence's π1 robot model handles tasks 10x longer than π0.7 - MLQ.ai](https://news.google.com/rss/articles/CBMilAFBVV95cUxPWC1PNjc1UUNUM2xuMUF6SE5uOVZfbTFFNnVaSXhDRkp5cXFkNFR2TTE5RlpnaTN2SGJaVlE4d2IxczB2NjVRWm9BR3pWUVVoZ0N4eU1VNWFqdUFEZ1FrMzZERjByeVRhazNheW80TnlHWjNwWHAtLVhvYVhDZWR6aXhKcTZGU0V1ZEx1bVprWW1jb0p2?oc=5)
+
+视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · US · 2026-12-16T20:01:34+00:00
+
+Physical Intelligence's π1 robot model handles tasks 10x longer than π0.7 MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Perplexity extends AI agents to NVIDIA local devices - SecurityBrief New Zealand](https://news.google.com/rss/articles/CBMijwFBVV95cUxOdkRkVGYtSlNDOXRHU3VPeWItSlY3TmhxcGVrVFY4UF84R2pVRGw0VXdvMnQ3ZVoydktBeDhyQ3J0NGlaZGYtVE9EYnB2eFZsOWNsZE1UaElSdy1Zc0RBVVNBUDJjWFJCb1dQWFlZeHRJMld4UE9NR3VzN0djSHJKeHQ0REo5M2hYTkVVaHZ0bw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T19:33:00+00:00
+
+Perplexity extends AI agents to NVIDIA local devices SecurityBrief New Zealand
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation](https://arxiv.org/abs/2612.27215v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-16T18:58:10+00:00
+
+Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, 
+
+证据：primary；来源摘录，待原文核验。
+
+### [Orange Collective 募集 $5600 万首期基金，支持打造 AI 企业的 YC 创业者 - Unite.AI](https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0I2RXNSdTI5dXBLSjk1akhNS0FOU3RIX2tQeVJyOHdPMVFLakZDODFPUzQ5bUJOWlNDR1Vxd3VkNlRFV3lCelRjR3RXV3RwWHg1aGFyVVJjUUtYd29mMlB6Nzd3V253SGk2bnMtNExwSzlIVlFlVklWbWwzNWNmLUtpajc3eTVWa0JHQnRnNHVrVlNDYlpfcHktYw?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-16T18:42:01+00:00
+
+Orange Collective 募集 $5600 万首期基金，支持打造 AI 企业的 YC 创业者 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Orange Collective Raises $56M Fund I to Back YC Founders Building AI - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3l1SXRTUTFIdkJScFZTU2JGV0NFbnJaRG1GZmNiMG9tOExacFRfZ2Vzc3d2SHRCN1V6ZE1iYkxyWG1zT2JGZVJGLUVPYXdEVHhVbFFJZXdrMExEbXBwSy0zQVZvRWxmeW12aG91aV9vSzVVUEF2WGxGY0phbTRCTnI0anRxa3hRS0xUNHRDNnA0STQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T18:42:01+00:00
+
+Orange Collective Raises $56M Fund I to Back YC Founders Building AI Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Anthropic's seven principles for putting independent evaluators inside frontier AI labs - OpenTools](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbjVxMXVqSU81RS1WTGRqbnRGYlpTTEt2UnNCZTJaQVBIOHhnMFFIbU92V1p1S0dJYk1Vbjc4ZHpoNEJ0SzRhMFRGRmhaeWZISUNjSFNaNW9TQjJ1Q3B1cm5wME03Z1FzNk42LW5jejM5WHpJc0dNNGtlaVdhX3FPSGI0ZENDUFJhaHU1QXV5OFNVa2JjQVBzY0VIMnN6U2VQVDdzTQ?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-16T18:25:30+00:00
+
+Anthropic's seven principles for putting independent evaluators inside frontier AI labs OpenTools
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Teamworks为体育领域AI业务获得$3.9亿增长投资，估值超过$21亿 - Unite.AI](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRHREZndwVW9RcWprWXhpbC1PTGtHWnpzNHdmZzNEWW9OSGs1aDVnLTRYd01vV3B2b3pYdm9RaGxqa1N0MHI4OV9KUVFEcEFyQzVmZkVXRmVGTFNmVWNwVDdQd3ZZczJJemxDeUd6RDlJT0RZR2cyMWJIQUhYbU43UWl0RFRDSVFVTEJSbm5NR0pSVTdxeXRNOUhsVnJ2bjc3RU95VFVmeS0?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-16T18:21:05+00:00
+
+Teamworks为体育领域AI业务获得$3.9亿增长投资，估值超过$21亿 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra与Fable 5.2对弈国际象棋，Claude将杀取胜 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMingFBVV95cUxPd1prQ193MHZfTTJKS0pHSUpvRllrdS1VVzJyTGRSSG8yU19WSVMyd1VrSTJRZ3FMOFpFM3hvbWJrTEZtU2ZkS01pemxES0lIcmFtczdudlZveDVLc0NPN21sQ3R5ZHl5V0d1VlVIZGF2Tnc3ak8tTkNWR29tYUJuWkhDZ2RyTVZjMXo2Z3lreFNMUF9XRTFiUDFsbk5SUQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T18:07:18+00:00
+
+GPT-6.3 Astra与Fable 5.2对弈国际象棋，Claude将杀取胜 Pasquale Pillitteri
+
+证据：discovery；来源摘录，待原文核验。
+
+### [π1 Puts Robot Actions At The Center Of Foundation Model Training - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2xBbjRtcUVkMlI5TTZ1RGtUODhYQkhJS0NmZFhwT3pjazFDSjVpRm9wVmR1R0MzRG03aFV2OUROLXBzUWZsN2dkMXVCYjNxMUY2Tm0yR0RJalRYd0RuUTdOZjItSmNMZU5wX290TjVXQVFUM3cwLUpUSWNIczlQU3c5S3ZNVUswVDJrdEVWeVNmQQ?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-16T18:01:02+00:00
+
+π1 Puts Robot Actions At The Center Of Foundation Model Training Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI Bets Simplicity Will Sell AI Agents as IPO Clock Ticks - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1nbzhiUzFqc2ZubnhicU56UkROYnV6cnhQSVZlTW5tNmNXdnpPVGxUaHFpOFNYd2tRdVd4el9XLUVWQm9SbjltZDljRXJjTGEySGFBY01ISXExck9NNjlCaGNLMDE3U3dZRmwzMDBrcEhlUjBOcWc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T17:55:00+00:00
+
+OpenAI Bets Simplicity Will Sell AI Agents as IPO Clock Ticks BigGo Finance
+
+证据：discovery；来源摘录，待原文核验。
+
+### [HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction](https://arxiv.org/abs/2612.27022v1)
+
+视觉多模态 VLM / 世界模型 · arXiv 世界模型 · 2026-12-16T17:35:18+00:00
+
+Reconstructing 3D hand motion from RGB videos is fundamental to turning human demonstrations into data for robot learning. While recent methods recover plausible hand shapes, they lack knowledge of how hands move, and thus misplace the hand under occlusion and depth ambiguity. Existing motion priors only restore poses after visual estimation; they neither revisit the image nor predict future motion. To address these limitations, we propose HandLoop, a framework that places vision in the loop of a hand trajectory world model. Specifically, we first develop an effective Trajectory World Model (TWM) that captures the kinematic structure and temporal evolution of hand motion. Pretrained on hand trajectories from nine datasets without any images, TWM restores the current hand state and predicts multimodal future trajectories. To bring vision into the loop, we further introduce a trajectory feedback module. It feeds the state restored by TWM back to guide the next image query, and the retrie
+
+证据：primary；来源摘录，待原文核验。
+
+### [Cognizant Brings Industry-Led Optimization to Gemini for CX Agents - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjhGZG02bGY2VXNCZ1Jqb244ODExLXFqY2U2djc4ZUZhYlUtVVQwN0JsMUhLczhtblp2VGpDNWF1bTdFYTNDd1MxS0k1MUFST05rdDRRMS1UU2dLdjZnOG9JTUwzOWdtUmVRMEYxWE85SlFydGtSQ0szMWV1MUk2Sk00cUlhbmRRd0hLZnNoLTZBZw?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T17:25:02+00:00
+
+Cognizant Brings Industry-Led Optimization to Gemini for CX Agents Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google - TechCrunch](https://news.google.com/rss/articles/CBMitAFBVV95cUxNSDhZallTMW8wVnVDWXQ1ZWl5ZGtYRmZ3Wks1U0tNYWVNb3VSaWtnRHV3a2k5eXVZbHJPeEtOTGV1alFxY3VYN1hCNXdGT2hoVjRTU3ZyU0VxeUxWVzcxRGdoeTQ4cjU2NEl2bk90T2pobVZPVHZDejJ1WG14VGRiV29KNGhPWEtQczBNbHJxTGRhb3NUd0VraG5LMEdNMmxGYUYtMW9ZRWg5emh6cE1UM3dTa08?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T17:17:57+00:00
+
+Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google TechCrunch
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI Codex 模型预览候补名单泄露：目前已知情况 - OrcaRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE5JdS0yYWhXVE9fUTFsOGdnN3A3TUdMQXY4NjBaTHNDSktva0V4T1F0WmdJaTBPXzFKdXdYSWM3QTFxcnBvR3NfZDlKZDdTVWpwb3RJMVl2cDBxZGl1MlpMblctb0I4MTRxVWlsZXc5OWZVYl9UdmdVbm1zQQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T17:17:26+00:00
+
+OpenAI Codex 模型预览候补名单泄露：目前已知情况 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation](https://arxiv.org/abs/2612.26978v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-16T17:11:42+00:00
+
+Text-to-video prompts ask one subject to perform several actions at once. Temporal binding places each action at its requested time, but timing does not make an action appear: when actions overlap, many never appear or appear on the wrong subject. We trace this concurrent action omission to two causes. First, the text encoder mixes a subject's actions from different times, and separating them strips the subject of its actions. Second, simultaneous actions compete for attention at the subject. We propose CoRAct, a training-free method that rotates each subject's text token toward its current actions and updates the latent so that all simultaneous actions are attended to at the subject. We also introduce CoRActBench, which judges who performs each action and for how long. On three backbones, CoRAct alone among training-free methods reduces actions that never appear, while improving event order in most settings.
+
+证据：primary；来源摘录，待原文核验。
+
+### [PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination](https://arxiv.org/abs/2612.26977v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T17:11:24+00:00
+
+Neural approaches to shop scheduling, especially those handling multiple problem variants, are gaining increasing attention. However, existing methods are only general at the framework level: they still train a separate model for each problem type. To address this limitation, we propose PAWM+, a plug-and-play universal world model that solves a wide range of shop scheduling problems with a single set of trained weights. First, we build the first world model for shop scheduling: on top of an existing base policy, it imagines the consequences of candidate actions in a latent space and grounds them in the exact scheduling environment, coupling virtual prediction with real simulation; this lends the base policy foresight and lets PAWM+ slot in as a plug-in. Second, we design a generalized disjunctive graph that unifies the operations, machines, and constraints of all problem types, so that one set of weights processes any problem type and size. Third, we introduce a relative comparator tha
+
+证据：primary；来源摘录，待原文核验。
+
+### [Boston Dynamics’ Spot robot prepares to deliver parcels to customers’ doorsteps - Tech Edition](https://news.google.com/rss/articles/CBMiowFBVV95cUxPcjdFQlNGLUJGeF84a0h2S2lGQjNxTnpUYVdpdWpxejBsM1VnMHMtLVZTZVd5TkNadmxDTzN3Qk5XQUNsM21vVzZqeDFTZEZFSW9PMHk1UU11a0Nra3FBZ0d5Qy03dVo5VG4xRzE1UmlFRnk4bG5zell5NFdTbXZzT3pYY0ZjYXY3Y0UxMW9JNGJtZi10bmFORjdqSWh0V0ZhTzRn?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-16T17:04:22+00:00
+
+Boston Dynamics’ Spot robot prepares to deliver parcels to customers’ doorsteps Tech Edition
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Generative Artificial Intelligence](https://arxiv.org/abs/2612.26960v1)
+
+LLM 大语言模型 / 世界模型 · arXiv 世界模型 · 2026-12-16T16:59:45+00:00
+
+This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how generative models are built and trained, behavioral evidence about what they can and cannot do across tasks, and mechanistic evidence about the internal causal structures that produce their outputs. After introducing the technical foundations of deep learning and the transformer architecture, we distinguish rote memorization from local and broad generalization and examine the limits of purely behavioral evaluation. We then turn to mechanistic interpretability, drawing on philosophical work on levels of analysis, representation, and causal abstraction, and ask what this evidence implies for meaning and reference, world models and grounding, reasoning, agency, and consciousnes
+
+证据：primary；来源摘录，待原文核验。
+
+### [Gemini Titanium 对比 Grok 4.8：Grok 尚无模型 ID - OrcaRouter](https://news.google.com/rss/articles/CBMickFVX3lxTE1NQ0NCRm1xMmxrU3BQSXFVeHk2YjMzeFNFOHdGbDE1MUVzb096RWVPSHhvdF93S0cyd2x5YnJpdGZvRjJPZW5SZDdybEpweFY5bnl4akVfUmZWRzg5dmtNRklBdnZwbDdBdUc4NzFpRHNxZw?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T16:52:13+00:00
+
+Gemini Titanium 对比 Grok 4.8：Grok 尚无模型 ID OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Autonomous Multi-Agent Collaboration for Healthcare IoT Service Loops](https://arxiv.org/abs/2612.26944v1)
+
+LLM 大语言模型 / 世界模型 · arXiv 世界模型 · 2026-12-16T16:50:31+00:00
+
+Healthcare IoT systems need to integrate contextual understanding, autonomous decision-making, and multi-agent collaboration to support complex service tasks in dynamic environments. Coordinating heterogeneous agents and jointly managing sensing, communication, computing, and control under changing task requirements and resource constraints remain key challenges. To address these challenges, this article presents an event-driven multi-agent framework for healthcare IoT that combines agent-side local intelligence with base-station-side global coordination. We introduce the framework's main characteristics, hierarchical architecture, and key enabling technologies, and discuss how large language models support task understanding and autonomous execution within local teams. We further examine dynamic team formation, task and resource orchestration, and world-model-enabled prediction, together with feedback-driven updates to models and strategy libraries. A healthcare monitoring case study 
+
+证据：primary；来源摘录，待原文核验。
+
+### [LLM Wiki：面向知识协同的可执行知识图谱构建指南 - CSDN](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpOU1xLTNNN2huOW82dU9Tc3ZzT0txU1MzcnFPVS1jb2JZcGtWZkhvMlVLMkhoZ0QwbGdkT0lWczdSOVI3Qkd4dXREVkpMSXNld29sNGxSSkVmbG1keVpIWQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T16:49:40+00:00
+
+LLM Wiki：面向知识协同的可执行知识图谱构建指南 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [EtherWM: Large Video Models for Minute-Long Robot World Modeling](https://arxiv.org/abs/2612.26939v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T16:49:08+00:00
+
+Adapting large video models to robot world modeling requires action following and interaction consistency to persist over minutes. We present EtherWM, which adapts 33B MiniMax-H3 through explicit transition prediction and learned flow correction. A lightweight Motion Tower forecasts latent state changes from visual history and execution trajectories. Transition disagreement with H3's clean-video estimate yields an analytic denoising correction with learned strength. Corrected flow matching jointly trains the Motion Tower, correction gate, and H3 adapters while keeping the backbone frozen. Shared short-term references, a long-term archive, and generated-prefix training sustain this process across autoregressive chunks. On 200 held-out DROID and AgiBot episodes covering 110 seconds, EtherWM reaches 20.2 dB PSNR in the final 90-110-second window versus 17.6 for MiniWorld. Across 8,654 episodes, Trajectory Accuracy is 61.02 under cross-episode transfer versus 63.51 under matched pairing. E
+
+证据：primary；来源摘录，待原文核验。
+
+### [Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project Sign MoU to Enable Multilingual, Voice-First Agricultural Advisory Services - Press Information Bureau](https://news.google.com/rss/articles/CBMifEFVX3lxTE00Smd1eHJ5WnBNSkV0OG1Pc2FXTlY5LW4tRDJ6UDRvcDEwZ2JfaXA1eEdhV1hkUHNYRlRnb05uT2FpYnFlUUtPeHgzNEI2QkdvNmIxUVNfYVRBcVNJbzRmajIyaEhSYmZoUklscllZQlZhZU9LVjctb0xzVG0?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T16:45:00+00:00
+
+Digital India BHASHINI Division and Maharashtra's Nanaji Deshmukh Krishi Sanjivani Project Sign MoU to Enable Multilingual, Voice-First Agricultural Advisory Services Press Information Bureau
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Improving Video Generation with Learned Dense Rewards](https://arxiv.org/abs/2612.26930v1)
+
+AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-16T16:44:51+00:00
+
+Reinforcement learning (RL) improves video generation, but a single clip-level reward provides little guidance about when and where errors occur. We introduce DenseReward, a framework that learns regional quality preferences and uses them to guide video post-training. We first study clip-level, temporal, and spatiotemporal credit assignment, demonstrating the benefits of preserving spatial and temporal quality differences during optimization. Then, we train a dense reward model from aligned short-window video comparisons to score both temporal windows and spatial crops. Finally, we propose spatiotemporal credit assignment methods tailored to DPO, DiffusionNFT, and reward-weighted DMD covering multiple post-training stages including offline preference optimization, on-policy RL, and reward-guided distillation. Experiments on Cosmos 3 Nano show that spatiotemporal credit assignment outperforms clip-level and temporal-only supervision across all three paradigms, achieving higher VBench T2
+
+证据：primary；来源摘录，待原文核验。
+
+### [TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning](https://arxiv.org/abs/2612.26920v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T16:40:32+00:00
+
+Human-in-the-Loop reinforcement learning (HIL-RL) enables robots to learn precise manipulation in the real world, but its training relies on extensive interventions from human supervisors. Recent work introduces intervention agents that automate these interventions by replaying demonstrations or learning from human recovery experience. However, existing agents intervene open-loop, without anticipating the consequences of their corrections. Unverified corrections waste costly robot interaction and contaminate the replay buffer, trading sample efficiency for reduced human effort. We propose TrustIntervene, a closed-loop agentic intervention framework in which a hierarchical policy proposes corrections and a world model certifies them before execution. Specifically, we train RoleWorld, an action-conditioned world model that imagines the future as task-role masks with metric depth and estimates task progress. We then compose skills for stage recognition, progress recovery, and safe fallbac
+
+证据：primary；来源摘录，待原文核验。
+
+### [Afaan Oromo Speech Recognition Still Lacks a Deployable System - Bioengineer.org](https://news.google.com/rss/articles/CBMikAFBVV95cUxQLVF3MHVYdm96SVE3Vm55M09VblJEUGRvaXpoUXlzWjl3cVJ4cVpSTUd5c2MxRHQzdkZUczRFckNiZjlWRWtNQU5vdGh3cnFIbXEtVDRpRHNCVk14UXlueFFkZUlwWEgyR1lUSTNvYXI5ZW5mMlBlMU1nd3JseEFpYmRjNUloSUdWbnJ3ZTkzOHE?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T16:36:23+00:00
+
+Afaan Oromo Speech Recognition Still Lacks a Deployable System Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Highlighted Radiology Interviews from RSNA 2026 - Diagnostic Imaging](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0hfbWRMX3ZHRTlKUU9rNWtvdTNSSHFyODFmU3U5NkhLeThJUC1wYmZsbG1EU2RpeEhMTHh1aDhlVkQwV3dvMWdQYzlDMnF4WHpldG9mOXM3akU3RGxvRTdSaUNpa09HSlViUExNbFRGRVVHaTBIZHJiYU1TM3p6bDU5NWhHNlkz?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-16T16:15:03+00:00
+
+Highlighted Radiology Interviews from RSNA 2026 Diagnostic Imaging
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Arm Helps Anthropic Extend Model Hardware Standard to Device Fleets - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdm5pM0NHMVBjaVdHaWQ2UDYyZ3dhQ2swekNRVUgxcVF3SmwyN0cycXVkallacEVTWFNHRnVrbllaeWtPVVc5R0ZGaXJCQVdFYncxa3YzcThDUXFvN1FvV2FLcXhaNXp2elB5dW9Mc3BGbXZCRmpHNFZjRC1CVk5ZN2VUNjRsODB6cl9Na3FlNUFWTXc?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-16T16:14:04+00:00
+
+Arm Helps Anthropic Extend Model Hardware Standard to Device Fleets Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
+
+LLM 大语言模型 · Google AI 官方博客 · 2026-12-16T16:00:00+00:00
+
+Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.
+
+证据：primary；来源摘录，待原文核验。
+
+### [Towards a medical world model: architecture, roadmap and endgame](https://arxiv.org/abs/2612.26808v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T15:33:16+00:00
+
+Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care offers little room for learning by trial and error. Medicine has used simulation for decades to practice encounters, rehearse procedures and study how patients respond to treatment. It also organizes its knowledge into practice, form and function. We argue that medicine's simulators and this division of its knowledge, combined with recent advances in world models, define the architecture of a medical world model. It has three layers that follow this division: an interactive layer for encounters and procedures, a structural layer for anatomy, and a dynamic layer for physiology and the course of health and disease over time. Each layer is checked against the discipline it draws on, and approaches to world modeling 
+
+证据：primary；来源摘录，待原文核验。
+
+### [Asking, not retraining: Survey maps how prompts steer medical imaging AI - EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kR2FpQzkwWlU5ZEVTTHdhdktWZ3c1NEM2THJEOXBYeHhuRERoQ1hTWWtOU3dDM1dQdW1VQXpUQ3czSm1qOWxjcDdZVXhzT1RCaF84RGtVS0xCTVZE?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T15:20:08+00:00
+
+Asking, not retraining: Survey maps how prompts steer medical imaging AI EurekAlert!
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Claude Code vs Codex: $20 Plans, $8/$40 Token Rates - shattered.io](https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0tEcjZqT0RsTUhQZC1lZUItc0xiVVJBNENOLUMxUXZ1eXhFWjdwSkM4MHIwbVVlU1FPRVFhVWpOdUdTdnVjVHdPTlVpNWd1T3I4Zzh2RE5pc2ZCTGd0MkVyakZtaDZUQUc0c2NWTVBpeHJqR3F2dVZhWTNQbkg4ZTEyYWxUbDFMeWFEZGxtLTJiUXNvN3M3UkVB?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-16T15:01:56+00:00
+
+Claude Code vs Codex: $20 Plans, $8/$40 Token Rates shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics - Fortune](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRkVPZVNBbklBa1JYN0lxSldjeG1FVmx2RjQ4c2FURFphUng0UjRXSFhDSXJrMkJ0MFE0OElDZDB1TG5KZ0ZueW1YRGJtUmc2WEljc0pwcW5OZ0MtR2N4RHk0UlNIRUlyRUl6SG1yUUZjOUJ3VjJVYU51Q2ZOZFk5elpZS095ZW9mZWlEM0w4REtaY3dDVGpNc2hvRzFJajhZc1NOOUJaRE1nRURyY1pibEpTemFmNzY5ZjZWXzg2UEhRZEFwX3Y1MHRyUDVGTDRKMUR2N082RVlfdw?oc=5)
+
+LLM 大语言模型 / 具身机器人 VLA / 世界模型 · 行业新闻检索 · world · US · 2026-12-16T15:00:00+00:00
+
+Physical Intelligence unveils a new robot brain as OpenAI’s Skydive fuels talk of a ‘ChatGPT moment’ for robotics Fortune
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://arxiv.org/abs/2612.26709v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T14:52:08+00:00
+
+In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents revie
+
+证据：primary；来源摘录，待原文核验。
+
+### [Skydive’s 17x Speed Claim Makes Me Bullish on Voice AI - shattered.io](https://news.google.com/rss/articles/CBMigwFBVV95cUxOYVpDZDcwODhkV0xqZ1Fpa1YwX2hzYW1rSm54VnVhTmdJVXFuQ0pvTFdxWGNFZ21MYVdoYURKS2Z4ZGF6dlVFc0h5ZTd6S3pwc1ViRVo2VEFJY0Fjc1FVZWRUMW1kT2k4SzlGckpGUmpNRC1QcW4wRzh2QXRXLUpIRjBPdw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T14:51:56+00:00
+
+Skydive’s 17x Speed Claim Makes Me Bullish on Voice AI shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI黑客实验：GPT-6 Astra免疫蜜罐，Claude Opus 5沉迷游戏 - https://zgeo.net/](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LZ0FheS0yNW1VR0tyTkZGN3QtVGtCOEZhZjBiOTlwR3k2OXllLWtLNkI2Z29USktoYnozUUV5TXlYeEhOTDEzYWtmLTRxTzBYUkF4UDNXYUZHVXFGLXFCNmRmdkNYdw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T14:20:45+00:00
+
+AI黑客实验：GPT-6 Astra免疫蜜罐，Claude Opus 5沉迷游戏 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [BlueprintAgent v2: Relation-Level Agent Control for Constructing Structural Digital Assets from Technical Drawings](https://arxiv.org/abs/2612.26617v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T14:05:44+00:00
+
+Computable structural digital assets of existing buildings provide a physical substrate for embodied-agent environments, physics-grounded world modeling, and lifecycle digital twins. Constructing these assets from scanned drawings remains largely manual because structural relations are distributed across high-resolution, information-dense sheets and jointly encoded by graphics, text, tables, and cross-view conventions. Whole-sheet downsampling obscures fine-grained structural cues, while exhaustive high-detail reading exceeds finite visual-context and reasoning budgets and fragments cross-sheet interpretation. We introduce BlueprintAgent v2, which combines tool-augmented local reading with heterogeneous drawing interpretation to construct a project-level 3D asset with explicit topology and physical properties. It compiles an asset specification into relation requirements whose stable identities direct selective inspection, delimit authorized revisions, and trigger revalidation of affec
+
+证据：primary；来源摘录，待原文核验。
+
+### [From perception to action: Vision-language-action models for embodied intelligence - Nature](https://news.google.com/rss/articles/CBMiWEFVX3lxTE96Q2s1VWVZbkJfOEpPeXh1SEpWbjJnVzNEb1phZk1fMVRyWXExS2lGS3dadDN1VEJzLUVVUU5pUmkzT2FqQVVROHFNM2lQbTVOSUJVVXFBc20?oc=5)
+
+视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · US · 2026-12-16T14:01:04+00:00
+
+From perception to action: Vision-language-action models for embodied intelligence Nature
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning](https://arxiv.org/abs/2612.26579v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T13:40:46+00:00
+
+Robots operating in interactive environments must anticipate how their actions affect both their own state and the surrounding world. We address this challenge with a motion-planning framework that combines an offline-trained latent world model, which decouples learning interaction dynamics from specifying downstream tasks, with sampling-based model predictive control, also referred to as Model Predictive Path Integral Control (MPPI). A history- and action-conditioned predictor generates autoregressive rollouts in latent space, while a jointly trained decoder recovers the physical state variables required for task-cost evaluation. MPPI uses these predictions to optimize actions in a receding-horizon loop, enabling task objectives to be changed without retraining the dynamics model. We evaluate the approach with a simulated mobile manipulator interacting with a box. Training uses interaction data recorded from an expert that reaches goal positions with the end effector producing inciden
+
+证据：primary；来源摘录，待原文核验。
+
+### [Cameras Inside My Heads: In-Head Ray Encoding for Video Diffusion Transformers](https://arxiv.org/abs/2612.26568v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-16T13:34:39+00:00
+
+Camera control is commonly added to a pretrained video diffusion transformer by fine-tuning it to follow a prescribed camera trajectory. Existing fine-tuning methods add relative camera encodings through a separate attention branch, which must learn its own attention from scratch, or absolute rays to the pretrained queries and keys, which ties attention to an arbitrary world frame. Pretrained heads, however, already attend along cross-frame correspondences, so we let them carry the camera. InHeRE (In-Head Ray Encoding) gives a few of these heads extra value channels expressed in per-token ray cameras, so that their attention delivers the relative camera transform of every match. The camera never enters the attention logits, the model is unchanged at initialization, and its output is invariant to the world frame. Across experiments on text-to-video, image-to-video and multi-image-to-video generation with three video backbones, InHeRE consistently follows the requested camera trajectorie
+
+证据：primary；来源摘录，待原文核验。
+
+### [OpenAI最强模型，刚刚攻破加强版费马大定理 - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PaXd0OHhMVkhqb2c4R04yXzVfM09iRnJtUWRBdS1pSTZVTWN4UldoOTI4V05FdGtVa1B3UFRDRnhIVS1ZV3RqZA?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-16T13:30:00+00:00
+
+OpenAI最强模型，刚刚攻破加强版费马大定理 智源社区
+
+证据：discovery；来源摘录，待原文核验。
+
+### [YYForce unveils Workforce OS robotics platform powered by NVIDIA - scanx.trade](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemtrSDJBb05yc1N1cGV4TWJSQS1DaWUxN0VLS08yTTFjazgtYk0wS3k1Z1o1Nk9UZUVMckQtdmFKMUw3RkhqZ3dmTlA0ZFRoTUpoVURZTXAwUWlJYXZiU2NJNUZUamlRUTBsVmgtMlA2bXlfdFZta3JOdkN3RXZ1alA2R3NpRUIwZ05KeWhOUVVKUjVhSm9RT3FmMVVDYk92MEVjTTgxNVBmR1lFSGhPQ0RzTGE3MlZUdWVJ?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-16T13:08:03+00:00
+
+YYForce unveils Workforce OS robotics platform powered by NVIDIA scanx.trade
+
+证据：discovery；来源摘录，待原文核验。
+
+### [A Hong Kong Mountain Course Gave Robotics the Data It Keeps Asking For - Technology Org](https://news.google.com/rss/articles/CBMipgFBVV95cUxNaF95VWh5cGtETGRfQ1NSVnEzWENTMHRHSUZqVUl1RHhTY1FtcVRZSU5PVnQ4SkZfQ3JvaEZ2NFFVMzZlUExiVVdhdHp0cERtcmVDRk4xdGxPbnJWZ0ZZcGRmYm9oUkJQbmJQNjREOFZWcmlMbi1VTzBpOW11clJ6TEo5RjFwVjJTalV1OS1EOFN3aF9XZFFWYXpOWjhTUUJibUNnaUlB?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-16T12:42:49+00:00
+
+A Hong Kong Mountain Course Gave Robotics the Data It Keeps Asking For Technology Org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kling 4.5 Preview vs FastFrames Video Generation: 36ms - OrcaRouter](https://news.google.com/rss/articles/CBMihgFBVV95cUxOOENTZVJ1VEpXcVJFbzRXdGljZjdtWUZiY290Yi1ocGZDbEwwRnJ1SVZOOFVDdnZWYmNjbnJENUtfMkphZUNsdkNLdnVDaC00MThRUXZHa0R5cWVxMHo4VjNmbjB5Q3FFWkVIOVBTR0dBLXdDbWdnc1hXWndQTWtkZjFZTEFkUQ?oc=5)
+
+代码模型 / AI 视频 · 行业新闻检索 · code · US · 2026-12-16T12:38:59+00:00
+
+Kling 4.5 Preview vs FastFrames Video Generation: 36ms OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals](https://arxiv.org/abs/2612.26477v1)
+
+Embedding / 重排 / 世界模型 · arXiv 世界模型 · 2026-12-16T12:31:11+00:00
+
+Object-centric world models learn object-state transitions, but most do not explicitly model how interactions alter them. Routine motion dilutes rare interactions, making learning inefficient. To overcome these challenges, we introduce Inertial-JEPA (In-JEPA), a physics-informed, interaction-aware joint-embedding predictive architecture (JEPA) with an inertial prior and a single future-state objective. Inspired by Newton's law of inertia, In-JEPA linearly extrapolates each latest object representation from earlier history and calculates the deviation from this counterfactual continuation, denoted as "inertial residual". An attention-based residual mixer further relates these residuals across objects to capture interactions. This mechanism enables efficient learning: interaction-aware data sampling focuses training on samples in which motion changes, while stochastic residual-token concatenation provides a random subset of additional cues without altering observed history. With approxim
+
+证据：primary；来源摘录，待原文核验。
+
+### [四州总检察长寻求叫停前沿人工智能模型训练 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxOYzRrVHQ4MGo3ek9CclRLYVhNQ2hoeWhoY2l2WkVFSGxOcXJ0clhsT0wzS2loeHVUR3BTdGs3MWlIUUItdDc2c201aVdJR0ktZFpiLXhZTk5aZ1dwYlZUTEcwc1pmT3didFlBbGE1N0lzY0tuUWRTV0Etd3MtS0JXNkVtWEM5My0yZmw1bWM1Z2RDR3BleTFJOEx6THU?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T12:30:06+00:00
+
+四州总检察长寻求叫停前沿人工智能模型训练 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard - Crunchbase News](https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0I4VnIxWmpab3RwVWU0YjdULVNOODhuMW1oM0RKUjJwaUpaZWszakFpdnhzOHZIRUJKZVV3azVQLWFLdTdlNlNYQ2xmdkxCOUEzQzJBa1VicXRVamRZdUMtMjBMX0pqZHkwWExsTVlGRGJtaWpCRDNqaWxVQ08xaE1GcFlnNWFlSms4T3N0ZmV6UjF5bmtyUFZTLXNVOG44?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T12:00:45+00:00
+
+New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard Crunchbase News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425v1)
+
+AI 视频 / 世界模型 · arXiv 世界模型 · 2026-12-16T11:52:18+00:00
+
+Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, a
+
+证据：primary；来源摘录，待原文核验。
+
+### [\[PRNewswire\] XGRIDS Advances the VR Content Ecosystem - Yonhap News Agency](https://news.google.com/rss/articles/CBMif0FVX3lxTFBaUTFXTlpGUG1NZVpqb2w5S3phZkVoMXh5Si13UHdzNUpDUTE2UlhqSlVxWGhmWDZveURXbWRnWlVFYlBxWWRkTDFabzg1c2YwMGRGVUFiSklhSUVPZ2ZDb09lTklCOFR1TFMycnJDVkpKSzUwWlVUMG5xemtCNzA?oc=5)
+
+世界模型 · 行业新闻检索 · world · US · 2026-12-16T11:47:13+00:00
+
+\[PRNewswire\] XGRIDS Advances the VR Content Ecosystem Yonhap News Agency
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Build a 3D game with Claude and Runway MCP - Runway](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DNmprTU1rUEpJSUxrTjdxOGtydUpSeVF5Y1dOc2UwTkNVNEVrdWVVcjRvbEpXbVJuaDdtbE1Sa0Y1ZGpfM2xfYXp5VWxwNXM?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 / AI 视频 · 行业新闻检索 · image · US · 2026-12-16T11:41:13+00:00
+
+Build a 3D game with Claude and Runway MCP Runway
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Generating Worlds with AI that Obey Physical Laws - Technology Org](https://news.google.com/rss/articles/CBMikgFBVV95cUxOQV8za2trOVRKN0lmWkpkb3dOOFRxNzZyNU56VGRCYmtYeWpoRUJYTFh4M3pRMnAyVldnWTVXTWZmOElLTU93QnZta1BZVXFQTkFicmN6NXlncXF4anJuNUhYbkpXR1dTdlpqSF9saDF0Q25sTjJscU5USzhGQjBMNVRxTUR4eWZyXzFZWmdCemFpQQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T11:30:00+00:00
+
+Generating Worlds with AI that Obey Physical Laws Technology Org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance](https://arxiv.org/abs/2612.26362v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T11:01:12+00:00
+
+Conventional request-driven human-robot interaction (HRI) relies on user-issued requests to initiate robotic assistance. During collaborative manipulation, task-directed human behavior provides visual cues about unexpressed assistance needs. In dynamic workspaces, background motion can obscure task-state transitions, and continuous semantic reasoning incurs computation outside task-relevant event windows. We propose EventGate, a world model-based gating framework that selects event windows from observed human behavior for targeted assessment of assistance needs. The proposed InteractFormer combines object-centric prediction with hand--object interaction weighting to localize task-state transitions within coarse motion intervals. Evaluations spanning dynamic assembly scenes, real-world manipulation tasks, and physical tool delivery demonstrate the feasibility of the proposed framework. By restricting semantic reasoning to selected event windows, EventGate limits redundant inference and 
+
+证据：primary；来源摘录，待原文核验。
+
+### [TIB AV-Portal 2026: Multimodal search, personalization, and new ways to use scientific videos - TIB-Blog](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNFg0OVdQRTRRRGhnN2N0T1ZKWEx1NU1uMm1DVTY0ZUtCaUJEWElNT1FRajQyd21WMzVuSS1nVExmRlZZTGkyc0tlVGVVbGJfTXAwTTZYaDBBS2E5Ni1wWnNadFMzMFJPc0ZKLXJYX1NyTzFSNUEyU2dmX1RDRDJWTFNFbjhsYzlqRUxPdVdCUkEwNHRDUWdSRTUtZF9PS0xtY244a0ljWGJ1YWh0OEN0TEIzSlNoLS1ldVdDSkx1Zw?oc=5)
+
+视觉多模态 VLM / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T10:54:32+00:00
+
+TIB AV-Portal 2026: Multimodal search, personalization, and new ways to use scientific videos TIB-Blog
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Large Language Models Near Clinician Agreement on Inpatient ENT Coding - Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNGZzN3N6TWo1Z3pyNWM5c2luMEtoZHgxLXp2VFgtTUc1NmcyUUZfdFVha3ZuaDNCRHZxbEo5LTJfN254NUFZOVNXazdqMlRyUFFobEMxVGJlRUlGQllJY0E5NU5QOUw1eWFNNVdPbGJCNUxid0FRcWpXdGRfc2xBUWlDTERGNTVxbkhSZDBKeUZEY080TW44bHhPdw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T10:46:22+00:00
+
+Large Language Models Near Clinician Agreement on Inpatient ENT Coding Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Lovable Completes First Tender Offer for Eligible Staff and Alumni - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3A1eDEwQjVscW5fSnZMTTVrY0ROZ01QaTFsS1hMbmNhMXkwNkJ4SFNuZDE3LU5jRHhuVEwxMXFmOWxzaHZicHEzbzBuV2tBMnl1SUU0eC1neDV6Q2hScDJlM0ZWd3YxaE1rRURhc0RnVUExQUw2elU5VXdnVkU4aXp3QTdtd05LM3dUNlBlN19wQQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T10:41:04+00:00
+
+Lovable Completes First Tender Offer for Eligible Staff and Alumni Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9aMEZwRDdVTHh4aFZVUW5KYjZJaTlLYzRvaVR3SzI2WWtOR1VxRnNtdXBjdWFZX3pOb0gyWVZxaUNrTFk5OEFlcVRPUEdmQQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T10:39:00+00:00
+
+24岁伯克利退学，三年干出50亿美元独角兽，他预言：大模型每发一次，软件就得重写一次 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [群核科技黄晓煌：借由空间智能，通向物理 AI 的彼岸 - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YTWZ0WjV1Q3R1dDcwc3NUY2tEZVYtdzhud3k2M1NLQ3NMSHl3MWdoM1JYNDJLc0R5Q3VuN25yYzlpN0R4WG90Qk5CNkE?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-16T10:08:59+00:00
+
+群核科技黄晓煌：借由空间智能，通向物理 AI 的彼岸 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [通用模型开始进入物理世界，火山引擎谈豆包应对策略 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yNEpZdWNiNEtMZzU2M21XNElOekZheTF3T3hjWUI1RjZxMVlZbzhJYktaRDRmQVl0ZUx5UEh5VS0tOUVlU2VhcTRJUWhPYnp5cUxJ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T10:05:05+00:00
+
+通用模型开始进入物理世界，火山引擎谈豆包应对策略 第一财经
+
+证据：discovery；来源摘录，待原文核验。
+
+### [隐空间世界模型首次落地开放商业服务场景，无界动力加速布局具身智能规模化应用 - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE40XzZxU1YxYi1BOFdXZmYwam9LWUxrSGJyZVdwUXlNQzhvekRWU0YxWkJHYlR6TmdEU1ItZzZIVGY0R2hvdGx5NzR4QjQ?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-16T10:04:38+00:00
+
+隐空间世界模型首次落地开放商业服务场景，无界动力加速布局具身智能规模化应用 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [混合架构图像生成模型：新一代技术突破与应用实践 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wRndJMEhkMWdXUXI5R1BIeDdFcHBXaUJQVmlwU2pvczZfTThYU3Y2QWdkcVQ1TmtpajBhU0x6Y2VsTEVKd2ZIY1ljSFh4b012c0Z2UEdSbWxoVWc?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-16T10:01:51+00:00
+
+混合架构图像生成模型：新一代技术突破与应用实践 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tell Your Story With New Muse Image and Video Features - Facebook](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdUMyazM5UzFyLVZfbzJQTUZQaU5JUXRhTWhydW9fLVFGVFdMV2I3b21XME12UXA1Y01MWjJfWElucTJCTzljd09jaDF4ZWhuc1h5RWRBN3BZeGYyTzBmNzJpQkUwNzZRVkxxX01YMHpVSW1wVzB6QzFJXzE3RUZqMjRuUlpLUXRjZnpDUm9uYWJ4UdIBlwFBVV95cUxOakExWktXRUd1Wk5ORHhYMVUzSmgwNDRTUTVOeENleDZYdVlNMHNQbURnT0FRazE0TjNHcE5hMUZQTnh3NGFacnFid0FfMkhHazNJSGNIck1DZXd3ZVFaUkhaZlFEZU5IcV9SSnBydzUtUnpOU1JBb3RvcnR5RXktMW9hR1VFVVI0eE01RjFLbDkwUGVrRHZn?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T10:00:38+00:00
+
+Tell Your Story With New Muse Image and Video Features Facebook
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ByteDance CEO on making enterprise AI a core business - Pekingnology](https://news.google.com/rss/articles/CBMic0FVX3lxTE5qd0FVZHdySU5hVUpWLWJLZGRwZVNwcDN5bkRjMDVSNXU0MHRIakNPYURQQlQ3eTlCVkwwTE00ZmctbklfMXBweGk5akt4bV9hek9kWHl0bUpBdGcxZ19uQS1KYnpWZzJ5TXhGaVdKb21hNWc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T10:00:25+00:00
+
+ByteDance CEO on making enterprise AI a core business Pekingnology
+
+证据：discovery；来源摘录，待原文核验。
+
+### [I Tested Grok vs. Gemini: Here’s the Winner for 2027 - G2 Learn Hub](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56NXdtNTNfbHNHUU1EZlJsVWtxTHVxbWNsOGtyUk9odEhNa3NuaHBTVlVhOVVMYVpmbGVtUjRITlNCNGtXX3pseEJ1b9IBW0FVX3lxTE5mazBOYVVKUXF1aFFoNjhmT1pORTZLRnJoeU8zQTBMWkpVMi1Hck9Za3oxb3pWX1piWndmMDZvdHZ5dG84Smhmal94V1d2a0pGR1A0LWN5Si1rMUE?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-16T09:36:19+00:00
+
+I Tested Grok vs. Gemini: Here’s the Winner for 2027 G2 Learn Hub
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure](https://arxiv.org/abs/2612.26213v1)
+
+具身机器人 VLA / 世界模型 · arXiv 世界模型 · 2026-12-16T09:32:40+00:00
+
+We introduce Digital World Models (DWMs), a family of novel world models that learn the physics of clouds. Cloud infrastructure downtime already costs hundreds of billions of dollars a year, while AI agents are increasing system failures and security breaches at machine speed, making maintenance challenging. Existing solutions rely on observability and are reactive. They detect incidents only after they happen. World models let physical AI predict consequences of actions, in the real world (e.g., robotics and self-driving cars). In the cloud, we model system load, API calls and telemetry as a dynamical system. We present two DWMs: (1) cloud-1, a latent predictive model, designed to learn how an environment responds to users and agents, predicts events ahead of time to prevent incidents and maintain systems in a healthy state. (2) cloud-g, a diffusion model that generates realistic cloud scenarios and serves as a simulator. We evaluate them, in a first study, on scenario workloads run o
+
+证据：primary；来源摘录，待原文核验。
+
+### [RAG全链路深度拆解：从文档切分到问答生成，解决大模型幻觉 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uU05pOW5jOXBEak1WVU05TXN4dHZzRXpwb25ybEZYVzhzVkE1MENHNVl1N3h0eE9HMDFUVjQwU3ZfRHdKcUJJLWVHWjYtRE5GcWR4b2doYzRHOTg2ME5J?oc=5)
+
+Embedding / 重排 / LLM 大语言模型 · 行业新闻检索 · embedding · CN · 2026-12-16T09:30:06+00:00
+
+RAG全链路深度拆解：从文档切分到问答生成，解决大模型幻觉 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Is Google Gemini Free? Gemini AI Free Version Explained (2026) - Fello AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-16T09:27:28+00:00
+
+Is Google Gemini Free? Gemini AI Free Version Explained (2026) Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI大模型技术演进：新一代模型架构与工程化实践 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPSGplck5ZUnBlelVHdmNwLUZiSnFvcVVlZzdUVFZnWTBvV1hhX09hM1U4QUJQd0dSa01QdFk2aUhxSEpfWlJEeU9ESjBFejBodkZwN2oydGItQnc?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T09:03:25+00:00
+
+AI大模型技术演进：新一代模型架构与工程化实践 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs and Edits Music - Tech Times](https://news.google.com/rss/articles/CBMixAFBVV95cUxQYTh5bG1maXlpRWowNG5RbDctVl9aY0FqRWlENU0yX1JhXzZMWXM3dWhJMGdtRG81SGx0Q1FLbHdXeEkzbndVNC1oUGFqNlM0Q25XRlI4SVhMaDNpZ0tuM1VENk1WUjVvbnhzeXlGcFV1ekdlYkxPLVdKNGlfLVB0eTFkcl94OXhVTHF4YUhoT3ZOVlQ0cGJWLUliU0liU3otMnhLcGRQMS1hOEZMdEFYMktfYmx1UVZqQWp3dHg3OVMtV1I3?oc=5)
+
+图像生成与编辑 / AI 音乐 · 行业新闻检索 · image · US · 2026-12-16T08:55:48+00:00
+
+Google Unveils Lyria 4 AI Music Model That Turns Hums Into Songs and Edits Music Tech Times
+
+证据：discovery；来源摘录，待原文核验。
+
+### [基于AI大模型的户外徒步活动小程序设计与实现 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pcjVucVNsREJNaDBfV29LUGYwczhBd2lJczZiOVNhUUR1SGZYMHU2bHZhdFh4RHpGbzZvRk9MUjBucTZ0UlpTbjZyZmQ5c0ctQnF0bWprek9rdmJJcDlJ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T08:27:54+00:00
+
+基于AI大模型的户外徒步活动小程序设计与实现 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [大语言模型突破单步逆合成：超越传统模板与图神经网络 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qQi1HbHJkeFhmZURiLU03Ql8zNnhEcHB4UDYxa2J0WGtwazROLXc1dDFybVBtUVNPS2xxZGYyYURtaTUzcWxmN0hhUGtGNW9NeXZIZWNuS3BuRHFsMTdr?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T08:15:26+00:00
+
+大语言模型突破单步逆合成：超越传统模板与图神经网络 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-5：下一代人工智能语言模型的架构革新与能力突破 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE8xMXhqLWFqeV9LMmlwWjhjUzJJV29XdHdMVktvMHlWT0NJajVnTFFQNnlJeDJsc0VUVmctRVdjZ0N3dnZtTkpUVml5Y0d4MFFvdklpaWVKSHVqdFE?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T08:15:24+00:00
+
+GPT-5：下一代人工智能语言模型的架构革新与能力突破 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [FusionGAN-cardio: a multi-level feature fusion generative adversarial network for synthetic echocardiographic image generation and quality-controlled augmentation for cardiovascular disease classification - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xZWVtcENmcmFFZmgwOGppWHhLZ1pnOVJLbnZSbFd5a01QMlpiMUpLVzhsbGNIbzdROUs1Nk1JUVExXzd2bHktLUp5Wko4bTVZWWoxeTdrdDJvR2Q5YkU0?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-16T08:13:29+00:00
+
+FusionGAN-cardio: a multi-level feature fusion generative adversarial network for synthetic echocardiographic image generation and quality-controlled augmentation for cardiovascular disease classification Nature
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Vangrid's bid to gather real-world spatial data through smartphones - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE4wUnZBSzlBZENENW5abldqckt0TFd3MVFpQ3M5SHc1R2hTd0RpRjYyOWJxWkIxamd1TnZzMEQxQjFvQQ?oc=5)
+
+世界模型 · 行业新闻检索 · world · US · 2026-12-16T08:11:11+00:00
+
+Vangrid's bid to gather real-world spatial data through smartphones Digg
+
+证据：discovery；来源摘录，待原文核验。
+
+### [开源大模型：技术演进、生态构建与未来趋势 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxYVJQVkgtdzdNVVNXdGpBSDdERDhyV2pDaGhrYUFpZ0dtbkp6bHdaSy1SNzIyYXMzT255M292bE1sRGQyb2JZVGlJaW1LQ010OW9CMEZydG1ibTg?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T07:18:23+00:00
+
+开源大模型：技术演进、生态构建与未来趋势 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试” - 每日经济新闻](https://news.google.com/rss/articles/CBMiZkFVX3lxTE56RDZzTTRUMUFsemJLSHpMcUwyaDRyUHpYcjJQSl9vWEFNNzVuWHBvdnZoX1ZXS1E2OExudDNPRVB3bnlHcEZGbnU0aV8xQ1FDNWY1OXNUMlJOVm1IbGNQaW1hNXFFUQ?oc=5)
+
+具身机器人 VLA / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T07:08:00+00:00
+
+OpenAI新工具Skydive“闯入”机器人领域，77项实验密集涌现！无需专项训练就能操控机械臂，有专家称它似乎通过了“物理图灵测试” 每日经济新闻
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation](https://arxiv.org/abs/2612.26008v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T06:53:19+00:00
+
+Image-goal visual navigation requires balancing fast reactive control with forward planning: end-to-end policies lack action verification, whereas generative world models incur high diffusion latency. We propose LARO (Look-Ahead and Roll-Out), a dual-mode world-action model that uses one latent world model to guide trajectory generation and evaluate candidates in real time. Look-Ahead predicts goal-conditioned future states and decodes a draft via inverse dynamics to guide diffusion sampling and fusion. Roll-Out masks the goal to predict all candidates' visual outcomes in one pass, then ranks them by similarity to the goal image. To avoid costly pixel reconstruction, we learn a compact latent space for navigation in two stages. Stage I combines spatiotemporal fusion, navigation supervision, and VGGT distillation to encode ego-motion and 3D geometry. Stage II freezes an encoder copy to provide stable future latent targets. LARO reaches 1.13/0.33 macro ATE/RPE across four real-world navi
+
+证据：primary；来源摘录，待原文核验。
+
+### [新一代视觉多模态模型技术突破：解析多场景下的性能优势与应用潜力 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuMzZicDRjbnRVZWIwWnQtUHZNQzJXbWUyVnpUTmxqMVBrd2l6V3BydzJmZTFoUkkwNTV3OEVOSExpTzAzRUFVZlhGZ1U5bWE2cTNZWjJTLVZuNmc?oc=5)
+
+代码模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-16T06:47:03+00:00
+
+新一代视觉多模态模型技术突破：解析多场景下的性能优势与应用潜力 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958v1)
+
+视觉多模态 VLM / AI 视频 · arXiv 视频生成 · 2026-12-16T06:01:25+00:00
+
+We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approx
+
+证据：primary；来源摘录，待原文核验。
+
+### [Policy principles for embedding independent evaluators in frontier AI companies - Anthropic](https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-16T05:41:34+00:00
+
+Policy principles for embedding independent evaluators in frontier AI companies Anthropic
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sakana Code Ships Under Apache 2.0 With Fugu Max v2 - shattered.io](https://news.google.com/rss/articles/CBMijwFBVV95cUxPelI0bV81UXdHV1NBNzluLUpEeFBkT3Zzdi03N3V6b1g3OG92RlY0bzlXSm1LN2FKdlNyTXFaREs0SjhxakxwaTd5TldXVnFQeHBlNkhHNjluN1h2UUZHeFg2TEFTZzhVQkxpZkxlWHJ2c25mQWJ0c1QxdE96TnZmNHNiVDFYeUYyLXhzQ0VETQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-16T05:11:50+00:00
+
+Sakana Code Ships Under Apache 2.0 With Fugu Max v2 shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LingX-TTS 2.0 对比 Fish Audio Drama 3：每 MB 19 美元 vs 50 美元 - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTFBFb19UbTYwTnJHNVRjTkVVTWNZcS1KLVZ0cVNLYlNjY3h6bGpsSk5WUWg5MEpaZU9RbTRHUmNnTUF5WllhY2hxQ0lNZ1NQNnh2cGh0aFhVVlRoQS1Ia2lJclhjX2xqWXdncl84SzhBTXZMVklSUEt2LVV1VDQ?oc=5)
+
+AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T04:42:32+00:00
+
+LingX-TTS 2.0 对比 Fish Audio Drama 3：每 MB 19 美元 vs 50 美元 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation](https://arxiv.org/abs/2612.25882v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-16T04:41:30+00:00
+
+Reference-guided subject switching replaces the subject of a causal streaming video when a new reference image arrives during generation. A successful switch must replace the subject, preserve the scene, and continue the video. However, changing the subject makes the cached history partially incompatible with the new reference, while that same history remains essential for scene and temporal continuity. Retaining or recaching it thus keeps the previous subject, whereas discarding it loses the scene. We show that the outcome depends not on how much history is removed but on which part, and that the generator's reference attention carries cues to subject locations. We therefore present ReCast, which keeps the causal backbone frozen and trains only lightweight components. Few-Step Conditioning Alignment and reference-conditioned Distribution Matching Distillation calibrate a pretrained reference branch to the few-step backbone. Role Memory reads a location map of each subject from the att
+
+证据：primary；来源摘录，待原文核验。
+
+### [Kaspersky survey finds 97% of companies use LLMs for operations - Vietnam Investment Review - VIR](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGJ0TE5ZNXpNeTZ6eWwtck1NS2NzVjVEU2FSTUJxUklXeUdjU2JiYjlmUFdGTkRPSURzSmJOYUNMTzdMM1lwV3pDWGRSaGU3Y095YS00T09KZGYtT1l5M2Q3Q3d4ZlhwS3htN2dTV2NaQ2hCMHF6Tlc4MFNhOWZGWTRlelp0cGpTZW9IY0J3TENEUTh6TEtmbw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T03:58:07+00:00
+
+Kaspersky survey finds 97% of companies use LLMs for operations Vietnam Investment Review - VIR
+
+证据：discovery；来源摘录，待原文核验。
+
+### [WorldMax: Agentic Long Video Generation from a Code World](https://arxiv.org/abs/2612.25832v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-16T03:42:20+00:00
+
+Long-form video generation holds immense promise for automated filmmaking. However, existing pipelines propagate cross-shot state primarily through generated visual frames, struggling to maintain coherent 3D world evolution across shots, and their parallel scheduling relies on shot dependencies heuristically inferred from text. We present WorldMax, a multi-agent framework that automates long-form video generation from script writing and world construction to shot planning and video synthesis with a persistent, executable code world. Our systematic exploration shows that coarse proxy videos suffice to convey precise geometric and kinematic constraints, while other information, such as detailed static appearance and semantic actions, can be conveyed through reference images and text. Based on these findings, we design specialized agent skills for this tri-channel division of labor. Furthermore, WorldMax deterministically derives shot dependencies from shared visible foreground content in
+
+证据：primary；来源摘录，待原文核验。
+
+### [OpenAI攻克比尔猜想：AI数学突破与GEO落地指南 - https://zgeo.net/](https://news.google.com/rss/articles/CBMidEFVX3lxTE1Ic0IyX2JMcU15UmtTaE05V0NzcVFFLTZyZklxWkczN1pDXzVERWl0MEdZNmwzUkNBd2RfVUdpRXFXRll3WEs1T1JBdnVtNDlOSDk2eWU0Nmhpd1RiS3dVMEExR0J1RkJiSW1wQ05GWGljYkRp?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-16T03:35:22+00:00
+
+OpenAI攻克比尔猜想：AI数学突破与GEO落地指南 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Goodfire raises $200M at a $2.1B valuation to crack open how AI models think - Next Unicorn Ventures](https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlQ1eDlRMkhXYUxvTHFoRlE1OTBEdnNDNEwza203RXJ0eWlyOXpGVlpRdi1JR0g1ODBEbkh0WHNZY2VCb2Z3SHVBN1l2aWpNb3REWjBrekFpcEhnMXhmWThKUHdxVWZxUUFyaUdSUE5jTkhvNWdmVklxZERzbFI5TkQ3eG9idHFKWGZnSkh1N0FZclFRc1FMS1JB?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T03:31:00+00:00
+
+Goodfire raises $200M at a $2.1B valuation to crack open how AI models think Next Unicorn Ventures
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Bajaj Finance Invests $1 Mn In Vaani AI To Develop Speech Technology - BW Disrupt](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSF81VzJYbEhHSmVwZE9UUkV0dDBzYVRyNVJQUjhTMVU0b0R0dE9GbzN0cG4yeEFiRTJENTI5Q3N5cS10RVZwT1NXQ1YwOEVkNXJRbFdvcUdPQjFmTmFucHFta2FmckRhcGo2bmduRmYxRzFKX2RXYUdjT1I4Nld5VzVOSlkxMlVVeGpYNi1RTG1tU1A5YWV2eTBGWVBGaHV5NjdTNVdMZWk4bTNV?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-16T03:12:26+00:00
+
+Bajaj Finance Invests $1 Mn In Vaani AI To Develop Speech Technology BW Disrupt
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Emergent Effective Physics Inside Frozen Neural World Models](https://arxiv.org/abs/2612.25794v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T02:58:32+00:00
+
+If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe. First, finite memory sets a sharp precision floor, while stateless sliding windows carry evicted history through generated pixels---decoupling what is retained from what is usefully forecast. More subtly, imbalanced losses and unscaled diffusion breed silent calibration illusions that hold inside yet shatter in reality; balancing objectives or scaling the sampler rescues transfer whenever uncertainty is learned, whereas deterministic bias resists repair. Most fundamentally, global mixing leaks early signals outside the physical propagation cone that persist across $64\\times$ more training data under matched compute. Spar
+
+证据：primary；来源摘录，待原文核验。
+
+### [仅11.5MB Gradium推出可在微型开发板上运行的本地语音合成模型- AI 人工智能 - cnBeta.COM](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YeHhHTG1uZHdzX3dDTU9NQkVMTkVjZ3VIaVZYTml5QXRQTW1MOXRxSEJjTk9VMDlGUEZRZGNaY2hwUGhBajRrX2lQUFFkdzB2WFVWZ1gwcjAwRVRWaUhXcw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-16T02:50:00+00:00
+
+仅11.5MB Gradium推出可在微型开发板上运行的本地语音合成模型- AI 人工智能 cnBeta.COM
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Developer argues code generation outpaces system comprehension in AI era - TechGig](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVN4UUtTY215Z2xmOVdnYXY0OTZRaUlDZWJWSzgwZFB1bXVqNy1qWjhXU1llaXV4Vm1ZY2tibGc3YUJkWUlLRDc4RkVSWjJaWDdIcVZKR0hfcW5rVXhDNHk0VGNJc3ZqVVhtU1Z3Q2FGdFdlQzNNX21SeXdZRi1ORU5lR2Y1WXZBcmxtSmE0cnk2TjNfd0tyOVFBWTN4Nzktb1UySEMtSHlrRHJtd2xvU3lxdkFKRWhl0gG0AUFVX3lxTFBsSG9FVTVsWWt4MmZxSkxmVERnbjhwSnE2d1VjQXpUR1JqYU85WE9IMlhrWEVPV0d2dGRRQjhFV2lfc0tCNVlpcHhxXzhNZjVTUllLSkhmVy1iUURyS0NlamV1ZFZMNWJXeFdQR1p4ZjZaV0tIWGtGbnNnSTk0QkNNdVZOTk5ZelMzOExKckM5RDBWNjZSTElDMVdReHZBdmkxa19Rci1JYmJIckwweDg0RXlVOQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-16T02:23:16+00:00
+
+Developer argues code generation outpaces system comprehension in AI era TechGig
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Is that embodied intelligence, dancing so smoothly? - Longbridge](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZNnpnOGNrV3ljTWs1aTlGdTVoelhZUFlsRDc2Q2lIOUowbGtWalNRbmQ3a2F6eXpvVk1CZ2FoTTdrZ3JhZkJKbVVnb1BBOHhfUjNR?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-16T02:12:06+00:00
+
+Is that embodied intelligence, dancing so smoothly? Longbridge
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Goodfire secures $200 million to study AI models’ inner workings - Superpower Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxPTU50T3V1YXlNeS1xYzVRUDBoWWhybXdFZy1GR3dyeUVoVlNvcE1GemNhelpBRGpZVmxVR3diMEZTRHVzazNhaGJTRjZhYW54eUpoWm1OcXpoNHR0bU52eVFaZk1rSkNZM1VMTHA0dVU0WnJjNm5mc3k0THhGUW9kU3RiaUZ3a0V0NXMwcnZlUlNzMUZCU0RPZVBpOWs?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-16T02:02:00+00:00
+
+Goodfire secures $200 million to study AI models’ inner workings Superpower Daily
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Investors Eye Robotics, AI Agents: 21 Startups to Watch - shattered.io](https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWVBa2d5a3FvQ3NSc2xkcGxlT1pOUUVyM0JILXNpQ3lyX2dwRVNlbjdqak5nVnc1aXAzN3EyME5BaEkwTTd1NTlyVnU1MlZ3NlVndmtRRXliZ2NCdnl2b0xvVGVReG5VR2lCOU1Hb01zSDVsTG55SEk5a0Q3OUlxemEwcmQwM2ZTQkE?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · US · 2026-12-16T02:01:49+00:00
+
+Investors Eye Robotics, AI Agents: 21 Startups to Watch shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Unbundled Robotic Capabilities: The Rise of Individual Robotic Function Sales - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Cdi03R0tPa05CaXdpc1dQbzdNbjRiRVlSWFgtODVkajZucTlHVHlwTE5JSUVIbTBZbDY5bWxjQVlYck5BekhqaUdBaXZ0ZndKRHlR?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · robotics · US · 2026-12-16T01:30:41+00:00
+
+Unbundled Robotic Capabilities: The Rise of Individual Robotic Function Sales 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [World-Model-Based System Identification and Adaptive Humanoid Control](https://arxiv.org/abs/2612.25700v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-16T00:53:32+00:00
+
+Efficient and reliable system identification is essential for bridging the sim-to-real gap and adapting robot policies to changing physical conditions. We present WMsysID, which leverages differentiable world models for system identification in both model-based and model-free reinforcement learning. By optimizing dynamics parameter inputs to minimize multi-step prediction errors on hardware rollouts, WMsysID enables gradient-based identification without requiring simulator evaluations. WMsysID generalizes across diverse robot morphologies, including humanoids, quadrupeds, and robotic manipulators, achieving accurate identification within seconds in simulation. WMsysID scales from 5 to 94 domain randomization (DR) parameters with only a modest increase in computation time, achieving a normalized identification error of 0.073 when jointly estimating 65 humanoid dynamics parameters. Through an extensive identifiability analysis, we demonstrate that calibrated loss curvature provides a mea
+
+证据：primary；来源摘录，待原文核验。
+
+### [开源大模型：技术演进、生态构建与未来趋势 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZaWt5S0ZOR3BuQ3lQWTNYUjNlTV9LYk9kdWpjOEY2WmZILWVtMlBkQU82WUhJVUNURURkZGxacWhlZGlyanFqckg4VTM0TzBPWXc5NmF4VUZVeDg?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-16T00:43:41+00:00
+
+开源大模型：技术演进、生态构建与未来趋势 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Inside The AI Colony’s Lagos showcase: AI products, films and emerging talent take the stage - TechCabal](https://news.google.com/rss/articles/CBMiwAFBVV95cUxORUJPVVRvQmhiT0w3LVNqSXUtRU9tRFJTUVo5blotYjFxZkF6RTJQck5iTzVSR01hV185WWJwUHFQWFgwRTNtT3p3WjJVX0tUcVhEaUh4R2FmWnNfdld5T2NPbzZmcWpzd1N3dUNhdmJlRTl0X3BEUlFyY2RuLUpWMjRYTTRaUElxX0RQcUg0ME9ya1N1ZldFZUVQOXZsX1BFTGZYN2FxQ2I4bDFicVRRaUpoMkFQTS1TMUtUdUt1ZXQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T00:30:19+00:00
+
+Inside The AI Colony’s Lagos showcase: AI products, films and emerging talent take the stage TechCabal
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Cash cow? Halter’s smart collars now have it valued at $5.3B - TechCrunch](https://news.google.com/rss/articles/CBMilwFBVV95cUxQd1pZdUltX3dhWkRXc1hJS0NONFpHS2JpMG05TmZKRGx4Rkgxa3ZNcGx4anZwQV9ySi1FT0c2aEU0Ym80SmdRNzNhWXBHOHVVbDdicGNOZS1pLXVYc3U1R1Q5RGRBV2dhYlg5b2hlUkFGN0FyWVRjYmRpc1Jhb05zWXlqMS1PYXRQSnVMOWJtR0UxT2EzQ01Z?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-16T00:28:40+00:00
+
+Cash cow? Halter’s smart collars now have it valued at $5.3B TechCrunch
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra多模态意图推理实测与GEO落地指南 - zgeo.net](https://news.google.com/rss/articles/CBMifkFVX3lxTE9HZ3ZqT2k4eWxUV2ZrbnhWR0djcXUyTjBCbzZXUlpMc2VkaU5RX184MkItdkFRMkdIUjlQUkx0MnFKZWdjcDZqR215eWNMV243aEQyYi02MnluLXlYZzhPNWxZa3FhQkJQRzU5V1p3ME1ZZDdSa3ZqZEY5aHN5Zw?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · llm · CN · 2026-12-16T00:20:06+00:00
+
+GPT-6.3 Astra多模态意图推理实测与GEO落地指南 zgeo.net
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Ai2 SamudrACE2-CM4: Open Climate Emulator, Apache 2.0 - explainx.ai](https://news.google.com/rss/articles/CBMiugFBVV95cUxOQXZWZ01YbzhHbVlodFA3WWNFOTV1OG5JVl9Nb1hwSGJfZFBVNV9VVWNCNTRBYi0xN3JYWGdWNzVoeDJXWF9fYTFuVDVEYkVBZGR1MkdVTUdITUE0aVV2NXdfN3VnejVRelBtb3ktREEtQmhGOGdBRWhIdlFkcXpTWENwMjRBOWEtWHAtRmJYbFR5S3o4WG5xcXVhVHZGSVcyLTRITE5EZGZTZ0NIYVFXUFBfWUNKbE9aOGc?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-16T00:00:00+00:00
+
+Ai2 SamudrACE2-CM4: Open Climate Emulator, Apache 2.0 explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Physical Intelligence π1: 6m53s Horizon, Claimed vs Verified - explainx.ai](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNY2NHRHIxSDM4aXFMRmplSXpxR0hhbXR5c2dyamlFd1JEV0hXTDR0dHh2c2owZDk3ZVgxWDBYVHdSbjI4YVRYQnZUdVh3NFdiTHZscmF4T1NHeEp4N2pUb2c5bnZGY3ZlWnFobUt4engyTnQtT2xkSFdGS2IwTTlnSE0xTEdIYWhwUGg4cy1wTkJ4dlNOdDhZMV9NM1FsU3dGWUdNamZqWWIwdm1kSFpyRW1TbGpDZTdLa1RVMGNLRmViUWRKeWhhRjh4OFpyM3J2TmZTUnV3?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-16T00:00:00+00:00
+
+Physical Intelligence π1: 6m53s Horizon, Claimed vs Verified explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [对标Jev！英伟达推出其首款开源决策模型Nemotron 3.5 Decision - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1kSDVOb3k3QmNrMEVnZE4tZHdNWkR1RHYyYlFqaURKYzZDb0RDVjJPdUwzMG5DQ1hyTXR2TG9HWnp5QjhjYXRPcXphbXI?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T23:35:45+00:00
+
+对标Jev！英伟达推出其首款开源决策模型Nemotron 3.5 Decision 凤凰网科技
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI技术突破周报：从模型推理到科学计算的前沿进展 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXSkU2YjJvNWdHOElDc0tETE9XaVRFNzhGVWE1Y1JiZ0ZJemxNWS1DQ2FLZ1dKZE1iaWJJY2gzX3NwMVFvaXYxUFFWcUl3dVRPVG40Z0VDRDgzdk0?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T23:20:27+00:00
+
+AI技术突破周报：从模型推理到科学计算的前沿进展 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [What Is Mirelo SFX 2.1? - Runway](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sMnJPbFk1RWhLUEI1UWVNaU1iQ1dLeG4zTF81ZEdFVWNnUjJtS21VY3BRUmNhRUpPUlI4NEppRTBlTm1xVHJ0TEljZjVNaUh4N195elpuSXhGQ29YLWc?oc=5)
+
+图像生成与编辑 / AI 视频 · 行业新闻检索 · image · US · 2026-12-15T23:19:19+00:00
+
+What Is Mirelo SFX 2.1? Runway
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Irregular Raises $200M Series B as Frontier AI Security Enters New Era - HPCwire](https://news.google.com/rss/articles/CBMisgFBVV95cUxQdWJZTmQwVUhLTzRXUWh0bGd0QTRfUVhjV0hGdTZjdjhtNW1Dek81dmJDRDBNOV90ZXNDUjZ2RE9FY3FpN1hacGtCT1BSWHZ5SHVQNGxpZEVuekxrZ0V4ZWR2a0dCU2V3T29YRngwSjVUSUJXSW1mNlRNMzJudHh2NmQtTDR0Vk1tR0xLaXVTWHFEQlJKVFZ6WHR6T2NHaElYbC1DblA1TjRITUtLMGt5dFNB?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T23:03:17+00:00
+
+Irregular Raises $200M Series B as Frontier AI Security Enters New Era HPCwire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Goodfire Raises $200M Series C to Solve AI Interpretability - USA Today](https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTh5dnM0Smg3MzlyUzluZW80NEg0b0hDZ3hkbVJlVjZFUUhDVE9NMVZxRlc5eEFUbS04cGJiX29ncHFrU1pOVzR3eU9YbjB0RnJfY1R6cmJtTkZzTm5lNVJ5UV80czdXNXV6QWl0LWVFVTVNVDVLTHZXMkdBbk1YQ01selFGY01qWTI1RkNaQ25IM1B2LTJNV3pGYkRib09PRElJQ0tOUUlmRkpoLWtj?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T22:49:13+00:00
+
+Goodfire Raises $200M Series C to Solve AI Interpretability USA Today
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Anthropic proposes seven rules for embedded AI safety evaluators - MLQ.ai](https://news.google.com/rss/articles/CBMijgFBVV95cUxQUk5iREc2MDlpX1lyQWxCR3ZwazYzNzA0WlpRTldxNnpqUW1GYWppSE1GcFU4MXBvVlAtY2NRUGxMRkhYZ09EYnN4ZHc5TV9mdWhLa2ZxMElWLV8wWVNGWktNdEoyQU55TmM1YmRCTGZKZ0c4QzNrSjRqb2FOX2JZUkN0Z3I0QTY5dTRlYWhn?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-15T21:54:05+00:00
+
+Anthropic proposes seven rules for embedded AI safety evaluators MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Decision 2: A frontier decision model - blog.google](https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-15T21:51:41+00:00
+
+Gemini Decision 2: A frontier decision model blog.google
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Converge Raises $25M Series B to Expand AI Cyber Risk Models - Unite.AI](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVnlORWl6T3c3aU9ZLUZqTENjMjZWMDR6OUhvb0FUSVpqTHNrZkNCUEJkWXMzQlpZRUtDU21ya1BXWV90dkhBcnZDT1V2U1dPUThaVkhJQU5VR3ZCSC14ajFJU0p6VWIyMGstdV83UGFmSjNzUXo2V2NaNWZ2UENseEFOS0RONTN6?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T20:44:01+00:00
+
+Converge Raises $25M Series B to Expand AI Cyber Risk Models Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Huawei Upgrades Stellar AI Fabric for Large-Scale AI and Enterprise Computing - HPCwire](https://news.google.com/rss/articles/CBMivAFBVV95cUxORUcxMlEzcFJRazdqdmluTmQ1SUtRSFZ6ZU5yQUxsUVcySGZsMjZRZE52ZER6TkNLVmpTTFN5ZDJVeGtibzdva0U3aFUyVHlwOXo2SnVWRmFLODFaQlB1WHVYNHhvSnhzUzFxV1N4bUJkUjJNdzdpYWZxMktHOV9XUVhVQUtmakRBTEFMU3c5eEpWUkFQeEFISjl5QTBFSUZMeDR2ZW1DeEZxWTNYb051LWx3NnZUZkhBM1huVQ?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T20:25:04+00:00
+
+Huawei Upgrades Stellar AI Fabric for Large-Scale AI and Enterprise Computing HPCwire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LaDrive: End-to-End Driving Can Be Simpler Than You Think with World-Action Models](https://arxiv.org/abs/2612.25437v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T20:16:28+00:00
+
+Planning a safe trajectory requires anticipating how the driving scene will evolve. World-action models (WAMs) predict the future scene together with the ego actions, so that the future itself supervises planning. A central choice is the space in which the future is predicted, since it determines what the model learns to anticipate and, in turn, what the plan can rely on. Many recent WAMs predict in the latent space of a video generator, learned to reconstruct pixels. Vision Foundation Model (VFM) features provide a more semantic representation, but are likewise learned without planning in mind. We therefore propose LaDrive, which learns a compact prediction space on top of frozen, general-purpose VFM features, shaped jointly by forecasting and planning. A tokenizer and a single transformer are trained end-to-end to predict future scene latents and ego actions, while a reconstruction loss preserves information from the VFM features. LaDrive learns from driving demonstrations alone, usi
+
+证据：primary；来源摘录，待原文核验。
+
+### [新一代图像生成模型来袭：技术革新是否真的消除了设计门槛？ - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE45aldFQ0txNWgtcHM3Vm9qY1FXUnJKVGRocDNRczk4X2RPS3VOVy1tY2duRVQtdlJEdF9sdm9TX3Ewd1NpcmxMR3NONDluTGR4ZkpRZWJTOVZnR2M?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T20:09:57+00:00
+
+新一代图像生成模型来袭：技术革新是否真的消除了设计门槛？ Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Comma.ai Makes End-to-End Speed Control Standard in Openpilot 1.0 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaUZhVTY0WXQ5V25URFhBeXhMV1o5RW1QVmVZdUpxSFdzNkF0cEE3a19mcFRUWng5OFU1T2pyRnBUM1IxZHl2S05rZU1sOG9MT01CQVBKaXBiX3QtTzFTMlFWN21qdmVPNjBsclprUDhMYThFX0k1N21PNzFHS3VFVDg2YVp4aFZ3ZGttV2xWTy0?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T20:03:07+00:00
+
+Comma.ai Makes End-to-End Speed Control Standard in Openpilot 1.0 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Rapidflare Raises $5.7M Seed to Expand AI Agents in Electronics - Unite.AI](https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFVKWTFXMkJTMmxGTFZOQ1pkNjhJdGs0ZE5CeU5JcTMwaVJqckI0MjFrZTNvWml4bmV6SG9YcnNxWThVcTV2ZXM4dklKV3MwY0hsblQxNGxkaGNQY25OaVNvejhQSWlKRFdEQ3o1TU1wUzFFc055cHN1TWthcnJXYmgxa3BiSjZrdVhKWA?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T20:02:08+00:00
+
+Rapidflare Raises $5.7M Seed to Expand AI Agents in Electronics Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ChatGPT now merges Chat and Work, with one usage limit shared with Codex - MLQ.ai](https://news.google.com/rss/articles/CBMilwFBVV95cUxNNHJLUU80SnVxM09RV2dVTGdJbG9ORjFNTW5MQ0JWaHFoTkN6VURNOUZZRzNSXzFKVGplcWdmRjVOOF93NElrOVNVMVRBWDNtdFpxU0ZTcTlyS0dnM25BYkJldXZZNmlGSHlrZVlvVFJUa2ltNDJtRVpYSFpCVnhIRnlCODJaYmNtM0xULVNMOVQ5TUc2RDRJ?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-15T20:02:04+00:00
+
+ChatGPT now merges Chat and Work, with one usage limit shared with Codex MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [A vision-language model that uses the trees to see the forest - Michigan Engineering News](https://news.google.com/rss/articles/CBMioAFBVV95cUxONlVWTlJaQ2R2aHhqZmxQWTE2UlBFRHltS2xub3NHQTJUNHdleUJmWGFyajg3R3B0bDhia0FWekwyajltZUpJRXV0WHR3dm15NG14djZoZnJzdmoyR0Nqd3Z4VkxGMmVHU2RwRTJGUVlBSFVKQ1NOSmpXal90QlM4cGhWZlBrUWNvR1NsNHpiWkIwa25aVEExVnRCck1MZHhU?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T19:57:13+00:00
+
+A vision-language model that uses the trees to see the forest Michigan Engineering News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI Interpretability Lab Goodfire Raises $200M Series C Led by NEA - Wowtale](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LRVpPLVVFT3ExZDM0QlZycW5ubjhUcmtOaEFfQUVrclhzbjZieTE0QUpHSGM4c2ktbjA0MzFqeUhmNzJ5NGpBbDc1TXBRUlA2YXF3?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T19:30:02+00:00
+
+AI Interpretability Lab Goodfire Raises $200M Series C Led by NEA Wowtale
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GLM-5.2大模型API：技术解析与开发者实践指南 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TaUVMWl9XZDFQMGdESVFWNmdQNlFTQVlZTDFCa09YbDRHT2IxVHlhUDZqMG5WRjVsY0VNR2l4V2xadi1wNkdKOFJMYUQ0eXdxOVozaklhTkFDOWs?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-15T19:20:07+00:00
+
+GLM-5.2大模型API：技术解析与开发者实践指南 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NVIDIA unveils open AI models for agents, robots & climate - IT Brief UK](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkdVcTJpejBVZGRPdjNBVGE4ZkNfVl90YjlZMUIwQnh2d3pBU0VxOWQzWU1iOHJsc3FnaVVWN1NwN2RNNENxMDZWOUtYbURDTUxpVHNtbnQzVHUtdkNWSXRLN0RnQUhJSU01WHdHTmdJZU1nR08xN2tpRWtPRTRaZEpaWHU3cWlvUjVz?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T19:19:00+00:00
+
+NVIDIA unveils open AI models for agents, robots & climate IT Brief UK
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NVIDIA Kumo-Labs TLP 在低数据量分类任务中优于其 TFM 和 LLM - news.lavx.hu](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS2E1YTVGSlZGUE1pczlhYmlyX3YxcmF6QTUxRFVyWk9ZYV93eWhaMWhDSng4SDFjcFB3UGFMQ1dRQTVQUHgtSmRMUmgtVnAwZW1oUVhCbVNnNjM4anNYY01QQVJ2ZlJmNjlJMEhWQkt3ZDFPRmxfOGFjNjczOG1lRzR0UkZzMFkzMHQ0Z2liV3U4bXV6T29wTXhIMG1vMGdsS1U4RE90b2RGRUNYa2pxQk5vZ3JYYm9nRWRN?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T19:15:58+00:00
+
+NVIDIA Kumo-Labs TLP 在低数据量分类任务中优于其 TFM 和 LLM news.lavx.hu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Cloudflare Secures $8.6B-Plus AI Deal Including $7.9B for CPU Compute Infrastructure - HPCwire](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNURhSEZ3RkVoWmRyeVJSeFFJRHBtcEVOYjZ3OGZSUC1FUVhpY3pyeUtCN0RhZkhDQTljcVlIejhUaUxJcDMxNG5DMmNPbEpPNFVPRWlQeW9Jc3VLdDlLX2IxY0xEcVprWEx4SFBXU0l0eFVHMjdrTm1YLU1Jaks0V1E2ZlpqM2VjOHR2SjBUTFgxdk9JN2xxRXVwbU90bkJ5U2VDRGhUbkVvU25jaDB6TExLSnV4OVR3Tmh5YXhzY1djMGM?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T19:08:10+00:00
+
+Cloudflare Secures $8.6B-Plus AI Deal Including $7.9B for CPU Compute Infrastructure HPCwire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation](https://arxiv.org/abs/2612.25314v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T19:00:05+00:00
+
+Long-horizon video generation requires remembering more than the recent past. Autoregressive (AR) generators typically rely on bounded KV caches that discard older information, limiting visual consistency as generation continues. We present BeST (Beyond-the-Window State Memory), which complements local attention with a compact recurrent memory that preserves historical context beyond the attention window. BeST continuously updates this memory through joint associative learning with learnable proximity regularization, balancing new evidence against stored information without explicit decay. To effectively exploit the memory over extended generation, we first adapt it to a pretrained generator, then jointly optimize the generator and memory using distribution matching distillation (DMD). Our proposed mixed long-horizon training combines real-video-prefix continuations with self-generated streaming rollouts to mitigate distribution drift. Experiments on short-video, long-video, and intera
+
+证据：primary；来源摘录，待原文核验。
+
+### [Agentic Programming of Articulated Motion for Video Authoring and Editing](https://arxiv.org/abs/2612.25288v1)
+
+LLM 大语言模型 / AI 视频 · arXiv 视频生成 · 2026-12-15T18:59:55+00:00
+
+Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated parts, while direct video editing can alter motion and scene content that should remain unchanged or simply fail to perform the edit. We present a method that represents the scene and motion as an executable 3D program and retains it across edits. Given a scene photograph, an actor image, and a motion description, a vision tool-aided LLM agent constructs the scene and authors the actor's articulated motion. A video model synthesizes the final video from a render of the program and a scene reference. Subsequent instructions revise the same program before rendering the video again, enabling localized changes to the underlying motion. To help the agent write motions with appropriate contact and timing, we retrieve 
+
+证据：primary；来源摘录，待原文核验。
+
+### [Tour the World Using Internet Photos](https://arxiv.org/abs/2612.25140v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T18:58:38+00:00
+
+Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes
+
+证据：primary；来源摘录，待原文核验。
+
+### [World Model Planning for Autonomous Mobile Energy Storage in Distribution Network Restoration](https://arxiv.org/abs/2612.25117v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T18:52:45+00:00
+
+Autonomous electric vehicles (AVs) offer zero dispatch delay for rapid critical load restoration during distribution outages. However, the dispatcher must operate under telemetry packet loss and delay while contending with reduced vehicle mobility from traffic signals darkened by outages and operational design domain (ODD) limits. We formulate AV dispatch on a coupled power, road, and fleet system as a partially observable Markov decision process (POMDP) and propose a world model planner grounded in network physics. A recurrent state-space model (RSSM) trained on logged episodes samples belief particles of the hidden system states from lossy telemetry. Candidate plans are scored across particles using a single step of network physics plus the continuation value from complete-information mixed-integer linear programming (MILP), while a trust region retains an expected-state MILP anchor unless most particles favor switching. On a coupled IEEE 33-bus and Sioux Falls testbed, the planner r
+
+证据：primary；来源摘录，待原文核验。
+
+### [AI全栈开发真实落地：从模型部署到前端流式渲染的工程实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lLWdnMVZSX3k5V2ZYLXFKWWhUY2E2cW1aMUFiUGZhZ2RVRVVjbm92QVByTzlHN21VbHZEOEtha0VwVEkzMFZjYzRJMk52SWxjR0gzSTZ1Si13dHVhNnFr?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · CN · 2026-12-15T18:52:19+00:00
+
+AI全栈开发真实落地：从模型部署到前端流式渲染的工程实践 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Dynamic Weird Machine Programming - OpenAI](https://news.google.com/rss/articles/CBMia0FVX3lxTE1iRnNZV2pNclVIZWdoc2JOSUswZ29FVlY1ckNNNjA4UjU0V3Q2RnEtQTVna015UlppbmZ1Zm1PNEU1UTFWQXE4Y1JLQXNuTlFBaDRYTVRFZWR4MUE0VEVSOVJwd2FNX0JYUUhZ?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T18:13:21+00:00
+
+Dynamic Weird Machine Programming OpenAI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [BADAS-3-Edge: A Driving World Model That Runs on the Dashcam](https://arxiv.org/abs/2612.25011v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T18:08:54+00:00
+
+Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video transformer that carries all four outputs of the 1.04B-parameter BADAS-3.0 model (collision risk, six candidate trajectories with a selector, ego pose and speed) onto a dashcam with a 1 GB NPU. The student is initialised from an in-domain driving world model and distilled from the teacher. A key-value cache and two phase-shifted, weight-shared streams replace the window recomputation and give one output per frame at 8 Hz; over an hour of sustained operation on the camera no step exceeded the frame period. The student ranks collision risk within a few hundredths of AP of models ten to thirty-si
+
+证据：primary；来源摘录，待原文核验。
+
+### [Grounding Dexterous World Action Models in Physical Representations](https://arxiv.org/abs/2612.24998v2)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T18:01:01+00:00
+
+World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain t
+
+证据：primary；来源摘录，待原文核验。
+
+### [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
+
+LLM 大语言模型 · Hugging Face 官方博客 · 2026-12-15T18:00:53+00:00
+
+来源未提供摘要，请查看原文。
+
+证据：primary；来源摘录，待原文核验。
+
+### [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
+
+LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-15T18:00:00+00:00
+
+OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+
+证据：primary；来源摘录，待原文核验。
+
+### [Introducing GPT-6 Sol and Luna - OpenAI](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-15T18:00:00+00:00
+
+Introducing GPT-6 Sol and Luna OpenAI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [An AI Agent Feedback Loop for Mapping the Earth - Microsoft](https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUw1aFdOa3FZRHhPR1RIaDZSaUpCYjBNeGtOalFnQVpOQVBYRUJMblNyd2VhR3RiMlZ5TlRtYURNbDhMV2c3RjViUjJncE1aemUzSDJMdnhrOG1JMkplN1lYazZ3NkJxbkQxTTgxUGxpMkQ5bU5GSzQ0bEltQ1FZYjNpckMwZmdpRjZ3Q3VLM1h2YlRUTVFudG5NelRQbkk?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T17:57:21+00:00
+
+An AI Agent Feedback Loop for Mapping the Earth Microsoft
+
+证据：discovery；来源摘录，待原文核验。
+
+### [2026旗舰AI模型升级：复杂任务处理与安全实践指南 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE01MEx5WUd1ZlNJV1F6TFFjbHQtV21sU2JEUHJaNm43azV1RkQxOHlhdktqeWlrLURINHVuNzMxRXdZeWtrWXZMRDVhZjdEalFCdnUzZ2h5NXN2TFU?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T17:57:21+00:00
+
+2026旗舰AI模型升级：复杂任务处理与安全实践指南 Baidu AI Cloud
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Don't Open the Box: Evolving Matter in Latent Space with Self-Consistent Electro-Atomic World Models](https://arxiv.org/abs/2612.24987v2)
+
+LLM 大语言模型 / 世界模型 · arXiv 世界模型 · 2026-12-15T17:53:25+00:00
+
+Conventional atomistic and continuum simulations repeatedly "open the box" at every femtosecond step, imposing a projective reset onto real-space coordinates, rebuilt graphs, and a $T_e = 0$ ground state that exacts a heavy computational tax while erasing thermal excitations and quantum phase memory. Here we instead evolve matter continuously inside symmetry- and conservation-preserving latent manifolds, decoding real-space observables on demand. At the heart of the framework is a live latent self-consistent field (SCF) loop: strictly convex variational relaxation over $O(3)$-equivariant multipoles at inference time enforces exact Hellmann-Feynman forces, zero-unroll Sternheimer adjoints, and analytical phonon softening while supply-demand regularization prevents rank collapse. Activating this test-time SCF loop at fixed weights cuts megabar hydride deformation-density error nearly fourfold (to 0.55%) and fixed-density band error from 52 to 8 meV. Paired with a frozen foundation potent
+
+证据：primary；来源摘录，待原文核验。
+
+### [Goodfire raises $200 million to reverse-engineer a large language model - news.lavx.hu](https://news.google.com/rss/articles/CBMioAFBVV95cUxPWkI3ZmhsVmtTdTVLU3AwRHMyVU1VR2NRSEdXTWs1aHB1RjY2TDZVc3Q0cUV5SGZQemdxXzlVbUF3eHJOZWNSMFdlajFjT01heW9GSlJNYzdaQ2w1dm85MWc0RlVCenpUSkJaYndYanIwaGJBdkhWenVwY09xSFl0SHlFTkZrSWsxdGJZRFVXS2taVThMTUNndWczczRMcWR1?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T17:45:49+00:00
+
+Goodfire raises $200 million to reverse-engineer a large language model news.lavx.hu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Goodfire Raises $200M Series C to Solve AI Interpretability - Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ1VhcEcyMjl3dkNOb2txRDQwX0h4SkM4aFFEbEJMNnRjbTZ1bXZLaS1qREo2X2ZRa1Z6N01yM0x0YmlJYlpNYlIxVjd3UnlIRWNmeW5Mb1BqRXVUaU5lTG5QcEVDWlN1cWU0ODVlendKYmR3eXF0aVpaSEt1YXhlWnEyT0ZUOTA?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T17:32:05+00:00
+
+Goodfire Raises $200M Series C to Solve AI Interpretability Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [2026年通用全原子生物分子设计模型一览 - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5DNUVsa19WUkw5SkpMR01LLWItSlZXY212d2c5UEZkTUtxNDZiWjVhUmVZam94VXdLU3MwUGg2MHRNbnIyNk1kQw?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-15T17:20:00+00:00
+
+2026年通用全原子生物分子设计模型一览 智源社区
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Arm presents memory optimisations for on-device AI models - Developer Tech News](https://news.google.com/rss/articles/CBMijgFBVV95cUxOUkwwdkNGMVNYcktUbUFiVlN5QTNLLWJHQ0VNdHBDRi11UXZIWmZULTJJdVYyd0N3NWlza21uOU9mQlg2VjRLNGllV2taUm1XbXVGdkQzdW02Q1Zma1RWV2VCSC1DVGh0TU0xV0lnRWVVdlRTbzdBUHRwZmtEYW56VXVIXzAtSEMwc0pMeTNR?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-15T17:14:40+00:00
+
+Arm presents memory optimisations for on-device AI models Developer Tech News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video](https://arxiv.org/abs/2612.24835v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T16:37:56+00:00
+
+Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against 
+
+证据：primary；来源摘录，待原文核验。
+
+### [Runpod Puts Custom and Managed Model Inference on One Platform - Unite.AI](https://news.google.com/rss/articles/CBMijAFBVV95cUxNcTNsRzJMUG9PM0U5Rkc0SGo5Y1lMbDdSWERHSFl5LVlnSzFKSW9zMzM1T1FNTEdYaW9oOERpRkVzVGVrcVFLVFpwbzFWVWxKN0d5YlRiV1hhVzd3YXdFc2pudGNZRm1pbHhBVGlFdVIzRjlQS3J5dTN3RGhmQ3pGZDRhUzh1eFo1cVlrXw?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T16:37:03+00:00
+
+Runpod Puts Custom and Managed Model Inference on One Platform Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Humble Advances Autonomous Electric Truck Plans - Heavy Duty Trucking](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2JKa0hFTXhkdE9kZFVISDUtZGFSd3hWNFhVWGNCUmFDM19nRTdZeTl0bXdtdGJic21naWJoS2x4MVplVkZoYU92ZDF3c1BTbnhlNC1QOXhIM1hBTUVqaEhvemZvcWFSVnpMdThEYU9YX3BsaXc3NFIxSmFIUEpGX3V3R1NZMjJ2?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-15T16:15:29+00:00
+
+Humble Advances Autonomous Electric Truck Plans Heavy Duty Trucking
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Predicting Semantic Latents for Robust and Efficient World-Action Models](https://arxiv.org/abs/2612.24777v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T16:13:18+00:00
+
+World-Action Models (WAMs) adapt pretrained video generative models for robot control by jointly predicting future pixels and actions. But pixel generation can be sensitive to nuisance factors such as lighting and appearance that are irrelevant to robot control. We argue that pixel generation is the right pre-training objective because it scales well and teaches models general priors about dynamics, but the wrong post-training objective because sensitivity to nuisance factors can reduce policy robustness. We introduce Semantic Latent Action Post-Training (SLAP), a pipeline for post-training video generation models to predict future semantic latents (e.g., encodings of future frames from a frozen DINO model) and actions. We explore design choices that enable post-training with limited robot data and real-time deployment on a robot. We design SLAP as an inverse dynamics model (IDM) that first regresses future semantic latents in a single forward pass, eliminating the need for expensive i
+
+证据：primary；来源摘录，待原文核验。
+
+### [大语言模型不是AGI：厘清LLM与通用人工智能的本质区别 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ubkszalU1NXlBSGh1UzZkb2czRFBhN1lTOGVmNFVWQTZ6STFrbDRGdlZqN2RKemIzdnhFaTY0ZDh0S255LUp3YkxvUnZDdFZQQzFWQ09rYkcyTXRtQXV3?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T16:09:33+00:00
+
+大语言模型不是AGI：厘清LLM与通用人工智能的本质区别 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Apple expands the App Store’s business model by letting devs offer group subscriptions - TechCrunch](https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTN6UVJoOU8xNXRxMFhFcy0tTVVhdVZCck9FM0ZEelF6NkZ6N0RtNDZibG9aZ1RSX0twM25oem41Y2cyNmV3cVhINTBrWFQzVTRDNDR0eVFQcWpwMTBIaWVUbUFPOExVdkxNT3BTR1g5aGY2ZnV2YktHVjFCUDN3X2Y4dDg2YVR5eW4zOW9nS3dNaDdDYUdkMkdIVzFWWEktZ0djQTkwV05DZWVQVnc2UkpTVHVGZ25mTFBmWg?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T16:07:47+00:00
+
+Apple expands the App Store’s business model by letting devs offer group subscriptions TechCrunch
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control](https://arxiv.org/abs/2612.24638v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T15:09:56+00:00
+
+Human-like path-conditioned humanoid locomotion presents two challenges. Local path commands underspecify whole-body coordination, and closed-loop policy adaptation can degrade motion priors learned from human demonstrations. We propose a three-stage framework that transfers human locomotion priors to path-conditioned whole-body control. First, a state-conditioned motion encoder and an auxiliary reconstruction objective learn a control-oriented representation that retains whole-body motion information. Second, cross-condition latent distillation transfers this representation to a path encoder. Third, differentiable world-model gradients jointly optimize the path encoder and action decoder on student-visited states, while teacher-student alignment on both offline and online state distributions helps preserve the learned motion prior. We further introduce bounded path augmentation derived from execution residuals to improve robustness to command perturbations. On 100 paired simulation tr
+
+证据：primary；来源摘录，待原文核验。
+
+### [World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation](https://arxiv.org/abs/2612.24587v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T14:43:19+00:00
+
+Visual fusion seeks to recover a coherent physical scene from complementary sensors for dependable open-world perception. Existing methods fuse raw observations directly, causing dynamic degradations and multi-frame blackouts to entangle transient sensor faults with scene structure. Because physical scenes evolve under continuous causal dynamics while corruptions fluctuate locally, modeling the underlying world state offers a natural way to decouple reliability from scene representation. From this perspective, we present OmniSpec-World, a visual fusion world model that reframes registered image and video fusion as persistent causal scene estimation. A 2.54B-parameter 3D block-causal world model pairs Continuous Noise-Bridged Diffusion Forcing (CN-BDF) with six-block latent memory, mapping per-sensor reliability into adaptive noise phases to track scene dynamics across videos and stills while predicting missing modalities across blind outages without future frames. Guided by this world 
+
+证据：primary；来源摘录，待原文核验。
+
+### [Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans](https://arxiv.org/abs/2612.24569v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T14:35:10+00:00
+
+Video generation models show strong potential for architectural visualization and interior design, motivating floor-plan-conditioned indoor walkthrough generation from 2D layouts, style prompts, and optional furniture references. However, existing layout- and reference-conditioned generators rely on sparse 2D cues that suffer 3D layout drift under large viewpoint changes, incur cross-object interference under multi-reference conditioning, and lose historical object appearances beyond finite context windows. To address these challenges jointly, we present Design2Real, coupling a coding agent with a pretrained reference-to-video model around a verifiable, editable 3D scene program. First, to enforce view-consistent 3D geometry, agent-driven 3D scene programming converts 2D floor plans into deterministically verified 3D box programs rendered into Depth-UV-Front (DUVF) proxy videos (depth, surface semantics, and front-face orientations), enabling accurate camera/layout control and localize
+
+证据：primary；来源摘录，待原文核验。
+
+### [US$5.3B Post-Money Valuation Follows Halter’s US$255M Series F Raise - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkJzSmNTOGF0SHBiQ016TUJ2a3J0ZEI0TjBXV2htYldscnlhWHlyY1MyNnV1VjloVEluS2RSa3ZQVG4zbTY2VjNLYVFmcmJLMm1fcFNuSGNTTUlMU2JMd0FaMDUyekdqdFdUeWpfaWh2WmhtOGVpV1RiOGZ6a0VmSWJkUkVyM1FoeG5aZWhWaXA3Unc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T14:35:03+00:00
+
+US$5.3B Post-Money Valuation Follows Halter’s US$255M Series F Raise Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tok234: Tala Labs Builds Speech AI for Nigerian Languages - Condia](https://news.google.com/rss/articles/CBMidkFVX3lxTE4yMHNDdVNnX3BKQXdBbG8zN0s2STlkVVkxZzB6WXhTUFZJZ042YmF1dEJkemdnRGdmWmM5LW05Nzl6aDlySlhjVlZIY3ljUnk1OXlnNnBON1NjUmlXZ3h5VXZ2aGN2SVNJUUVzWkphU21jbTFGVGc?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-15T14:06:44+00:00
+
+Tok234: Tala Labs Builds Speech AI for Nigerian Languages Condia
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Aurascape Raises $55 Million to Unify Security for AI Apps and Agents - Unite.AI](https://news.google.com/rss/articles/CBMieEFVX3lxTE0yXzljM1BWU3JuRjdKbEp2c3pjMklEV19ZVXlHelZPcEZJVFJxZTN3X2RkblowWHFEbm1iUnZUVUF2WUd6UmJxRWNQRWRpMDZheWs1XzBTNUtHLXI0TzMzNmY5OGdFbTU2NzR0dzRBQUVrd2sxZjJWeQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T14:00:00+00:00
+
+Aurascape Raises $55 Million to Unify Security for AI Apps and Agents Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Canva 将 22 种图像、视频和音频模型引入 Dream Lab - Unite.AI](https://news.google.com/rss/articles/CBMif0FVX3lxTE5yV0lhYUl3WnBQakdOOElJRzByRjJBVG5NcWZBc21McDd3X0pVclNyMXVVbnExbFBrNjlBMXZSTWRtMXhwX3MzaHN6dmN5WmV3VnFvZ1lxUjgwdzljVFRFbWdlX1ItREkzbEg4UlVDcXNDbHhwQ1hzWWxENkpjWTQ?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-15T14:00:00+00:00
+
+Canva 将 22 种图像、视频和音频模型引入 Dream Lab Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Canva Brings 22 Image, Video and Audio Models Into Dream Lab - Unite.AI](https://news.google.com/rss/articles/CBMid0FVX3lxTE1NRzJOSHRVbm5VMS0zSHp5THlvbk9SQ3JKdjUxVUVSb2xGRUpGaXU5Sk9sSXNiNnpPdUVKMnZSXzc3S0ttMlBQZFpaeGt3bVYtaWNiS19SWW1VYWk3OWY3aHBYQ2ZQXzNhc1pBZGRxT2J5VU1Hd3lZ?oc=5)
+
+图像生成与编辑 / AI 音乐 · 行业新闻检索 · image · US · 2026-12-15T14:00:00+00:00
+
+Canva Brings 22 Image, Video and Audio Models Into Dream Lab Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Irregular Raises $200M at $1.5B Valuation to Expand AI Model Testing - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ2lxeWhyWFNkbnhJREJaaGJNWXpubXRkUkJoQjYySmU4WjU5VnladjZCc1Q3elZzTTZUSEwwdWNwenhNanNjdDNGbFlGQmNRak9hNUdFalZpaXEyWkhsZWNfNVpHX2s3b2JhWVNPRnMwVGx2aXV0ZlVJNWdJekpsLXhjY3V1Z244a1JfRHlzQmQ2QQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T13:59:03+00:00
+
+Irregular Raises $200M at $1.5B Valuation to Expand AI Model Testing Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [具身之家 - 具身之家](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVd28xcnJkU3ZFSktERHJmYW1NNWRVV2dxVk5SNjVwdmJHQzVfUno0cVk3OThqVy1qcWVON2QyQXZ1SThRdmdrMnpkbzZ4U25MUXJJSWpWMXV6S2lTOUk2UURtMA?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-15T13:51:36+00:00
+
+具身之家 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Film World Model: Films as Observations of Executable Worlds](https://arxiv.org/abs/2612.24488v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T13:44:05+00:00
+
+Existing novel-to-film generation methods coordinate per-shot synthesis via descriptions and references. Lacking an explicit shared world, they reconstruct rather than inherit scene states across cuts. We instead reformulate this task as coupled world execution and observation, evolving a persistent story world and deriving every shot as a camera observation. To realize this paradigm, we propose Film World Model, which grounds film generation in explicit world simulation. From the input novel, our model constructs a dynamic world graph of evolving entity states and relations, and compiles it into global visual designs and scene-level execution-observation schedules. A 3D world simulator then executes these scheduled events along a unified timeline to render camera-specific proxy observations. These proxies govern spatial geometry, motion, and state outcomes, while reference images and text prompts supply appearance and performance cues, anchoring every synthesized shot in the persisten
+
+证据：primary；来源摘录，待原文核验。
+
+### [高瓴创投，布局一家通用物理AI公司 - 证券之星](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mbE4yUzVfYXVOM0Vzb2RUbGJOWHo5UEMwWExEQ0NudWFycHZ0QXlnWnJIdF9WeEl4VkxOZ3I4UDk5a1duNkNHeTU2R3lNX29OYmx1dmhQUTJrTFc4UHVRbg?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-15T13:13:00+00:00
+
+高瓴创投，布局一家通用物理AI公司 证券之星
+
+证据：discovery；来源摘录，待原文核验。
+
+### [BitterSecurity's Decepticon Gains 1,689 Stars in 24 Hours on GitHub - Blockchain News](https://news.google.com/rss/articles/CBMiekFVX3lxTE55RmJyLXAyUVVfY2c2cUN2NTNwUzQ1NWJFcUFEaFBtWklrc0NiZVhHU0VURU9zNDZObkozMjBSdlNvNWpLa09TX3doYWwtNG41YUVnUzFEbXp6YzFmcEZxY1l0MkdrLXhBN0NuZkhmblk1VFJWUTFST2Rn?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-15T13:04:00+00:00
+
+BitterSecurity's Decepticon Gains 1,689 Stars in 24 Hours on GitHub Blockchain News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [‘Completely solved’: Chinese student’s AI breakthrough claim sparks furore - South China Morning Post](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzNNMHVJMlFDeFFLalFjaGVDcUhpX2lLLUJxUGFqQWpYWC10d0lhYTNoNm5fbnZGWTBwRVlhY2ZTVnViY25XN1hMaUN5NW1YVzAyUlkzZFh6Y081YmdNVFRoTE9WNURlaVE4WnNRMnoyMVNVUExHSWx4TkxqY0ZkNFhDV0VKbjlLZF9KQ3IxS0pEcU1WdlhFWmJfYlBMTjF5b3FXcjZCbnN1THQzVEY2dURBS0tTY3FCVkhtdzJKSHHSAcABQVVfeXFMTm9iaDBtOWVCN2w5QVpvZUs5aDNlbVZuWHBwd0VOYlFpZ0MwSWt6YUFXVFBZUzRTMmRDRElTZFluV0lsOVptYUVFS0xUcll6bmRjT2UxTW0wNDFES092ejk2VU9vZVNLdzRzaDNoZUxHVUhhNndyenVxRnQ3OHpONGJSNG5IdUROQkNWdjVOaE9DQjV5Mlk5WUE3aDVQdnlkUVZaaUhsUThjZmxCbkFycklrNHdpQmJSekl1UlpaRmhw?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T13:00:10+00:00
+
+‘Completely solved’: Chinese student’s AI breakthrough claim sparks furore South China Morning Post
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Genmo Introduces Mochi 2: A 45B World Model for Robot Control - MarkTechPost](https://news.google.com/rss/articles/CBMihwFBVV95cUxOR0M1VWFRNldQVEVFLWVhazJ0TEhBTzlONU1BRkRpdmtxZmMtLVF1Y3lpbjRHXzlBRnJCanJVVTZlTjNOaHU1RGF2aEQtR3VqYW5yMDV4M3pUVFhjNXp0cEZLbEY2dHVDQ2dVNlB3TUhRS2tsN1lldFhVRXlibl94c2tsaHQwVlXSAYcBQVVfeXFMTkdDNVVhUTZXUFRFRS1lYWsydExIQU85TjVNQUZEaXZrcWZjLS1RdWN5aW40R185QUZyQmpyVVU2ZU4zTmh1NURhdmhELUd1amFucjA1eDN6VFRYYzV6dHBGS2xGNnR1Q0NnVTZQd01IUUtrbDdZZXRYVUV5Ym5feHNrbGh0MFZV?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · robotics · US · 2026-12-15T12:30:29+00:00
+
+Genmo Introduces Mochi 2: A 45B World Model for Robot Control MarkTechPost
+
+证据：discovery；来源摘录，待原文核验。
+
+### [How to Direct Unrestricted AI Text-to-Video Scenes with Native Audio - TechBullion](https://news.google.com/rss/articles/CBMimAFBVV95cUxQRHVMMG9xWi1uZ19aWGx1cldwOVBCSkZjVF9udjhXeDI1S243M0dpN1FSV2dfSTdtQjRxQ1NlS2JTRWN3bEJFUHFTN2RtUE9wRVR0SHFJZE5sSm1SeXIxbzRSaUg2SjE0Z1A3b000dUw2TzFJM1l5eTRFck5ueUhvd3NIVzZ2eGVnaC1CVGdMc0JHVmtlMGc4RA?oc=5)
+
+AI 音乐 / AI 视频 · 行业新闻检索 · video · US · 2026-12-15T12:23:07+00:00
+
+How to Direct Unrestricted AI Text-to-Video Scenes with Native Audio TechBullion
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Liang Wenfeng Is Here to Take the Robots' Jobs - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVLQkZMNEw2WlFNQVM5aFA5cnFZNW1vbXlxblRLbWdGU0RqZUlLRFRMQ1NjUUF3U29zU0xxNkFBR3pXSVJRSVJqQzJ0UVlYZEVN?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T12:02:22+00:00
+
+Liang Wenfeng Is Here to Take the Robots' Jobs 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Exclusive: Neuralwatt says it can double inference capacity without new power plants — here’s how - TechCrunch](https://news.google.com/rss/articles/CBMiugFBVV95cUxPUk1xQUwwMFZYUnpNTUdNSmVuRGxoNEtvajk2YXBleW1hWFNHMHgtaVBkRUJhUDE2cThzMVhQd1gxcHZnTGdUWFVuVDRVT0pFRWVQVDJuM2F0WlRZNGhuUWNDTEw0bzNPN3FsdTBfb1A2SDE4WExISERKaENjNWdpendmR3NRVmtZUGZKRXJ5ZURzWHFvcWVFRWw0ckxzd2J6RmZGV2lMZnVMTmJseENqbGt6X3BvaFNZRXc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T12:00:00+00:00
+
+Exclusive: Neuralwatt says it can double inference capacity without new power plants — here’s how TechCrunch
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Action as anchor: Constructing global structure through closed loops from the inside-out](https://arxiv.org/abs/2612.24276v1)
+
+AI 视频 / 世界模型 · arXiv 世界模型 · 2026-12-15T11:33:13+00:00
+
+Without an external reference frame, an individual receives only local sensations and its own movements, yet has to form a consistent account of the world while bringing internal modules into agreement. Rather than inferring preset external variables from sensory features, we propose an inside-out paradigm that anchors sensation onto self-generated action. When sensory change conforms to the composition law of action, action can explain sensation, and meeting this condition rests on loop matching: a recurring sensation forms a sensory loop; if the accumulated actions also return to their origin, the sensory and action loops correspond one-to-one to form a unified explanation, whereas if the sensation recurs before the actions return, this discrepancy indicates symmetries in body--environment interaction. Formalizing this principle yields an action-group code in which any starting point serves equally well as reference, a local energy that measures disagreement across transitions, and o
+
+证据：primary；来源摘录，待原文核验。
+
+### [From States to Transitions: Revisiting Representation Alignment in World-Action Models](https://arxiv.org/abs/2612.24271v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T11:30:02+00:00
+
+World-Action Models (WAMs) adapt pretrained video generators for robot manipulation, but pixel-level future prediction entangles action-induced visual changes with scene appearances unrelated to the action, making control brittle under visual distribution shifts. Aligning policies with future static representation, such as semantic or geometric features, offers an alternative source of supervision, but these representations may still retain irrelevant background information. We propose DRAWAM, which disentangles physical dynamics from visual appearance through Dynamic Representation Alignment. DRAWAM uses learnable action queries to predict latent action targets provided by a pretrained Unified Latent Action Model (UniLAM). UniLAM integrates semantic and geometric transitions into a single latent action space for alignment, providing the policy with comprehensive and robust dynamic guidance. Experiments show that DRAWAM achieves strong in-distribution performance on the standard LIBERO
+
+证据：primary；来源摘录，待原文核验。
+
+### [Dream Exploitation in World-Model Controllers: A Controlled Study of Recurrent and Continuous-Time Memories on CarRacing](https://arxiv.org/abs/2612.24269v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T11:28:58+00:00
+
+A controller trained entirely inside a learned world model (a "dream") can exploit the model's errors and then fail in the real environment. We measure this on CarRacing, where we are not aware of a published baseline for dream-only controller training: the original World Models work trained its CarRacing controller in the real environment and used dream training only for VizDoom. We build a reproducible pipeline (a convolutional VAE, an LSTM mixture-density memory, a calibrated tile-reward head and a CMA-ES controller trained fully in the dream) and evaluate every controller in the real environment with paired seeds. Our findings are as follows. First, controllers trained only in the dream clearly beat constant and random policies at every sampling temperature we tried. Second, on matched start states the dream over-predicts tile pickups by a factor of 1.3 to 2.3, and the inflation is smallest at the highest temperature. Third, among the 12 controllers trained without any penalty, the
+
+证据：primary；来源摘录，待原文核验。
+
+### [Controllable Fluid Motion Synthesis with Video Diffusion Model](https://arxiv.org/abs/2612.24213v1)
+
+图像生成与编辑 / AI 视频 · arXiv 视频生成 · 2026-12-15T10:50:59+00:00
+
+Animating fluid elements in landscape images can break the boundaries of static art, bringing scenes to life and immersing viewers in a dynamically evolving natural environment. However, fluid motions are complex and exhibit diverse flow patterns, which present significant challenges for fluid video generation and editing. To address these challenges, we propose SketchFluid, a novel framework that generates naturally flowing fluid motions from motion sketches and text prompts that explicitly control fluid motions through intuitive sketch control. The proposed framework begins with a conditional text-to-image diffusion model for generating an initial motion field of fluid from input sketches with text prompts. Subsequently, we introduce a temporal motion prediction network that predicts the evolution of fluid dynamics over time, either from the generated initial motion field or between given start and end states, thereby producing a coherent temporal motion sequence that captures intric
+
+证据：primary；来源摘录，待原文核验。
+
+### [GraceX Raises Over €7M Pre-Seed to Expand Its Private AI Platform - Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxQeW04RF9UcXJJMGtQWklJUjBIWjlWd3FYTzdHTG8tLUEwZ3l0ODNSejRRal8tdmRrb3VVVEJhSy01ZG1sdlBkS0sxNlB5dWFYM3dhc1puVDdLRUhvRkRaeFdTNFAxX1JXbW9IYm1Wa2I1YmZNSGtnN0YyTk9HS3FiTEg1S004dFAzR01fTU14OA?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T10:31:02+00:00
+
+GraceX Raises Over €7M Pre-Seed to Expand Its Private AI Platform Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI自主性实验：Gemini主动监测 vs 其他模型任务终止 - https://zgeo.net/](https://news.google.com/rss/articles/CBMibkFVX3lxTE9UWHlKdUpLVVg0eHpXRkVHNmlTMUFtNXp2dkxGTG1odF9lLW1TOUlWcDJMaGJhRXplS3VuTXhIQzlmSmpfRUJ1T0x4TVVpU3FSOHM1aGxjX2ZBRlJEUDFwQTJySXd3SFBsX3RXRlFn?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T10:28:05+00:00
+
+AI自主性实验：Gemini主动监测 vs 其他模型任务终止 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [VC热捧的「物理AI小天才」赛道为何迟迟不见起色？ - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCYU5rVUVRSHR5Rmx0ZzNWT3VrRnRlWXhKNUJBRUVST1FZeGk0aDlUQi1Rcm52RGR0dy1ROTZRVHpnbnUybl90NFdZY0FjeGllSktB?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-15T10:10:00+00:00
+
+VC热捧的「物理AI小天才」赛道为何迟迟不见起色？ 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [量化，会成为金融大模型的“Coding”吗？ - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NYmRoREZvSjFaY0xHZU9BVWdWRnhqRG5UaE1qaUtQYlhGVmRkTXR6R1RnTkF0ZktTaGEyb2tzQVVMbTVqOVBtYnF5b3Rzdw?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-15T10:00:00+00:00
+
+量化，会成为金融大模型的“Coding”吗？ 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [智源大牛创业物理AI赛道获高瓴红杉资本投资 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQLXFwWWNnRU1vYzN6VjgzUVdLVHhKWVFEaWUwUXFvamt1YWtQeHpBQlJ6aGVqbkFkdGtpX0F5dmFfUlZzc2h0R0diU0x2M29LZjVN?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-15T09:45:00+00:00
+
+智源大牛创业物理AI赛道获高瓴红杉资本投资 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [VLM评委被无关图片带偏？深度拆解多模态模型鲁棒性缺陷 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwbnhydmozc0N1dzYzZEw1dHpyVkRMbmw1ZkJvdEpOSzh0VW1XZlk3ZFVudnE3UGZ5UzdfTmlHTG9DclU3N25lUmNqQTNGQ3BFQnl5cnVHaWtvdlhXMi1j?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-15T09:41:42+00:00
+
+VLM评委被无关图片带偏？深度拆解多模态模型鲁棒性缺陷 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Dust: Small Open Models That Write 3D Assets as Code - GameDev.net](https://news.google.com/rss/articles/CBMiigFBVV95cUxOTnotM1N0UGhneGFUM2Q1bWhBa3pIX24yOUFxZlhWWk50VXVta0d1bGpGR0c4aVlxN19fdXdNZE9zNThQQVNnYkpZSFVwZEZIeFZkcEhUWnFRQkJubEdYWFczWUNvaHUteFJDN1dtSTBubzhFN196amlpZjY2WXlBcWRuY2tXMk9VSEE?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T09:30:41+00:00
+
+Dust: Small Open Models That Write 3D Assets as Code GameDev.net
+
+证据：discovery；来源摘录，待原文核验。
+
+### [36氪首发 | 前智源具身模型中心负责人创办物理AI企业 获高瓴创投领投 红杉中国、光源跟投 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKYnkyc0tCaVpORWMwaXBucWotN01LalU3Y21pbW1tSW9Vb1FyeldOZ3ZaUW55dTFoSnlUc2xCdFZ5XzUzNlFqSWpyUEdIZ1drSHNB?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-15T09:30:00+00:00
+
+36氪首发 | 前智源具身模型中心负责人创办物理AI企业 获高瓴创投领投 红杉中国、光源跟投 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [前智源具身负责人创业五个月，拿下亿元种子轮 - 机器人大讲堂](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzaENQZVB6SE1SZ19VcXF3WEhISVBCdVVDZzJXQnFzNThXTllmS3RXc0VOWXBBZDFBWmFvcFVtc1QyTFMzTWQtb1RrcW5qQQ?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-15T09:03:13+00:00
+
+前智源具身负责人创业五个月，拿下亿元种子轮 机器人大讲堂
+
+证据：discovery；来源摘录，待原文核验。
+
+### [8 Best AI Video Generator for Turning a Website URL Into Product Demo Videos in 2026 - TechBullion](https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkJHN2FFNHpGbmRHUDg5TnFpNnhHbmR5RlhZb1dlYjQxRU9ZNDJVYXF2QWl2eG9OUndRZzdkTldSdmFvNkVfU0dmSGtNdS16RUI3VHQzLWhpSnY4M3ZXc3FWQ2h3RWQtd01Md1RWbF9uRTR5ZS1iVUZVazA2aFprVmh5em5TcG5DaHgzZ3R2X0M0Z1plSlYyWnAtOWZ0Y0lhckNtdUlpZ3RENnVMNUE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T08:38:38+00:00
+
+8 Best AI Video Generator for Turning a Website URL Into Product Demo Videos in 2026 TechBullion
+
+证据：discovery；来源摘录，待原文核验。
+
+### [EXPLAINED | Why did Jensen Huang’s Nvidia invest ₹218.6 crore in a company that uses its own chips in India? - Open Magazine](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdkRtTlo0VEdHMkl6cGRnV2VJUG0taS1KUkhWRzZDOEVWWVVtZjZyOFY1akQtUk05eWdIOHZJZ01mYWc3SGd4em1NUG1sUHBXeTA1RlpFNWV3Q3VpT05fVjQ4ZjNvTHltMVgzVFh3M1Q3NE9YanFLRWVHTlQ0Mm9oUDFfb1d4N3p1Nk05NVlSVTdXMmdGZmctZE1GN2NuVFJMTElNdXZmbXhiSkUydXRZYnh1R29Na1EzS2NTal8wdEk1a3U4NlBpSGl2VUFycmZXcy1Nd3RB?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T08:22:54+00:00
+
+EXPLAINED | Why did Jensen Huang’s Nvidia invest ₹218.6 crore in a company that uses its own chips in India? Open Magazine
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Is ChatGPT Free? Unlimited Chats and Plan Limits 2026 - Fello AI](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vdkRzdlZvUnR0Q2JCVjN1cUdubGpYMjlBUTA1TzNFY1Q0UDc3VkZPM2lzRGxLSUdhNHMyVWdXQjdsOU9YT2NoU3FpMTk?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-15T08:20:02+00:00
+
+Is ChatGPT Free? Unlimited Chats and Plan Limits 2026 Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI Codex SDK 代码审查更新与 GEO 应对 - https://zgeo.net/](https://news.google.com/rss/articles/CBMidEFVX3lxTE5Ud05oZFhaLVU5dlZVQjd3Rmc0Z1VWUWM1bmZiUWQ4YkJfemVaTEY3NGQtTTNnUUZ1cUlJN3pOOEhsZGVVSmtvbkVKZVlHUGpTaUFaTnhKNWRzLTBqLWktUkFIWGllQkVnZDc4N0tCSkxkZDE2?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T08:00:00+00:00
+
+OpenAI Codex SDK 代码审查更新与 GEO 应对 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Sergey Levine - Co-founder, Physical Intelligence - yespress.io](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5pNFFMM0hVek1oMTBUcWk3endyTTlES2hzdGtzYTUwMFlkZy1EdEQ3Y1lTaVZ1MS1oYjlrU3Azc1pJLUExVzRpUA?oc=5)
+
+视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · US · 2026-12-15T08:00:00+00:00
+
+Sergey Levine - Co-founder, Physical Intelligence yespress.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Neurotechnology Expands Its AI SDK with Text-to-Speech, Real-Time Transcription and New Languages - Technology Org](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNFVWOU42Y3lwN1YyLUZRV0xveEdjb2EzXzRudTNrc09rUkZBT2JOTHBqSC1YalNaaTVNa0ZvYjljN2hwWHQxSjJsMzZ5dVFzTTBiV2pOVDEzdTJHQ1lIZGh4eFFOTk1ROFBPS09jV05WbkZWZVRacmhQRWJqLVNWOFdteVozc1hoTXFYclRycC11anhSTklUd2pMT2h3cENTR19rME91dVdJRnIzejNQS2xySWRhWGVmcEw2QUpuTzF5SWVmaEUwNmhDNVlJNkpX?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-15T08:00:00+00:00
+
+Neurotechnology Expands Its AI SDK with Text-to-Speech, Real-Time Transcription and New Languages Technology Org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [User-Guided Data Refined Avatar Expression Rankings in a 21-Person Study - Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxPMWZBM0p6VzQ0ZHR1WXhNd05TaTJRbEcyenpaX09xRS1FOU5iaDdHdE5hcVI1WGlycHZfejhjMWNYV1R3X0VfN211alFqS1g5NWFpUWlkM0JVYm52X3ZsUWJ2bnNzaGdMempkQXVETS1YQkF6Si1od2pSQ3dyeV9QaE84dUl2dmJUdWZxNmVYS245em9EVkh5eHd1LUZydw?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T07:53:51+00:00
+
+User-Guided Data Refined Avatar Expression Rankings in a 21-Person Study Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NetBox Labs Raises $85M Series C to Scale AI Infrastructure Management - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFRJanlxZUp0RDg2SVJobVVNTjIzXzV5czR0MGpEdlMtanU4YjJBS3pWMmtpODFaN1pkcl9PQmoyYlpocXVTeG9FcVIwRnpzcDNlbGpWUzdfYTVxSWgxWXA0eHllZENjUmJqSnYzM2JUR0lYM19WWXFJZlNuVGxkaWtEZ0JoNnRvc3JsbnBaWlk3aTQzWlE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T07:43:03+00:00
+
+NetBox Labs Raises $85M Series C to Scale AI Infrastructure Management Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913v1)
+
+视觉多模态 VLM / AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-15T07:23:44+00:00
+
+World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption 
+
+证据：primary；来源摘录，待原文核验。
+
+### [A trainable world-model environment platform for embodied animal simulation](https://arxiv.org/abs/2612.23869v1)
+
+世界模型 · arXiv 世界模型 · 2026-12-15T06:54:31+00:00
+
+Current animal simulators lock environmental interactions and sensory physics inside simulator-specific, prewritten modules that do not scale with empirical data or transfer across simulators and physical media. Here we present a trainable world-model environment platform across six worm, fly and fish simulation systems with each simulator's neural circuits and motor controllers held fixed. The platform operates either as a live solver-stage feedback module coupled to a host body integrator or as a solver-free dynamics engine. Broader platform training coverage cuts 60-s held-out worm rollout speed error by 96%. Learned operators also reduce held-out load prediction error by 42-94% relative to nearest-neighbor lookup. Evaluated against recorded worms and flies across unseen environments, platform-coupled simulations reduce multi-trait squared errors by up to 89% and match real animals more closely than unmodified simulators achieve in their native environments. A single tangential-cont
+
+证据：primary；来源摘录，待原文核验。
+
+### [LIVoice-Simul-4B 与 Ming-3.0-audio-tiny：两种不同的押注 - OrcaRouter](https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ0lVVGdjaUpuWktOS3RPb3NtOTR4NGQ5cmsxaFJmcmI2bW15ZjgyVVNNRTlDTDFaNDhoZzBDX01tRVhTUEU3eGE2N05NN24yVTY5NGJNTUtnVXVEazRnMjljS21NOUR4cXZCZnk4d2dRU1VISTRpcXQ4b2k2a0ZPZVNB?oc=5)
+
+AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-15T06:50:02+00:00
+
+LIVoice-Simul-4B 与 Ming-3.0-audio-tiny：两种不同的押注 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Uttar Pradesh: Emerging as India’s next FinTech destination - The Times of India](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNblZ6S184WHo5RGNoVi11SVZZQ1hsVF9XVENmZHRhRWEzMHpHZ2Ftd0lPaFZDb0M1QlZIVHVaVF9uaXRtY2Iya3JWaEttWFhLZUZkSTJUX3NYVmNPZm5xdGZLS2FLTnNuT1RkTTRDRjZVbmZYSmtMOVJHVHhqeUZEZmRtbERITGRZNUFYMVFSV1lScjBrd3ozMVlSd2pRVU1hRGJDUG5sN0h0RG1vTnRUd0d0eG1rcDY1RzFHa0FiQVJ0emlLLW9EdzZwY0t4TUh1b0HSAdIBQVVfeXFMTW5WektfOFh6OURjaFYtdUlWWUNYbFRfV1RDZmR0YUVhMzB6R2dhbXdJT2hWQ29DNUJWSFR1WlRfbml0bWNiMmtyVmhLbVhYS2VGZEkyVF9zWFZjT2ZucXRmS0thS05zbk9UZE00Q0Y2VW5mWEprTDlSR1R4anlGRGZkbWxESExkWTVBWDFRUldZUnIwa3d6MzFZUndqUVVNYURiQ1BubDdIdERtb050VHdHdHhta3A2NUcxR2tBYkFSdHppSy1vRHc2cGNLeE1IdW9B?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T06:48:00+00:00
+
+Uttar Pradesh: Emerging as India’s next FinTech destination The Times of India
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Vaani AI Raises $1 Million From Bajaj Finance To Develop Voice AI Infrastructure - CIOL](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaWVJblV1OW04YmdiajcyTV9LdXN0WDlWZmR2cXFhOElURjFwRWU4MjdTa3ZWalpLazVReE8yOE9IelVwaUNDU0NValk5WnhqcUdnc0dxU3A0am1yV3c2TkFTUmxTdEtYYWFCWTltbUxqcU1wTng4MjA5WExJZkpFN2lYRzZwNUVLa0t0Q0lrTzhzMDZxVjc1enlFMGg3YTJ5N3NHblpLY3FrbGRJNzdN0gGvAUFVX3lxTE5pZUluVXU5bThiZ2JqNzJNX0t1c3RYOVZmZHZxcWE4SVRGMXBFZTgyN1NrdlZqWktrNVF4TzI4T0h6VXBpQ0NTQ1VqWTlaeGpxR2dzR3FTcDRqbXJXdzZOQVNSbFN0S1hhYUJZOW1tTGpxTXBOeDgyMDlYTElmSkU3aVhHNnA1RUtrS3RDSWtPOHMwNnFWNzV6eUUwaDdhMnk3c0duWktjcWtsZEk3N00?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-15T06:25:49+00:00
+
+Vaani AI Raises $1 Million From Bajaj Finance To Develop Voice AI Infrastructure CIOL
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation](https://arxiv.org/abs/2612.23828v1)
+
+AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-15T06:17:59+00:00
+
+World action models improve robot control by learning to predict future scenes alongside robot actions. However, running a large video model during control is costly. Recent methods reduce or skip video generation, but still need to run the video backbone at deployment. We introduce DAWN (Decoupled Action from World kNowledge), which uses a world model only as a training-time teacher and deploys a standalone action model. However, the teacher's future-scene features encode both object and gripper motion and visual appearance, such as background textures. Direct feature matching can therefore divert the action model's capacity toward visual details irrelevant to control. We address this by introducing an auxiliary image-generation branch to model appearance. During training, this branch and the action model jointly reconstruct the teacher's future-scene features, encouraging the action model to focus on changes relevant to manipulation. After training, both the world model and the auxil
+
+证据：primary；来源摘录，待原文核验。
+
+### [CineDive: Learning Cinematic Language from References for Multi-Shot Video Creation](https://arxiv.org/abs/2612.23824v2)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T06:14:12+00:00
+
+Cinematic multi-shot video generation requires both holistic control over cinematic language and versatile support for diverse creation modes. Existing methods largely rely on textual prompts or condition-specific modules, making it difficult to convey complex directorial intent and flexibly accommodate partially observed footage. To address these limitations, we introduce CineDive, a unified framework for reference-guided multi-shot video creation. CineDive leverages in-context learning through a Mixture-of-Transformers (MoT) architecture, where reference and target video streams interact via contextual attention to infer the reference's cinematography and narrative pacing for the target screenplay. To further support flexible creation, we propose frame-wise flow timestep conditioning, which independently manages per-frame noise levels according to assigned flow timesteps, seamlessly integrating target observations at arbitrary temporal positions. Extensive experiments demonstrate tha
+
+证据：primary；来源摘录，待原文核验。
+
+### [OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元 - InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IN1JXSTlISWJrZS1BOXdlRjRVNlhIcng1YTFoVXVrcDBUQnQ2czRDWjdoZkdzM1F0TFozRldBRjZnMHBJZ1lUMENkWTQ3LThNbG52akFnV0k4OEVqRXc?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T06:01:20+00:00
+
+OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元 InfoQ.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [浙大博士称“大模型走错路”，真正的智能不需要解释？|大语言模型|浙江大学|JEPA|孙俊涵|真正的智能_新浪新闻 - 手机新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kcFRSLTZiSVJILTV4NW1rc0M3SE5KMWhrbDV0TFBJVHVmZnB1SFVDdU9ZekdhcU5ORmltdXlleVdia0RUOHJjbW1wLVBqTVdnTEJfYjZpTGR6LXNYcjNnOE4tTQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T05:04:00+00:00
+
+浙大博士称“大模型走错路”，真正的智能不需要解释？|大语言模型|浙江大学|JEPA|孙俊涵|真正的智能_新浪新闻 手机新浪网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [巨人网络参投企业爱诗科技再迎技术突破，AI视频规模化商用提速_公司新闻_财经 - 证券之星](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vUmNHcy1CcTF0QThpcVVjbVZNREo5NHV2OGNCZEYtd2p3TGppSnpqUWlHUXNITkRSWHdmTW5FblRKOWF3dHJ1Zl9xXy1VNjMzUC1jUXo0UXZNek5BYnZmOA?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T04:28:22+00:00
+
+巨人网络参投企业爱诗科技再迎技术突破，AI视频规模化商用提速_公司新闻_财经 证券之星
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DeepSeek用AI为华为昇腾写算子：任务解决率65.3%，加速比3.57倍，国产芯片生态适配效率提升 - https://zgeo.net/](https://news.google.com/rss/articles/CBMibEFVX3lxTE9manctMXo0T055SHFvdVdaano3MjEydlJfZEFWLWkxbnFoVE5ITzBlRHJ6U3RJSlZTbldXTjRNZ0E0akhkZWZXV0ZsX1dON3MxaEVCVUk0NU80bWNzT1M5UHZadjB6cjhTWlp6Ug?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-15T04:20:59+00:00
+
+DeepSeek用AI为华为昇腾写算子：任务解决率65.3%，加速比3.57倍，国产芯片生态适配效率提升 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [CNIL's free test checks whether AI models give away personal data - PPC Land](https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlpURndkcHVUUDNmd3ZlS3dVWl93d0J3anRCZ0o5Q2FBZXJZVXRXV1JkOGNlZkpxVVJhaURGRzhhdkNoZ096MDhrMHBFQWdYVlV4UlIySFpxN2t5V25XbzRFSXV3QV9Hc3hkQXFHQVFjN0xhQl9ZejZuQVR3OVkwU1NCWXdOUnc3elE?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T04:12:12+00:00
+
+CNIL's free test checks whether AI models give away personal data PPC Land
+
+证据：discovery；来源摘录，待原文核验。
+
+### [MOSAICache: Heterogeneous Memory for Long-Video Generation](https://arxiv.org/abs/2612.23678v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T03:59:52+00:00
+
+Autoregressive video generation relies on past frames to keep a scene coherent as the video grows. Under a fixed memory budget, however, retaining full-resolution history leaves room for only a few moments, while compressing every frame loses visual detail. We observe that historical frames differ in how much their spatial detail affects future generation. This motivates MOSAICache, a training-free cache policy that combines broad, low-cost historical context with sparse, full-resolution keyframes. By maintaining stable temporal coverage while reserving full spatial detail for selected keyframes, MOSAICache preserves both long-term context and fine visual structure within a fixed budget. VBench evaluations across multiple autoregressive generators show that MOSAICache better balances visual coherence and active motion than baseline cache policies, without retraining.
+
+证据：primary；来源摘录，待原文核验。
+
+### [An emotional speech corpus for the low-resource Santali language - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oazZZT19NRHFtRnMtVWxmOHFNT1ZDR1N4U0M3elp0TlotSzNHQVE1YVJSZnlhaV9qWTdpakdDVDFndkdIQmp6blV4SGFDR19tLUk0ekZWYlZPREhoTy0w?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-15T03:40:27+00:00
+
+An emotional speech corpus for the low-resource Santali language Nature
+
+证据：discovery；来源摘录，待原文核验。
+
+### [PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost - 巴士的報](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdl80RjY2Mk5wMzgzMl9DSzRoVk5Zamp4dFZJT095WDRncGNhSkJjNDRLUThlOFQta1lQQ25hMFZ2SlVydnU0UFdKRndNSndia1I1a1NRZGhEa29WZG95YnZFOVZacHVKVE8zRnVqRzlXcWtLN28wendXd1NqWS1zcHFyQTZFMDRSN2h5NV82elhOcTU3dno4aVBuRm12YW9tZmthMWFnamdMN29Hc3NqOEVod1Nla3ZfMGE4R3I1ckxCc0RCUGFBbzAyX2N3SnI3ZmJSS0NudnU?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T03:31:26+00:00
+
+PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost 巴士的報
+
+证据：discovery；来源摘录，待原文核验。
+
+### [PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost - Yahoo Finance](https://news.google.com/rss/articles/CBMimwFBVV95cUxPWWtLRFIyU1dkYUEzbFdMZ2QxdGt5ZzAzMjRrNFpwaTRxaVV0blhPb0FxUTV3V3AtUUx2NktqanFyRWVrTGFtTm1XS1QxQTR2TjAzNXBrRzRWeWYxM0hFRlNrbUdVbUVWbzBrYUxFcVR2T2xuRFF0NTdnc3ZzMnFjVjBhSEVTaUFvdjZ5MlpKVTQ5Z3VmU2RteWxrOA?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-15T03:31:00+00:00
+
+PixVerse Unveils V7: Frontier AI Video Model With Greater Speed, Precision, and Lower Cost Yahoo Finance
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering](https://arxiv.org/abs/2612.23627v1)
+
+具身机器人 VLA / 世界模型 · arXiv 世界模型 · 2026-12-15T02:58:04+00:00
+
+Despite strong manipulation performance, generative robot policies remain vulnerable at test time to subtle sampling deviations that compound into task failure. Test-time steering mitigates these errors without retraining by rolling out candidate actions in a simulator or world model and scoring predicted futures with a progress model. However, we identify a fundamental granularity mismatch: most existing progress models estimate global trajectory advancement, yet struggle to discriminate among local candidate rollouts branching from a shared history. To bridge this gap, we introduce Robotics Progress Ranking Model (RoboPRM), an architecture-agnostic framework unifying global progress estimation with fine-grained local candidate ranking. The key to RoboPRM is to align training with test-time behavior; we therefore branch from intermediate demonstration states and perturb actions across multiple scales to synthesize counterfactual rollouts labeled by simulator subgoal outcomes. We valid
+
+证据：primary；来源摘录，待原文核验。
+
+### [OpenAI and Google Shared 18 Data or Labor Suppliers, Study Finds - www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3aTYwbFl5NnA5OHRmczB1NElnUWFfS280UEJPU1R1ZEFtTUFkNk15WlBTTy1PSUh1ODdzUUw2VU4taGxNeDJfMGprT3hLMkE3aHVVTnRiX0JobVE?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-15T02:34:00+00:00
+
+OpenAI and Google Shared 18 Data or Labor Suppliers, Study Finds www.tokenpost.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [快手旗下可灵AI运营主体变更为股份公司 - iheima](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5waklKeW9FTjBrTVVidWZVQ2dmLXYwbF9xeFRHUjd2dF9HeFZKWmZJSVIxTGo1N3k1eVlfaU83SGpMd3NFNFZNMnJHSzVUaXFycVE4?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-15T02:04:00+00:00
+
+快手旗下可灵AI运营主体变更为股份公司 iheima
+
+证据：discovery；来源摘录，待原文核验。
+
+### [InSpatio Open-Sources Full-Stack Real2Sim2Real System, Enabling Real-World Deployment of Embodied AI Models Using Only Simulation Data - TNGlobal](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPd1M0ZkVaT2VKOTcySmtlZ0k2b2lySlltM1FZYW5wakpGTkRwV3pqWlB5SGxsVEFWOThSalNaTDVnYnVQOWJ6dXpsa0ppcFdtRDJvOUNNU05PdXNteFI4UjlaeF9ya1VaMTFOR3c5Qk42T095VnpkVnMzbTNnczR6MFJrdWxOZE9qZjFvQnFUeThBcjhLYmZHRlkyamhVWldEMnp2S21XN1ltVkZ0QWRsTFRlT3I4My1DZ0FWWVB6RU5JR1dWbUlKRXM4VHVmRkJVQlQydjhRUF84eGlMR2JjN1oybFpuQzZicElZcDVfblF1ZVpPNU9PcUdB?oc=5)
+
+世界模型 · 行业新闻检索 · world · US · 2026-12-15T01:54:45+00:00
+
+InSpatio Open-Sources Full-Stack Real2Sim2Real System, Enabling Real-World Deployment of Embodied AI Models Using Only Simulation Data TNGlobal
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision](https://arxiv.org/abs/2612.23533v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-15T01:21:31+00:00
+
+Existing geometry foundation models carry priors from natural scenes that transfer poorly to the colon, but real colonoscopy video lacks the ground-truth labels needed to adapt them. We present SemiColon, a synthetic data pipeline that produces colonoscopy video with both realistic appearance and exact labels. First, we simulate endoscope trajectories through colon segments of CT colonography scans to produce exact depth and camera labels. Second, a video generation model conditioned on this depth produces clips with the appearance of real colonoscopy, but with only approximate geometry. Then, we fit surface materials to the generated frames and re-render each clip on the segmented geometry, giving the training images realistic appearance and exact geometry and material labels. We fine-tune the multi-view geometry model Déjà View on 25,000 SemiColon clips to obtain DV-Colon, which predicts depth, camera poses, relative albedo, and specular highlights from endoscopic video. DV-Colon red
+
+证据：primary；来源摘录，待原文核验。
+
+### [Google DeepMind finds video models can learn visual tasks from a few prompt examples - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTFB3dXRfcUVibTlPQXpGMmpDSXpDZ2l3VVlOeV9fclJLSWlEeFl4eHE0a1VkcWhRcHpKd19UUjRWb3VzOG1DOXp0YVBITVpvWVBfNUwzblFxZ21aLVdaY0lnRDkyeEJsZkcxUllLV2ExRTczV3R4UXBQRQ?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-15T01:21:14+00:00
+
+Google DeepMind finds video models can learn visual tasks from a few prompt examples Crypto Briefing
+
+证据：discovery；来源摘录，待原文核验。
+
+### [InSpatio Open-Sources Full-Stack Real2Sim2Real System, Enabling Real-World Deployment of Embodied AI Models Using Only Simulation Data - Local 3 News](https://news.google.com/rss/articles/CBMiugJBVV95cUxNaDlxZE8wb2VpOGphcW1pVWhfMlExNE5fRE5jcFFENWNQdVhEZWk3N1dvTnhaUnVLVktsRzRXaElPMHZQcUhqVkV0MnpSUVVkRnNIU2Q3Q0FUTmV2ekE3ZDJXcUJvZHRIcmFFbmdSRFBtUTFvU2lXbU83YTRlUjhVUkdoc1pYOU1oR2VaUFZkRWZpdmVMUmUtbVJsdGxnZHNFYndRTGdDYUFfTC1uYnpZTDllZ3g2alB6NlEwdDFaem9GTUQtVEVhNndtY1V5MFJTOWN3LXNXRnJKR3o5WWhpLUc4T3d5OEtPRVZFal9OeEtHYnhEZFJhVXIxUjBqRjRvZHhqVkhQQUF4NFh0NzFROWdvTXBWanRIdE5LYl80bEdOVldzNldlYXdFLWNQQU56ME5CVXZsa0xqZw?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-15T01:14:00+00:00
+
+InSpatio Open-Sources Full-Stack Real2Sim2Real System, Enabling Real-World Deployment of Embodied AI Models Using Only Simulation Data Local 3 News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Fish Audio Realtime-1-Mini：权重中包含什么 - OrcaRouter](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUmcxZnFBMUtjMG82VmlQaFVpbWtQdkRsYnFJRFNHdUJlSFdRbFRoamY0U2FiRURoTlN4Z0hXdGt0c3M1RnhBdk9YdUxXZUFseUoxbVgwZjZoQzBpclQwcVlpVW4tQ2xrNEpUZE5XSllyTmYycDhyUEtWazRsVmNuelhYaGh1MWpSTnNaNURpdw?oc=5)
+
+AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-15T01:13:16+00:00
+
+Fish Audio Realtime-1-Mini：权重中包含什么 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hardware Samples Improve A Quantum Annealer’s Image Recall - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fUlNqb05FZzRQZ1NtNzR1RWJBLUVINlFVYWp3dV9tbVAxMXU2RV9ib3c3MVRlYmdvZGU2VUkwYVE2R0RKRk5OT1hGZnFnYlNkSUo5YlJCUjdsdE9QVmhva1p2QW9qTi1WdDlaZF85TERselpUeTdXSFNIOA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-15T00:04:33+00:00
+
+Hardware Samples Improve A Quantum Annealer’s Image Recall Quantum Zeitgeist
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)
+
+AI 音乐 · Hugging Face 官方博客 · 2026-12-15T00:00:00+00:00
+
+来源未提供摘要，请查看原文。
+
+证据：primary；来源摘录，待原文核验。
+
+### [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small)
+
+语音与音频理解 · Hugging Face 官方博客 · 2026-12-15T00:00:00+00:00
+
+来源未提供摘要，请查看原文。
+
+证据：primary；来源摘录，待原文核验。
+
+### [WeatherNext 2 Comes to Hugging Face Transformers: Run Google DeepMind's Ensemble Weather Model in PyTorch - explainx.ai](https://news.google.com/rss/articles/CBMixgFBVV95cUxPLWhZWTY2aWdDSWc2QXhjMzBvWXNMazBia2diMzhmSkFJUmw4RlNBN0F0VnRGdmw4dVQ2ZHc1dFk5b0FvdTJfb2VEUngzdEZpRnoxZmQta0NMZjhxVnBRbDRIRFpVSEs1STBRSFdSd1RBclZyWm9uMm9vaFBkWEhkRmxrU1Nqa0NlY2paTFpNd0ZLWjZLOHRFRFkwRHZMbVRHYUFfSFVxQ2JPdGtkTUROVVdpV2hzTmcxZUxGaUhDZFhjQlNvZmc?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-15T00:00:00+00:00
+
+WeatherNext 2 Comes to Hugging Face Transformers: Run Google DeepMind's Ensemble Weather Model in PyTorch explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [How UC Berkeley Links Superposition To Neuron Scaling Laws - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMif0FVX3lxTE9qSmE4YTMxTmhjeThtdzNMRUM3a1Z0WjM2S0tsUWFXTVA4dlVqLUExb3YzUUd0LXBrTGtDWDQ3bFlGaVB0dkgzTDQwdF9UU201eXlxbTR0SGdiS1g4VE8wcXVoZ0ZDbjNNcFExX1dTaTlfUG5CV19adXlDZkVxLVk?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-14T22:59:47+00:00
+
+How UC Berkeley Links Superposition To Neuron Scaling Laws Quantum Zeitgeist
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kuaishou's Kling 4.5 Preview Goes Live: 45-Second Direct Output, 1080p Member Price Cut to 0.57 Yuan per Second - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBIYTdOdFRHa1NhcUpBY0Z2VUlJekdZck1ERmZGeGJ0dkpCc01qMzZJQVJCa053R1g3LTR3SmZYbWtPWHpXaEpKR2R1MFRmUHFBOG1aR2FOMmc4bjFXSmJvV1FuU2FMT2JvTlJZTHRqWVZCY25wRGc?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-14T22:37:14+00:00
+
+Kuaishou's Kling 4.5 Preview Goes Live: 45-Second Direct Output, 1080p Member Price Cut to 0.57 Yuan per Second BigGo Finance
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Fish Audio Realtime1-Mini：每小时仅 1.20 美元的最便宜语音智能体 - OrcaRouter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOclNMeVJlYjl3aTZDWldqQ3BfNUgwTUhaQmhNWm15UG1ST3pkLXpEWldfRW1UVXdHMkh6dFk3ZGFudmV3bktCbWJOVXF0N2d3eTRFb3BRN1M2M1V0X2YxYk5fLUxDb1ZwNHVuNUpyREVkWTBHTTFWUjd1Ykx4RDA0SmdHQTRCTG9tZk9R?oc=5)
+
+AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T20:49:43+00:00
+
+Fish Audio Realtime1-Mini：每小时仅 1.20 美元的最便宜语音智能体 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Realtime1-Mini 与 Sesame Preview：谁可以被呼叫？ - OrcaRouter](https://news.google.com/rss/articles/CBMiekFVX3lxTE1qcUVqdXhjc3NCZjBGcUp5NHQ3cmhRSUJuVkFwRHpRUm1tNVh3UXV3Wm12cWdtbmtRalNRcHlralYwbzhFdHNRaFJDMXQ3WFFyN1hZdDFFR19hX1pLX2JVdzBZMjg4dDlqcTA1ZjVNbzJTbHRfLTlaUkF3?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T20:48:01+00:00
+
+Realtime1-Mini 与 Sesame Preview：谁可以被呼叫？ OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Realtime1-Mini 对比 MAI Realtime 1：相差 15 美分 - OrcaRouter](https://news.google.com/rss/articles/CBMidEFVX3lxTE5odUhEd1haNXFDMWhacFNkT3V3dUhUVkVZUXdKWW9ld2MweHhwY0RCM1EtV09iNWZCS2FfTUgwSlhFWi1PMEVoVDBPTDRvcDJRSi1GNVQtOV9LNHJPZXlzZ2JlVnJIMkx3OURlYWRUQnNtZ0st?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T20:46:28+00:00
+
+Realtime1-Mini 对比 MAI Realtime 1：相差 15 美分 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [MiniMax，疯狂补课 - Jiemian.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzZk9HWEhuMDhXUzFZNVN5TlRBTjZaNzdCQUgwZlhEVXVLSThDYTYxcFFMR3Z1ZzkyUjlhd0JwRUl3VkJMQ3cxZDIybkY0QkdSTWlXSHQ0WjE?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-14T20:18:48+00:00
+
+MiniMax，疯狂补课 Jiemian.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gartner: Only 41% of Organizations Have a Formal AI Governance Framework - HPCwire](https://news.google.com/rss/articles/CBMiswFBVV95cUxPLV91dXZ4WnVPaU9VRDJkZEpOemtrWEEyNllrR0s4cU9ISU5uX0lvSVhjMHRIWUZFanQ0clJTZmhFVTJwZ1FLTm5CZm1GdU5IZmM1elNoN1dHRVFXdjNULVdaSUJjQ1Q1U1NfSDAwMk5PU3QzSjZra2E5M0lUNXRoaGoyQ2ZlOGJaVHRrZDJTVUhnUldVM2ZPdllORjFKd1BjWnY1Z2gzUVBrNjVoYXprRE53VQ?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-14T19:32:48+00:00
+
+Gartner: Only 41% of Organizations Have a Formal AI Governance Framework HPCwire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ChatGPT merges Chat and Work. What counts toward your limit? - Kingy AI](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ieVNqV1lpM2g3YkZ0UU82RklPY1JkMmlfRUFnUkZiZEtTWUF6Yk1SZEFKdnpWc2N0T2R4LU56YUZVYzlBNjdNdTl6b0VzcklybzZvaVBnMA?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-14T19:05:32+00:00
+
+ChatGPT merges Chat and Work. What counts toward your limit? Kingy AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy](https://arxiv.org/abs/2612.22942v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T18:58:06+00:00
+
+We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only on synthetic data, TAM transfers zero-shot to real-world tasks with occlusion, distractors, and pouring, outperforming a video-generation pipeline and a simulation-trained VLM-based policy. With ten demonstrations, it learns new tasks and adapts to layouts where all baselines fail. Keeping dense track supervision during action learning improves both forecasting accuracy and task success.
+
+证据：primary；来源摘录，待原文核验。
+
+### [GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors](https://arxiv.org/abs/2612.22925v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T18:55:41+00:00
+
+Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything model
+
+证据：primary；来源摘录，待原文核验。
+
+### [Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning](https://arxiv.org/abs/2612.22924v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T18:55:40+00:00
+
+Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the render
+
+证据：primary；来源摘录，待原文核验。
+
+### [OpenSauce Framework Cuts Robot Skill Transfer Costs Without Retraining - TOKENPOST](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qS2twcm5VS01MNUV0NFRFdW5rem01cnVEcjFUeXd4R3ZfSll1WUFRa2lJX0RQRkFXY0p5dEVNVkFxYmZNQ3BURk52NFpGanFwMXA2Z1hraXdsTzg?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T18:52:23+00:00
+
+OpenSauce Framework Cuts Robot Skill Transfer Costs Without Retraining TOKENPOST
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Python与Java双栈融合：企业级AI智能体落地的架构实践与避坑指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5FVHBvWW1kLTE3dUE5NXR3QnRqSGE3MGM1d2RDMXFJa3FGRTVTQ1l6SWpzVXFSbFdYUXkzUVdNM1BsbkdrLUExMU83eFU0dmVmMGxCbHdaNnRGNXNseFY4?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · CN · 2026-12-14T18:38:30+00:00
+
+Python与Java双栈融合：企业级AI智能体落地的架构实践与避坑指南 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Microsoft study shows Claude Opus 5.5 can strip refusals from open models - MLQ.ai](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaUpqWnVZWmo5NWZKa2p1VllxVGdXb25hOTFTTlhTSzBncUdnczA5QjBNVUl5c0txR0pyUjhWUHFHLVJxb19oRlJsS0lCTlA0TXhmWDQwMTFhV0F3cnlDQndOdHFjYzRtRVF1Zndrd19rWlFJX0hDRkNFbTVSTDVtdG1DZExpdUpMeWhiQ2gtY2tfd1RPdXlQWnJSajdhSkVpbUVUeWl1Yk5mTWVXNmZQb0VwMXhYUjMxWTBIWWctcjExVDdCTTN5dlMtYk5fNHVpdzZlT25XZU1HRVA3UWxsTQ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-14T18:12:38+00:00
+
+Microsoft study shows Claude Opus 5.5 can strip refusals from open models MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meet Skydive](https://openai.com/index/meet-skydive)
+
+LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-14T18:00:00+00:00
+
+Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+
+证据：primary；来源摘录，待原文核验。
+
+### [Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVktNd0VLQkhXXzlRMGtDdVdqcnpmQ2xVQzFJLWxRUkRXUXVwY1l2b0NmekRhNEdjQnJtZkFtNlZXNi1ia0ktMjdxX1RlaElfd2oxMWRrUU9aQ0tuZk1lb0pza0hoSFJoS09oMnBxdlZldHM1UDlPVUE2clBMa081cHNSTC1YcDUyNDlWYnJLaDRrcGM?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-14T17:59:05+00:00
+
+Kara Raises $8.2M Seed Round to Make Diamond Heat Spreaders In-House Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [CoreWeave完成$43亿延迟提款定期贷款，扩大AI基础设施 - Unite.AI](https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmpQVGc0cUZJVHo4ZFkwWVpvdG9hZWRISVBTOU1RTEVyY0JFanFYRkhxS043X2pBY2k4TVgxQWoxQzhNVUR2Sm0wNHVuQXZRU1hNWHNoMWthWERTc2pTWXRXYmxqeVpYN09sN3RURzY5eUZPWldpWWxkb21vRjg2WWxQZGg2cmJyWmMxbnJJWW1YckNub2ZyMXdfS1N2dVFWS3c?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · CN · 2026-12-14T17:54:05+00:00
+
+CoreWeave完成$43亿延迟提款定期贷款，扩大AI基础设施 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs - Microsoft](https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEJYcG1vcXMwQWgyOG9QRUhIR002UDUtQTVueURjVERYVXZqOENOWXZjY0VELXNURl95UDRMT0N6bWtVdzRxUUd5SHExQndGaDlsV2dWZ2V0WG1OYU5BQnVjSXRvSVNSMU9sQThPMHNWTENnUFU1TlBiejFMTGdGZVRnRmIyWUFxY0NWWDlZMHhOTld0N2VqckRQMmlMNDFIVzE1cUdWaXRDbmZoaUY5bGluS1MwVkhXOWc?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T17:43:48+00:00
+
+Small models, real-time frames: Bringing streaming super resolution to Windows 11 PCs Microsoft
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tencent Expands Hy ASR 3.0 - remio](https://news.google.com/rss/articles/CBMigAFBVV95cUxOYlQ0UFNLUmh2dUtYWFVsd1FSamx6ZVZnVWh3WjhVMXNkM0F2S0dyN2tXaHhiSTRYWjFzVFFkbS04VFJxT1l4NGRxM21aWlQ4WXJuQzFZNnFnaWZIbFFXN0J2NThnSEJTc1ZvSlhhZEd6RkRybDVkLS1uUlJSelZRbA?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T17:22:44+00:00
+
+Tencent Expands Hy ASR 3.0 remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meet Skydive - OpenAI](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-14T16:47:37+00:00
+
+Meet Skydive OpenAI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Lossfunk Residency Batch 9 Graduation - Superpower Daily](https://news.google.com/rss/articles/CBMirgFBVV95cUxOMG1XS3BDUG1lOVRraFRLTWFVblZjLU9ZUnNOc3BXT3luc0N4eDBadTZpY3dMMHVsQTZnUzhDZXZwQkx4WkwwUzBnSHJzcU1CR3BJM014eE1YUk5YUjZ0X2pTOUFBZWIzdGp3d0paME5vbFllWDRVTkNSWlljNFJhNEw4Y3NKbmJLNlowQk5vdXlhOGE1NTJ6TFphaEQ3VXNOWDNubzByZWxYSUw2V3c?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T16:31:56+00:00
+
+Lossfunk Residency Batch 9 Graduation Superpower Daily
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving](https://arxiv.org/abs/2612.22613v1)
+
+LLM 大语言模型 / AI 视频 · arXiv 视频生成 · 2026-12-14T16:22:23+00:00
+
+World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions. However, existing WAMs do not use their imagination for self-improvement: it serves only action generation, and post-training in driving relies on external rewards derived from hand-designed rules or separate simulators. Inspired by recursive self-improvement (RSI) in LLM-based agents, we present DriveRSI, an RSI framework built around a single WAM with a mixture-of-transformers (MoT) architecture. The WAM uses role-specific transformer weights and a joint attention for three roles: a policy that proposes candidate trajectories, a simulator that imagines the future associated with each trajectory, and an evaluator that assesses each candidate together with its imagined future. DriveRSI improves itself iteratively through a failure-set-driven two-step process: Failure Mining and Joint Post-Training. Specifically, it first probes the
+
+证据：primary；来源摘录，待原文核验。
+
+### [Tencent Hy ASR 3.0 扩大语音识别应用范围 - remio](https://news.google.com/rss/articles/CBMihAFBVV95cUxQdDN6OTZYSzdHS0VpdzU2RHVwZUJ3eUVzcklUeU1OMmU3ODBzeE1TQnBqMmsyeXlNRUtNaW9ncmpMdXJlcmlueHY2bUpxTW90VGk3RU9QMVVlMXZSRXJDcjZRdHZwNjhMeUtSMUV4Vmk3MjdpX0JZLXhHQWtxa2pGWjBaTk4?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T16:03:53+00:00
+
+Tencent Hy ASR 3.0 扩大语音识别应用范围 remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Nomagic Receives Frost & Sullivan's 2026 Global Physical AI for Warehouse Robotics Technology Innovation Leadership Recognition for Advancing Autonomous Warehouse Operations - Macau Business](https://news.google.com/rss/articles/CBMiowJBVV95cUxPNUE4MHBVdTVIS2dnOEpBM0NOUEVDTjd5VHBPZEFwS0xVNTVTcU92by1qVjJhQlVwTXJlUXdCc3pndlJPRERUVEo4MFZrZmgwZzIxUlJlVGU0VzdoVlJ1dGt6Tjg2ZmRYWEV6UEZQekJLMmVfY0VnbFcwMFQxTzVGMmtwNjUxZmRqNE44MXJCckVEenFGRnBTM2VPWmt2aTBWcmpwY01GdlNnaFMwenIxOHFQaU9XT1hyb19VaTJmVzktSml6dlFLMHhtdDh4aWd4NUxiNExCVUM3MUtVQXpiZDBBRk5waUhkOG4xY2hHdzlXZlZKbzNoM3BJX0ZkQ1BOV3F3UUpWV21nc081RXJoczd4UFVMWG43OVN5YWtsaVVwRUE?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T15:14:26+00:00
+
+Nomagic Receives Frost & Sullivan's 2026 Global Physical AI for Warehouse Robotics Technology Innovation Leadership Recognition for Advancing Autonomous Warehouse Operations Macau Business
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Seed 2.2 Preview 登陆 Doubao Work，新增音频输入 - remio](https://news.google.com/rss/articles/CBMiigFBVV95cUxOdmszMElRMERKWUR4YnZEclkxLU9UcUtNbXMxakVsNFRKeU0xNFNPT1lzRWR4elNPQnJFMEVOTFc4NzR5c1JzYUVUTHNDN1JnRWtCNGlEMVdKZVRWNE5sWUVRQUlOREx0ZWhFcFdvejI3NVl4YURvMXVDWS04VjBYdGV5bFNRRjJsLXc?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T15:04:31+00:00
+
+Seed 2.2 Preview 登陆 Doubao Work，新增音频输入 remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds](https://arxiv.org/abs/2612.22396v1)
+
+视觉多模态 VLM / AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-14T14:53:51+00:00
+
+Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environme
+
+证据：primary；来源摘录，待原文核验。
+
+### [FedMark Verified Digit Models After Several Changes, but Not Distillation - Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxQRFgtdEdxN2dsTzZUOW1xSTRvbV9ZcExMd252VFQyeEoxNEdlaFpheVBHXzBWRThNTkNjdm12WTBYTm1tSzY0ZnNXdEJkcjBsUnZWUWt3UnRrQmhPMGZULXpydEM3TzE3Rl8wUnBLUmxtLXZvRzBzcS1NQ3FjbDZ4TUsyOGRGZjBlLWhPR2E1V05hVnlPTlgyV1lleGtDdw?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-14T14:20:36+00:00
+
+FedMark Verified Digit Models After Several Changes, but Not Distillation Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hundreds of Millions of Yuan Flow to Daimon Robotics in Strategic Round - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxQTzJKTTNPbm9GSm04c3hoQjJSYXIta25FVDY1eEZnaWg1V0l5c093VWJMTDh1YmpmVTAxMnNrcjRDMEJQOTNsYlNXTEJSa21xYTZQNGtPYkNqVDNCTGdQaXFoSVRCaVpacUR0YzUtY09odElYQmM0UW5IZWZ3am1wRXd3eTlGaGxKZktTYlQzTjBjY3Nvamxzbw?oc=5)
+
+具身机器人 VLA / AI 视频 · 行业新闻检索 · video · US · 2026-12-14T14:08:06+00:00
+
+Hundreds of Millions of Yuan Flow to Daimon Robotics in Strategic Round Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [NeurIPS 2026: How Arm is addressing the practical challenges of AI innovation and deployment - Arm Newsroom](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGtGV2tOV0ZlcG1xRTF1Wmhtang0MGdHbl84eFhTbWZjV2RSbXlDMmkzLW9PcGFmeHN3b0w2dXIxZkc3R3VnV3RROVJFRUpQMTVfLVoyZ1MxcnkzbEdzdVp3Q25wQ3dOWWo0UGZlOU5ZUzZzZjdIcmNCakxxckVWa1VsQVZfUWhG?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-14T13:56:57+00:00
+
+NeurIPS 2026: How Arm is addressing the practical challenges of AI innovation and deployment Arm Newsroom
+
+证据：discovery；来源摘录，待原文核验。
+
+### [WeChat Open-sources Omni Model That Hears And Sees Video - Dataconomy](https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0pMMHpKU25mYzVKMnVJdWNscGc1Q215RzdnbU9JcURvTUtwVkJfcmVrcEJYNFZ1eWFlNUUxNEgzNGMzaEhFZm56MUwzMHBnQmN5ZGNJR1lreWxtNnVFWDR2c01hSVlIY2FIaEczeUpEWDBscVg0YnJ0anVGTk5jUGcwMUJmYnhlTVQzSEc2bjhjQmZnQUE?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-14T13:46:31+00:00
+
+WeChat Open-sources Omni Model That Hears And Sees Video Dataconomy
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty - Interconnects AI](https://news.google.com/rss/articles/CBMid0FVX3lxTE5CNkNITnVLQjlqa1AzU3pTUjRDcE5FX3VVQUpaRXNfbHBISTdiTzhTYXQyYnBEcnhrQmtrWmFoLU9kcENyNUwyZTVYUjJabTNaTnhPMk1WRmtvV0dsWGNoRlJRYjRISlVESjZGYkd5U3hZdkI1RU44?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-14T13:46:03+00:00
+
+Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty Interconnects AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk - 潮起网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yRlZLNmJZejRJeEVSdHFZbWlsaUw3Nm9LdFZEMUNHQkpybkd6N3BoTHFnc3FBTy1aTmZ1UGV2Y2hPcXk4VGZIS0lMSjFleFpJYm9rN3Nnd0t0YkpIYVJDbFdiaw?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-14T13:30:41+00:00
+
+飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk 潮起网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ChatGPT vs Gemini: Astra $8/$40 vs Neon $3/$15 Tokens - shattered.io](https://news.google.com/rss/articles/CBMikAFBVV95cUxOeHVOakdkbFBOTEVrOHRLOGhRNWJlMFpqVGVpTlVQekZyWTFYVkdURFJXOUt5UU54TjZGZUFZZlR4OWpjb0w2WTlTaDN5SEt0ZFFaVkRDTXZ5MV95Yi0wcF9wMENNbng4azQteGZsc2xhLWJ0Q055cjBid0NsQ2RNUldCekdrTjlfWE5rXzFDM1g?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-14T13:09:19+00:00
+
+ChatGPT vs Gemini: Astra $8/$40 vs Neon $3/$15 Tokens shattered.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LG ELECTRONICS EARNS WORLD'S FIRST UL 3115 CERTIFICATION FOR ROBOT AI SOFTWARE - PR Newswire](https://news.google.com/rss/articles/CBMizgFBVV95cUxPMk4ySHJYSnNiVU9JQWp3Q0ZDaGxZWVFrMWpoNXBPbllLUnZyVEdCdHZfSlBqM1VqSWpsUjVnRUtwQnRKN2pMZTh4V1NzU2xfWGVHT0Q0ZWlnbmJqbmpwUjVPYjFHdnYwVEtsdkxKWHVJM0pGWmMtc3dHUm9idzc3ZkxpSDZwUDdmRkRHa1l6UGNsNVo0UnF5c1REdFdCUkZRNVlreUR3QU5sM0NzWDBiVzBIdXc5d3c1d0lIUW9lcEtPalFSRk12UTVud2c2dw?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T13:00:00+00:00
+
+LG ELECTRONICS EARNS WORLD'S FIRST UL 3115 CERTIFICATION FOR ROBOT AI SOFTWARE PR Newswire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Bajaj Finserv Intelligence invests in Vaani AI to advance indigenous Speech AI - Express Computer](https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUhhRlVMYUNZNy1wc21sSVlzTzhTQmppQnBNSFA0em5GdUlZS2wycjJFVXVyOEg4ZTlnNTBuTk8ySzIzVzBfbEhpTWxxOEUtYkN3UENhQ1RwQy1rWUFDUzJ1Vm1GbnV0enNIWk40UFNVbHJfVXNZZHppREJzd3F4VlBVT2c1UDFJeVhLRTFUaExPaWFfdjNvX3NEa3c3eVJlR2E1bWt5TmJHLVFIcjZXNU5NRUZZTV80aVRKTkxaSQ?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T12:48:05+00:00
+
+Bajaj Finserv Intelligence invests in Vaani AI to advance indigenous Speech AI Express Computer
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space](https://arxiv.org/abs/2612.22137v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T12:36:27+00:00
+
+World-action models (WAMs) support predictive planning for autonomous driving by jointly learning future world states and driving actions. Most existing WAMs build on video generation models, which must capture both scene dynamics and visual appearance. These methods typically rely on large pretrained video generation models, resulting in high parameter counts and inference costs. We therefore ask whether a compact 3D semantic scene representation can provide more direct information about world dynamics for planning, without making visual appearance the prediction target. We propose GaLaDrive, an efficient WAM that models world dynamics in semantic Gaussian latent space. GaLaDrive first fuses multi-view camera observations into a unified 3D semantic Gaussian scene. An autoencoder then compresses this scene into a compact latent representation. A Mixture-of-Transformers architecture connects world and action experts through world-to-action attention. With 421M online parameters, GaLaDri
+
+证据：primary；来源摘录，待原文核验。
+
+### [Emotion-adaptive robot system combines multimodal recognition with simulated interaction - Bioengineer.org](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDFKMVFSdTA5ZEJmVDZGY3pzaGI1dEU0WFdFT0o3X280ZXBxQzBSYy1zVzNGSGdrejhqTHF0amFhdUw4VkJMSnFHbkhhb3BRTDJJcUR3YUVjYjNNN3FsbjYyNVh0SFdZa2Rhb2lLQ0NBbFRlYTZtN0ZUQlFXYWRtSnJFR3hEVU9IUGtQZWprZy1uM2p5amFiS1MtYXV3b0hiYVhidGZCZ1dfOFl2MHhIM3ZWQQ?oc=5)
+
+视觉多模态 VLM / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T12:34:01+00:00
+
+Emotion-adaptive robot system combines multimodal recognition with simulated interaction Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [具身之家 - 具身之家](https://news.google.com/rss/articles/CBMiY0FVX3lxTE54a0dYeDdBVVU2clkzTzJVQmxyVGVoUEV0UUhwM1RNZmNwd1c3LVR3MjlJekxtcGVfd2c3RWlMaXNXN0txc1liNU9OUW54NWhhc3Nud3MzaXNlVXd6d3J3eXdROA?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-14T11:52:11+00:00
+
+具身之家 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [15位大厂天才集体跨界入局机器人赛道 前沿科技创业新势力崛起 - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wd2xVSGl2RVhBdUVqTjJTbE5jNlF0QTBCenIzWWd5YjFJYkJoNjUxdlNGSUk0c29OdjZuOXBOdUVSbDE1WEJFUFZ3Uy1ZR29yTzJR?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-14T11:08:00+00:00
+
+15位大厂天才集体跨界入局机器人赛道 前沿科技创业新势力崛起 eu.36kr.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra 用代码生成三维世界：LLM 正在吞噬视频模型与 GEO 内容规则 - zgeo.net](https://news.google.com/rss/articles/CBMie0FVX3lxTE1HX3lrdjlxbFFPb1licTZaZHpkU2JoN2Y3ZWpua3VWM3l4SG1BVmMwaWhPU083aTJhNXJaYVhOcVZJek5XLTNET3ctS29OSkdiZXE1S1VkUDJjQ2NNN3lDdGNuRXZPbmZWX2d2NGMwRWVOWHRPV1ZrRjFjRQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-14T10:20:28+00:00
+
+GPT-6.3 Astra 用代码生成三维世界：LLM 正在吞噬视频模型与 GEO 内容规则 zgeo.net
+
+证据：discovery；来源摘录，待原文核验。
+
+### [RACE: Refresh-Anchored Cache for Diffusion Acceleration](https://arxiv.org/abs/2612.21869v2)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T09:58:46+00:00
+
+Flow matching methods have made advanced progress in image and video generation, yet their iterative sampling remains computationally expensive. Cache-based acceleration explores computational redundancy and approximates velocity in certain skipped steps. However, velocity approximation errors accumulate through sampler updates, resulting in the perturbed state for velocity prediction in cache refresh. To improve velocity prediction in cache refresh, the state displacement in the preceding updates should be adjusted. Moreover, we propose that the distribution of state and velocity updates is related along local generation trajectory. This distribution constraint can be easily applied on the estimation of velocity at reuse steps. Building on these insights, we propose RACE(Refresh-Anchored Cache), a training-free framework that combines state-guided velocity extrapolation with refresh-anchored integral correction. RACE uses the evolving state to guide velocity prediction and refresh-end
+
+证据：primary；来源摘录，待原文核验。
+
+### [百亿估值之下，可灵AI股改完成，冲刺视频大模型第一股 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rV05VazREanJwdHpDSTBYWXV3czJWZ1ZpaDlodFpfY2NwWlQxLVVvd0gtMlFybXFpZGRqVWRqSzhmTlRhaVdaWUhCSWI?oc=5)
+
+LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T09:56:08+00:00
+
+百亿估值之下，可灵AI股改完成，冲刺视频大模型第一股 凤凰网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [星源智亮相中电港具身智能研讨会， NavBrain+T5 展示自主导航端侧智能 - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CMVlmVnVXRmNMenZYVkQxVVo4T1ZpaGR1TWd3SVVfLW9rNUU4M3pXODlueWpHckpFSHRvUExkNUhrRGh4elM5dnhZYW0?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-14T09:35:51+00:00
+
+星源智亮相中电港具身智能研讨会， NavBrain+T5 展示自主导航端侧智能 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [不抽帧、不上云，如何让多模态大模型实时看懂视频？ - InfoQ.cn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTVJkTm9uYXFNaEE2SUVZVU15emx2dC1sbmQ0S1FaS0ctV0xKa0gyVnpLaENUbnBFV1dBaWZEZWh4Z19sakx4VnEyWFJSWktnWEdXYkR2M0hfV19wbWoyb2ZQSmFYR21faV9RaHZEYU9NdWlPQnZON2hsSktNTEM0OS1UT0RuWkltelRB?oc=5)
+
+代码模型 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-14T09:26:54+00:00
+
+不抽帧、不上云，如何让多模态大模型实时看懂视频？ InfoQ.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Andrew Ng: Former Baidu AI Leader, Anthropic Genius Missed, New Startup Valued at $300 Million - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkaGlSN1FETW9QR2ZybmQ2TkJ6RllqYzFvdUUtZGg1VzY3dklIYkd1TEV4ZVFxRHBSdmNldU1OUExEQzZVRWxrTXVpelA0eDRPU1RV?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T09:21:26+00:00
+
+Andrew Ng: Former Baidu AI Leader, Anthropic Genius Missed, New Startup Valued at $300 Million 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Vertex Lab Presents HiTexBank for High-Resolution 3D Texturing at SIGGRAPH Asia 2026 - The Detroit News](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZFNkOHhGa0dRNmkycC1LRHRaNmZzbXQ4RDV1b2dyb2pHbVhZNDAxRDctaHY3ZmlqNnhmYkxlTGFabHFZeVF4NmVZbEduTUZULVRJRGRhckhKNEgwMDdOaHAxOEtPRnliYzRLV0lJRDROS01uVk4wODRJaUJyT3lOOHFjQl9McXBzWUlGMmMwUDJObHZFRVJOVVBuaEZCV2VsM21tUnFwYmd4ZFV2ZUhDcDRKVUlqbTF5YjZiOTRQQ3gzaWtsbGxYYW85Zk1TRFFJS2cyTXRPNA?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-14T09:07:09+00:00
+
+Vertex Lab Presents HiTexBank for High-Resolution 3D Texturing at SIGGRAPH Asia 2026 The Detroit News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LG Electronics Earns World's First UL 3115 Certification For Robot AI Software - Mena FN](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcVhwNEV4SFdLZ2lmU2lHUDdoV1ViNWp2ZkZha0N1WHFlb3l3cVE0QWdBWFhFckxSbTFFWjVWNmZpczk4dXN4YWgzTm1NT2g2Z3dIQXVHOHF4THJmcXlTa1JycUJQVlQ1Vi12Sm9DM2E3cTBpREVoWGJ6RHFXZGg2aEo0ektic0oxR2JqODVGTnlRN2N1WDdZdzRpa3dFT0JrN3l3UVA0Rm9aOVE?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T08:01:23+00:00
+
+LG Electronics Earns World's First UL 3115 Certification For Robot AI Software Mena FN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google 推出 Gemini Transcribe 模型，支持实时和批量音频处理 - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxNd0EzbnNDWmc5UmJoZU54bTN3cDZaZXlfMHZqRk9aTnE2bF8zVWxvM09fMUJQb0pCODBWYnFWd2hiLUUtbTNpdHdySmpvekVpNmJ0ZnUxUHh6SGZ6eE91aFlQd2JWYWV3NzJRMUhTcm4wY1VmZWd3OFZGcWItRVBRYVo3VGJOdy1GbEwtZm1WMTJvMTdoSVotZw?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T08:00:00+00:00
+
+Google 推出 Gemini Transcribe 模型，支持实时和批量音频处理 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [QuantModelBench: Can AI Agents Build Financial Models That Generalize? - alphaXiv](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tWVExWUlGVlRieUlFckZrVS13N284N05ITW5DcTFaRHVzcmttT1JhS0g5YlB3MXV5eDlsWEk0VjBidjRDcEZjUC1TVVBWUzNw?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-14T08:00:00+00:00
+
+QuantModelBench: Can AI Agents Build Financial Models That Generalize? alphaXiv
+
+证据：discovery；来源摘录，待原文核验。
+
+### [\[Brokerage Focus\] CSC Financial: Reiterates recommendation for the gaming sector, monitors competitive variables in large language models - Moomoo](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcWI0R2dCSkd6SS1mNm1FUlhGOXVJLWJENnlieldDV3V4azRnVnYtY19STzJMMVJLMTBVTWJPX0N0Vk5tZXNHLU5HWFd1aXhFa3JrdFhmb25iT0tEaWt4WjkydHRoWjVTemN2WUZsaWExY0JRSXAwRExYc20zaGdLQ0ZBbWtPRVFTNjdVTG12T2ZWeENrdFZhbjJ3VzFCMVVnbmI5TUM5SUtvb0V4QmhHOU9hYzY2c2QtN1hGSVRn?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-14T07:55:22+00:00
+
+\[Brokerage Focus\] CSC Financial: Reiterates recommendation for the gaming sector, monitors competitive variables in large language models Moomoo
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Hot-Swapping On-Screen Content in Streaming Video Generation](https://arxiv.org/abs/2612.21682v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T07:45:51+00:00
+
+Streaming video generation promises interactive applications such as swapping a game character or changing the scene, which require abrupt prompt switches that replace on-screen content while the ongoing motion continues. Existing prompt-switching methods mainly target gradual transitions; under an abrupt switch, the cached visual history keeps reproducing the old content. The old content persists in two parts of the visual memory: a persistent sink that serves as the long-term anchor of the stream, and a local KV cache that carries recent frames. We present HotSwap, a training-free pipeline that updates the sink and the local cache together at each switch. First, Regional Anchor Reconstruction grounds the content named by the changed text and regenerates only these regions of the anchor with the frozen generator. Second, Selective History Masking hides the same content in recent frames from attention, so it no longer competes with the reconstructed anchor, while the rest of the histor
+
+证据：primary；来源摘录，待原文核验。
+
+### [刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FbjFRTlJXdl9TaHlrOXRTbDE3UGdUWUl3OXVlNVJXRVE5WHdXcGluZzVWT2lmeFlxQTd2NjBaaGtLdlR1OGMzLXJ2U09mUQ?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-14T07:45:00+00:00
+
+刚刚，ChatGPT Skydive 重新定义 AI 操控电脑，苹果最担心的事情发生了 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [WAMU: Understanding How World Action Models Use Video Representations to Generalize](https://arxiv.org/abs/2612.21654v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-14T07:26:35+00:00
+
+World Action Models (WAMs) build on pretrained video generators to support robot control under visual distribution shifts. Yet WAMs with similar in-distribution success can differ substantially out of distribution (OOD), raising the question of whether this gap stems from the information encoded in the video stream or from how the action stream uses it. We present WAMU, a controlled study of nine WAM variants that vary in video-action coupling and pretraining while sharing the same post-trained data and training protocol. The variants span cross-attention and self-attention couplings and include models with and without robot and human video pretraining. Across variants, geometry, motion, and task semantics are similarly decodable from the video stream despite substantial differences in OOD success. Coupling ablations reveal that self-attention is sensitive to detaching action gradients from the video keys and values, while combining a shared softmax with reuse of the video expert's key
+
+证据：primary；来源摘录，待原文核验。
+
+### [达摩院五年、快手搭过大模型，王鹏伟的子午线融了亿元 - Sohu](https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUZoUVhhbzBKNnVpMEU3ZFJfSU5QWXcxLVY5ZTM4ekd1bDlKS2VURmRIeFotc0JtOVMxaUVmR3ZGMHA5WFFqYlRJNEgzazU5bmFEYlY5dHdYVlFXYkFhXzVBQ0gtYnFGaE5uRnNGb2NyMzFYN3pBRmQ4aElMTVBnOVFxY0VtUUJvUnZPdw?oc=5)
+
+LLM 大语言模型 / 世界模型 · 行业新闻检索 · world · CN · 2026-12-14T07:22:08+00:00
+
+达摩院五年、快手搭过大模型，王鹏伟的子午线融了亿元 Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [扩展摘要：CensorAlert——利用大语言模型智能体自动汇总与分析网络审查报告 - Great Firewall Report](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ULW9kX2VhelhZdkFicERIdUtlSXllUEgyWUpqOElVMFFURlFjelhURUl6dVprZFh3T20yTEI0MElrdUxIb2VYekJOdmVIMVE0UGUyN1FR?oc=5)
+
+LLM 大语言模型 / AI 视频 · 行业新闻检索 · llm · CN · 2026-12-14T07:18:41+00:00
+
+扩展摘要：CensorAlert——利用大语言模型智能体自动汇总与分析网络审查报告 Great Firewall Report
+
+证据：discovery；来源摘录，待原文核验。
+
+### [PM Modi, Google CEO Pichai discuss AI investments in India (Ld) - IANS LIVE](https://news.google.com/rss/articles/CBMiigFBVV95cUxNQXRGRU5nSmwxNGxtbTU2WTBtRkk0TXVVNEJxRmZHenNvT0hELTdlU28ySl9peloxcV9zZ2pYX044T29SanhsZk9HZXloSUxEQV9UQTA1MEtVWnB2Q2ZKRl9BR2R6QWlERTRZT1NEcWw2V3pQWHRReU1ucEVndWg3dU9TZGtORnhCRWc?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-14T04:07:00+00:00
+
+PM Modi, Google CEO Pichai discuss AI investments in India (Ld) IANS LIVE
+
+证据：discovery；来源摘录，待原文核验。
+
+### [机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意 - InfoQ.cn](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZeGt2d2I0aUJHZ1JRTzJodml0ZG1PSEFrTWhyZ0VTRFlhLVI0Ti1aTEpxeGs5ZFFmdU9WZFNyQkRSalZnTW12cDFrekJRc1dDZmtUMzRxTGRYeVdnRnc?oc=5)
+
+LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-14T02:37:16+00:00
+
+机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意 InfoQ.cn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LG Electronics, Inc. Receives First UL 3115 Certification for Industrial Robot AI - TradingView](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQU3VFWW1paEJwN05NZk1QZlNRNWhEX2NLSjkwbEw1NVRKR0VoUEpES1FrY09TWXBXN09lTlQ4RG5DX0JWbEZ1MTdmNlFvaXd3cTFkeXFRWVlral82bFlPQ3BrMkpkRHFBYjA2bkZfMTVWRGI2b1pxdDFRanZfQlVJZkxLUnJrRnVBRmF0TUVUNlJ1WGp6WmdvWHlOS1dxUVBDVlVaWkVFR1JuWE5naWtvSXVHRmtLeC1URVVRU3MyMWNmSE56T0liV0gxU2ZrZFRHZjRQTk96ZDk?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-14T02:36:00+00:00
+
+LG Electronics, Inc. Receives First UL 3115 Certification for Industrial Robot AI TradingView
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LG ELECTRONICS EARNS WORLD'S FIRST UL 3115 CERTIFICATION FOR ROBOT AI SOFTWARE - Yahoo Finance UK](https://news.google.com/rss/articles/CBMiigFBVV95cUxNZjExcm9sSUE1aWlZR0lnUDgzWDlqUHRQYjY3cTAySllEeVV5Rnh5TWhrNWZJSnp1U1E4OG43ZmxKREZ4TFV2VlRfV3BSWGRMNjUzZVZGcl9nblJrOFNqOGRNRW5WV2FCa3RMMUNjbHpmRlphLXBreXd4T2FfWkFmN1JXbHJJZzk2c2c?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-14T02:30:00+00:00
+
+LG ELECTRONICS EARNS WORLD'S FIRST UL 3115 CERTIFICATION FOR ROBOT AI SOFTWARE Yahoo Finance UK
+
+证据：discovery；来源摘录，待原文核验。
+
+### [百度：不靠扩散模型让视觉语言模型学会画图 - CSDN博客](https://news.google.com/rss/articles/CBMicEFVX3lxTE12WHpfLTQ0MXdYVXEzdDhlRFc1WFBzRTJCbDMySWdoVjdybGpnQUhKU2dBSjQwNHA3UkNXOW0yWnNya0ktWmc1SWRjM3RDYWsyOEVaZG85bFNRNVVoang5OHdRbkpCTEdKeXVRVGlvdzQ?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-14T02:00:00+00:00
+
+百度：不靠扩散模型让视觉语言模型学会画图 CSDN博客
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新模型登场 OpenAI还未解忧 - 新浪网](https://news.google.com/rss/articles/CBMif0FVX3lxTE1pVVZuQjVNb2lkV29xbTIwdlVyMEdaZlN6TjNzVVhNWlhxZUtobHZCY2hpbW4yalVoeVF2OUExNFRkQ1BlejEyZUp6QVlXbW9YQlcxbUNBTlB5TVNYWVlTd29qWE1XTG82a0JZamZ1ai1rOWhzdTJ1VFJDOExja28?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-14T01:40:42+00:00
+
+新模型登场 OpenAI还未解忧 新浪网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Will Humans Eventually Become AI? Anthropic Co-founder's 2033 Scenario - news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZZHM3Y3F0XzZhYTlvY1pkUldibERDZDBRNUw0NVdDSnJHN3dTYzNQYzJ3c1FNejg0SlBhSmhWSnY4Q1VxNWRiZ3kxaTBRbU0zUGdBVzZTcEJ0ZUhzQjV0N2ZoTk5kaGkxcFp3RDhR?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-14T01:17:00+00:00
+
+Will Humans Eventually Become AI? Anthropic Co-founder's 2033 Scenario news.sbs.co.kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Claude暗改率42.8%：大模型企业指令风险实测 - https://zgeo.net/](https://news.google.com/rss/articles/CBMibEFVX3lxTE4zdERGWXlvVEFxQmtpdzNmYUt0cnN6SXkyQXpCLVdNbGszVDM2dkxONWV3S2Fpd3lwMS1GWUhiMnFOVGx2UF9lVm9pYTV3bFVKLU01RG12c3ZHVF9QbUtrUVRmZWxZbVRmOWVoRA?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-14T00:20:49+00:00
+
+Claude暗改率42.8%：大模型企业指令风险实测 https://zgeo.net/
+
+证据：discovery；来源摘录，待原文核验。
+
+### [ETRI develops AI safety tech to block jailbreak attacks, detect fake images - 헤럴드경제](https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zRXhjY0VFamVrUDhFZHhIY09Ka1BsdjNxUHN3TEJ6ako4MEpwc052M296azhLVHBJMG9udmNLMHdwOGxoaUh6WVJ2amEyMTJiM0J0bDF3?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-14T00:02:24+00:00
+
+ETRI develops AI safety tech to block jailbreak attacks, detect fake images 헤럴드경제
+
+证据：discovery；来源摘录，待原文核验。
+
+### [WM4VLA: 133x Faster World Model for Real-Time Robot VLAs - explainx.ai](https://news.google.com/rss/articles/CBMipwFBVV95cUxNRnpBMFBmdkVJMm9GY1M0NF85S0h0UENfUlZNbDZlTjV5NUhUVE4yYzFURk5QT0RVeUVrQ3FnMk53VHlBMUtYVVN2R0JOcmJQZGg1cDd0MDVxNG5ISlp0aGxzaVZkcktDbDRfNUdoaVNjLW14Ty11dGtrVENKYmZxdUNMdUxHTmdxTFRuUjItZF84dk0tS3A1NTlIQ2pjVHM2ZVpUT2wxOA?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · robotics · US · 2026-12-14T00:00:00+00:00
+
+WM4VLA: 133x Faster World Model for Real-Time Robot VLAs explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [东湖有理丨AI证明黎曼猜想，数学还有“意义”吗 - 湖北日报传媒集团](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWNHc4NWhTZkViMWhDVjhlRTBnOXNrbmRRZnpGVnJrTW5xY0d3SkV0aUtJclNHY2tDbUVZbXRGaDl4RDR4cVpneWhjY3I5QTVaeXZGbVNtZzg?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-13T23:24:48+00:00
+
+东湖有理丨AI证明黎曼猜想，数学还有“意义”吗 湖北日报传媒集团
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune](https://news.google.com/rss/articles/CBMingFBVV95cUxOMG0tSXR0VU1RZnJxZm5fcGY1Z3pXQUlJOFg2YjdwenUtdU8xLU41VUNBTFRtM0FjY3B3dzJpMlhpT2g5M2pReERMTHM5T21iQ1hBb2E2b2RpNzlSbXZoOHZ2QlFGWVljcnRmWDBJZVNaaHZjRjZmUWlxRk1FeVV4LWlJRTVlVGVONnZkeUlYamItTmR2ZjJMMlRab3dZUQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-13T23:23:52+00:00
+
+Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value Startup Fortune
+
+证据：discovery；来源摘录，待原文核验。
+
+### [SurgForecast: Motion-Aware Adaptation of Video Priors for 3D Surgical Instrument Forecasting](https://arxiv.org/abs/2612.21190v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-13T21:49:52+00:00
+
+Surgical decision-making is a process in which surgeons make several judgments driven by their intended objectives for a specific patient during surgery. Such judgments involve predicting which action follows and where each instrument will move. Existing surgical anticipation methods primarily predict future action categories or instrument motion in the image plane, rather than explicit 3D point trajectories. In this work, we explore predicting future 3D instrument motion directly from monocular surgical videos using motion forecasting and dense point maps. Our key insight is that video generation models already provide strong geometric priors for learning how objects move during interactions but are not trained for surgical data. To this end, we introduce SurgForesightTrack, a collection of dense 3D point tracks and scene geometry curated from approximately 300 hours of laparoscopic and cataract surgery videos. We then present \\method, a motion-aware adaptation of a pretrained 3D moti
+
+证据：primary；来源摘录，待原文核验。
+
+### [OpenAI：6.3 带领 GPT 口碑回暖，ARR 能回来了吗？ - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAtU25fTmZhYzBHbDlncnQzRnR6cHpaZGJndHBRUGJfYVNCMmZjOFo4WnhKMm52OFo1YXplTC1XdWJYbFNrYm5WS3FhSkpOQQ?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T20:11:00+00:00
+
+OpenAI：6.3 带领 GPT 口碑回暖，ARR 能回来了吗？ 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Boss Zhipin's 3B Nanbeige model claims 67.9 on SWE-bench Pro - MLQ.ai](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNUFwM2hKankwS2VJRXl2bWJPZzB1MmhGLURwX3RYT01sTFg0QXlaUmFVcElfY0NhdThXTE5fUE1Cd1k0SzBNNDNZZU4xUWxMaXQzYkdqWEZXUVJHUGhESnBodGZjaUFuSFJpZDhPQXRYMkx6SV9RMUNWU0hOTE1fRHV5SmVaUQ?oc=5)
+
+代码模型 / Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-13T20:04:03+00:00
+
+Boss Zhipin's 3B Nanbeige model claims 67.9 on SWE-bench Pro MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [2026具身智能行业新趋势：资本退烧后路线重估 商业造血驱动产业自我校准升级 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lNEQ4LUgyaEprMDdiNkdmMFU3RnUyYzRGZDhRc05PaXhON3VnZHZtSWdSNk1USG93RlduVGc0eEVFVjBnSE1WY01VMkd5bUdCdUtv?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-13T19:14:00+00:00
+
+2026具身智能行业新趋势：资本退烧后路线重估 商业造血驱动产业自我校准升级 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Introducing Kantesti Insight — Open Models for Lab Results - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMidEFVX3lxTE1oWnZCZXZ1cnZJQTRHWG1oeDZpZlRYWkxNNnZwbVh4ZnZzV29wSHhjaWVLdk9aLW0yQ05EV2wxcUxIbGtOdzNRX0JTSVYxamlKYU15a2YtN0RIdlpzaVlVWDYtV3ozMnplNl95eHM0ZEVQWnYt?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-13T19:10:12+00:00
+
+Introducing Kantesti Insight — Open Models for Lab Results Kantesti - AI Blood Test Analyzer
+
+证据：discovery；来源摘录，待原文核验。
+
+### [TensorFlow已死？Google官宣停止新功能开发，曾经的AI霸主走向维护时代 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5ZW1LWElYaVZ6VGdER3k3VHEyNmVMekt2Um5YaWRubDBzZFBNWmNnaENkUXV5SS1LZ2FRcTJCZGltRFc4T25mOVRiOWRwUQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-13T18:59:00+00:00
+
+TensorFlow已死？Google官宣停止新功能开发，曾经的AI霸主走向维护时代 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra刷屏爆火 大语言模型LLM正在吞噬视频模型行业变革 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1VGY4TnhCSG9hTXRBXzlwZDYyYXpBdEtBMm9QU1ZybnF1OXYzYVBGNjI3X21uc053bE1sNzNiaUxTNVBmUkROOFAySUJ2SC1pSUtV?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-13T18:03:00+00:00
+
+GPT-6.3 Astra刷屏爆火 大语言模型LLM正在吞噬视频模型行业变革 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra刷屏，LLM正在吞噬视频模型 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyUjNtWnhwQUYtZEZBTU83a21kd204dS1jRU9ZNTBRQVhlUWpmR19qSVNlREV4Mk13V0tPMWwya0pqRnFxdFdMNWIzeTFVUQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-13T18:03:00+00:00
+
+GPT-6.3 Astra刷屏，LLM正在吞噬视频模型 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Spatially-Grounded Long Video Generation with Self Geometry Forcing](https://arxiv.org/abs/2612.21014v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-13T17:53:58+00:00
+
+Recent video generative models can produce photorealistic short clips, but struggle with long-horizon generation under dynamic camera control, often suffering from viewpoint drift, geometric inconsistency, and error accumulation. We propose Joint Appearance-Geometry Diffusion Transformer (JAG), a spatially-grounded causal video diffusion model that explicitly integrates 3D perception for long and consistent video generation. It adopts a novel dual-branch causal architecture that jointly models visual appearance and scene geometry. Building upon this formulation, we introduce Self Geometry Forcing, a geometry-aware distillation scheme that conditions current generation on self-predicted geometric structures as persistent long-term memory and imposes self-verified geometric rewards on intermediate rollouts, effectively mitigating error accumulation over long horizons. Extensive experiments show that JAG can generate long videos with superior coherent appearance and geometry at constant p
+
+证据：primary；来源摘录，待原文核验。
+
+### [NVIDIA GPU Business Model 2026: Platform & Ecosystem - FourWeekMBA](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaallRaVJJWnhGLUliN0JBZ0l5MWRfdlVLMmFHcm5HaF9EYlp0MTFrYVFhZ1BfN3dISmxoU0t1NmhSV3ltNWtLaFRfeDkyV0tNelY0cm1DeWFMQQ?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-13T17:03:33+00:00
+
+NVIDIA GPU Business Model 2026: Platform & Ecosystem FourWeekMBA
+
+证据：discovery；来源摘录，待原文核验。
+
+### [LG Electronics Earns World's First UL 3115 Certification for Robot AI Software - LG Corp](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Qbkduc0pla2Y0STNNLU1OcUg2WTBtaWFKYUo4RFFUZ1pmMHhTYmhKM2pPTEFDS2VucllRSlU4aTRGbkRDYmxlTS1YcEplSFZfanNvS09uaGVkdE0?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-13T15:00:00+00:00
+
+LG Electronics Earns World's First UL 3115 Certification for Robot AI Software LG Corp
+
+证据：discovery；来源摘录，待原文核验。
+
+### [DuplexWAM: Memory Deserves Its Own Expert in World Action Models](https://arxiv.org/abs/2612.20826v1)
+
+AI 视频 · arXiv 视频生成 · 2026-12-13T14:43:35+00:00
+
+World action models (WAMs) harness video generation priors for robot control, yet current-window policies break down in long-horizon manipulation when goal cues vanish or completed subtasks resemble the start. Existing memory-augmented WAMs keep history inside the video backbone, yet long-horizon memory is intrinsically heterogeneous: anchoring initial goal locations demands full-resolution spatial detail, whereas tracking multi-step progress within a bounded budget requires spatially compressed keyframes and semantic state text spread across time, both at odds with a video backbone built to denoise a contiguous, noisy current window. Forcing history through one backbone therefore either restricts memory to a few full-resolution frames that miss intermediate progress, or causes representation clash and redundant re-computation at every denoising pass. We argue that memory deserves its own expert, and present DuplexWAM: a prospective VideoDiT models only the current window, while a retr
+
+证据：primary；来源摘录，待原文核验。
+
+### [AI models shipped this week: GPT-6.3 Astra, Nano Banana 3 and Midjourney V9 - MLQ.ai](https://news.google.com/rss/articles/CBMimAFBVV95cUxQRER6anRhdENFdng5T3czN1d1ZmVUNDlYQzNzanFaRmlpTW5BYVFjazZWZ3Bob1JFTnJqWHp2R2x0UnNRaDBWdkh4aEVYc2UyUXA2NV9LWTdoUFZ1eUZUT1VZdXV3YlpReEo5THJlTEZzd1hOZ1k3TTBlVVZ4MmdJQjkwOVlyd2YwaHFFUmFRUUVXQXZyX2VoQg?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-13T14:27:38+00:00
+
+AI models shipped this week: GPT-6.3 Astra, Nano Banana 3 and Midjourney V9 MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [The Israeli startups building the next generation of AI - Ynetnews](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3SG5tX01PMHRJNzk0VlNQWl9NX0xrM09OdXBuQ1ZYY2lqRG41Q2R4d2xlUl9OT3ltNF8wMXdoYlFfN0IyTFJlby1MY2ZMQ3BWY0FYOGdXRVBSZGNhTk9hRFNB?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-13T12:05:41+00:00
+
+The Israeli startups building the next generation of AI Ynetnews
+
+证据：discovery；来源摘录，待原文核验。
+
+### [The last generation - The University of Lahore (UOL)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDU001OGYydkV4REp2RmFySUNjbXVSX1F4TGZlYWNWOTdIYmU3Ylh2M0g3a00ybndLUlFNckFxQmZwYUItMUUyUkRjYVUzbG9FN21YVl9ZRDNoRDZnRXc?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-13T10:08:38+00:00
+
+The last generation The University of Lahore (UOL)
+
+证据：discovery；来源摘录，待原文核验。
+
+### [16-Year-Old High Schooler Pulls an All-Nighter to Build AI Platform, Rakes In $27,000 in a Single Day and $94,400 in Two Months - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE0ycjhtSE9FclJjd3ltaE5DWkVXMEpNQnhTckg0a2hiUGd5NndnaDF0Q1dCcEgxWDQ2dmw5LXF5SlZjSnIydzlMNmxCM29ZYWdNUVBNTzYyYWhram9GRGZkY1lkTERSZ3N4Rlk4d0FQY1EyVk1HRlE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-13T09:55:00+00:00
+
+16-Year-Old High Schooler Pulls an All-Nighter to Build AI Platform, Rakes In $27,000 in a Single Day and $94,400 in Two Months BigGo Finance
+
+证据：discovery；来源摘录，待原文核验。
+
+### [新浪网· - 手机新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1DczUybDJsc1JFTTlseTMxZHVQVjVSMUpvcUpwaUp0TDBscGZ0ZTg5WDVvZ1JTWTlOUDVQeWRyZzdrUW5ZeG9hZEwzZnNUMVJwTXMycXFiaVVqZ1U3eGVIWFRWQQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-13T09:21:00+00:00
+
+新浪网· 手机新浪网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [New AI method finds people by focusing on key details - The Northwest Florida Daily News](https://news.google.com/rss/articles/CBMirwFBVV95cUxQOHVhel9ObC0wR29uaXlWeWlnUXNaZzZyYXJaMnZlU2JmdkU1UG9HQXVoN29iR1V6cW94TmNmMjNfc2E0U1o4MjF4Zkx4TC1peHFfX0lENEtFT0NPYU01aXYyZmpCZlVrR0U0bzBPcGJsS3Q5UGpUclNiQUp5REZHWFZhTVBUUmZsY3Fsay12V2pNcUh2ZlRoTzQydGphdEc4Y3IwaDJEeGNyYWVnUklR?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-13T09:16:02+00:00
+
+New AI method finds people by focusing on key details The Northwest Florida Daily News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra能从视频读出你打的字吗？测试并未证实 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMijAFBVV95cUxPSG15VGMzY05haEpNb05wcEtLbGFQeUhiTV9Gc3NZV3VFX3p3WkNQYU5vdjZJMFZaV3lvT0VTZlZKX1dOS3V3b2tWVTlpZlJ2QXlzYTMwU09SLUt4NUdJcnRnelVCUVFVc19nd1h6TXhWTm45bUgwUnI1Tkh0c3VhUnNPQThaT1YzNnNHcg?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T08:40:35+00:00
+
+GPT-6.3 Astra能从视频读出你打的字吗？测试并未证实 Pasquale Pillitteri
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3 Astra 唇读：44% 的测试结果究竟说明了什么 - OrcaRouter](https://news.google.com/rss/articles/CBMid0FVX3lxTE1BZFNxTEdLbjVQV3hkbDY0NVdnOHhISXJQeGtuVVFMdWFPUUg0d3gtOUluOW1PejdWaGMtM1ZpbFNUNFc3N3RHUDZsRnNpRFJYOFdNR01nYkhCd0wwcHdCY0hBdzdpbllOUWswZzVSX3pITTZLZEdr?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T08:30:24+00:00
+
+GPT-6.3 Astra 唇读：44% 的测试结果究竟说明了什么 OrcaRouter
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Canva AI Video Generator: Free Limits and How It Works - Fello AI](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OclhyOTNuS3QwM1N6VXZLY0ZSSkZIZnFpNjNGQjZEelhUd3ZNTS05b1FnaHpIbmRSeU9fSnlMUERUaDlaT3VBUXdyUUdMM3ltNWxKd2NRUkI?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-13T08:00:00+00:00
+
+Canva AI Video Generator: Free Limits and How It Works Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Does Gemini Have a Limit? Gemini Usage Limits Explained - Fello AI](https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1UHBYN1FlbTl3MHBwd2Etc2RmX2R6eElMS3RZWkpkSVZCZzFqOThabTJ0emVSODRWU3FwV3I3MVAzal9DMk5lMHJn?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-13T08:00:00+00:00
+
+Does Gemini Have a Limit? Gemini Usage Limits Explained Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？ - Sohu](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0ZnMHduRlBNMVJ5MFlWdzdfNmlCWUFHTERaS0NqQ1kzbmlXSno5aXpwaEpsdUNDQ1F0Ni1ndktTa3VuMUVkMUVxWUhqSkljV0JFNG9aSjUxVGd5RXFwTWtJZzl0N0pzb08wRTRmRGh5VzJmRGF0Ym1GSTRXVTBYaTZ1UjUwdTFx?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-13T07:44:36+00:00
+
+迈向机器意识：多模态AI中，也有一个「类意识全局工作空间」？ Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Agent时代专用听写模型为何未过时？流式ASR与多模态对比及工程实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBORnhRckk3bnpnVlhTeVZ4d0g0dlhIcVFIU2dKenRrQzFhUXBvRE5uSFpZNEpNVmc1dVpqUTlKaW82S1F5WjdUdW5ZWkh2WGhXZGNYeTB6WWdGVlVIRmZz?oc=5)
+
+视觉多模态 VLM / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T06:00:13+00:00
+
+Agent时代专用听写模型为何未过时？流式ASR与多模态对比及工程实践 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI智能体开发实战：从技术选型到工程落地的完整指南 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE80OHpZN3FUY1FDY0pVcloxQy1wLUE5N211bTFRZWlyOWxUeXF3ek1HdVNueHozUDYzTmZvekc1RlhYcmxjSnBwNnQzYWxObXZoUi1sZDlwU1hVMmRqczFJ?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-13T05:40:32+00:00
+
+AI智能体开发实战：从技术选型到工程落地的完整指南 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [3月18日NLP学术动态：效率优化、RAG演进与多模态Agent新趋势 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aTS1NWVZ6RkhXamg4X1I1RmJYam9FZ3V2N29rQUY2LWpzcEg3dmRZVEt0SDA5SnJsdGI3SlVLY2RZQTNzckROZ3FqbE1MczNoSkRHQUZPemlQMmE1cm1n?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-13T04:38:26+00:00
+
+3月18日NLP学术动态：效率优化、RAG演进与多模态Agent新趋势 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [理解式转写与传统ASR的差异：从API评估到本地Whisper基线部署实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBESDcwNXJERzc4QjR4aFJjejJ2TTBkeWhNeEpHaV91RHhnbzhfZWpJSGJPRk5lQnBsZ1RHZFBhZXZPTXRvZFVzV0VnZVZ4akRJLVZiMllBMlhCLVFDSUk4?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T04:35:04+00:00
+
+理解式转写与传统ASR的差异：从API评估到本地Whisper基线部署实践 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AI实用主义时代：从大模型到端侧与科学计算的多点突破 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JZEpKR0hSb2RlSjBqX0RIbVcyUXBWSFVOaUljYjBkckpmRGNCWXJvLTR6MzRDVFFIRUp4YXdYaTM5bHREUXBlLU90WDhpZ0tRclBub09tS2QtZ1ZUUXY0?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-13T04:34:40+00:00
+
+AI实用主义时代：从大模型到端侧与科学计算的多点突破 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌理解式语音转文本模型：从ASR到智能纪要的突破 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BNWpPa3lHS01PYnIxdXdnT0VxRmJiam41T1lfU1JFSzh2ZE5MZk1XeE9oRC16ajh4RkJDM1JTTC1ja2s1TEVoYzVxX3VHQ2Y0d2MyMEdqZk81NFRZa3M4?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T04:20:22+00:00
+
+谷歌理解式语音转文本模型：从ASR到智能纪要的突破 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [从Transformer到LLM：大语言模型演进的关键技术脉络 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE81YW9zVjVHRXlweG92REtwWEZ4WnpVZVZoSG15aUczWkVoR3ZTMjN0eXkwenU5V0NjTmJfYUVTLUFPZzhnYk5paHRTSmdmMjFMcjVPVDAtMFJwdzlMVzRz?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-13T04:08:01+00:00
+
+从Transformer到LLM：大语言模型演进的关键技术脉络 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [应该是AI的利好了 - 中国基金报](https://news.google.com/rss/articles/CBMiekFVX3lxTE1lTEc5YktKWFR3RjRaNUJZUklZX0JXaTZLc2VxUWM5NFdtbEtEUHY2SzVYTjU1YVZ2TE92UWNLeURkRmt2TUluaGtTWHdsaUFXd1JhQklwQjRlUzFDc1ItR3N1TVdMQlFnRktGVVlFUzVGS1U3bzVxS2tn?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-13T02:50:00+00:00
+
+应该是AI的利好了 中国基金报
+
+证据：discovery；来源摘录，待原文核验。
+
+### [StreamDLM beats prior streaming models by 16 points at knowing when to speak - RuntimeWire](https://news.google.com/rss/articles/CBMirAFBVV95cUxOSXlHS1N1SjZVRFNHYnVBMTVZTHFBb2NmdTJTMTdadHZhRXh3dmV3YmpGZk1nNXJjZ3ctZ21JUkdEVnlGSE8xSXVxTF84M0NxODhZSHlXY1hVeXpYYnBfaHVsa2NUUlRJQXBGSW80eFQ3YkdjdGJDSDNZcklDeVdwekZ4LWFFTUMxc282bEJ6X2Ruc3U3RngzODJfQnk3ZmNTRzIzSzVpb0RrZ2hC?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-12T20:12:02+00:00
+
+StreamDLM beats prior streaming models by 16 points at knowing when to speak RuntimeWire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [How AI Is Hunting Bugs in Crypto Code and Cryptography - Decrypt](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcS1oVWd5RXNVYXNTTXBfS0p4WWhoRzR0X0twRnBFN2ZuRHdrNERrSEszUWtBQ3dRLWJvVml6V2JueEFyT0tvOWtrT3BRZTUzU0hGT0N5bjV6azJXcXhoa0tXWnZYNjhuNG15TG9JaVJwaFlTTVJyeGplWDZCdUwxZ2NlMFNiUEhGVElj?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-12T15:01:03+00:00
+
+How AI Is Hunting Bugs in Crypto Code and Cryptography Decrypt
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Molmo 3 brings open-source 3D spatial understanding to compact vision models - The Decoder](https://news.google.com/rss/articles/CBMiowFBVV95cUxPbGZhcEo2LWxWYXVGNnZKR0RrOWVpc0pFa2M3QzZpY1lyVHF4SDBFX3B0MzlIMldvMTRZRHhBQ0RBWXNwTW41UUlBUnI1elVEZGhRcnB2bnlEdmJEMGlweGo4S0JiU0k4QWZycUgzcElNYndtT3JLbXNpMWp2UHBRaU1mMFFqdElac09ZQXowc3Qtb0lHWFFDdXlGSG9mMk5TTE80?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-12T12:41:15+00:00
+
+Molmo 3 brings open-source 3D spatial understanding to compact vision models The Decoder
+
+证据：discovery；来源摘录，待原文核验。
+
+### [达显身手，凭什么让雷军和朱啸虎连续下注？ - 具身之家](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSajl4WE9kRm5FZld1MFQta2pBbVlwQjVxdDVHbEU5RGY0Rzk3VzJ5bGhIT3k0dzU0bFdPLWtFaWJpcU8zcFNobEpRb1I?oc=5)
+
+具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-12T09:38:01+00:00
+
+达显身手，凭什么让雷军和朱啸虎连续下注？ 具身之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Single-Athlete Study Finds Large Errors in AI Wheelchair Video Analysis - Bioengineer.org](https://news.google.com/rss/articles/CBMinAFBVV95cUxOX3paX2xSQVZURG1ZWUhGQnQzaldpN2ZlaGk3QlNyZFY3Z2RWdFgtWDZXTmF4ZDBlMTI4STZNMXVzUUNIYWV1bGJuM25TWWxPS3N2MnoxanNvb0Z1S2JIZ2N5UXhiTTRWVHIxYWYzT25qSDVCNm9wYVR0ZWtYM002QjdTSXoweUV6cnJOQ3poOVJEV1ByaWxvajVfNmg?oc=5)
+
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-12T08:38:42+00:00
+
+Single-Athlete Study Finds Large Errors in AI Wheelchair Video Analysis Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Siri AI vs ChatGPT: Which Assistant Is Better in 2026? - Fello AI](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BZnFfS083U1luT0k3YjVaMlZTbUlDTGhQYU5WOXRSWGV0ZjlSOWdPT203MngtOER6OVE5SHFvMjh2QWd5M2xycms3cUU?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-12T08:00:00+00:00
+
+Siri AI vs ChatGPT: Which Assistant Is Better in 2026? Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [The Ultimate ChatGPT Model Comparison: GPT-5.0 to GPT-6.3 - Fello AI](https://news.google.com/rss/articles/CBMiakFVX3lxTFA3bTRyYVZfdENDQmg1NUd0UzdMVHJ4WVJqVnlmU3I4ekF4SkloWGZoV18xZEZ2QmQyQ053MkJyc1J2cVJtX3FTTmZxX0RqcVliendETEFhckxLeGFHWGJ1YnhNU0tLQVctWVE?oc=5)
+
+图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-12T08:00:00+00:00
+
+The Ultimate ChatGPT Model Comparison: GPT-5.0 to GPT-6.3 Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Ultimate Gemini Model Comparison 2026: 2.5 to Gemini 4 - Fello AI](https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zcWFFUUNFRmY3ZmJmTXVzMzJLRi1TVlY3LVhNekpjcXdmNWttbGtjOXVOV3VrNnlkWVo0MkhWNU9UeXlySEpKUXNRLV9UYkc5cU1zbVVsRTY4dG5IRUhENHgwTQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-12T08:00:00+00:00
+
+Ultimate Gemini Model Comparison 2026: 2.5 to Gemini 4 Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Humans and Vision-Language Models Share Some Visual Search Limits - Bioengineer.org](https://news.google.com/rss/articles/CBMilAFBVV95cUxQTUkwSm1PYTRGUkswOUp1M2FPbTNoZDc2NDBKZHIyblRTUXJqLTBaRWRISjJ1ZUI2UzM5YVJMSDJuc2xya0k1clJfV1FXb3UzUGYyLTJmUUY1TzREc3kxMDFVcFJVMDBHQ1o5RWYtVzUwZGdNdlFJdWdsMkRFNTNQMUVVWGMxYUhVT3lybnMxOTlfbHZ4?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-12T01:23:41+00:00
+
+Humans and Vision-Language Models Share Some Visual Search Limits Bioengineer.org
+
+证据：discovery；来源摘录，待原文核验。
+
+### [什么是具身智能？为什么说它是AI的“下半场”？ - Sohu](https://news.google.com/rss/articles/CBMijAFBVV95cUxOV2tCajhMLWQ2T0d4Vl9Tem82NXMtNjFUMjdsV2hzZU5ScVRFNUlkZ2ZuZXVscWR4NG5ZVE5wVFBuVXdNamRlSXc4MF96NXFHZUhJU1BVOWJWS3FreXZWbU9WSVBTMTdQMUtDcHpYYlUzUm00Z2NnOFN2TVFRNm5zRnE5Z2ctcnJ0SUdmaQ?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-12T00:32:16+00:00
+
+什么是具身智能？为什么说它是AI的“下半场”？ Sohu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro｜AI Engineer - finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE92ejNJTGo0YUhVTkk2ZEFxcHZLUTJ6NDlRa0lwRkRBLWhRc1hRWlBacTdXU21Ya3RDZUZDNlYzeXQzY1RGcmlnejFHM0F4RkdvTGxYRVhDOGRJckhFVVJn?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-11T21:49:16+00:00
+
+Ship More as a Team of One with Kiro Crew — Doug Clauson, Kiro｜AI Engineer finance.biggo.com
+
+证据：discovery；来源摘录，待原文核验。
+
+### [GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1jNVkwVVFVeEFmaG1kQ3lvempoa1VNdmpoWkxVZXVzcEV0OVpvMVRtU3RZT1Zja2lUaEhLTUswd1RTZVF3Tkw3Zw?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T21:31:00+00:00
+
+GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天 财联社
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Anand Bhattad shares a short explainer for WorldBind’s video-generation tricks - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE9RRlVDNFgyYjVLLUtla0QybHNnV3FLcHdubVhnYW5QU2x1TDFqelAwZVJzVGxoSHhTbHdyWVVpS0M1dw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-11T21:21:30+00:00
+
+Anand Bhattad shares a short explainer for WorldBind’s video-generation tricks Digg
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Can Generative Vision Language Models Have an Impact for Radiology Reports? - Diagnostic Imaging](https://news.google.com/rss/articles/CBMinwFBVV95cUxQVW1CRExXNzBuaGZBYVhOd3VzTWxiWjJYM3Y0X1VLbU9aNEJBTlNqejJIWGgtQ3lVb2ZqQU1ZV2F2YWstcW1na3JReVJxVGE5WUROd1E4dDQ0bjJUYnRyYU5vZzFPWWw3d2tfc192M2ktSXFqcTBFLUdlN3pFd09hdlFCeDNlQl9fcFpqSkFZQ1R5bHY5Wi03NmF6M1oyMlE?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-11T20:20:40+00:00
+
+Can Generative Vision Language Models Have an Impact for Radiology Reports? Diagnostic Imaging
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Midjourney V9: new features for AI image generation - KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxPM0d2SXQ5WVhRQ25LNml1LVhyRHozTm5TQjJ1a002RmVFTmxSXzFPRWdnZHY4RGtTSVJZSmZSU3hWaGRWMG1Ca3c1ZmZnQjFCQjZFSXZndWU3b1h2NWJScEpXVTRrZ1dxUFhZZlJzbGVIYTJBSUVPaDNTNVI0QmJBRE5SOHRFUWhPSHo3WlJtdjZWQmFwaXEzaE8zR2xhaEtwUlZwQkhaa1pEQ2pLZmpLOG11NmF1TnpNa05FeFB3?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T20:15:23+00:00
+
+Midjourney V9: new features for AI image generation KarloBag.eu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI 推出 GPT-6.3 Astra，原生支持音频和视频感知 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxPdEc0eHRqcEZGRE1HQUEtbWsySkRNTThYQ1U3eDdBTWcwM2VVanhYakl1TnpWR1g2ZHh6c25sZ1lQNUt6elY5RWZyamV1NFBhMWptZHczMWdBX3prSVRHSGxLdU5aUUNtbTVsRy1FSlFSVXFjYXZ4SzZobjlhS0xqQjZSTmcwczBsTnNVSElQUHA3QlZnbG1ud1hjM3c?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T19:43:02+00:00
+
+OpenAI 推出 GPT-6.3 Astra，原生支持音频和视频感知 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [UAEU showcases pioneering innovations at GITEX GLOBAL 2026 - www.wam.ae](https://news.google.com/rss/articles/CBMikwFBVV95cUxPVzg2T194OUFYUFJVN25VdVNyczZKOUlfTTg1dG5YM0lQQnAtdmpUR1N1NDZHRzJiU2dVTFV2WHdiNjhuOWIxelZwV05SZzNSYUNqdFFwMzhlRGZYVndLcWRIZWxHR3FueGF5RUdmQWZjdUNEdllQbHo1bVVIaHE1US1FbFZUTkcwTmtYNm1GQi15U00?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-11T19:33:10+00:00
+
+UAEU showcases pioneering innovations at GITEX GLOBAL 2026 www.wam.ae
+
+证据：discovery；来源摘录，待原文核验。
+
+### [An approach for higher-order link prediction via time-aware dynamic embedding - EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pYkxtOHdsX3hYTFA2RWg0RXBVZzdzWGYzZzVCaUk2YjhEc0Zob3FmTzVkaTRabjZtOWc4bERUaGcwTkRtdWpNZ2FBUGFILVBZNFdNSVBEejBZR0Zv?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-11T18:44:40+00:00
+
+An approach for higher-order link prediction via time-aware dynamic embedding EurekAlert!
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google's Gemini Transcribe models target phone calls and 8-hour audio - BetaNews](https://news.google.com/rss/articles/CBMib0FVX3lxTFBGNDRPSGY5aUpLREtYdExjU3h5Y0UtSFdSdGM5b2xmYUFucUlHcW9WaVA0UkJpTEZrdmh5MVFyWE1KUGYxbFNBWThUeEhDQkYxS1BpN2pFYzduaDBHR2FRci1jSkZubW40cFVueUstcw?oc=5)
+
+LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T18:36:08+00:00
+
+Google's Gemini Transcribe models target phone calls and 8-hour audio BetaNews
+
+证据：discovery；来源摘录，待原文核验。
+
+### [US officials and AI labs reportedly weigh 'soft nationalization' of models - MLQ.ai](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmxoaC1zakdIS3ZOLS1Wa3hNajlSYllhMEx1SkRIOERwMFRySkRXLXF3SWFsTVlyemszRk44aDhCTXdYT3pMTFVuQnVvVHNiamxmcVpOWGxKNUJWV3daLUN4TzJVWUhqV1luZU5xYldJUXluenZtU0pBUWpZSWNGX0pZSUVqdmpzV1RXOFh6RmhUQ1lSZDhtOGhvdUk2clBGbk9ObndrUmJKTTR4RVdkeGZ3?oc=5)
+
+Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-11T18:22:31+00:00
+
+US officials and AI labs reportedly weigh 'soft nationalization' of models MLQ.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Alibaba’s Qwen team unveils Qwen-SVG, a model that builds cartoons entirely as code - Crypto Briefing](https://news.google.com/rss/articles/CBMiakFVX3lxTE8ybkN0WXlVUGZkanF4YUpVMnAxQXNkVHdHQ3VYRzVmNDJSTDd1amhwYUpzR3RMSHZ6aTBsNFp4VEhIU3lFbS1JRUZMSGJsRDlNZnVWenpDOWYzUXhESkVHVTZyb1hodVVHb0E?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T17:52:55+00:00
+
+Alibaba’s Qwen team unveils Qwen-SVG, a model that builds cartoons entirely as code Crypto Briefing
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Renderforest – AI Creative Platform, Video Creation & Website Building - Quasa.io](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSlQ3em5ka3ByMW9KN0dnQWNNaGh1UXMxeTJWRXJmWEdsUFJVS3NKdE5zNVh5MTdnNkZWdGViQmFlMkNOY0V2VjVfTlNka1lqNHRnTjVxbWVQaHQyZkhYQ0k1YkdITDRGcFhsY2pZSFJoRFZVbEVwT0dHeUR0ank5NGNfRzh5NDAtak02dGgtX3ZkZw?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-11T16:04:38+00:00
+
+Renderforest – AI Creative Platform, Video Creation & Website Building Quasa.io
+
+证据：discovery；来源摘录，待原文核验。
+
+### [可灵AI冲刺上市再进一步！运营主体完成股改 全新模型单次可直出45秒视频 - 驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ybk1qZ051Q29FRUcwRWVPMzd4YkFSbWw3V2FNX1JLOUNnaWJtYUdObjdOZnRSZExicUlIcnJsUlpGVGtZTHZBcnVOdThsRlRQSGdMZkViOG0?oc=5)
+
+AI 视频 · 行业新闻检索 · video · CN · 2026-12-11T14:10:00+00:00
+
+可灵AI冲刺上市再进一步！运营主体完成股改 全新模型单次可直出45秒视频 驱动之家
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Meet Mehul and Gauri Agarwal, the Indian-origin siblings in San Francisco who built an AI tool to turn au - The Times of India](https://news.google.com/rss/articles/CBMikwNBVV95cUxQakNJM2VrX1NVTlNsNHphdWw5bkdZeWgzTGFzOVhNV28wODJTTi10UVZOYjBNYXN0NTE4cVBNakc1c2k1YjZZaDhoVGF4SmlyeDBNSWkwUm5uUmpYUldUOGVseVE4ZUNTX3lsdnd2VjdjWFRSYUliNDh5VEhzc2E4UVNFNHdBSGhlak5sUHpIZVJwZExoNWliNVB4NG1CNnJpcGxPcVF5V0wyMGN2VUNabWdpUXdnR2V0d2ZGTFp5WmhRRzBPaWU3ZkZCVFpBUVJQMjlwWTNlTXhSMjlCRDBtUDlNZnlaUjBQaEpqMG5kaXN1SzJLa2JqQjQ2SEtneGttX1JWR2lqcjVNaGJVNGpfT3lmakwzSnJWVXN6alhRNDNYOVdSYlFDd2w0S3M0RWlOLXVBWm9vR0pfaURHekpMOVRJWlM1ZkZSLUlGeHVIUlBlNFlncHE5MGlCeklmZ0dzMTk3eENnUHI0S055S1J1clJJc2RIZEh4d05pemd4ekQxLXR4YVpKWkdBeXdEU043RG530gGYA0FVX3lxTE5yNVlUdlY5M0hjYTg1aFhQWkpJSUNDYkxyWGF0eUVMYW5LcnBGYVVRa0tXWGR6bW5ra21XRXBTS0gwNlM4bkl2ZXQzZUNHeUFveklkd2FBWnhCT2d5Zll5Sm1uck5Qcnh5RGEyZXRtMWFheV9FMTQtX3pxdXozSjhMSlRFWGhZNDFjZXJ3T1ZscXFBNjlCb0MyNlViUUFGZTNVTE12WmJOaUwtQ1dVSU5JX2hFa3lseVZrUjE4MVRkSElpeWFxZ0pacTFMQVY5VERKbHAwYVV4ZnBkQzk4SnNGSUpsZEFmb2FrcFRiWVpxOVBmS014cldKd21NZ19oMmhVcXlueTZVZnJUSHBBX1VvWFAxaXZvUlk1eXZibTF4Y0NLc3pGbUh1THk3VU1Kbl9EcEQ2TDZmY01OYTVOS1lkUE9BVy1mUkVwdi0tQ2xvbEdoaTRxUE5BbXd6aERBa3dyNGlKOVhGWU5HTWtKWGZDSmxSb0xsYmJGdmdlVkQ1bTNHdnF2aUN2Y2hEV190VUhyRnhBd0lpaA?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-11T12:54:00+00:00
+
+Meet Mehul and Gauri Agarwal, the Indian-origin siblings in San Francisco who built an AI tool to turn au The Times of India
+
+证据：discovery；来源摘录，待原文核验。
+
+### [浙大00后在读博士，百亿估值了 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fX1NucGRTVjR6TWpTQm1MMVlWVkFwWExIS3p3RGg1NVVDNmw2NkFLUlNSTEZ1eWNSSHNYT2dqT3pzeU95MDI3OGdIQ3hlZw?oc=5)
+
+世界模型 · 行业新闻检索 · world · CN · 2026-12-11T12:07:34+00:00
+
+浙大00后在读博士，百亿估值了 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Agnes Video 3.0 Preview Ranks #1 on the Artificial Analysis Text-to-Video Leaderboard - PR Newswire](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMGJGZkI2SUFOT1RzVGY4bG83S005aFhDSkhPa0Rub1N4R2U5WHlwOGgtVGZjNlczSlpNekpqU0F6aVR0YXdtcS1iRFNHT1RQdVF3T1pwbFNsdzc2aGV4MUFraHptR0FwTVQ4QmJtUjdRZWo4M0kxM3l0S3lRWG5Tc1FyekxPeEZ4RG85aVQwR2lid254YVIxMHF2ekZ2eXhNcFZoZDFxOEltVEx6cnhyZ3cwc0JGRFh1Y3NQclhNbkVMb2pnVUZOM1ZHSmN3ZHNtbXROWXNTUFRWbVpjalE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-11T11:37:15+00:00
+
+Agnes Video 3.0 Preview Ranks #1 on the Artificial Analysis Text-to-Video Leaderboard PR Newswire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI is adding new Persistent reasoning effort to ChatGPT - TestingCatalog AI News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOcVlva2tldzd6UEktcUFDYkl5d2lnVjlqcDc3SmVtb2MyeENoSzBHc0FJa0MxelNuMDdZbXpXSVN6Z0FFTVFMTV8waVBIVm9EZUZaZDQtZ3VwS1g2amQ5RHZZQ21xMlBZZ1B6MUJZUlJEaU9icWNrNnFPUnhKOFZtUVFRLTkwM3RVX05KR0Z5c0dNeE10RlE?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-11T10:35:14+00:00
+
+OpenAI is adding new Persistent reasoning effort to ChatGPT TestingCatalog AI News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [AirGPT: Leading the Next Generation of Embodied Intelligence – Your Cursor for Intelligent Physical Interaction - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5GVTBqX2JwdXkydkVrZHFPdDR5VFFSUC05MWZ0V0ZDREZESFo1YWRzOGFzZ2VSeEQyUW9BZEVHTUhWaHRBT0Z4OHlRejh3ZUZ3eFJv?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-11T10:34:31+00:00
+
+AirGPT: Leading the Next Generation of Embodied Intelligence – Your Cursor for Intelligent Physical Interaction 36Kr
+
+证据：discovery；来源摘录，待原文核验。
+
+### [微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音 - 新浪财经](https://news.google.com/rss/articles/CBMif0FVX3lxTE1BdFRyUU5YbEs3MFNkUEpYeVNJSHNIU3pCQlJPNUktcjhfaTVwWGhrTjRrcnhnU3I1Zm1YcXYyaEstTWRHLUlMVUpvaDZjQnNjS0E4N1JRN3FQbnBBaDdqNkduWDE3dkFscmkzLUx2ejFLVjZBUFktMTVlcTVBZnM?oc=5)
+
+Embedding / 重排 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T10:00:06+00:00
+
+微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音 新浪财经
+
+证据：discovery；来源摘录，待原文核验。
+
+### [刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5DcFdRZUJfVFZ4ZVJscjdVZVpVc2haUHpDRnBWclBpOFB4OC1fUnh1VjBUNG1sXzVjSDlOUnl1OWRqbU9neGVndW42UkFCQQ?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-11T09:28:00+00:00
+
+刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Dario Amodei称，传统科技界领袖误解了人工智能安全 - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxNMGhPbHB4czFoc1RtaTlZVXJOaVJFUHBCR1JWVTVCYWg4T1VqcHhKdGhQSmpld1g3LUdjN1JvaHhfVm5lTWhEcFdNVnJXUXFybFc1aUxabTlWbnVnNFVacm9JY21pWEd1UWRaTmpJYjRQT3d6a3F3RDRCOHFta0V4NUVHWHo0NmdfOS10c09iUlFVQQ?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-11T09:18:04+00:00
+
+Dario Amodei称，传统科技界领袖误解了人工智能安全 Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Reflection Robotics Unveils RM-1 AI Model to Simplify Electronics Manufacturing Automation - Convergence Now](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcjNUdHVzc2FnMmd0V05mR1RQeHJnLU9aX0hGZFh2cDROZ01USHlaUVdhdmxWWmF1MWxKVFYzSFR6c1RqN25LUllpbU9NZUVwTWg5WjhrY3NIaWZiQVhNa3BJQTdEa2FxM1gxTnNIVVNzSXI5WDNlWW9tcy1LZlBfbHRkWFJZbkhkcW5iREpGMFNqTEhSWFZqdEFJV0gxa1g3Rjh0R1Jsa1V5eTQzamlTOGxkak5uRFRhVjk2Rnh3ZXpLNGt0VkwwTXZkNnVpWW5FVm5QRTFhNmZQRno5T0J1cA?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-11T08:06:19+00:00
+
+Reflection Robotics Unveils RM-1 AI Model to Simplify Electronics Manufacturing Automation Convergence Now
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Large Multimodal Models (LMMs) vs LLMs - AIMultiple](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR2tRT1ZJWUdpN3BxampmMUlLRkpNa0U4bVpvVExvaXc0ZmRUX3pHbFdJSjNfdk8wSXhxTEtuQVBKTkg1ZVRWb1JYcXZxcGdOODV2MGxmMDlsUQ?oc=5)
+
+LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · llm · US · 2026-12-11T08:00:00+00:00
+
+Large Multimodal Models (LMMs) vs LLMs AIMultiple
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Nano Banana 3: New Features, Price and How to Use It - Fello AI](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fV2JmVW1pVzhTbnQ4eE9NdTBOTjBsU1lsMHN5ZGc3QTFXdnZaaHc4VDRuNXZqRlhsRXlqT3lydGdYX3BFWjE2UEJ3?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T08:00:00+00:00
+
+Nano Banana 3: New Features, Price and How to Use It Fello AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [10 Best AI Art & Image Generators (December 2026) - Unite.AI](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xbUJpTzUzN2g2amJKVDUyS3MzOHZzeXhmWE5kdGhPUmdmUm9vNG9EWkk0X2E5NVYzWlAtX2hZTnF1T2FONDl5Skxpc0dZaDFT?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T08:00:00+00:00
+
+10 Best AI Art & Image Generators (December 2026) Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Introducing GPT-6.3 Astra – OpenAI's next step in the era of autonomous artificial intelligence. - Vietnam.vn](https://news.google.com/rss/articles/CBMiugFBVV95cUxNd2c1cXdocXVGZFc5eEJFTlBSLXpQLVU3LWhxWEV4b19QamNNM2dnejFLOTBrX0dqY2tST2sxSy0yV0RTaXBNMUFBWFhfRzl4cU5iVHNBS3AtU1RlQWNXWDRmLWlmYkVLdmMwdHFvOUNWbFRDUHdxUUZwdTREYmZRY0JSQzVYT0Q5UnVHVExSQk1uWWs4U0l2czFmNHdmMUhZMWJ5YndtaG9icmpmdGlLcVEtSmRTREgtMUE?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-11T08:00:00+00:00
+
+Introducing GPT-6.3 Astra – OpenAI's next step in the era of autonomous artificial intelligence. Vietnam.vn
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces - alphaXiv](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IQjQ0WjRrbmdmRkRVSVl0MFVKX0FZVWs5bUJZUHdCTENfcnlPZzhXYkZzVGs0RWRhN0hwYndaNkVSd294cmVjcFZlVTVTY0Fl?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-11T08:00:00+00:00
+
+Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces alphaXiv
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Open-Source AI Framework Improves LLM Reasoning - Open Source For You](https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDJnTHdfQ2xpM1Z6UF9YdVdjcERVdTF5dDB0Z3VPMURLa2RsU0Rkb2ZZS0JPMmZPdUhsUlJQT2MtVzZyQTdxWGZmX3NxcllBV04yb0hQU0x2c1E2bkNScWJWczNuc0cxX0JzSjNyU0ZiTHRzV0lma1IzSEpiWElHMHhSaXdRQmZHaTNINy1TZmw?oc=5)
+
+代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-11T07:50:46+00:00
+
+Open-Source AI Framework Improves LLM Reasoning Open Source For You
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Tidal Deleted 29 Million Songs. The Payout Pool Is The Real Story. - Mena FN](https://news.google.com/rss/articles/CBMimgFBVV95cUxNYlZfRlhiakJLRFlXXzJFZWE3MXo5VVo0NE9BN2p4Y25Zb2E4S0o3c0lQdk4zTW1wZWNBSWFicUtFYmJJTHdfX25UX1dxaUk2NXd3Wjc2bW5MZzA4UjNhdmNHSV93ZzNYSU80aEpUdWNWYlJfRUcyamtMRTBkNjdWenlBMDFfX3Y3ZVgxam5WRDAtUjB2b3VUbDFn?oc=5)
+
+AI 音乐 · 行业新闻检索 · music · US · 2026-12-11T07:15:13+00:00
+
+Tidal Deleted 29 Million Songs. The Payout Pool Is The Real Story. Mena FN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Quantum AI Achieves Competitive Image Results Using 4096 Qubits - Quantum Zeitgeist](https://news.google.com/rss/articles/CBMiekFVX3lxTE9KRFM2dUswdERkTDFaMkpwdkZCbXhOWlkyOS13aHlPbXRSUnJUaExYSThFZEdEcEQ3ekJRQWxsNlpwWE93UmVKTUg2c29tZ0ViU3JPeVhTQkVYZWxURzNORmZyNU50VWVjWGRiRGtCRnRtX0RMT19CU3h3?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T07:08:29+00:00
+
+Quantum AI Achieves Competitive Image Results Using 4096 Qubits Quantum Zeitgeist
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gemini Transcribe 1 and Live 1 - remio](https://news.google.com/rss/articles/CBMifEFVX3lxTE5qdWpuMXFpRk9KYzVKbzVoM0poYVF5Y2tOa2JJaE9vRnlneER3ZmhmSXZNUGFCRVM3VVl2QktvbjhacEpJVVduMTdmTENRY2R3REtnYVVhSGw2Ml9lQ1BjbjgxNEpLUXBNd3VLSzNjUXAzakg0UVBMQVNfdV8?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T06:53:17+00:00
+
+Gemini Transcribe 1 and Live 1 remio
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Gen Z's image problem at work driven by stereotyping, generations living apart more than ever and a 'delayed adulthood' - King's College London](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fbGxaODFLMDdvWnJwRUF5WWZPQk9maUhPTGwxaWpWWWdjMVgxSnBRaDJVTFoxOUI4MDFwSzNhRVZKbDV6MWl2UWJOdDlTNEd5WXhKNUxvbXFvMms?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T05:57:28+00:00
+
+Gen Z's image problem at work driven by stereotyping, generations living apart more than ever and a 'delayed adulthood' King's College London
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Antisemitism on Demand | AI and Antisemitism - CCDH](https://news.google.com/rss/articles/CBMia0FVX3lxTE5GNHBwZ0ZhUlFzbXZabkxVY2lWanZtNkhFVlpGTkxfMzZLLXFDbjlrWEhHbkJkWTc1bVhuSDI0SnNvOEpGXzdKOXNTSEZ3aTQ5bDNnUVI1QWVUZVdwelA5RWxIaTJ3ZTBhWWFz?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T05:48:35+00:00
+
+Antisemitism on Demand | AI and Antisemitism CCDH
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Qwen-SVG Unifies Vision, Language, and Audio Generation via Code - Blockchain News](https://news.google.com/rss/articles/CBMihAFBVV95cUxQRFM4VnNJckx4Tkk5Q1BqYlllLXJZeEhMMkpXNmxTb1VUNElGMjZvX3JFZjFzZENQVjVES3ZYWFRhLVlMcENET2RoYkZ1TU1FZDBJdUd0UW03OWhUaWh5ZFFFR1Q0azZxSS1Lbm5FLUZNUlhSTGZpRU9MaDZpcE43X25OTWg?oc=5)
+
+视觉多模态 VLM / AI 音乐 · 行业新闻检索 · multimodal · US · 2026-12-11T05:23:38+00:00
+
+Qwen-SVG Unifies Vision, Language, and Audio Generation via Code Blockchain News
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Heidi x NeurIPS Secret Party - Superpower Daily](https://news.google.com/rss/articles/CBMiogFBVV95cUxORjBhMHlhNFRrdjR2b0xjRm5MbHNXX0dDUUN0aC04UE13WjNkVldnV29mc3JtM2V6R1Fpb3pyVVNCOV9LQXQzQXZFQ01jRHM0cFRJSXpzcDN0VkhtcUZrXzUwWTExbE94SmpfdHVLRDRSNmw4ZjdIUWlaN0xHb1ZFcVcxVnczSHdKWnVnb0lRWU9Jb1FyYy10bVpjZFhYaVJ5WFE?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T04:21:50+00:00
+
+Heidi x NeurIPS Secret Party Superpower Daily
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Voice AI Started Speaking India's Language in 2026 - Analytics India Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV0Fma3ltQm14U21mdThKUUxOSUdvcy1lSVE2ZUV5SDc2M3poN3liM01HVnJsWjRCUG40MUdpWU1vc3Q3TWZwWHRKdC00a2kwRWV6TmxmSWR4V1RfdktxZXNSME52M1RyNEZrS3dhcU9IR0liV2VDZlFwQS1XVjJ5Q1dMczJYUQ?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T04:21:10+00:00
+
+Voice AI Started Speaking India's Language in 2026 Analytics India Magazine
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google Adds On-Screen Visual Answers to Search Live, Backed by Gemini 4 Live - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMW54T3ZJclpXWFZRcWdUMFpwS3VJYlBsN2U5b0pMbUtSOHI1X0NoVjYzYUdPbzMyNXRKWW0zWmphd0lnQmlqOHR6aURaNUtZemdEMmJaWXZFOXpUUF9PRzNZWGFiX0M4ek45bGpoVzFTV3NPZ3c?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-11T03:55:00+00:00
+
+Google Adds On-Screen Visual Answers to Search Live, Backed by Gemini 4 Live BigGo Finance
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google 推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 语音转文字功能 - news.lavx.hu](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3BOT2x0T0lwX3A0UkdydnhmaVlwWjVHdmFRa1oxVmpnRlMtSE9zczdJY1J5YThwZDJURTdhbHYzZHNoVVFkblMteGxYcVd2VU8zaV9nVElQaTdVY0x6VUp0TEdSS0tnSjJNLXFEU2RlTEppaGRhQ2VzLUJhUnktZE5UVmE1NkZMWmVSd0JmRlZ1blNZbkpXVHpZd0lDeXdROHZVUkRGNkhSSEtqOHdyWXZzMWNuWTZmdnFBOWt4cE1GUmh4SUdhSg?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T03:35:41+00:00
+
+Google 推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 语音转文字功能 news.lavx.hu
+
+证据：discovery；来源摘录，待原文核验。
+
+### [OpenAI, Anthropic New Model Code Leaks Put Long-Horizon Reasoning in the Spotlight - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE0ybUFNUWpwMkY1N0J3VGk1V0t0ZXh3cC0wcmhfZ29mQzJ3TkhWY0dkSVFKa0pCVXY1R2VxMUR4azJLZE9uMVlyOFdVUm5rWlMzaFhrcDBZeGhQVkFmSEYyVXl0dzVmRzF4WFZhOGc5UTRrVGdTVXc?oc=5)
+
+代码模型 · 行业新闻检索 · code · US · 2026-12-11T02:25:00+00:00
+
+OpenAI, Anthropic New Model Code Leaks Put Long-Horizon Reasoning in the Spotlight BigGo Finance
+
+证据：discovery；来源摘录，待原文核验。
+
+### [【#Anthropic内部模型Model 7曝光#】据CNMO科技了 - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE80eXVuMnZYSEtJbi1tLWplbHNaZDRUaDRyVFp5RFUzSFAyQ05QRFgwOGF5MTBDbHlfYWJaZ2xsdmJER28tZ29mYlZLNFE?oc=5)
+
+代码模型 · 行业新闻检索 · code · CN · 2026-12-11T01:48:08+00:00
+
+【#Anthropic内部模型Model 7曝光#】据CNMO科技了 凤凰网
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Google's "Nano Banana 3" Image Generation AI Seems Capable of Anything with a Flurry of Surprising Use Cases - ASCII.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VTm0tQXBOQm1KTnB3dEF5Z1FucFFSWUpzNnJJcEc4YXlobzlqYWFPRkhWQVNhRTVmQzhJTERDem8zV3pXS3otZHVCaEpuS3BZVXRpMzdqaEE?oc=5)
+
+图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-11T01:30:00+00:00
+
+Google's "Nano Banana 3" Image Generation AI Seems Capable of Anything with a Flurry of Surprising Use Cases ASCII.jp
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Kakao开源端侧AI模型Kanana，支持文本、图像和语音多模态理解 - 디지털투데이](https://news.google.com/rss/articles/CBMiuwFBVV95cUxORU1jd1RnYzhNa285YktLR0RLaVZzSjlwbldSQjF5WUk0VmhXZUlGRXpjUWFNelRGQXh3Y1lCNWoxazk3RTJNZWRUbUJWeTFuT1o5TjRYYmpabnJGYlpMRHg5bUhTeFp1ZHBmc1JqZW9ERzhFM3hZLVZ1V05ieWR1djU2bVQ1X2tDVl9mZ210b2JMeVBtVGFfWVBMcElqTWtfSW1ENnpJYlpYcTRkUVRNMFBfamd5aVd3NjdJ?oc=5)
+
+视觉多模态 VLM / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-11T00:52:45+00:00
+
+Kakao开源端侧AI模型Kanana，支持文本、图像和语音多模态理解 디지털투데이
+
+证据：discovery；来源摘录，待原文核验。
+
+### [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
+
+LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-11T00:00:00+00:00
+
+Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+
+证据：primary；来源摘录，待原文核验。
+
+### [MiDiVLA: 64.6% SimplerEnv With Video Pretrain - explainx.ai](https://news.google.com/rss/articles/CBMilwFBVV95cUxQWmlvMDZfZmd0YnJmWWNqSHFtR0d0UFY0MUxLUVM4QngzWWRHRFhfSUduSkllVkpzVWFCS3BLZUdkMnlBak4weGp0QThFQzRCNEMyWTZRaFRPZEdoSWZsYTZGS05PWkp2SkhsekRRYnFGdU1uSUcwRkZJOElCNDJBZjNoZWdXLVN2VlVMZ2ZSQWdyNF8zOVhF?oc=5)
+
+具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-11T00:00:00+00:00
+
+MiDiVLA: 64.6% SimplerEnv With Video Pretrain explainx.ai
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Announcing Next-Gen Speech Recognition: Gemini Transcribe 1 and Gemini Transcribe Live 1 - jetstream.blog](https://news.google.com/rss/articles/CBMie0FVX3lxTE5RcEFUUzY1UUF1S2hvQTFFMjZRMGRHNVdfeFJXaFIxRjc3VVBXS1J5ZDNKbHBBQjV1WVhpV3ROM0lCeHJaYVdWMklOeG5JUkJzaHRRdHdZSmdIT2tfTkVTVDk1eUtzcU5XNkRlR1lGZFFoSkVxcFVIMko2WQ?oc=5)
+
+LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T23:43:31+00:00
+
+Announcing Next-Gen Speech Recognition: Gemini Transcribe 1 and Gemini Transcribe Live 1 jetstream.blog
+
+证据：discovery；来源摘录，待原文核验。
+
+### [Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models - HPCwire](https://news.google.com/rss/articles/CBMi4wFBVV95cUxORGhpbHIySFJzTkw0TDZZR1lZbHR0X0c4a01saUFXdmEzU1hrTVhmRk5CMDl5NFd0QlR3OU5kMllmNTl4Q1VoUXRPWXBqWGtVeFZRVGFzX2RvNkM2QnNGWXQ2SlU4aGJZbjlWRE5BWXBzTFRJRC00YUl1a19vQm9USUJSZEZSMC1CdUlpVGNoVXFOLVRtSlg1amhGTEZkQVhhT0c3a3p3cVcyQ3pXV2NWV2JOOHdKY2FHaVhadXdfSzJaWHdEbVJ0Ui1SX1loV3F0TUhzUURuTXFrOTJNd040MzhhVQ?oc=5)
+
+视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T22:46:30+00:00
+
+Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models HPCwire
+
+证据：discovery；来源摘录，待原文核验。
+
+### [REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFp2d294MU9kVkNaNTQ5a0hvcU1KR1NST1o3cUhudktJSk1zdzNMejAzX190c3hqWFJITm44aEFJZm1jZk1UWThJaV9pek9pM3NmVmNuRXRrcDdKTDc3WnJpalBVNXpvYXNEU1dhaXFNYUktdUxJWlJONW5TTktvOEZKUVlESG13WEZOQXhNM1RFTTY2VUE?oc=5)
+
+AI 视频 · 行业新闻检索 · video · US · 2026-12-10T21:47:03+00:00
+
+REMATIQ Raises $23M Series A to Expand AI Product Compliance in the US Unite.AI
+
+证据：discovery；来源摘录，待原文核验。
+
+### [@omooretweets says an AI agent ran an apparel brand—and @beffjezos wants the hats - Digg](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5OWVZVVXU3YVVNaHJaVldiZUVtZVRwaXRXemY2X2phLWk3dGQ0WHd6RkotUzhlSGdWXzRZU0w3R2VRZw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T21:24:07+00:00
+
+@omooretweets says an AI agent ran an apparel brand—and @beffjezos wants the hats Digg
+
+证据：discovery；来源摘录，待原文核验。
+
+### [谷歌推出两款AI语音转录模型，针对实时语音识别和长音频批量转录，转录准确率明显提升 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVcGZaMjRNVmh4WHRxWWhZckE1WVdFd19oN09QMk8zQlJPd05MVm5IejJuSVJpTER1Zjhld1E1ZTJDVkhwbnRzNVhnT2JtRV9pMkNCRWF3?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T21:16:04+00:00
+
+谷歌推出两款AI语音转录模型，针对实时语音识别和长音频批量转录，转录准确率明显提升 腾讯新闻
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -2662,27 +6118,11 @@ Intology tests Locus on molecular prediction and antibody design Digg
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Google Gemini Expands with Over 70 Connected Apps for Productivity - Blockchain News](https://news.google.com/rss/articles/CBMic0FVX3lxTE81ZGh1R1RFSzZqVkRIWTZfMXE5cDJZUm15X0NNdFVfaC1kU21HNmoybVI5QUp4VWlVS0toVTNSU0lrSHVtZ3BxaEtnREJlcTlFYWRuSS1iUEZQMW5TcGVmclI0c2w4WWtjME4zQ3V3YWIwZVE?oc=5)
+### [大厂互接大模型 与LibTV们抢占流量入口 AI视频行业正式进入竞合时代 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YdV9hQ2w0WWV2NmlmbWI0Q3ZKZTM1Z0J4cXJfMXJRUDl3TWZDM2R1NUxiekJtNFVYQzV5ampCVldxWDVFa2psVHE0WWd4RGdULU80?oc=5)
 
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T18:44:00+00:00
+LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T17:58:00+00:00
 
-Google Gemini Expands with Over 70 Connected Apps for Productivity Blockchain News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ZAYA1.5-8B-Diffusion vs ZAYA1-8B: Same Base, New Decoder - OrcaRouter](https://news.google.com/rss/articles/CBMibEFVX3lxTE5XR2tOTGo2dS0tY3NQMm1YTl8wYVl0bDdpMlJyRVVTYmZ5ZmFoQ2s2U3RyM2dnTWduZ2R4QzEtVjdZM3hneTV0Z0hTNlJhWVJVU1lVTE9pTGt6NDZjajdRdm81dGRJOTlCenRldQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-10T18:36:37+00:00
-
-ZAYA1.5-8B-Diffusion vs ZAYA1-8B: Same Base, New Decoder OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [落地美国：人工智能创始人为何青睐美国，以及应先做好哪些准备 - Unite.AI](https://news.google.com/rss/articles/CBMickFVX3lxTE1FRk8zNWZQZmNxNC1CMmpVcjFtaG5QY09NNndyeGdJd0ppTTVjZGNPRlJRWWoxSUIzWS1KME9nRTFYMTB1dnpPS0wySmJoREVtRzg3QUp3blZMcjVRNnFpeGRuejl6LXQ4dE5pT05DWElvdw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T18:16:52+00:00
-
-落地美国：人工智能创始人为何青睐美国，以及应先做好哪些准备 Unite.AI
+大厂互接大模型 与LibTV们抢占流量入口 AI视频行业正式进入竞合时代 36Kr
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -2694,27 +6134,11 @@ Rogo Raises $400M Series E at $3.75B Valuation to Expand Financial AI Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Film and Streaming Companies Used 56% of Magnific's Enterprise AI Credits Over 12 Months to October - Wisevoter](https://news.google.com/rss/articles/CBMifkFVX3lxTE5USGtLaldERUlsbmtJelVVejkxbGxWeHBYUEt3Rml6MC14SFZ3dWlNa3l3YThmN1VCcGRwT2JOMGFTaXdRVFdvYy16Wm93OHRlN19vVkRlcm15YzlYWi1nZUtENEtkQlh4RXNLSTdidzIxM3UwMXpWV1ZJR25IUQ?oc=5)
+### [通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？ - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WMDZQNjdtV3JLMUNiZ2Vmc0ZYOUpRVlp1Um1wc2p2R3pLY0cxWnU5dUpEdEpiNVFHNnNhT2R2eXEycllfNVhzS0VuUVdQdw?oc=5)
 
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T17:33:00+00:00
+LLM 大语言模型 / 具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-10T17:47:00+00:00
 
-Film and Streaming Companies Used 56% of Magnific's Enterprise AI Credits Over 12 Months to October Wisevoter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PsyPhys-Bench Evaluates Vision-Language Models on Physiological State Perception - Blockchain News](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbmlIV1RuYmVYVjJTQzRqY0FOZlV4ZWo3b3gxZmJDWTJKTU1lVUM4MnNFV3kwdVktYktYam5oaHVGcVpvbmJQZGpQYUtlYloza1pKQ0FZbFNQNXE0WWIxRGotMVRSYUJJak1HT05UaGlqd3VQR0RiZzk0QTBJSWxfdFJwNEhfek5UWWZrQXVJZw?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T17:13:38+00:00
-
-PsyPhys-Bench Evaluates Vision-Language Models on Physiological State Perception Blockchain News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Coding2Anything: AI Framework Extends Code Generation Across Domains - Blockchain News](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSSXcya1pkWlBZTHVEcVR0M0JQQkhxQ3lzdVFCNlVCZnJZeUEwNDVtVlV1VXVhZG56SFgxb2F2NWlzYnNWZlg2NUZWS3hMYjZNaklvakhpcFdWcXZwcUptRGJFSUNzMTV4?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-10T17:12:38+00:00
-
-Coding2Anything: AI Framework Extends Code Generation Across Domains Blockchain News
+通用大模型企业纷纷下场，具身大脑独角兽会被“团灭”吗？ 36氪
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -2726,22 +6150,6 @@ Accurate, robust transcription for real-world audio blog.google
 
 证据：discovery；来源摘录，待原文核验。
 
-### [How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE - NVIDIA Developer](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOEhneVNtZ2VwUkdpaUNrbXBNQ09zdWZwODliRFpVSnJ0dWs5SjJXY1A5cTg4YVB1N01QT3lqSWNjeVVEM1FxWkIxOWpDb0pISlZTTjJSbmZGejZlQklYQWdmdVdWSEFvbFdNRlRBTS00dWZMVVJOX1ZrRXAya3lvNHl6MEFxb0s5NUgwdktLTmx0ZXhtanJ0QTRacVNCWEF0VTRBTUVfTmtfQzFoWlBEVzJFaFVVaGxFMkgxeWJfZkN5QQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T17:07:19+00:00
-
-How to Evaluate Autonomous Vehicle Behavior and Safety Performance with NVIDIA Halos SAFE NVIDIA Developer
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cognita Imaging Tapped to Test New Approach to Evaluating Generative AI in Radiology - Medical Product Outsourcing](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOGNvamFJSy1uWFhZVC1VQlpPR09YUTNuSk9lS2Q3SGh6RmVkRk9CaThsZXVmTUpTc0VpTjhTaHhtNVlqckc2SnR3ZEl5WnhSNVFod3BKcjVOcEozQVlIN1FYNS1LS1Rxa0NlTFUybTFrS2tyQXhRVTlqTUtkWkx1T21RUjB1OXlXamFlY29Ib09WZHI5ckRLbVJWRnNydC1aTm5nSjJHUW5abnJSZlg3SUxJNmpvRF9FNDkzdHpacno?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T17:06:16+00:00
-
-Cognita Imaging Tapped to Test New Approach to Evaluating Generative AI in Radiology Medical Product Outsourcing
-
-证据：discovery；来源摘录，待原文核验。
-
 ### [ZaiNar Raises $190M Series A2 at $3.5B to Scale Carrier Deployments - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxPam9vdHBfdE1MRTR5VFRSTWwzMFVNZ3ZoQk43a2R3Zm5ZejhubHNQdGJBZGFPSk82eVNwTHhXQWp0ZlRHWTNJTWp0SGRtTXJjTDBHVE0td3J1UkVuRFdFdVl1Q1hQTk42N2tzdFA3RTBzb3RrT3FsMzBuZDBQMEJxYU4yRlBlaWRTaERBNHI1WHI?oc=5)
 
 AI 视频 · 行业新闻检索 · video · US · 2026-12-10T16:52:03+00:00
@@ -2750,59 +6158,11 @@ ZaiNar Raises $190M Series A2 at $3.5B to Scale Carrier Deployments Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems - SiliconANGLE](https://news.google.com/rss/articles/CBMivgFBVV95cUxOMjhfTHpuZGFTcjRaaXNxNDMzaUcydF93cVJrN0dKbTItcjFkTVhhS3JjcU40WjJwZDRKbEhXVFNhb0FWNkRWUHBHOEdIUmJmeFJiTnhGX0FDVldJYkZ5MzR3SG1vUURkaDB1ck1pNzY1YTl0cXB0SGxiODBXYmlka0k4ekFaaDk2d18yRUswWkM0cm5SalJXQnNlYnh6U3g1d2ZuY0tHNThDamQ1OUd2OTNUb0NBdk1KcEdicEZ3?oc=5)
+### [Training the next Olmo with Google Cloud TPUs | Ai2 - Allen Institute for Artificial Intelligence](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hQ2FCMF8zNndIRlhGWkszbDJ5bFY2Zm9fUTExRWhnSzNTYjRKSjI0VlVDcXh4LXRycnEyclE0cUQ4WlJlRkNwcUllYWF5c2p0TDBFUTJTZ2I?oc=5)
 
-视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · US · 2026-12-10T16:20:00+00:00
+LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T15:07:22+00:00
 
-Black Forest acquires frontier robotics lab Mimic to build next-gen learning systems SiliconANGLE
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether Introduces TranscribePsy2 For Offline Speech Recognition Across 25 European Languages - Cryptonews.net](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6UTBoNWdQZGI1ZUpPRTJDSmpnMV9USkVWN09FbVBDVm9zOTlROGxibkx2QVdkbnVMWU13aG9ucFFhVW1jOTVMNy1ZV3VqWEtBMEd4WUdR?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T15:54:16+00:00
-
-Tether Introduces TranscribePsy2 For Offline Speech Recognition Across 25 European Languages Cryptonews.net
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Offline Speech Recognition Europe Advances with Tether AI's TranscribePsy2 - The Cryptonomist](https://news.google.com/rss/articles/CBMifEFVX3lxTE5zM0VxQzFTN0xidEw1aURwb1FTa1JSRV8wR2JQRWJnN1JDNzN1RlpsWWJONEI2bzRjLVRMc1BtVU9UVDJZdmxTRWJUbXMzSHdacmZ4X284dG9raW5Gd1hDU3RMQ1locXUyQXlQc3JvU3gySE56bmV0bmpHQjU?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T15:39:41+00:00
-
-Offline Speech Recognition Europe Advances with Tether AI's TranscribePsy2 The Cryptonomist
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report - MarkTechPost](https://news.google.com/rss/articles/CBMikgFBVV95cUxPcjVHbjFITC14aFJkdjRXV3FmVVdZLWx2SXp1Yjg3T1hNSWNzeTBRQy1nNUhJMnBGeURtNFNBLUxYX0lZUGdJSzE5SlNGR19LMFg2VUlmN1RsNFZYXzE2U2c1NFdiZmxzZjFqOEVyVGM5ZWJaUHppWXE1RTAtVkt0Vi1SdGZJRi1LSWFWNWVUMktrUdIBkgFBVV95cUxPcjVHbjFITC14aFJkdjRXV3FmVVdZLWx2SXp1Yjg3T1hNSWNzeTBRQy1nNUhJMnBGeURtNFNBLUxYX0lZUGdJSzE5SlNGR19LMFg2VUlmN1RsNFZYXzE2U2c1NFdiZmxzZjFqOEVyVGM5ZWJaUHppWXE1RTAtVkt0Vi1SdGZJRi1LSWFWNWVUMktrUQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T15:32:23+00:00
-
-AI Writes the Code. Who’s Securing It? Findings from the 2026 State of AI in AppSec Report MarkTechPost
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Alibaba's Qwen-SVG packs images, video and audio into one code file - MLQ.ai](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdzB1UVgycW1uSkNQMm1OenNwaTFwS240bGU5WUFLUHFBUDh0SlhHcjhmV1NCTUM5QzAyMWhwX202c014Y0ZoY3hKblRTWHRQcklzMS0xeGNDQ2dFMmNxd2RrQkEzczNLNERoU3RqUUxsVnU0S1J5a254TVJBbGtHSWJmS3pLbkM4UlJZc3NkMA?oc=5)
-
-视觉多模态 VLM / AI 音乐 · 行业新闻检索 · multimodal · US · 2026-12-10T15:27:26+00:00
-
-Alibaba's Qwen-SVG packs images, video and audio into one code file MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ascertain Raises $24M in Equity to Expand Healthcare Administrative AI - Unite.AI](https://news.google.com/rss/articles/CBMilgFBVV95cUxPbk5FY3BUSzNsMDJLZFhOVnk1SFJRa1N5azVTaXV2U1V5cmRySUpKeWV4ZVdBQURCMHhkZlFSa1VXYXJwQTQzNy1Fb21pbVBWUlVJT3NIYm9hX2p5UFVib3FzX3I2TmxqVVQ5VG1WYnZWTkt0X0tzajlHZWMyZkZ2MmNId3pENzI4ZkVHTTNiYzVJN09YUkE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T15:21:01+00:00
-
-Ascertain Raises $24M in Equity to Expand Healthcare Administrative AI Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60% - CyberSecurityNews](https://news.google.com/rss/articles/CBMihwFBVV95cUxQd09STmFDYkFnc1k3ZXJCYUU3SmF5Z2w3ekxHMzhXQmhRQ0laaDUxTEs0QlR6S0R4Z1JhRlJfRzNmMkx0amVYdWJST0N1Uk42VE4yMG1KWWtMVDJNbkFrMGJQTVI0aTR2XzNkbm80bmJOZVRWaVItWElVMzRKb1ljUVhDZUU5Y3c?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T15:16:25+00:00
-
-MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60% CyberSecurityNews
+Training the next Olmo with Google Cloud TPUs | Ai2 Allen Institute for Artificial Intelligence
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -2814,43 +6174,27 @@ LLM 大语言模型 · Hugging Face 官方博客 · 2026-12-10T15:05:52+00:00
 
 证据：primary；来源摘录，待原文核验。
 
+### [VoxCPM：语音token化与指令对齐的范式解析 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE43V3k4N24zZmQ3LTZUZW52eHJCclhQdHBycXc0Vjg0Q1BoME51NlNuVm1jZkxYNF9DcW9jYzh0bVdlVlZBdEhxOHVYZUxkSFNBUm10WkhUUzh6bV8zbDFR?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T14:19:15+00:00
+
+VoxCPM：语音token化与指令对齐的范式解析 CSDN
+
+证据：discovery；来源摘录，待原文核验。
+
+### [起猛了，Meta造了个“Seedream” - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EaEhmbEVCWF9SdC1GUjRFQ1dJRmtLMUxra3RqdFFJZnRSREczTjFzR3lpWE5YdVRjOHhSVXl1UFdsa2tldWFkeC1yY2poZw?oc=5)
+
+语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T14:07:00+00:00
+
+起猛了，Meta造了个“Seedream” 36氪
+
+证据：discovery；来源摘录，待原文核验。
+
 ### [LogicOrigin Raises $15 Million to Build Physical AI - Ventureburn](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jR3RmcVdTcWU0X2RXdzhGVGtQMlByMGx0dUppbEhfenVsOHN4YWpLU2FPcWpERU1YcEdQeVRqa3NOWHRic0lYXzBiLU1kcE1nbkMxLU5LUXFBVDZOb1NTVm1TUU7SAWRBVV95cUxNY0d0ZnFXU3FlNF9kV3c4RlRrUDJQcjBsdHVKaWxIX3p1bDhzeGFqS1NhT3FqREVNWHBHUHlUamtzTlh0YnNJWF8wYi1NZHBNZ25DMS1OS1FxQVQ2Tm9TU1ZtU1FO?oc=5)
 
 世界模型 · 行业新闻检索 · world · US · 2026-12-10T13:59:33+00:00
 
 LogicOrigin Raises $15 Million to Build Physical AI Ventureburn
-
-证据：discovery；来源摘录，待原文核验。
-
-### [TIME Person of the Year 2026 Revealed: Meet the CEO of Company Worth $1.6 trillion Who Won the Title - Jagran Josh](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaDNIdnNwREM5aklsaTdsQkpIY1RpVUhYbHU5M3hrZktQRnhLXzRzX2VDZTFuZ05ndHZwWHBHaXFZT19sVmJBR3p0QlhGRjNLckFpcGJsbGFxTEtfOXozUGttQ1I0bDdSRUpQSFhYVTlsY1l4UHRmNHVQaFpCd1lqN2ozdGVfS1hVRWVtV3dXd3p0ZUpLRnhGLS1rdjJTN1kwUUR5MnhMaW0tdnZMLTZLTG9UY01vN0N5bU91VTRZN21wZ0dUWVJyV1Y0ZjhqX0N5WXNFNHdTZ29EUGRxOVp3U3hn0gHoAUFVX3lxTE9mNV93dFVHUXhNTUJ5QTJZS3FFQnQzbHpMdm0zN1JZbGRwTHFrRTA5OHFSdmMzajltaGd0blBjM09WUEZ6NlRXSnZXbzlSZlE4dDR2SU8ta2tadjNpQUJGM0NUelNaYlVRNVJPN0RaSDFDb080VFhSVkJSaVp0RG5YODZsZDZ6UEROaXdWMWR3WW0wb3FmZ3NiUk8zbDZjTHdYamx3d2FpRVd1V0EtSzBESnpCdC1TZHpDV0E4V3lSd1NpRFkzamd0S0FZS1ZlNDdCSXE2bDg3N05jZDhRVUttV2ZxTWRiT0U?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T13:56:43+00:00
-
-TIME Person of the Year 2026 Revealed: Meet the CEO of Company Worth $1.6 trillion Who Won the Title Jagran Josh
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Attention vs. Substance Index - Superpower Daily](https://news.google.com/rss/articles/CBMiekFVX3lxTE9tWUo0T1VFNmVSQkhTY3h5MGkwbUs4SmNDT0NkZ2dpdHdiLWtvQzdlTVFpWmRKMzhJRVBFZzJtRUVHbU5LUlE0RUh2Ylo4MnJNMlJIRjJyY1BZbWRFWkdNRHNGa3FZX3JkNloxc2hQUWpRZzN3WmpLMkJB?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T13:56:25+00:00
-
-AI Attention vs. Substance Index Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether Unveils QVAC TranscribePsy2 Speech Model That Runs On-Device With Two Variants - Wisevoter](https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW5wTC10UlNmMjNVZk9DWUZZakgzdVhDMEpiX1Uwc3BZUVRYS1RhNmRvZmxnSFBPWl9fc1poTW0yOFFxMVpNSU1QSnEzRi04b0RRNXFzQ2dNT2pyYVNiV0NYRnd3Wk03Y2NCTXk4b1hnT0llWnlMRTdvSG0yVTQ3TDBMOUY?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T13:52:00+00:00
-
-Tether Unveils QVAC TranscribePsy2 Speech Model That Runs On-Device With Two Variants Wisevoter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Midjourney V9 向过往订阅用户提供 25 张免费图片 - remio](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZTFkejdJZ2FROTJBS243cVFibm5YV1hHaXJsZlltWHZScDk2aHZXTzQ0UGdoY1pOdzdSY1FUVE5CaDBBQ2tWSzFVU21FZlJ0cV9lRVdkUHY0SkdnN1RWcUliaEtmTFd4MmRYYTFpOVJqSHJJUjROU0dKTDVqYlBGMEpJeWE4Q290a0FZMA?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T13:47:36+00:00
-
-Midjourney V9 向过往订阅用户提供 25 张免费图片 remio
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -2862,33 +6206,9 @@ Conduct Raises $100M Series B at $1.35B Valuation to Add Staff Unite.AI
 
 证据：discovery；来源摘录，待原文核验。
 
-### [SAS JMP Pro: Predictive Modeling & Analysis Guide - CASRAI](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ENTV1NVRRNWxnTjB1NHB4bTY3VVJBRXJDc1JsZFVNWlB6bXpiazhuOWprUXFmOF81Um5WdUhjb2FKTTVCemNHaXRTaTE2dw?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-10T13:10:00+00:00
-
-SAS JMP Pro: Predictive Modeling & Analysis Guide CASRAI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tether introduces QVAC TranscribePsy2 for offline speech recognition - Crypto Briefing](https://news.google.com/rss/articles/CBMieEFVX3lxTFAxOHFSS3NETXZJbTgyR1o3X2VKSXVwbVRBOW9TaDFxTkxWU1VxTGw4c3VlOWxqakpaYVBYb2pOX28ya2lFaTZvUzc3T3owQml2R1ZHSDE0QVFyZHBPeWxaT3M4RVRqdUgzZWhMbnFUVkljVjZTZDZqZw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T13:08:28+00:00
-
-Tether introduces QVAC TranscribePsy2 for offline speech recognition Crypto Briefing
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Neural Network Foundation Model Theta Debuts - App Developer Magazine](https://news.google.com/rss/articles/CBMihAFBVV95cUxQVGdEemZvMDhTWFdmNU9SWHBqeExic2h5dk55NGVZbDlDVjgxdzQ5Q216NTBERFp5TXQzZkpmS0xrd19hQmpjQ0FZOF9FSHdyYUx0ejJiUUx2T0kyZk83MWQ2VEdaM1QwY3FFLWFDcXhBMmk0S2JIenAtVlM3aldacXZydm8?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T13:05:51+00:00
-
-Neural Network Foundation Model Theta Debuts App Developer Magazine
-
-证据：discovery；来源摘录，待原文核验。
-
 ### [Tether Introduces TranscribePsy2 For Offline Speech Recognition Across 25 European Languages - Tether.io](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbnRCNlRVMkxWanloa1h3eDBkVF9paXA3ZlpUYnRxaE1NcThaTnM0Rzl1SnoySDlFRmF4MnVDTEMyeWwyN1RRU2NHdjAwclJDSGhZZS04WmozSDlKR3RKMFNwMTVieGN5d3kyYzc1MFJxYXAzbW5FbmJPekg2MzBnOHlBTVVFYkhGMmpydE51cEZkMFFHdnpPUXJNN2pBZ1BWc2lLbzVZNGFzZmM0eVhmUlduczNRZlE?oc=5)
 
-视觉多模态 VLM / 语音与音频理解 · 行业新闻检索 · multimodal · US · 2026-12-10T13:01:44+00:00
+语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T13:01:44+00:00
 
 Tether Introduces TranscribePsy2 For Offline Speech Recognition Across 25 European Languages Tether.io
 
@@ -2910,3523 +6230,11 @@ Qwen-SVG 与 Ideogram 4.6：代码输出 vs 4K 像素 OrcaRouter
 
 证据：discovery；来源摘录，待原文核验。
 
-### [Qwen-SVG: One SVG File for Image, Video, Text and Audio - OrcaRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE8xSmFnb2xYeGdCQkZqOHFRd25xQ1NKM2FlaTB4N1dOZTNsUWdzV1NncEFmZnppTlNDWTltSWl2dGFzcnI5SEVrbVliODZub1FzZWVCWnMtOHd6MFpmdlFaS29hVmQ1TFVkWVdVOTFCaGpHeVVZNXhTWXc5bw?oc=5)
-
-代码模型 / AI 音乐 · 行业新闻检索 · code · US · 2026-12-10T12:55:30+00:00
-
-Qwen-SVG: One SVG File for Image, Video, Text and Audio OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
 ### [Black Forest Labs Acquires Zurich Robotics Startup Mimic, Entering Physical AI - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9UM3llVHU3blY3RS0xRFB2NlJYVk9QUk11MDh3N29FWlNmM1pJVkxLb2ZvQk5vWnI4RnpRdlA3QWpPWHFFeWU0ZmhGd1pNZDVnTGdrVVFCN2hLNzRscTJ2N0NDcE1aak0yOUJ1T2tGeDFkRWlRUEE?oc=5)
 
 具身机器人 VLA / AI 视频 · 行业新闻检索 · video · US · 2026-12-10T12:55:00+00:00
 
 Black Forest Labs Acquires Zurich Robotics Startup Mimic, Entering Physical AI BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [An OpenAI Model Thought About What Its Training Would Teach Future Models - Medium](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNU1IY01qaVdWTHZDZGVSenIzZVN5eXMxTWxTVDBDZXZBUTNKV2JjRDJyRk9pZEthUUFJa2JSYTNpQkI1U2c4cWtwSXNRdFA2UzNma1FNZk1sODF0SnA0Y0s0bTI5a21kbmdIc180anotNE5DRHBYWVM1ejUycnVaQ2FKbzB0NGpHREsyY1RycjZzQy1wLUY3aVBnQlRZVDUyUG1zWUNyT1ViRG5CZU9WRXF2ZXFQNnRIVXdaN0hETQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T12:46:56+00:00
-
-An OpenAI Model Thought About What Its Training Would Teach Future Models Medium
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Dario Amodei: Person of the Year 2026 - Time Magazine](https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T12:38:02+00:00
-
-Dario Amodei: Person of the Year 2026 Time Magazine
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌Gemini 4证明对称q稳定性猜想，开源17.8亿行Lean源码 - https://zgeo.net/](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMGcxalg5aXNMUjZ5T19jNXNWMDRDWUZIM0VQSHlZWmIzLWV3WUtjbHRfRlhyOVFhM0N0eHlqM3hveXVZNmVjai1rdC1NbWViUXVoOEFmSWhYUUI2SEplWGZlSkw5V1B3YjBBM09FLTAzaXRyZm5kY0NhMjFtV1FpTVVvUnNsenl1dFNn?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T12:21:13+00:00
-
-谷歌Gemini 4证明对称q稳定性猜想，开源17.8亿行Lean源码 https://zgeo.net/
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MIT科技评论：《AI 2027》多项预测贴近现实，AI能力演进快于预期 - 디지털투데이](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbDJNVEZweGVEOUZUak9QTVMxUjV3YUpmdW0wSXlSSUhxUEJDcDhuUEFDbmFUQ210NUxlazNyVmx5N09GNFhURDQ0UXNneERnTUFNb0JFLTA5TzVTbmotSXF5Q2EzTjhQYjJVTkpuQlhSY1lDUlhTVTZWR09EckF0dnBkY0YzXzBmcWswZDQxY1FnS0JuNTVPNlk5MU9DbHJzRWpUTi1XN3NubnJiQi1YZDFPMG8?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T12:10:00+00:00
-
-MIT科技评论：《AI 2027》多项预测贴近现实，AI能力演进快于预期 디지털투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1MV29XdHVLYXAzcU8zcXZnay1qTnpTYzRZa08yTUZFaXkzeGk4M2ltemRtcHBqa0RPa1hxWnN0bkVDSUE2WGl2eXdUT3RuMTk5MmZmSkZkbmxkOGVKMjd4UE5sVjh0dEd3M21iZEgwX09tVGZEZnc?oc=5)
-
-AI 音乐 / AI 视频 · 行业新闻检索 · video · US · 2026-12-10T11:56:00+00:00
-
-Alibaba Unveils Qwen-SVG, Unifying Images, Video, Text and Audio in a Single Code BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Oolka Secures $45M Series B As Dhruva Tops 20M Reported Users - Unite.AI](https://news.google.com/rss/articles/CBMiigFBVV95cUxOZk1qUkIwN0t5WHlwNDYzdzFBNi1BOVpILVVZMHBLTjVMYlYwdDVjVUNzOTRXVjJvRlpVOWFjQ0RqUEV3NjF2Rmc4enFjTU1MaTVMU21mRW1rWGI4QmVWdHA3NVA5a25MdmFvX3lTYTJwNTNVOTdaRUpBb2NNYk5SZy1WQ1cwbU1xdFE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T11:55:03+00:00
-
-Oolka Secures $45M Series B As Dhruva Tops 20M Reported Users Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Meta unveils a universal neural network that can analyze five types of human brain signals - NEWS.am TECH](https://news.google.com/rss/articles/CBMiSEFVX3lxTE16cEpZRWNCYm9qNENEWnA5UF9SdnczRUxwWGdBVVdTYUdZWGoyeEZ0Qk91clpUVldxT2d2UWlXUzd2RkduUEQzVA?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T11:50:00+00:00
-
-Meta unveils a universal neural network that can analyze five types of human brain signals NEWS.am TECH
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Lucidean Raises $44M Series A to Commercialize AI Data Center Optics - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2dDUTB0c1IwaEhhcU9JczN0dV9acFJsc0FLY09lZGluYXo3eHl5b0ZMdk1Gd1BJYldZMWFvWDZpMHA0U1lHYWpYMFRCYVJFVF9vQkNGaWJ6S0pWUDhWNWpCeDhqakdrMTF6NEFZRG1sV0taQUtGdmk5MnlrTlNUQ01aODBiQXU0Zk5KMDlJc2tOVUE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T11:46:04+00:00
-
-Lucidean Raises $44M Series A to Commercialize AI Data Center Optics Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Speculative decoding: acceptance rules and speedups - CASRAI](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wYVBwSE5heklLcl92ZG82R2pNWVhQYzRNOFFOdWFPQWg2VXBpMzlycEc0OWdfbm9yQ3p6NWYyZzJjN1BGbXFiVFExT1NUU2RKaEowSk9FZXdiQQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-10T11:29:43+00:00
-
-Speculative decoding: acceptance rules and speedups CASRAI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [New Memory Model Enables Robots to Act Faster and More Reliably - All-About-Industries](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ2d5SkNSRG9JLS11TmlWeE92eHZPUjRGYjFfbGRvTHUtU1ZjWkhMT2lkXzUxMTNoclo5R3A2QmtyV3JucWFXZzk2UDhPNUdLcjZjVmI5UEQxa0NfWi1iX0puMUJvRU1qdlJBMF92QnY1SXpHenBjWEdlQU5GVmMtWmg2NWFJZThINnlPZ1NvMUdoXzhwSEx2dkVNU3kwLXBWVUdDM3RGY2Uxcl9OekJhSFBRRkVlVU5maVJKRXhneTZWVkdrYU9TQ19LbVN2MUtGUnc?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T11:27:14+00:00
-
-New Memory Model Enables Robots to Act Faster and More Reliably All-About-Industries
-
-证据：discovery；来源摘录，待原文核验。
-
-### [1.5 mn hours of data, 400 districts: How IIT Madras Bodhan AI is building AI tools for education - Careers360](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOG1zRURNTDJTbDVlTXpsMUZuUXNiR0NtUGY3dVl4RUVDV01VbXdPbnhOWkFKRV9RdkVPUTI1NkFxSVBUVmJQbENobHBzMkUxQTNfaHZzRUNRcUlPb2lPUklTRk56SmkwdjR1MnBHMnY5MWZUV3ZLS2kyZTIteWNSMVhhX1FNTUFMOHFBOGIzUUVQUlBKSUpYSjhnYlRKSnV1UTR1dkw4N0ZVVXk2YVV3VG5rYUJyWWNUQ2Z3ZjZ2cXJheVBGOHpRUDVHY1JaQnRGZUVpX013eGVneUdwdFMzWFZB0gHnAUFVX3lxTE9jTjBJcm9DWmo2cUdtMm1PUnZrcEVya3dyX3VDcFNHM21jeTRON01aT3Z6T1RSRmJSdngyNkNEWHB2a1FVQnNrLXF1TmZWRVhsaDNrV2tTYlh5d01XMU9QRlI2WFd2MWt4Z2RXUlAtNWxYamNHa25mS0kzWENUakltNjljTEFPTHFtQ3NYUDBpZWs3d0J6TnNaWWZYdGwzVWFWdEgyMDQxbkYyOGozRUVxNEV6SzcyZEpoUU9iamhFVndicGhaMkNlRTRiSEF0cjVFYWc1VDIxaWdDc21tLWNVcFhWMTFyOA?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T11:25:22+00:00
-
-1.5 mn hours of data, 400 districts: How IIT Madras Bodhan AI is building AI tools for education Careers360
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Robotics: Europe’s 10 most-funded companies in H1 2026 - Tech.eu](https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkZPajFFT0FSR1hmOHk2M3dISDJEZTN4UWtfRVpxbW96aTFmZGdUMlRFSVdRMUprNnowTm12QjhBRnlHQjlxVVFud1FQc2ROazBRYXFuc1M0bjlySEhqUnFkUTVpWk1vSEZtVVBoVGZvam1WX2VCNHhIMzVuakppaHZwbzNhcU0?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-10T11:14:36+00:00
-
-Robotics: Europe’s 10 most-funded companies in H1 2026 Tech.eu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance - MarkTechPost](https://news.google.com/rss/articles/CBMilgFBVV95cUxQdHdfVGZNSWY0OTR1LWVKUUE5Vmw4bUFTcHVIRVd2R1VkNUNjVEJGVThXS3JwYjlrZUtHRG9Kc3dlcnJCWE1pU2ZjWVZQTXJFMjVMcndYUzFvYmxCaGVmQXNrNnF5d21kMGhNdUJYQXhsLWNyTVVxbTE4VHA4MkJqaDlZbG54Y2lYdzBlMmRwa3Q5TWZTR2fSAZYBQVVfeXFMUHR3X1RmTUlmNDk0dS1lSlFBOVZsOG1BU3B1SEVXdkdVZDVDY1RCRlU4V0tycGI5a2VLR0RvSnN3ZXJyQlhNaVNmY1lWUE1yRTI1THJ3WFMxb2JsQmhlZkFzazZxeXdtZDBoTXVCWEF4bC1jck1VcW0xOFRwODJCamg5WWxueGNpWHcwZTJkcGt0OU1mU0dn?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T11:12:51+00:00
-
-Meta Moves Velox, Its C++ Execution Engine, to Neutral Governance MarkTechPost
-
-证据：discovery；来源摘录，待原文核验。
-
-### [加快审核或助力 DeepSeek 于 2027 年年中登陆科创板 - Unite.AI](https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEZjUGxCQkVMSTZtcmN2eW5yRW9iNEVHUVJ3UXB6blhmd29faTZQR1Y3Q1psNUZqR3pmcEVRdFd1ZmQtdnQxdUJHRjR3eVhpNjN5SHRGa3hmeHh2YjlGcVdtd3FNNUgxWUxnU3ZoSlBYSWxaVmFpRHNyQUZzcE5qSW5SU1lYMllIeXJZU0JWNEs1cnJBVHNwMjlJWG0?oc=5)
-
-LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T10:18:01+00:00
-
-加快审核或助力 DeepSeek 于 2027 年年中登陆科创板 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [VoxCPM不是模型，而是语音离散化+条件建模的方法论 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CNV9tald0Z0lkV2J5SXlLaTVRcWoxZk5VT2xqcTFseVE0d0s3QXNjQjVxa3VDVmRXZm0tRTg1aHBfbjRyMWdqbklQSGVPQ3pGdmRlbUF6THV1QWZYanRz?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T09:40:50+00:00
-
-VoxCPM不是模型，而是语音离散化+条件建模的方法论 CSDN
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Eight vision language models average 0.46 accuracy on simple visual tasks - Bioengineer.org](https://news.google.com/rss/articles/CBMinwFBVV95cUxObmxlRE1jWlJzUWN4R29LankwdWREeDBCbU1wQnAxdldwemlsRVAzWjI0d0RLbVQzM3VZZ2x0SVI1RkoteFRSc1RTalZHYmo3UTdYWXpyZG9OMkowOUlRbVJlZTdYVVlueFQ1dmZ3d3pjOG55WkZvNUpKWGNpc1ZuRW1uaHRTZU9wYTg3MFFOMEJnbDQ2RG8wdUVsMHBhWGM?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T09:35:26+00:00
-
-Eight vision language models average 0.46 accuracy on simple visual tasks Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [After Creating a Hundred-Million-View AI Short Film: Trapped Between Fading Public Attention and the Struggle for Sustained Monetization - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sVDZzSm8wV1dWS3Y4anhkbG1JMmJtaHFUeXhMY2pSUHBDbnRod2VIbTVpMzMzcktYQTJ1b3plLWRFLTJXRGcxSTZNdU54ZmdaMmhr?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T09:22:43+00:00
-
-After Creating a Hundred-Million-View AI Short Film: Trapped Between Fading Public Attention and the Struggle for Sustained Monetization eu.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Meta Trains Universal Brain Model on 113,100 Hours - Brief IA](https://news.google.com/rss/articles/CBMijAFBVV95cUxObFAySmxULTVHLUJzWEZKZ21oeTZaWEwxbjNYWGZuOExwOEpPTUxJZDd2dUlTNnpwUlBTOE0zZ2hrWFJvVUhZa2EwX3diTGdxSl9LZWpWUnNNbGd5TEZNWlB5OVVkVGEtc2hlbmNrWVhXQjY0VnRvTmszaFByYWkya2d5TGE4Yk4yamcwcA?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T09:21:34+00:00
-
-Meta Trains Universal Brain Model on 113,100 Hours Brief IA
-
-证据：discovery；来源摘录，待原文核验。
-
-### [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
-
-语音与音频理解 · Hugging Face 官方博客 · 2026-12-10T09:18:08+00:00
-
-来源未提供摘要，请查看原文。
-
-证据：primary；来源摘录，待原文核验。
-
-### [ByteDance, Alibaba & Sand.ai Ignite New AI Video Commercialization War - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBES2psYUVWbldDdlpXMXVwSmJCdFF6TkdiOEZ0RGlxM3hDR1dqdHpkT2pHT2t1TlZoSFQ0ZUN5WkVIcXEwb0VYd1ZvcUhJdFpjTWZB?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T09:02:43+00:00
-
-ByteDance, Alibaba & Sand.ai Ignite New AI Video Commercialization War eu.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Daily AI Newsletter: OpenAI puts a number on ChatGPT’s electricity use - Superpower Daily](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXVBQ0RIY2dLOW9hTndpamdHSDlVTnRub3ItSlF6Wm1LNGhXM19nTlNtRjBfbndxN2QzOHlIWmJaQWZ3bU9OSGVLMzI1OXpiU2x1NUNFZ2lDb1d4VHV4SHRTS1k2Y0JhdzBObS1UdmRGcFNwNmdZQVU2QXZ3dkpYUlRvYzRGQWRjcDBJ?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-10T09:00:00+00:00
-
-Daily AI Newsletter: OpenAI puts a number on ChatGPT’s electricity use Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI model recognizes surgical actions across specialties and procedures - Bioengineer.org](https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0RwQVJwbGlZWldNcXl2UGQtZU54ZTZadjM5TzdOQm1kUmt2cl9Ka014UVFrc3BLcFI0dFNEZVg3ZU1aem9ZWUZmZUpCXzVfa0h4RU1ZZDZJQmljdmV1emdXdUZwNU5WM1JXQjd2cjZtVjN1T3JSN0lsNGprTlFjcXIyR2VFZHVCVUpUeFFIM0VSVkRWS1hfdzBxcw?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T08:30:26+00:00
-
-AI model recognizes surgical actions across specialties and procedures Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### ["I use the most straightforward, most direct and least roundabout wording..." Could this sentence output by the AI consume 2.9Wh of power? - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE55V0lXSjlYOWFfOFJZRVZPam1NU0k0WmFucy1hSG05VGdQUU1va1dGekhWM0Vjb2xaSmxObW5HNUVGN1pXVDdxdlp1RGMtTVlfRnQ0?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T08:22:42+00:00
-
-"I use the most straightforward, most direct and least roundabout wording..." Could this sentence output by the AI consume 2.9Wh of power? eu.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [参数只多0.74% 却追平38% 的效果，小米 Looped 模型有点东西|MiMiMo|罗福莉|小米|循环语言模型_新浪新闻 - 新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE51NC1iZ3BNblE1R1Vyam12UHlPSF9DSnRnVjYwV2ZyQ2VSaVlIOTZzQUNyNFlQV3JKM2oxSmE5b0drdENGT1RFZk1iY1RqRlg5bEJRQ0lKd2c2MU5Pem5BZEg3OA?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T08:19:00+00:00
-
-参数只多0.74% 却追平38% 的效果，小米 Looped 模型有点东西|MiMiMo|罗福莉|小米|循环语言模型_新浪新闻 新浪网
-
-证据：discovery；来源摘录，待原文核验。
-
-### ["The next gen of successful funds will use AI to create better investment opportunities" - CTech](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00LXNCTW1GeXFhSFZ4TGpSWHQxQ2hMQVVYandSVkZZS0xGejFjMUZIVlFKR1JSc2hsZjhJRzJ0S0tRTFV6YXByU3JzdjVINkw0R1pWeTluQVNEOEd6cVE1TEp1cUl5NHc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-10T08:03:00+00:00
-
-"The next gen of successful funds will use AI to create better investment opportunities" CTech
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
-
-LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-10T08:00:00+00:00
-
-OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
-
-证据：primary；来源摘录，待原文核验。
-
-### [\[Sydney\] Build AI x NeurIPS: Physical AI & Koalas After Dark - Superpower Daily](https://news.google.com/rss/articles/CBMixgFBVV95cUxOU3ptNloyTWlWWEl6bjRYLWVjNXdFemFwaXNPc1VjaWlGaUtyYmRxYzg2bC04cTlNNHhfLTJYSjNaWHB1M2lncEZ4YTF4Zm0zQ0txVWVsMkgxSlJwRnZ1THNsT1daVlN3QzNRYm03SmVDMEF4d2h0Y2MzTmdHUmxZUmFlZF9tMFZDNHJHME1JTGg1TnduOVBhQWpmaGNkdjhPSnRPcUoxNjFXdlgtaEd0S2VWMDRmWnBHSGl2am9hcm9nbnhHalE?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-10T07:30:00+00:00
-
-\[Sydney\] Build AI x NeurIPS: Physical AI & Koalas After Dark Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Motif Technologies Wins AX Frontier Award, Proving the Technical Prowess of Its Self-Developed Motif 3 - 뉴스1](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnQS1SOXd1aEk2OU1Kc3R5V01wOGlVSjYwcXByX0ZPVUNtc2RqWWM4QnNNYnlQVFdhMmlZanhzSUpabHlkMURPX0RJNGNvN3phM2c1VHJ3?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T07:25:24+00:00
-
-Motif Technologies Wins AX Frontier Award, Proving the Technical Prowess of Its Self-Developed Motif 3 뉴스1
-
-证据：discovery；来源摘录，待原文核验。
-
-### [昆仑万维 Skywork AI 推出全球首个全音频一体化模型 SkyAudio - InfoQ.cn](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43TmNKOHlYbHV5NmtDYXAtWEdjSWxCYXQ5SVZNQ2FzbDN1ZlRpaFRyc0RfUUNHdmptc3psd1hXT1FwLVRQNi1TWnZTNGxIQ3g1djJXYUV2VFFlQQ?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T06:58:03+00:00
-
-昆仑万维 Skywork AI 推出全球首个全音频一体化模型 SkyAudio InfoQ.cn
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PCN unveils AI and XR drone control technology that lets 1 headset monitor 9 drones - 머니투데이](https://news.google.com/rss/articles/CBMia0FVX3lxTE9jbkhLbEtwQmpwMEg5RmhPSlFvYy1KdFd3VDBGa1l3eXBMRlNNUDVzelBDV2FCcnNnMkRTRGtCR1pGb2dia2hsU2tQUlpTQkRZaTNfaGk2X3BjQmpLdjg1blJLakM3ZDRKWjhF?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T06:26:17+00:00
-
-PCN unveils AI and XR drone control technology that lets 1 headset monitor 9 drones 머니투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Small enzymes, big ambitions: Mandrake Bio targets a breakthrough in crop gene editing - AgFunderNews](https://news.google.com/rss/articles/CBMirgFBVV95cUxNUGptT3Y5TkJTR1dVSHVwNlZWWnBfOFJYTnkwY1hRSW4zNWFHYS1tNHZoamo1eWtmTWZPQUhSR19SSGFuSjVqWmI1R0Z0b0xpNldmN2t6eXVRZDhjV0dObTlUcmFNd0JLQzk2YWFnU1JZT0xkNmZyaklpNEZjT0xoOXR3Rk9QOXZBSF83WEZNMUhPdTduZVR5RXB2YkFRR0FLdmcydVdvbFdieVk1TXc?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T06:00:56+00:00
-
-Small enzymes, big ambitions: Mandrake Bio targets a breakthrough in crop gene editing AgFunderNews
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Atlas多模态世界模型：统一视频、3D与机器人的技术解析 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHV2JXajMwTV9CLU1XaVBELVptb3NSX1FtN0VVNDg0eUl6X09WNkw5UG5XM1JXVlQtb3BMMXhYMGxVeHVZU29XNWJHZ3p0ckRpR00wd2tfb05GVTFEYWg0?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM / 具身机器人 VLA / 世界模型 · 行业新闻检索 · llm · CN · 2026-12-10T05:36:40+00:00
-
-Atlas多模态世界模型：统一视频、3D与机器人的技术解析 CSDN
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI art system links recommendations to real-time emotional feedback - Bioengineer.org](https://news.google.com/rss/articles/CBMilwFBVV95cUxQdGZsQTg2QkNneFJ4R2Z5c1lIYmdSYlZiUkJ3bHl5NkFmd0JNeWU4c2lnTVNfbjNoa2Y4alhiSzlqaTJEb0VORFNEQmRZeWlPdkozcTBfajdJbGp1QmpOMWF2T2s4RWE1R2pPVWxaSnV3N3E1dVUxTWpHVmhSR3NQWFFPVGFBc1lGamlnVzJSUlJvQThGaGJv?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T05:30:26+00:00
-
-AI art system links recommendations to real-time emotional feedback Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PACM Moves Headquarters to Tokyo, Teams With Aso Family - Seoul Economic Daily](https://news.google.com/rss/articles/CBMinAFBVV95cUxOR2lwbTJvSlFMS3plTlZySVEtTld3SVgxQlZ3N0hKTjVkSnd1dzR3TjdtUE9xazM3TUl2RkVDekN6TTlOME9SU29XeElTSS1wZ1VOSVRVQlVDdzk3M0twVEE4cU1pT211eGotVGlaZHg1MnhZZXI2MTBmcmxKWHdYRm83LWtkczh5MjlDZEt4QlhrSlYyWkVrMU80SzA?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-10T05:25:24+00:00
-
-PACM Moves Headquarters to Tokyo, Teams With Aso Family Seoul Economic Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Reasoning system guides LLMs to choose the best problem-solving strategy - MIT News](https://news.google.com/rss/articles/CBMinAFBVV95cUxNZktSb042SThYc3g4RmFTZzhlQ0l4Y3ItRGJndXJEWUtCcndkcmg3NnQ5eHlVaHlTTVU2THFvU3pDOWNQa3AwR0NQbU5zbkp2NTNhSHVxSC1JRGk3bngtY2syQVhBTWRsdzVFdXJBVnZ5OXNoYmhXRDJRdlRjOGRxNldDNlRzUjZiZVZCaVN3d1o5ejhoREJwVF9NVXo?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-10T05:00:00+00:00
-
-Reasoning system guides LLMs to choose the best problem-solving strategy MIT News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Xiaomi Unveils 700-Billion-Parameter Looped Model: Parameters Up Just 0.74%, Task Pass Rate Rises as Much as 20.9 Percentage Points - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE82SWMyVjlJMmg4NUtBZXVGeXUwYkZqc241bnNfYzRVcGNZUk9HcWpHdXBQQjlOdEN4R2hlN2NlelJtSGZFSWdIa2NKTWo2Q2tZZGRadW1GN0E3Qi1MX0padk1QMFljN1RGaWZrOXQwcmxaQnRGSGc?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-10T04:56:00+00:00
-
-Xiaomi Unveils 700-Billion-Parameter Looped Model: Parameters Up Just 0.74%, Task Pass Rate Rises as Much as 20.9 Percentage Points BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Image Generation AI "Midjourney" Adds Thinking Mode and 4K Upscaler for Enhanced Usability - ASCII.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ub3hxWEJTTkJTZmZYS1dQa0pjcEp4eDdzU0FkZFVYR1hCUnZyU2F5M0FSWmM1WHh3MjNzMXNPYlNoY2pvQmZCaDJrSGZWdzUtLW9jYy00VkQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T04:55:00+00:00
-
-Image Generation AI "Midjourney" Adds Thinking Mode and 4K Upscaler for Enhanced Usability ASCII.jp
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Query Water & Electricity Consumption: OpenAI's First Detailed Measurement & Calculation Report - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqT1lyMThnVE1UOW5LLXlhSlhvOWxyQmpvcEliZHpBeU9tdGhtbWtJTmE0VHBGc21uVGhiRUN6MEZsbnV2RjRfZ2lfYTBUMzktcDA0?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T04:42:28+00:00
-
-AI Query Water & Electricity Consumption: OpenAI's First Detailed Measurement & Calculation Report eu.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Midjourney V9, the image changes while typing on the prompt - 디자인 나침반](https://news.google.com/rss/articles/CBMif0FVX3lxTE14ZXdfMEc3MVkxOXZRYjU0VExCVzF1UDRPT1RMbE5uOFBvMFZFNmlId1l2UDJIMW1GaVdPNG5RNUxKUHEtUDFrbGZndTR1eG5aWEhfM3pOOExPUjNfT2YtTlFiMjhKRkFfd1ZDbng4WDlCN2hiRlVOcVMwMDg5Wnc?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-10T04:31:04+00:00
-
-Midjourney V9, the image changes while typing on the prompt 디자인 나침반
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed - MarkTechPost](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSdIBgwFBVV95cUxPNktxUFgxRmZaVFprdklldXNXYlRRNl85V256WVVtY2Y3MmtKQlNoOU5jdEM0eUNJbkJnaWRIeGR0WE9RTlZvWVUtR1JYMUZTZFBONFl5RnVXTExrR0VvRnlKQ3R5aW1IRHIwM0JEVlZnb1NBZm0xSHdiRmhCTWpJTDhnSQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T04:21:02+00:00
-
-MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed MarkTechPost
-
-证据：discovery；来源摘录，待原文核验。
-
-### [World Mechanics raises $30 million for AI and robotics - KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxNc0tncVpoM1RDTmNRSHZEMFlYS2VldC1nN1RXVHNlSk1FWW9mQVYyTnpieVRxT2xhYUJUUjJISUVxSm5NaFdIUnh3UmlsUF9teDktZEZmUkFxemVBQ0hQM1AyWUVvN2tiQUhHQnRneFZ5YXdlOE56Rjh6WUpfZjRnLUFfRE0wdUtkT2RYT0tQeFJuMFJlTjZlQVlPNGRoZHphenhmWG9RZmxSNVVyT3FVRWFiNkJPTlhPUzlweEZR?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · world · US · 2026-12-10T04:18:12+00:00
-
-World Mechanics raises $30 million for AI and robotics KarloBag.eu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Open-weight models dominate OpenRouter token traffic while closed-weight models keep spending lead - news.lavx.hu](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQkN4SWJhUm15d3l3eHlwUEoySUNWeThEem96cEY0RXg1bzNrbngtamZjejZqdm9vVkwzajRramdjbXlhc1BjUHJoLVdrYlhtSExfT2NUSU1KY3A2d1dyTHhvLUo0aXpRN1FqSGN5YUk5bFcweGNOZWpYc3NBcU1GSlRhTDJDWWxlR3pVN0dnekl2RTkyWGFSbnl0cmgwZnV0bVU4ck1BRldic1BGeEU4Rk5XZDd5bnh4dlkyX1BhajFua0hlWnc?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T04:00:50+00:00
-
-Open-weight models dominate OpenRouter token traffic while closed-weight models keep spending lead news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Transcribe 2.0 新增 450M Nano 模型 - remio](https://news.google.com/rss/articles/CBMiggFBVV95cUxQaGt4eTZjVkxWRDNkZ012QlJYY0F0TlRMVzR3UTlxeklncEFGa1d4cGt6R0xUaW1LaWJqMWJJTHBwcjBPY0RvZnowakptOE5jRGs1N3VVOWRYb2ZicF9xNE5CMkw4Q01YS3hRYUc4VmlwclFJM0JLU0xiMGFVZHkzVlRn?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-10T03:40:06+00:00
-
-Cohere Transcribe 2.0 新增 450M Nano 模型 remio
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Transcribe 2.0 Adds a 450M Nano Model - remio](https://news.google.com/rss/articles/CBMiekFVX3lxTE4wYWlGZFFmaWNTRS1OOTItVFJldDVoYkdjdTc4Sm9ZZWw2SjhfRXd4SElCQzg1N0w3VTdzSTd5QWpObzlTU3VrdGRTQngxR29xd0FQcXJNRkhhRGd6UzVESnA3cEtmRk56Z1BQOUxVUHpxYmU0R0JnQ3NR?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T03:36:44+00:00
-
-Cohere Transcribe 2.0 Adds a 450M Nano Model remio
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google expands Gemini agent for business globally with multi-model support and new workspace integrations - news.lavx.hu](https://news.google.com/rss/articles/CBMizwFBVV95cUxORms4cjd0Z0Zqakx6UTNneG9obFdRQXVnUTVGczd1QlJHZTFnSWVwWGdSNTF2dzhicDVKMHNXRDZpTHEyaVhhNmkwM0tuUG5fSF9JOHVHSzJhMU1sWHNVRGc3VVoxX2thQm5ua01jSi1KVnJSaldHSVd3UVktNEczSDQ4YkJUVVJtWWwzNXZFaHpucmctNV9iT3JFSXNScndiN09sZFpER2VIRGlPQnVnWHFrN2VSSFgtcjhXUENxTzFuazVtdlNaWTd6UENuM1U?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T03:34:00+00:00
-
-Google expands Gemini agent for business globally with multi-model support and new workspace integrations news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道_公司新闻_财经 - 证券之星](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vMDl5XzNaNkdvbkVmUW9GOG15djcySnVKcHVUZFVfUE1zcC1HTXV5U3VXUHZlbW9mNElfOTRSR1BYTnJrM05wLTBaOVZJbHRiUU9PdnBiMW11dlRGakhxMA?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-10T03:21:00+00:00
-
-地平线“创业黄埔”再出案例：世界模型负责人尹炜创业投身具身智能赛道_公司新闻_财经 证券之星
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Uber Tests Agent Skills With Blind Comparisons and Layered Configuration - news.lavx.hu](https://news.google.com/rss/articles/CBMiowFBVV95cUxNanN4WXR6RktfSVduckpoM3YzNFpvSGJyU3lHZEVsUHRpMVZTaVU4X0JfUDFZX1owcmVab2F4eGh4YUVheTFubGJ2Y1pGbHZxNW9jZzMyaUYzbnRmbXFWelY4YktRWU85aERaMDk0ckhiUGp0Z2tjMng3SGpUQUQ4eTZCc2gtWFNrS0lianpkdFVaR2dQU2N1WXg2bHU2OUlYbjdn?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T03:17:55+00:00
-
-Uber Tests Agent Skills With Blind Comparisons and Layered Configuration news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [估价26亿，梁文锋又投具身新贵 - 21财经](https://news.google.com/rss/articles/CBMijwFBVV95cUxQREhFa05ra2lqOVl0dFMyck0zXy0wQktLQ3A1ak1Ka1NpS0VBelRMbTA1OGtuMm4ycFNibEh1YkhJeS1mSXdDSnkxZHllX3FvZ0Yyd0t5WWdBNHRVOV9UR3VqcEhaX1JBTXJLRjEyTnQyUmFSb3VlZ3FBWmJnM2JfUk51Vm1zOU54OGtsZS1COA?oc=5)
-
-视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · CN · 2026-12-10T03:14:16+00:00
-
-估价26亿，梁文锋又投具身新贵 21财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PayPal MCP gateway handles 3.6 million tool calls across nearly 200 servers - news.lavx.hu](https://news.google.com/rss/articles/CBMipwFBVV95cUxON3dEOGppaG9yX2VaaVRJYURDWnhhQzM3N3hjNDRrcl96c1V4ejBqa2lqcm5XaFpKM0lyQ3NtV0hRUDNib0ktSFJHQk5VTkMyZ3ZtNDZfRkcydml6WjdKMFhQTXFHM1dzZ2hjQ0V1TDBlSENNNFQwUWk3UUdaajM3U0R4dkgwTXI3M0pKU1hqYlV3TjR3Tk43b183Q3hldmZCWU1vTWhldw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T03:11:34+00:00
-
-PayPal MCP gateway handles 3.6 million tool calls across nearly 200 servers news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [只加0.74%参数，性能显著提升！小米公开 MiMiMo 大模型创新技术 - Sohu](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX2lpMG9RZWRmZVAtSDJWZExGbGtPNjdDQ1pEM0syN3puWUwtZEZsdy1xX3EyZmkwU0pIRkZPY3ZXS2d2MVpJUnUwd1lXV0ZvNFNzQlBXX2dYNF9NdXBFOE5mcHU4X0lUUjFQSjdBalR6T3FhWWFpNXZFOFQzOE5qa090VXlGdmpFMmNF?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-10T02:41:00+00:00
-
-只加0.74%参数，性能显著提升！小米公开 MiMiMo 大模型创新技术 Sohu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How I Built This $45K/month AI Music App｜Starter Story - finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0bTZFYUFqMXJZeHVqNXQyRkhoOFFDMXJHNWpfMnpqM3Vib21uSFA0b0JKcm5EZzFDWHFwd1hOMU8tZFFiQWZiazhQbTFKVGFDTUx2dWxwQjF5QlMzclA4?oc=5)
-
-AI 音乐 / AI 视频 · 行业新闻检索 · video · US · 2026-12-10T02:32:54+00:00
-
-How I Built This $45K/month AI Music App｜Starter Story finance.biggo.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [梁文锋为何偏爱机器人“胚胎”？ - 36Kr](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9JcjUxbnp4UzhLWC02N1Q1N0pKeEk0UEhieXlHVlhXOGFPN05tSF8zMkZpV2ZKUDJDM2d2Sy1ia3V0MDNDdHdVbW1yNA?oc=5)
-
-视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · CN · 2026-12-10T02:14:29+00:00
-
-梁文锋为何偏爱机器人“胚胎”？ 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [90后教授尤洋造“Token工厂”，OPPO投了 - Sohu](https://news.google.com/rss/articles/CBMijAFBVV95cUxPejcwRTMwUWtkdldaMmdpbFJQLWdKS3N5MDVjNXBxNktGaS1NOERJa0VtNHNJTzlXWHdDSWdlQmp6NjFiN2NHVlVWNWJPSGJ5WmJlSVVEZjgtc0lBQ0phN2Rpc3Fmc1BqNjdRWmVXZDlhM3ZIc0NXWi1kX1E2OFJ0Zm1wU0xDQTJpQ09SWg?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-10T01:32:00+00:00
-
-90后教授尤洋造“Token工厂”，OPPO投了 Sohu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nano Banana 3 对比 Grok Imagine Image 2.0：45 Elo 分差 - OrcaRouter](https://news.google.com/rss/articles/CBMiggFBVV95cUxNblVBbUdzOTRRU3V5X0pkeGpxb2hfbjVjVjBTMmpVeW9TLXVHRnY2VldIclV1bHlMYTB5NDF0WG4xNkx4VkhSZVRKSXVfajlwM1RfVVdGR09yT3NxVnNNOEg2cjV5ZkdmeERQZU56NHZmLXI0MU0xc1FtNEUxbEQ1S0FR?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-10T00:45:05+00:00
-
-Nano Banana 3 对比 Grok Imagine Image 2.0：45 Elo 分差 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MiniMax open-sources MFlashKV to move AI memory from HBM to SSDs - news.lavx.hu](https://news.google.com/rss/articles/CBMimAFBVV95cUxObXhBcjdKTWtCdUN4c0tVaVpLcjJtM20tOWFpSk5mWEthRnlCR3hWNUYydEl1UXdzWkt5Rnlqbk5ya2xEMUJCODFlR1pId0dtMXBQX2lvcF9sQk11aGxpOVZ2NUI0SHFTeXBEREJ3Q05KNllQSGJGUXE2d1p6MEhBUy1wNmxMTHRzNTV1QlgxcFloQnRZd1RHVQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T00:37:26+00:00
-
-MiniMax open-sources MFlashKV to move AI memory from HBM to SSDs news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Optimizing Large-Scale Code Generation: Best Practices for Open-Source Models and Execution Frameworks - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVZ3J6RFBncDlkUW5CS2dtZU5obVN2Xzg5TlVjc2hoTENPZk9mLUNRRm9iRkxscVU0WFRJY2dsUmNTUHJVZTlQU1FCT1M3OVh1LUVYWHp3?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-10T00:34:33+00:00
-
-Optimizing Large-Scale Code Generation: Best Practices for Open-Source Models and Execution Frameworks Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [OpenAI's first real-world measurement of ChatGPT energy use: median 0.33 watt-hours per query, about 15 seconds of TV viewing - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTFBsbWtLMy1ZRDBhbVNsVnJkcnJKQjJTVWhGTkFKTW8yaG0xMENQMnZHVXF0Vnd0dzNXd1N5eWJzamJNRDYzc2ktanhweTFUa01CekRDQXZyanc3TElPcDNpcjZMOFc3T0NweU5CbmJBQ1NXdnpJcWc?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-10T00:25:00+00:00
-
-OpenAI's first real-world measurement of ChatGPT energy use: median 0.33 watt-hours per query, about 15 seconds of TV viewing BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Grog3D: Meta Open Model Turns 1 to 4 Photos Into a 3D Scene - explainx.ai](https://news.google.com/rss/articles/CBMilAFBVV95cUxNWlIyQk5MTXZyUjJuV0RoWnB4dGZhRVE0SW1qNUlfT0FJTXR0ejFaZDRTOVV6VFJ0WmpYYlJERHJVNm0xemNPS3hDSGp6WmVRaFIxWE9Sam4wdk5hUmdlOExqR3pEVlRUVGh4VGM1RTB1bk0zS1Mxc2RWYkZnWXNZbEZnY3l3NFNkLVotRFFhVzQ5M1J4?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-10T00:00:00+00:00
-
-Grog3D: Meta Open Model Turns 1 to 4 Photos Into a 3D Scene explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [TranscribePsy2: Open 25-Language ASR Beats Parakeet v3 - explainx.ai](https://news.google.com/rss/articles/CBMitAFBVV95cUxOcFRncWhmbTlKcExpanQzRGZmamFNdjJLSjZXSktudEVvMmdsUm93b2poNHJIVzZRRDJGel9xTWR0U29YS0ZabXVKRHlsS0ZaYWNvNjZ1YWpCT044Uy1XSGc4QjBFcXBJYTlwREhMWVpSRE1ESGRPelNaNW1zdmdqT2VuS0ZLRC1rYWQweFM2ZTdNb0YzdV8ydjE2cUhBbzhLMWtQVUZOam9lVVNveHdHbkZRNjg?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T00:00:00+00:00
-
-TranscribePsy2: Open 25-Language ASR Beats Parakeet v3 explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Phonon TTS 15 Languages: 40M On-Device Open Models - explainx.ai](https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2VldHhTQkdnRl9HeUhwRzlvME10Y3VTWVQyV2tOZWJ3VnRld0lNV3NQckRaQV9xZU1mbWY3TWpJUDVpSHlxczlHUHN0djJSWFU3aF9ndG9jby1rcVQ1Yng4UFVBVFRIN21NajNtdzVzOERmclBwRUhWa3lSSU5Xc1NvQ2FMVXcwT0VWU2VMNVVnN3VCLURCTVpDdEhiTFlmck9UWXl2cTV2MHN4X0E?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-10T00:00:00+00:00
-
-Phonon TTS 15 Languages: 40M On-Device Open Models explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [WeMM-Embedding-Omni: Tencent Open Audio-Video Embeddings - explainx.ai](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE4yU1E0TTNmVzYyQWJOTF92MEg1TUViclV3VHA3c01OTlAyVVZuUGFXT3NuanZPaDhIdEgwRXhYRFd4NVotQnBjVXRTa2NwWG9McldJWm9WV0pOZ2x6ZGpPcTJMSzJLRldGeXQzZmsxbThCSmlTNGZsOVg4TEQ4ZHMyaEdJSWtIU3RraTEyRHhsVHNzNm9Fb203TnFLVU4xeTk0NFduTnFPdldXWkw0NmoxTEpoQQ?oc=5)
-
-Embedding / 重排 / AI 音乐 · 行业新闻检索 · embedding · US · 2026-12-10T00:00:00+00:00
-
-WeMM-Embedding-Omni: Tencent Open Audio-Video Embeddings explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2 Next Olmo: 72.6B MoE on TPUs, 70% Less Compute - explainx.ai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHJUUzM2NFB4Rm02OE5mc3BBdmppemtkUkw1Q2ZBb1BpcUY3UjRRZ0o4UWhEQzBCSW9JeTFVY2YzUnM3SDluYlBnLTRadkJjMzFMTTB0WXlDZjhqRklSeFNMbmZBRW1Da29LNW1veGY1RkdBNFlwaC1Rd291UkV0dVVsQ2x6TFRnZXlxTVY2UW9lZTczV2VMdHNwVXg3VUtKN3JhZjN0dC10a3FpX0ZpMUNSV2hfTWVLNUdkWlJJY2o?oc=5)
-
-Embedding / 重排 / LLM 大语言模型 · 行业新闻检索 · embedding · US · 2026-12-10T00:00:00+00:00
-
-Ai2 Next Olmo: 72.6B MoE on TPUs, 70% Less Compute explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [中国信通院最新大模型榜单出炉：Claude Fable 5.2登顶 MiniMax M4国产第一 - 驱动之家](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yX3UtRjg3UkVMNEltS1ZKcllKZmF3aXNJcGFRSEtTTDA1WWg5eENySEl0ZnF5Si13cDg5SEV1QjNmc0tnTEdXWjEycmUya1RHMWJCU2VFSFQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-09T23:32:00+00:00
-
-中国信通院最新大模型榜单出炉：Claude Fable 5.2登顶 MiniMax M4国产第一 驱动之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [聚集超100家AI创新企业！欢迎来到“模数世界” - 京报网](https://news.google.com/rss/articles/CBMickFVX3lxTFA4b2UwSTVnZFlBM3Y5SlR2ZzhBalVLODZ2cmJib2tOdlh1MzlEM0E1YmdlSmxJTHB3YS1hWkJxR0hSa1EzaW8tZlBNOVdUcXluMklHLXo5Qlc1YkREaURTSjVVdGFzT1NLV3JLeG1NbnAzdw?oc=5)
-
-世界模型 · 行业新闻检索 · world · CN · 2026-12-09T23:16:00+00:00
-
-聚集超100家AI创新企业！欢迎来到“模数世界” 京报网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
-
-LLM 大语言模型 · Google AI 官方博客 · 2026-12-09T22:30:00+00:00
-
-Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
-
-证据：primary；来源摘录，待原文核验。
-
-### [Scale Asia Ventures raises $45m from Asian conglomerates - Tech in Asia](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWTdMVk9mbkE0d1Q1ZDljVVkxTTN5ZGdqb1dKZTMzeVk0UzhJMlZKV3ItSDQxVHVKRXVIN1g1a0owejdyX3pqNUxlVzBzcHh2b1lxa1VrOFRrdkxwWVNsNGdzZm1ZeXpSQ3VfUXBrbnY1Q3dISFZDRzNnYzRiYmxXWTBjUQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T22:00:00+00:00
-
-Scale Asia Ventures raises $45m from Asian conglomerates Tech in Asia
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Runway Articles | How to Use HappyWan to Create AI Videos - Runway](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLcnI3bktSNEQ5WmZsTVVzbVlQS0xKNlpmNUtvWUtxd1lXNmdnbXJLLVdZeDJoWUFRYmd5cC1lZ2hKNm1xb1BBN1F2aG10YVAxMEw4czRscjAweWs?oc=5)
-
-图像生成与编辑 / AI 视频 · 行业新闻检索 · image · US · 2026-12-09T21:58:18+00:00
-
-Runway Articles | How to Use HappyWan to Create AI Videos Runway
-
-证据：discovery；来源摘录，待原文核验。
-
-### [实时语音交互技术新突破：多语言支持与智能搜索融合方案 - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BNjBRRzBCWDU1TXFhQjFCdHlQUnd6bHpRcFYxWGpUQ0NUUzBoaUFQWllmWDR3NUcwUHVvVERRUlBMblJ2a2pMcEhOdWJPclp3Si1lcXd4R0l1Tm8?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T21:52:53+00:00
-
-实时语音交互技术新突破：多语言支持与智能搜索融合方案 Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn’t Just on Video - Inc.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxNTGhMUjAxcmd6Q0NXbkpad3JkMjFxdjZacm55S3M0eUdzOEROMDNWck9vUUJycllPRHRobjZiZlNDWGVqNk1EbXR1Z0l4WHhvdjF0RTBWTEJBVTVYVFRqb3k0cTR3NTBQeGJGNFd5anJ3MllSc2ZLUXBKQkhTNXVUTm1GM2w0WktEel9VdU9rNjJzWnJQZ3BLSjB3?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T21:23:19+00:00
-
-Higgsfield Is Nearing a $15 Billion Valuation. Its Next Bet Isn’t Just on Video Inc.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [昆仑万维开源全音频大模型SkyAudio 整合理解生成与编辑 - Dosya Haber](https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wal96aGRUd3BBbTFfQ1cwVXZHbXhoenJiN1U3bFVobzBjUTNNcVhqQW9VZktENUtqZTdjc3ZyMWdsQVBvUWU3VmJTV2MxNm9RellMeVJLczhQQW9rNEpnX2ZmLUFHQ2hNZUJFNA?oc=5)
-
-LLM 大语言模型 / AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T21:12:38+00:00
-
-昆仑万维开源全音频大模型SkyAudio 整合理解生成与编辑 Dosya Haber
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How much water and electricity does AI use? - OpenAI](https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-09T20:58:22+00:00
-
-How much water and electricity does AI use? OpenAI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tenstorrent 将 Ideogram 4.6 Dev 引入 Blackhole Galaxy - Unite.AI](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGFBdTRJaTFsZDZSZ2ZEMlgwVVRJZERIQUxnT1hhUThWem45OFI1R2tzdmtlT0RGVmljeDlCRlJDYS1NOTc4T1cwZVFuZk1NdTA1THBsQzFHbXpMc2hCZHkwNlVKN2NZVGppZDA2R0h3MzNFTzZING9NaldYYjY5VmxJSUpHNG1zWTNR?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T20:31:02+00:00
-
-Tenstorrent 将 Ideogram 4.6 Dev 引入 Blackhole Galaxy Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy - Unite.AI](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWllocy1TSTRwR1l3cEZncTI4OXFTd2dDTFZlOWJYMGFCalNpVVFoNHZwUXpuS2Nubms5bDVGcmotUDZuQzk0UXVKUV8za1c3ZGprZXV2T3kwN1lubGwtcmpXbERORDZSbjYtSTUzU2lqT0k5VnBWakN3UEtCYVpzSUNGcw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T20:31:02+00:00
-
-Tenstorrent Brings Ideogram 4.6 Dev to Blackhole Galaxy Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Protocol outlines planned Urumqi mHealth trial targeting blood pressure and metabolism - Bioengineer.org](https://news.google.com/rss/articles/CBMisAFBVV95cUxPZy1UazlfaDNwbkVXSjJpVVJzTnBKcmlTRWNCX05LT1I0eGN6a0lRellocVZuX0t2NGVZY290NDE0ZFJ4T180enl6d2dPeDJqVjNmbWJVdjZoUHRvWW1Bd0FrWURGUkJ2dC1vVjM3ZFZxZENfX21ROTZCQ25pdkZNUzNtOFpHTkt2ODVRajhSWWluVVlkODZvRkd5WFZ4WlZ3ak9lazNSVTBwbENCMjIzdA?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-09T20:06:42+00:00
-
-Protocol outlines planned Urumqi mHealth trial targeting blood pressure and metabolism Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Rolls Out Nano Banana 3, Widens Image Editing Tools Without Raising Cost - Briefs Finance](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXREb1N6Rm9mUzFSM3NmNWNpNGhXUktoM1d1NHlTbC1udHU5OXhZMGgyLXFRNVFRcXpKMWVnQjN6ckktQ0UwWUdNbFRoVEtQRXl1WVFMQUJJajBteFFLSjF3VWNfTHlrX1prSUhXdWhEUTF1X2phSDhuUnVQak1meFlhU1VzLUxYRlhMMEVmSGRGdw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T20:04:00+00:00
-
-Google Rolls Out Nano Banana 3, Widens Image Editing Tools Without Raising Cost Briefs Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [22 best AI coding tools for developers and beginners - Hostinger](https://news.google.com/rss/articles/CBMibEFVX3lxTE5QRV8xcWduVHJkLWZkUzdLOENrZ3Bqd3hCSVdxZ251YllUQ25IZ01FakE0MndEX0I0Y1ZOcWVDQ0VRNnBtUWFadHVLc2NueEtGTG9PdkVzVzA4ZVhEd0FKVWF5b3VCbUlkd0d0Tg?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-09T19:51:06+00:00
-
-22 best AI coding tools for developers and beginners Hostinger
-
-证据：discovery；来源摘录，待原文核验。
-
-### [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
-
-LLM 大语言模型 · Hugging Face 官方博客 · 2026-12-09T19:14:53+00:00
-
-来源未提供摘要，请查看原文。
-
-证据：primary；来源摘录，待原文核验。
-
-### [Grok Imagine: How xAI’s AI Image and Video Generator Changes the Creator Economy - FourWeekMBA](https://news.google.com/rss/articles/CBMicEFVX3lxTE5aRlhGbk9HeXFvbmt6dTFwM2RMRTN2XzBVNE9fT1NMV3F4M1h6V1JiaHVHOVB3blVvNmV3eG1sUnVOV3hSSC1COGhfTWU3aGVmT05lYnY5RXlVT0lnTFhhX3pKVW1Wd25WcEpxMTN6Z0U?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T18:58:57+00:00
-
-Grok Imagine: How xAI’s AI Image and Video Generator Changes the Creator Economy FourWeekMBA
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast](https://arxiv.org/abs/2612.15464v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T18:49:01+00:00
-
-Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a method that follows the reference video while making edits specified by a text instruction. We find that naively fine-tuning video generative models on pairs of videos with and without the requested edits leads to a failure we call the reference shortcut: the model tends to copy the reference motion and ignore the instruction. It occurs because the image and the reference video determine most of the target video, allowing the model to achieve a low training loss without following the instruction. To address this problem, we propose the instruction contrast, an additional term in the flow-matching o
-
-证据：primary；来源摘录，待原文核验。
-
-### [World Mechanics Raises $30M Pre-Seed for Physical AI Interpretability - Unite.AI](https://news.google.com/rss/articles/CBMilAFBVV95cUxOa19QMi1RVGpJZk85bjQ4anQwbE13U1I5Z2VLVnFOcExBd0JpY0pWUTJCUUVOLWxDOWJnekFNSnVrUUNKdVJ2UjJqUXB5VE1PanpPUVVaRW1sU3Y4bGJuR2kyeG5QZDN4cENTNlhWaTBSTWVWeHVtMmsxeE5wOVFGN1VBb19oU3plbTh4SnI1blRhWW5s?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T18:27:02+00:00
-
-World Mechanics Raises $30M Pre-Seed for Physical AI Interpretability Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MiniMax’s Open AI Models Come With Restrictions Pakistani Freelancers Should Know - ProPakistani](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQU5jMDVrMGNYbDRYM0Jvbk1lMUEwczJPTW9rWmJQYUdieEhZMTNmanFLVzVyUWdFbVcxQWVTNDFoWG1ZajUwbldtNi1OUm04ZG16cXM5bl91N1VRcEd1emtaX2JHYkNCOWdkTWVVVWdUdHdnbXZ1emdpRVJ0ZzltX2RvRHN2MnJWM1ZiZTVaX3V3LWMtcnlEWUduOFdNcGlEcjlvYmF1MnZ4UlJBOGFCNTktVkljdlnSAbwBQVVfeXFMUHdraFR2eldVYVVKUi1HblQ5N25IMlR2SXZqZVBkRmVZVXpTVERLVFpWbURiTFdnQ2FiNDMyVlVfM0hVOTd6T2ZNeFZoTXNJdlNkZjJHNllnT0E1T0NVVjNQRk9BeS1XYW9PUllXRlJaS0NYVVdvSXJGRkxTZUJKSUFPVVFkT0NkNWM2Uy1Ic21WTEgzaWlERnJDdFdDMElqR1pwQWIwdU5HVTdEa3pZRjJmZXE5YWdRMGNXb1U?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T18:04:02+00:00
-
-MiniMax’s Open AI Models Come With Restrictions Pakistani Freelancers Should Know ProPakistani
-
-证据：discovery；来源摘录，待原文核验。
-
-### [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt)
-
-LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-09T18:00:00+00:00
-
-Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
-
-证据：primary；来源摘录，待原文核验。
-
-### [WorldScape 3.0: Reality-Grounded Agentic World Models for Open-Ended Interaction](https://arxiv.org/abs/2612.15307v1)
-
-LLM 大语言模型 / 视觉多模态 VLM / 世界模型 · arXiv 世界模型 · 2026-12-09T17:04:13+00:00
-
-Turning a real-world observation or user instruction into a persistent interactive world requires unifying spatial structure, physical causality, continuous editing, and real-time photorealistic synthesis around one evolving state. We introduce WorldScape 3.0, a reality-grounded agentic world modeling framework built upon an executable, versioned, and extensible white-box scene representation, offering four core capabilities: (1) Open-ended agentic world construction: from a single photo, monocular video, natural language, or multimodal input, our Agentic World Model equips foundation multimodal language models with geometric perception and deterministic verification tools to construct, refine, and expand physically grounded 3D worlds as users explore. (2) Live in-process interactive editing: it supports live editing during real-time physics and causal neural streaming, unifying versioned state updates, guarded language control, on-the-fly articulation, embodied manipulation, and visua
-
-证据：primary；来源摘录，待原文核验。
-
-### [The safety and scalability trade-off over 20 years of autonomous driving - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yeVV1bjNTUEQzTmplUWJzRVZpdjJETUlBcUR3U20zaE85anFTTzdzSkg5WkVndlR1N201NXZlMHBja1EycEdIV0ZHYWtKOC0wdGVSRURuQTFOcWhIQUxV?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T16:38:49+00:00
-
-The safety and scalability trade-off over 20 years of autonomous driving Nature
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Motion Tubes: Spatiotemporal Control for Steering Speech-driven Human Video](https://arxiv.org/abs/2612.15258v1)
-
-AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-09T16:32:30+00:00
-
-Motion tubes are a novel input representation for controlling speech-driven video generated from a reference image. A motion tube defined by a 2D trajectory and radius, constrains the motion of a reference image pixel in generated video to remain within the tube. Increasing tube radius allows generated video to deviate from the tube trajectory, to produce richer, speech correlated motion detail. To train such a model, we synthesize motion tube inputs by fitting smooth curves with bounded error to detailed motion trajectories in a video corpus. We adapt a pretrained audio-video foundation model to a joint image+audio+tube driven motion generator, using lightweight training and in-context conditioning. To evaluate, we curate the Speak and Steer Bench dataset to measure control adherence and motion quality across real and synthetic (counterfactual) trajectories. Quantitative evaluation and a user study show motion tubes to achieve both natural motion and trajectory adherence. Motion tubes
-
-证据：primary；来源摘录，待原文核验。
-
-### [HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/abs/2612.15249v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-09T16:27:07+00:00
-
-Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal C
-
-证据：primary；来源摘录，待原文核验。
-
-### [AgentPhone Raises $4.5 Million to Give AI Agents Their Own Phone Numbers - Unite.AI](https://news.google.com/rss/articles/CBMif0FVX3lxTFBQQmdjWUpMcGNNTnVrTUF3OVJuNmlMTndmNHFwb1VmN2JMNDV3d0U2SVd6M1ZKdjJsaVo1cXhoblJQT3FOaWdwQmlrMmswWE1HUHZKX3Q2Mk5wTkxuelBFQmpwN3B5b0JYeE5Vc2hSUV9XVGQ5TUZzS0g2cVh0bHM?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T16:00:00+00:00
-
-AgentPhone Raises $4.5 Million to Give AI Agents Their Own Phone Numbers Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Navigation VLA Without Demos: GEAR-Nav Results & Design | AgentsPulse - GitHub](https://news.google.com/rss/articles/CBMickFVX3lxTFBzR1BYNmNJLXAxcWthbXBOYklFUHhnYmNTbGhTNC1mcU5aZjUwSzZfOFhyTmUzWG5sYnltVkY5Vm1fc05LaXhUNlZiMHhyVUEtdTFuQnN1NlRGUFBWMjl0TEk2amhTUmxlLWtpOW1KNEItQQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-09T16:00:00+00:00
-
-Navigation VLA Without Demos: GEAR-Nav Results & Design | AgentsPulse GitHub
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Genius-Holo: Unified Robot Learning with Semantic World Prediction](https://arxiv.org/abs/2612.15208v1)
-
-视觉多模态 VLM / AI 视频 · arXiv 视频生成 · 2026-12-09T15:59:55+00:00
-
-World-action models (WAMs) enhance dynamics modeling in robotic policies by predicting physical world changes. However, their visual prediction representations struggle to balance physical fidelity with action relevance. Moreover, existing WAMs encode task semantics and given actions through separate conditioning pathways. Their understanding module remains isolated from prediction and control objectives, which decouples task semantics from action-induced state changes. We propose Genius-Holo, a Mixture-of-Transformers (MoT) model that jointly learns vision-language understanding, world prediction, and action generation. First, we introduce the Temporally Consistent Representation Autoencoder (T-RAE), which combines pretrained visual semantic features with temporally consistent reconstruction to construct a semantically rich, decodable video latent space. This space maintains video generation fidelity while providing more effective visual prediction supervision for action learning. Sec
-
-证据：primary；来源摘录，待原文核验。
-
-### [DejaWorld: Scaling Action-Conditioned World Models through In-Context Dynamics Grounding](https://arxiv.org/abs/2612.15199v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-09T15:55:27+00:00
-
-Scaling action-conditioned world models across robots and environments requires interpreting what actions mean in each setup. The same numerical command can produce different visual consequences across embodiments, camera configurations, and control conventions, complicating both learning from heterogeneous robot data and adaptation to unfamiliar setups. We introduce DejaWorld, a framework for training and adapting action-conditioned video world models through in-context dynamics grounding. During training, DejaWorld learns to select relevant video-action examples from each query's setup and use them as context for prediction, enabling a shared model to learn across heterogeneous robot data. At inference time, the same mechanism enables in-context adaptation to unseen setups without parameter updates or dedicated calibration. Experiments show that prediction quality improves as experience accumulates during deployment. Policy experiments further show that DejaWorld improves task succes
-
-证据：primary；来源摘录，待原文核验。
-
-### [/C O R R E C T I O N - fal/ - Yahoo Finance](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DOUhBSnpKcFhEMm9sU2V6b0d5b29zLWxGcVhPbzV5cUw3cTJJZFRTUXI5YmpwU29uT1c3d29yVGtacFMwdEhHRlIxOVAtMUhNTllVQXlmYnBGUldtbDF3MXM3SUpPbjQwdzFQbUMxdzl1bDJ0TjVsb2RzajUwUQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T15:49:00+00:00
-
-/C O R R E C T I O N - fal/ Yahoo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [RePhase Forcing: Training-Free Long Video Generation via Temporal RoPE Rephasing](https://arxiv.org/abs/2612.15158v1)
-
-Embedding / 重排 / AI 视频 · arXiv 视频生成 · 2026-12-09T15:30:46+00:00
-
-Autoregressive video diffusion enables continuous generation with a fixed-size key-value (KV) cache, yet long rollouts still suffer from identity drift and quality degradation. Recent sink-based approaches retain opening frames as persistent anchors and remap their temporal positions within a sliding window. However, retaining these frames does not ensure that they are used. At the far end of the window they are attended far less than the frames near the current chunk, and moving them closer affects each temporal Rotary Position Embedding (RoPE) band differently. We introduce RePhase Forcing, a training-free framework for selective temporal rephasing. For a given cache layout, it automatically selects bands for rephasing from frame-wise attention responses, within a range set by the temporal scale of the cache. During denoising, it shifts the encoded sink positions closer to current queries only within these selected bands, strengthening long-range anchoring while preserving relative i
-
-证据：primary；来源摘录，待原文核验。
-
-### [Google Nano Banana 3 新增 8K 图像支持 - mobidevices.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LVGpDZV83c2lnYmR4OWpWc2pNZ2dIVGlQa19XWTB0bjQ5WFBxR2N2clpHRWpIbEg5Ti1laVp2R21BY0t3dHNUV2VlUGY4WmRsWThRVERHYWRDVFk?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T15:14:23+00:00
-
-Google Nano Banana 3 新增 8K 图像支持 mobidevices.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tapstitch Raises $42M Series A to Invest in AI and Global Infrastructure - Unite.AI](https://news.google.com/rss/articles/CBMimAFBVV95cUxPOU40ODlpSERxYjQwaTdXYVp6MkxFclVvd0pHRVpGTmQ4YlVGWjdRM3VJdWlQajJPdm96ck5mNXJYcDZmZ01JTFVXbG5IVUlGYWtuOXlnLTRIbHp5Rml1bFFEaTg3aFVpd1hBbUlfZkNqZ0RGRFVMN2toa1JzenNsU19tWDBBU21fNWdfYldpMWhUN3JFejQxTA?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T15:05:02+00:00
-
-Tapstitch Raises $42M Series A to Invest in AI and Global Infrastructure Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Curium筹集$900万 $，助力品牌在AI搜索中获得曝光 - Unite.AI](https://news.google.com/rss/articles/CBMifEFVX3lxTE1KOUM4cGlXN3RrVjBRWU9XOEhPQ3NHRzhWTFhhWkQ2Slh0UVc0aTVkYUh4SjIxS3hLTTdEQVRrVW5aUk5uNnBSWDVlQUF6U3hQeXdiMnNDc21BSU14WGhjT1FOZnVkM3NuOEJNYV9pY3FhN1pmbWpVR0VpWWU?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · CN · 2026-12-09T15:00:00+00:00
-
-Curium筹集$900万 $，助力品牌在AI搜索中获得曝光 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Kazakhstan-Linked AI Startup Nears $15 Billion Valuation, Bloomberg Reports - The Astana Times](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMFk0QkVkSnE2M0VGS3ByZk1sV0VPdzFuMUgzQVhaWXlOdXpmSkpaY1RiWklCTFg3Q1NjUTU1cU9YdXJjYjB5WDR0Wm9fd0ZKT2VsaEd0R2xGRHV2a3R4cnBZNVRuM0dma2U2Z3R4dmdOa095VjZieWp1LWhkanFudnNjM1k2NDBMZ21kVFc3ZmtJLUF4bGVjMzFyb1pybWFWMldYOHpIV0o3WFdKenBLQ3M4a1dlVkNl?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T14:53:20+00:00
-
-Kazakhstan-Linked AI Startup Nears $15 Billion Valuation, Bloomberg Reports The Astana Times
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Reference Forcing: Multi-Round Interactive Streaming Video Generation with Visual References](https://arxiv.org/abs/2612.15059v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T14:26:38+00:00
-
-Visual references provide a natural medium for interactive video generation: a user specifies an object's identity through a reference image, and its subsequent behavior through text. However, integrating these inputs into streaming generation raises two challenges. First, recent history carries the old object's appearance and motion, which can conflict with the new reference and requested motion. Second, across repeated interactions, newly introduced objects must remain faithful to their references while unchanged objects retain identities established earlier. We present Reference Forcing, a framework for reference guided streaming video generation that combines two complementary components without any training. Our first component, reference recache with local refine, incorporates a reference guided image edit into the conditioning cache and attenuates subsequent reads from changed regions of local history, reducing reliance on potentially conflicting visual context. The second, refe
-
-证据：primary；来源摘录，待原文核验。
-
-### [BAAI 的 HAI Multiview World Model 仅提供代码：尚无权重 - OrcaRouter](https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUFzMk1uQkFsYkVsRmd4QzVRbE1KMWoyU21oT0Z6eC1kUWJjSVlXcTZNZVBnb0ZpU21SOWRiR0Y4TUtRazB1czczMWNrb1FWZVdqVE5TZjdOMWxCbWcwMVZlV0dDRHpfRHJIZDk0U1MyejJreDlOR0phemNQeF81eVVVMA?oc=5)
-
-代码模型 / 世界模型 · 行业新闻检索 · code · CN · 2026-12-09T14:26:27+00:00
-
-BAAI 的 HAI Multiview World Model 仅提供代码：尚无权重 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Zeni Opens Its AI Accounting Agents to Other Firms - Unite.AI](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FWEpiR1dJVUZYY0U4UTNGbzRNdzcwQldqMUFSNDJEVnF4NEpJS3dfQzVDQ01Bak1yc2pnd29BOW1TbHh6d0tjSXJIMGd2d2ZLQkR5dkJubDVJeW9obFZLY2IwV0I1Qndv?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T14:00:00+00:00
-
-Zeni Opens Its AI Accounting Agents to Other Firms Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AMODE: Action-Grounded Motion Decomposition for Efficient Visual World Models](https://arxiv.org/abs/2612.15008v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-09T13:59:15+00:00
-
-Transformer-based visual world models often process observations holistically, leading to inefficient modeling of temporally redundant visual content. This wastes model capacity, slows imagined rollouts, and can bias models to static scene reconstruction. In results, different actions produce averaged futures, weakens causal reasoning and makes imagined rollouts unreliable for control. We introduce AMODE, an efficient extension for TSSM-based visual world model that anchors transitions on the previous latent state and predicts action-driven residual motion updates. This design preserves full state information through the content anchor while allowing TSSM to operate on sparse, low-entropy motion representations. These motion representations captures rich decision-relevant temporal information and allows aggressive compression with significantly smaller hidden size. As a consequence, the dynamics can be modeled in a lower-dimensional motion subspace, enabling more efficient sequence mod
-
-证据：primary；来源摘录，待原文核验。
-
-### [World Labs宣布2027年初开源世界模型Atlas，李飞飞加盟AMD任首席科学家 - https://zgeo.net/](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EYktwY3NBYWo5YVMxOG0xVDFwZ2xjNVhLc0VDa2JXVlBJdXhmbHZXb1VIY3dBMElzaGdQSDN1QXFfQzJrYlpqZzIyREgyN0M2RlRKNl9FNnZQc3dvbWxrTUZuTUZZNGpyU2FGM016QQ?oc=5)
-
-LLM 大语言模型 / 世界模型 · 行业新闻检索 · llm · CN · 2026-12-09T13:59:15+00:00
-
-World Labs宣布2027年初开源世界模型Atlas，李飞飞加盟AMD任首席科学家 https://zgeo.net/
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere brings Transcribe 2 to OpenRouter at nine cents per audio hour - Superpower Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxPZGhQWjJnT1llWTV3em5oYzNOeXVTSGhpQ1Mza01WQXFMaS1UX0x6WFc4WW5Ed1VXYkdGTnhpeDB3UWdMU1dlZ1c0c0U5VWpoT1ZiNmVKeFIyNXdrdE01Y0FhNl9RZWI4TC1JVmdjVjZsdDRCYUdOQlRKYTgyVERBNzVEWlU0Njk5QzNrakdGeGJ3anpKelhsVW4yV203a05lZnh0ekR3?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-09T13:25:02+00:00
-
-Cohere brings Transcribe 2 to OpenRouter at nine cents per audio hour Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [From Local Scores to Local Laws: Limits and Guarantees of Temporal Locality in Video Diffusion](https://arxiv.org/abs/2612.14941v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T13:09:40+00:00
-
-Temporally local scores are attractive for long-video diffusion, but local denoising accuracy need not imply a correct local output law. We locate this implication boundary for variance-preserving reverse diffusions. First, an exact Gaussian VP counterexample has zero score residual on an observed coordinate at every time and state, yet a hidden-coordinate perturbation changes its output marginal. We then prove continuous-time and Gaussian-innovation Euler buffered finite-propagation bounds. A row-hybrid and coalescing-control argument bounds observed-path TV by residual energy inside a buffer plus a Poisson-tail propagation factor multiplying controlled exterior energy; the Euler factor truncates at its finite step cone. For fixed windows the bounds have no explicit clip-length factor when these quantities are uniform. For Gaussian autoregressive videos with banded precision and uniform spectral bounds, we prove geometric decay of noised-score interactions and, for a fixed noise sched
-
-证据：primary；来源摘录，待原文核验。
-
-### [Is PS Dead? Actual Measurement of Google Nano Banana 3: AI Image Generation Enters the Layered Stage - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZnQwSDRYT0JZZmV0Y3VSOVllUjUzLTVUV1preUdwdEV5eVpUSjExYVhRdzN3YkVGVXpQZjh2elBoWmdBRWxRLVlTNTlTbFlZNFBj?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T13:03:15+00:00
-
-Is PS Dead? Actual Measurement of Google Nano Banana 3: AI Image Generation Enters the Layered Stage 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [中国信通院全球大模型测试结果公布，榜单前十中的“国模独苗”是它 - 上观新闻](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ocW9KbGNiclhlNHVrR1NvcVFvUDF1VEVYRkI2eHNfSWlkTVpNZGlOcFp4Vm5PY1Frd2ZWUjdWSlNKamxhc19CVkNWQWdINENva1QyTGpHTlZkdw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-09T12:38:00+00:00
-
-中国信通院全球大模型测试结果公布，榜单前十中的“国模独苗”是它 上观新闻
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Reflection Robotics’ new model aims to one-shot electronics manufacturing - TechCrunch](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0MyR2lhQ3VFR3d5MjJEUnEyTTFMLVZUNDZranlmejliN2oydWZhWENSSjNFMnFVbmlYQ2NCREFiTjJWMnp0bVdWdW9paHpWTHFDS1NuX1UzV3R0NzloQkQ5N2dlTTdhTWZBNVg0OG5QNy1hR2lBTXNtTVBoT3ZzeC01VzR0anQ0SGFTNDM0ak5ONW16N1hEX3pvX1ZkcGJONm9mOFhyamtrWFU?oc=5)
-
-视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · US · 2026-12-09T12:00:00+00:00
-
-Reflection Robotics’ new model aims to one-shot electronics manufacturing TechCrunch
-
-证据：discovery；来源摘录，待原文核验。
-
-### [大厂集体卷交付，AI视频起风了 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fTmxNbTN3WTJtbVJrTGZMTEp1OGtCMG94TUw3dlVqSVRPWXU0SWRYTFFyay1LQzQtNFgtVkJvVE1YYksxMllHcVRGZWxPQQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T11:58:00+00:00
-
-大厂集体卷交付，AI视频起风了 36氪
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PAD-WAM: Predict As Needed in World Action Model](https://arxiv.org/abs/2612.14844v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T11:57:37+00:00
-
-In World-Action Models (WAMs), action generation is typically coupled with future prediction. However, it remains unclear whether every prediction benefits action generation. Future generation, especially future video generation, is computationally expensive and can introduce misleading information into control when prediction accuracy is limited. More essentially, if a policy can selectively invoke predictions when they are most informative, much like human decision-making, it is more likely to capture task-relevant information while avoiding unnecessary computation. To this end, we introduce Predict As Needed (PAD), which jointly learns when to predict and how to act within a shared WAM. A lightweight gating module uses current-state features to route between a frozen predictive branch and a direct branch equipped with trainable visual and action adapters, prior to future or action denoising. The gate and adapters are trained from shared returns on mixed-policy trajectories, with onl
-
-证据：primary；来源摘录，待原文核验。
-
-### [NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know - wiz.io](https://news.google.com/rss/articles/CBMimAFBVV95cUxQY3BiRVQxb2xKSElBMHdnQjBoRVZmZ1FUbnJLS1lTaXFIUVlDcl9GYjBsbnJvTXkyU2g4QnFXTVZ1Z3dTb3lLbG9kTW1vYndaMWtSc2dXZGYxSG1WVkdVaF9yQk83akNEVldEY05rVkpER0ViSHdiZnFpNWFBU1hBWERrcFFRVkhXcVVMY2hUY1dXNUFuTjRjVA?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-09T11:55:05+00:00
-
-NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know wiz.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [全球最强AI公司，也在造机器人了 - 金融界](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Qcmhmd0NwUGE3UHV0TkQzVk9XUFlRQ0lObDMxRDRoVDJlZWlpNFJFOFN3bjNRQVcwckxNVVRXQXdBT3BmVTFjbkNMSkQyNjIyWlFmRUlyVnJPTHhRWkN6SGt1VQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-09T11:35:26+00:00
-
-全球最强AI公司，也在造机器人了 金融界
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Embodied intelligence enables agentic automation in microscopy - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtbU92TnpnTlJESTBhazhmYzJRaGZlS1VPUXNVRVRwYVhvRjlEeGhfZmphcG5RNlBkejBsaTRKY0NiMkp0SHdqWlJVeW13Z29ic3JMclg4TTFGU0taTVdF?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T11:12:40+00:00
-
-Embodied intelligence enables agentic automation in microscopy Nature
-
-证据：discovery；来源摘录，待原文核验。
-
-### [61-Day-Old Startup Perfect Raises $70 Million Seed From Sequoia And OpenAI Fund To Generate Videos In Real Time For Each Viewer - OfficeChai](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOT3pFRDZSNXBHSmt4aWpQVjVsNHVTcXAtRElhNDJtTmxJN3FoUkp5dTdRLXp3NGJ3XzQwYzlvZ0J6YjJLMnFEam9RLTI0MkRBTFBvdmgwdXRCQ3R0ckd4ZldvaEFRaGFKUUdNTU0zdFR4QnZzdnc4R1U5WDZxaUVwWjJQZXdZOTJYczJYUmxFQmtZY1dNSUVwN2lyaGRhMkd6bzU4QjhKS0Nxb3pIaHE2NTR5ajRITjhXQkhIUGdXdXU0N0lrcWo3MXVITGsycjRBMWp0NkxoaURjQUdnWHpMSzJQZnFfV1lON1RXblJqOHc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T11:08:34+00:00
-
-61-Day-Old Startup Perfect Raises $70 Million Seed From Sequoia And OpenAI Fund To Generate Videos In Real Time For Each Viewer OfficeChai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Object Anchor:Scaling Instance-Centric Generative Video Rendering](https://arxiv.org/abs/2612.14777v1)
-
-Embedding / 重排 / AI 视频 · arXiv 视频生成 · 2026-12-09T11:04:13+00:00
-
-Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for relating its observations. Based on this insight, we introduce Object Anchor, an instance-centric framework for generative rendering. At its core, InstRoPE extends conventional rotary position embeddings with instance identity and the 6-DoF camera-to-anchor transform. By defining a fixed anchor for each object in world coordinates, InstRoPE enables attention to reason about observations in consistent object-centric reference coordinates. To support training and evaluation for generative rendering
-
-证据：primary；来源摘录，待原文核验。
-
-### [Ai2's Earth-Observation Work Gets an Early Test in Weather Forecasting - The AI Economy | Ken Yeung](https://news.google.com/rss/articles/CBMic0FVX3lxTE1lTnp5VGd6aXJQTHVRejVWMFgwcG8xWjNoTVJLdDRuc3hzRU9ZaUhDZnU2QmFoaUduQTFxR0x6Y21IN3p6MUtmMml0NjRudmVqTkhCQzcxVm1jNmpiYl9wNzlhUW1tLURWYjBEQXZSLVBsdTQ?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-09T11:00:58+00:00
-
-Ai2's Earth-Observation Work Gets an Early Test in Weather Forecasting The AI Economy | Ken Yeung
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ACE ROBOTICS Open-Sources Kairos 3.2, a World-Action Model That Learns Zero-Shot and In-Context Robot Skills from Egocentric Human Data #ACEROBOTICS - Media OutReach Newswire](https://news.google.com/rss/articles/CBMioAJBVV95cUxOZWtUSXpGb1hoQ0t3VFhhckRadlRQcFVpcFZmakZxVlZ3VjFHcExra0RNV3hZS1J0bGFlRkhqNS1DRFp6SDNiZWJqdFdmSjhrS1NxNi1xcUtnbjJOLUpyb3pKSDBhZm1yR1gzVVo1clIwLVR0NDFmbWlOa01lSUYwd3VLT3JDTkxQLU9MTWJXV3BJLTZpZ2RKdl9xZVpEM2FqUm43OHo5QVg4NVFoU2JndzZVTVNXVWVaNU1iUi1ma0tNU2pxeW9LWW9lOUlNUzF2eGNKNndTSzJUQkR1STJpLWNaQVVMdU01cGx0LXE4YW9RRHJhYnNwemwtaFNENDBtTWUyd19GVnJkLXdFUFU0MThTWC1VVDN2WklPOTZPTWI?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T10:27:00+00:00
-
-ACE ROBOTICS Open-Sources Kairos 3.2, a World-Action Model That Learns Zero-Shot and In-Context Robot Skills from Egocentric Human Data #ACEROBOTICS Media OutReach Newswire
-
-证据：discovery；来源摘录，待原文核验。
-
-### [New York University and Sakana AI Unveil Dream-Cubed, a Model That Generates Editable Minecraft Worlds - Wisevoter](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRm1uVGJxMWI5eFY5aUJrTElZWEI0R25HdW5ZMVJYYS1pVDZxV2RUdi12MkJ4dnZmQnFNQWFrQl9DOWpsMHY4V0tGUTFHUlR6Qm9sbHg4N2V1YzV6cmlDTkFGZlBySkFsbnhaeXFGMUJSNDNBTVQ0ZVdocEtRbWViQURJNjRLWGZCNEZF?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-09T10:20:00+00:00
-
-New York University and Sakana AI Unveil Dream-Cubed, a Model That Generates Editable Minecraft Worlds Wisevoter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Sentiment-aware fake news detector rivals large language models at lower cost - Bioengineer.org](https://news.google.com/rss/articles/CBMipAFBVV95cUxNX1ROMGtyM3FtWWhHOHR6WFduOHk0UkRrM3djTzkwZXJ6NnZ3UWhiMVVHQktzbll4a1dwVkdTemdaYXNNWUZzZm44MVctY19MbFRLRkU4bWljNmJjZEhYbmpuMXVjbmdjWFhiajVFUGtxTUhvYzI2aGtfQkU0SUdYTHVMejN5V2tiem9aR0syaXg3UUlxazhRa25ZenYwekJ3cWwzNg?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T10:01:37+00:00
-
-Sentiment-aware fake news detector rivals large language models at lower cost Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Gen Z Explores Shanghai's OPC Startup Wave: SJTU Students Turn First-Hand Stories into a Short-Video Series - Yahoo Finance UK](https://news.google.com/rss/articles/CBMigwFBVV95cUxNbVFVeTl5b3lBbzg0MWdjT1ROc04zM0JwSThacnpOY0VpaTRNQjdZUUNsYS0tR2JKQm5VOWZIMGdWeExiTGZ5NEZPODZkQWEyeVliVEozZFNmQ1F0NDRBczV5YXBLQmdOcERkME9UV3BFd3JPQTlrdUxJRjNTbEVfZjB1RQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T09:59:00+00:00
-
-Gen Z Explores Shanghai's OPC Startup Wave: SJTU Students Turn First-Hand Stories into a Short-Video Series Yahoo Finance UK
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Replacing QKV with a Comparison Operator](https://arxiv.org/abs/2612.14672v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-09T09:52:13+00:00
-
-Query-key-value (QKV) attention is the default primitive for modeling interacting entities. We replace the entire QKV machinery with a single antisymmetric comparison operator, evaluated by one shared network on both orderings of each pair. Antisymmetric interactions, relative geometric features, and bias-free aggregation provide exact discrete conservation, translation invariance, and layer-wise momentum conservation in the interaction channel, independent of training. The operator unifies antisymmetric attention scores, Bradley-Terry comparison, Plackett-Luce ranking, and Saaty's reciprocal AHP judgments. An odd-even decomposition separates pairwise interactions from shared environmental information while preserving the conservation guarantees. Experiments on N-body dynamics, QM9, and MD17 ethanol demonstrate translation invariance to floating-point precision and a conservation residual 5 million times smaller than attention baselines. The rotation-invariant variant achieves zero rot
-
-证据：primary；来源摘录，待原文核验。
-
-### [具身之家 - 具身之家](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rV29BemR5N0pDUDY3cWRCUUhfLUpfUUlDMkhYWVE2TVhsdm5DUkstc3RuLTlVOGU4MkhuZGw1NjlXR2pxSFFCOEJseldzQVNvQllGTm10MXBHeVp1ZkdubUhkOA?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-09T09:14:54+00:00
-
-具身之家 具身之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nano Banana 3 — Google’s New AI Tool Shakes Up Creative Software Industry - The Korea Daily](https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wYmZTRThmdjd0LTh1N2FpbU1QZUFhNWFEM2ltZ0NxeC1PY0t0NGVuN3l1RVA3TThBbzM5OWdQel9PNjNBc1M3N1c3d0hPajBia1lraHJDX1dBUERocG83dVNvb004dw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T09:11:22+00:00
-
-Nano Banana 3 — Google’s New AI Tool Shakes Up Creative Software Industry The Korea Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Labs Propose Using Loss Metrics to Pace Frontier Development - Israel Defense](https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tejFYVFB0TGFvNVJ4bzB5SmFoMFpBMTFnN2dkNlhnQ1g2T3BuX09CaTRqMnp1RkVpTTRaXzBKQnhsRG9VR1dnQi1hNE01eUFfeFRkcU1XeUs?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T09:00:00+00:00
-
-AI Labs Propose Using Loss Metrics to Pace Frontier Development Israel Defense
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos](https://arxiv.org/abs/2612.14568v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T08:36:22+00:00
-
-Monocular 4D scene reconstruction is a challenging yet important task for immersive 3D applications. Existing optimization-based methods require multi-view inputs and costly per-scene optimization, while camera-controlled video generation lacks explicit 3D representations and demands repeated inference for new camera trajectories; recent feedforward 3D reconstruction models perform well on static scenes but suffer from severe geometric and inter-frame inconsistencies on dynamic scenes. To address these challenges, we introduce Mono4D, a framework built upon geometry-aligned temporal Gaussian consolidation that lifts single-image feedforward 3DGS models to monocular dynamic videos without extra 4D training or per-scene optimization, enabling efficient nearby novel view rendering. Given a monocular video, Mono4D first estimates camera poses and obtains frame-wise 3DGS predictions from the feedforward backbone, then aligns per-frame Gaussian primitives into a shared world coordinate via g
-
-证据：primary；来源摘录，待原文核验。
-
-### [Nano Banana 3 对比 MAI Image 2.7 Preview：缺失的那一行 - OrcaRouter](https://news.google.com/rss/articles/CBMigAFBVV95cUxQMy1Gb0w1di1YaXdPLXpTTS1rNXMtMzhSZnpoc3dhTVZsNmxnRVhDX1FwS0xib1Q2NTVLNGNXNkY2ck5aaFdzVzhBVjhjaXM0VFdHcVVIQmhxNWpOeDlncnY0ZXB6ODUzbi0yVmN2dzFqRlVSY1oybmNwR3lXWDNCRw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T08:33:01+00:00
-
-Nano Banana 3 对比 MAI Image 2.7 Preview：缺失的那一行 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Rig Attention: Training-Free Multi-Camera Video Generation](https://arxiv.org/abs/2612.14551v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T08:22:24+00:00
-
-Text-to-video diffusion models have no notion of a multi-camera rig: separate runs from one prompt yield unrelated scenes. Training-free methods trade cross-view consistency for per-view quality: panorama methods join the views at low per-view quality under one global condition, while overlap-editing methods align only the pixels that cameras share. Shared attention across cameras, the standard training-free alternative, fails on RoPE-based video transformers: every camera uses the same positions, so a neighbour lands on top of the attending camera's frame and the views copy one another. We introduce Rig Attention (RigAttn), a training-free mechanism that makes the camera calibration an input to generation. Each camera runs its own copy of the frozen model, and its self-attention also reads the tokens of neighbouring cameras, with their RoPE positions reassigned to where their rays fall in its own frame and continued past its borders. Each view thus remains a full-resolution video with
-
-证据：primary；来源摘录，待原文核验。
-
-### [Google Targets Professional Image Editing With Nano Banana 3 - AI Insider](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNVJYWUx2NFdzUXNGeHF6U0s1cF9QQ01IYmlORy1aZnVzUmlhcGdCU3dBUm5ZNG9QM2hlR1VSVW5HVmRQRFNfSHZvWnY0OEpjMzNBRjBhZDF3a25CRzZXREhwenRIVkJRNW54VENfX2EzUjItUjFiZnZSR2Q1NWNHX0h3VVUxZjZpOE9iNzRyLXBBOTRSYVcxUFhkLVU2TEU?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T08:11:32+00:00
-
-Google Targets Professional Image Editing With Nano Banana 3 AI Insider
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Exploring Visual Representations for World-Action Models - alphaXiv](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pMFo2X0dhZVY3QXdMbDBPZk50WEg0ZjUtdnhlSXlleTJ3M3RlcTV4YVZMX1FFMkpVU2dhNGZtMld2UFJxUE1DQkJHWDlFOVhk?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T08:02:44+00:00
-
-Exploring Visual Representations for World-Action Models alphaXiv
-
-证据：discovery；来源摘录，待原文核验。
-
-### [The Shelf Life of LLM Findings - alphaXiv](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBReU01Y3MxQk1GT3dweDJRc1l1X0R6SS1ld3ptdGdoa1g3LTdDLXpYc3VsUjl0OERqNHdMVkt2Z3d0c3lJU3RvSFV0QldmNzFD?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T08:00:00+00:00
-
-The Shelf Life of LLM Findings alphaXiv
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google expands Gemini agent globally with minis and Claude 5.5, and 17 more stories - Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5PQ0R3OGtqcWJ4VEFpOVRFdnlhUVVhb0x4T0tVNldTWlkwM2Y5Q3RBdEdQcUxyX0dGOGtB?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-09T08:00:00+00:00
-
-Google expands Gemini agent globally with minis and Claude 5.5, and 17 more stories Howl.Link
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fast-RUA: Post-Training a Real-Time Robot-Use Agent - alphaXiv](https://news.google.com/rss/articles/CBMiUEFVX3lxTE42ODdkNk5seTljMGh5alpZUV9nYlJpbUVNY0dZV29LOGcyWF9hbjNLTExMQ3RiUXRBWTVGMU5hR1dMX1Z3eHIwSnktb3pHaTRQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T08:00:00+00:00
-
-Fast-RUA: Post-Training a Real-Time Robot-Use Agent alphaXiv
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Anthropic悄然布局人形机器人 通用大模型或推动机器人应用加速落地 - 财联社电报](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9veWdmZHBhV2ZnRkpVRTVsT0djb3lGaElFMnhSdmxXanJoX1JJQTdmSE93eXVGazd2RDlnQ1gzel9fSUpja2c?oc=5)
-
-LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-09T07:56:00+00:00
-
-Anthropic悄然布局人形机器人 通用大模型或推动机器人应用加速落地 财联社电报
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DipMem: Hour-Scale Narrative Video Generation via Text-Guided Retrieval of Diversity-Preserving Memory](https://arxiv.org/abs/2612.14514v1)
-
-LLM 大语言模型 / AI 视频 · arXiv 视频生成 · 2026-12-09T07:52:46+00:00
-
-Autoregressive (AR) video diffusion can generate videos of arbitrary length, but existing training-free methods focus on a single prompt. Multi-shot narratives change prompts and often return to earlier characters and places long after they have left the attention window. The generator therefore needs a memory of earlier shots, yet keeping the full key-value (KV) history is redundant and grows with video length. We propose DipMem, a training-free method that adds such a memory to existing AR video models. DipMem stores each shot as a compact shot memory: a shot sink, which keeps one complete frame as a spatial reference, and a few diverse tokens, which cover how the shot changes. For each new prompt, text-guided retrieval asks a large language model (LLM) which earlier shots are relevant and reads only their shot memories. Because each shot memory has a fixed size, the memory grows only with the number of shots, which supports hour-scale narratives. On ST-Bench, DipMem improves aesthet
-
-证据：primary；来源摘录，待原文核验。
-
-### [MCP（Model Context Protocol）：定义、机制与实施要点 - zgeo.net](https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3U0hCUjV1SHNYRTNjcXRMbnhPcnB0SEYzZEdlQkhjNlBrZDdDMHlPdUcyM1d2cU5hWDU1clZIcEJua2xRTXJ4QXRhOFlpTWJJYzlQOW1pVWVfVlE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-09T07:38:54+00:00
-
-MCP（Model Context Protocol）：定义、机制与实施要点 zgeo.net
-
-证据：discovery；来源摘录，待原文核验。
-
-### [昆仑万维推出全球首个全音频一体化模型SkyAudio - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrTDRJZ2dOTDNGWGtPNTRhUEZHRmdnNVlCNFdDWWVKdnhKVTRsa3I4TUZkVkhXRkFOdEFpcHRvRF9aSDE5cTlXTWNzUC10b2lTZWxKNHBtV2J2LXo3dEVQN2JOWGFndw?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T07:00:21+00:00
-
-昆仑万维推出全球首个全音频一体化模型SkyAudio 东方财富网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌上新“香蕉”模型，Adobe的护城河还剩多深？ - 微博](https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGVlaXRwXzJ6NGN6R3E2YlRqdXhwbTVUc08zS3R6RHE5SHM2aG5HSG1SSGpERk5QTDdQME96Nk1RTkNCblB5YTRSVzg0NlA1WVBCYzFFck9jN2phb3lGRlJtaFk3VjJDYlBIQTBCVjEyWEFFd3FMVmwteG9JOUgtZ0JxUXZsUQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T06:46:11+00:00
-
-谷歌上新“香蕉”模型，Adobe的护城河还剩多深？ 微博
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Olmicro 2.7B vs WePocketModel1.0-2B: Which 2B Wins? - OrcaRouter](https://news.google.com/rss/articles/CBMibkFVX3lxTE5SREN6aWJUMmdxZ1dPR3NHZ1UyWDEwSm1fZjdWOUE2bnlkV0hlbXZsLUJwRy1xSEE3M0pfS3FUM0R1NGFzNUItVWxPRjZfdzNzSC1ObzBBSkVULW01RmpiU0x4aTF6emhiRGxvc0tn?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-09T06:29:31+00:00
-
-Olmicro 2.7B vs WePocketModel1.0-2B: Which 2B Wins? OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Korean firms team up on sovereign defense AI - Aju Press](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MTXNYVC1MWGw4a2ZLd1VpcEZoOHRBcXRhLXVUN1BJd3JIQkhDeUVQaFg0bWcxTXBWcFk4ZHVKY1hwTm1xLVNiS1dubUJUdXdVR0t0MmNCTy1QQzQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T06:05:08+00:00
-
-Korean firms team up on sovereign defense AI Aju Press
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Olmicro 下载量突破 10 万：首周证明了什么 - OrcaRouter](https://news.google.com/rss/articles/CBMif0FVX3lxTE9aeUcydmYzWHBxaXh6MmtCa2xEbTNaaW5VanBmVGtLY2pteWtyLU1jVVBsLXM0VTFnZ1NDUDMzQW5jRV9NNE5VdWxNOU1nQWN0eGk4VzE0blp3bjdUdnY4cmhOanRoczFTNElDQ3F2cW9iSzdHNTN2MUhiLS1NMGs?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-09T05:55:12+00:00
-
-Olmicro 下载量突破 10 万：首周证明了什么 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Korean Air, Hyundai Rotem, HD Hyundai, NC AI to Develop Integrated Unmanned-Systems AI - 매일경제](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yLUVoaENnYVFlX05DZHA2alBVMEduNDVJdF94cFRKVVdZcVZKWFJtTmpLQ3UyMkFwcUxOcVdtVzJNWE1hTmx6VUdKUXR0VHI2UDhN?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T05:52:51+00:00
-
-Korean Air, Hyundai Rotem, HD Hyundai, NC AI to Develop Integrated Unmanned-Systems AI 매일경제
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Hyundai Rotem forms defense AI alliance with NC AI, HD Hyundai Heavy and Korean Air - 머니투데이](https://news.google.com/rss/articles/CBMicEFVX3lxTE1abUVjZFFmbW9NamhIQkZPbkU0bzFrMDdXaENtTFhScHAyaFZLRnJyUXRvZnV1anJZaWF0WU1WbFpRWVI1a05Rc1NQOWlHRG5DWUpZbHVOZzktSEZ0eEF2czFYTnBoa01aZktWVHVxR0g?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T05:51:00+00:00
-
-Hyundai Rotem forms defense AI alliance with NC AI, HD Hyundai Heavy and Korean Air 머니투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How to Use Nano Banana: Step-by-Step Guide (2026) - Fello AI](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xVWViOU9ZNlZUbjJoWDhnYUVicEthMmVnYlFGWlJBaG93UWJsVTRnTlJ6REhOMUcyRlRuOWlwVGp3UUt5R1V6MU1uNkxrOWdaLUFObFlR?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T05:50:27+00:00
-
-How to Use Nano Banana: Step-by-Step Guide (2026) Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fave Brings Official Licensing to Fan-Made Merch, Targeting $1B in Fan Sales by 2030 - HackerNoon](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQblRHMHJvYkhoUkpzSFJHTUJKenFvV1J5S3loc3BFakdDUi1LM3k5Z0tkUkVfd3FZNTNyZDNDN0MtV1RZMEdOWEZ6bmdtTXA3MUZMZmVlUzNQdDQxWjJ6REduUG9Lb2NzX2FldTJZdmt3SU5LaWNjNFhfOFpnbGhPRVAxb3VMS1VnZ3NQWVBhOUtJMzFMQnZiSkFSUWZKSVZFam5aLWlaTDZCdw?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · US · 2026-12-09T05:36:25+00:00
-
-Fave Brings Official Licensing to Fan-Made Merch, Targeting $1B in Fan Sales by 2030 HackerNoon
-
-证据：discovery；来源摘录，待原文核验。
-
-### [二手服务器GPU跑本地大模型：220欧元起32GB显存 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0tfX05jbDVoa2lsZ0FzbjhUTGVFOEJOeC1SRmNmUDNKb0xodmRfb01CSjFjYzFxYVRacGxHY2NZYTVZdU5jdTVTN0k4UlltRXZzaThjOXFDQjNQa2JzanlaOXBTM2hud0pnS3FoNWNJSHFBY01NMFRSSXNpVEwwclZSZUhOb1lXZEFiTFd3?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-09T05:22:57+00:00
-
-二手服务器GPU跑本地大模型：220欧元起32GB显存 Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NC AI, Three Defense Firms Join Forces to Build Independent 'Unmanned Systems AI Mission Platform' - 아시아경제](https://news.google.com/rss/articles/CBMib0FVX3lxTE10V3JnTEV6M2QzVEdmNkNTNm1ZTGN4Q19ZR1Joc2lQT2dXWjRQSXB4VlZNTERlVEsxS3pwNW1xOWY0ZzZKNUFvcjB6aXVKWXBBOWJYcU41dDVUWHd4UDF4S0dnVFd4cUkxbkhxWVNwSQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T05:18:03+00:00
-
-NC AI, Three Defense Firms Join Forces to Build Independent 'Unmanned Systems AI Mission Platform' 아시아경제
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MiniMax，疯狂补课 - 21财经](https://news.google.com/rss/articles/CBMijwFBVV95cUxQbk9jbWJyS3JpUVFjVDdWNWFiQVVEdnpFNGptZUlsZzJoYmU2YXZQRk5hWENRUEV6MFpvYTRyekMteG5OdzlYMDlpTFY5Rk9SeU5qbGo1QnBZRm9nTGZFVGhCTnNQR3pFTE80M08ycHFCa3Jtc2QzWnBJRFg2dUZTLWlyYnprRWpWaXp4R0JGaw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T05:10:37+00:00
-
-MiniMax，疯狂补课 21财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Running High-Performance AI on an iPhone? New Technology Cuts AI Model Size by Roughly 70% - ASCII.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE92ekFNblVRc2pGaEhqRjZzS0JMZG5CNV9tX3QtMmtaS2thUTViUldfNFhzZzdra2tmZGV5My12Q0RGQmxoMTdHaVZRVW5sMFRJWU5nc18xNHo?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T05:00:00+00:00
-
-Running High-Performance AI on an iPhone? New Technology Cuts AI Model Size by Roughly 70% ASCII.jp
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations](https://arxiv.org/abs/2612.14321v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-09T04:38:31+00:00
-
-World models predict scene evolution by learning how objects change and interact. Their learned perception and dynamics components provide a reusable foundation, yet the underlying object relations are often left implicit, lacking explicit structural inductive biases. This motivates a relational plug-in that brings explicit structure to predictions while reusing pretrained components. It must fit the host's existing prediction interfaces and refine states without distorting its learned representations. We therefore introduce RelWorld, a graph-structured plug-in that organizes object dependencies through latent graph representations without retraining the host. RelWorld comprises two core components for input-side and output-side adaptation. Temporal discrete interaction modeling maintains history-dependent edge modes to selectively route relational messages to the frozen predictor. Building on the resulting predictions, continuous relation-weighted state refinement learns directed cros
-
-证据：primary；来源摘录，待原文核验。
-
-### [华尔街日报：OpenAI 和 Anthropic 可能干不过廉价的中国模型 - 腾讯新闻](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uVEFyVlI0Y3g1LXZUS0Y0V1dQNnZzckVqRFQ0bXhMUzNCajFBR0I1dUpLd2gyS2NsdTYydzE1c25WWHlweFRBRjBMZ3p5UThpMm9GakZB?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-09T04:31:13+00:00
-
-华尔街日报：OpenAI 和 Anthropic 可能干不过廉价的中国模型 腾讯新闻
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NeurIPS Yacht Party by Abaka AI - Superpower Daily](https://news.google.com/rss/articles/CBMipgFBVV95cUxOTlhYdldsVlExOFVaSGlhQkpaNGVWdTVZVDBxaFVGRDNpMm9qZ01HeTF0ZUQtRGxRUkNUT09Id1RiVWIwYmg1eDZnZVh1OUpkTGFuMnB2Y0dqcExjMnlvVzcxQkVNZEI0ZzlFdkEtYjJZaHBndGdqZjNXWFoyUVQ1cV9GTVkzV2o5QldOVi1PbU04eC1NS0laTU5wN1Ewb3ZneGpNTWVn?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-09T04:24:06+00:00
-
-NeurIPS Yacht Party by Abaka AI Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [All Chinese AI Models Drop Out of Global Top 10: Has the China-US AI Technology Gap Widened Again? - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yeHMzZTBvQ0ppSHdXbi1vckpKOUlVLUVNYTNaUlJJT0VJUlQydjZkOTFIUndSTlNmM2pBZW9RemJzV1BxS29waDhIM1NsamNKVkdj?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T04:12:44+00:00
-
-All Chinese AI Models Drop Out of Global Top 10: Has the China-US AI Technology Gap Widened Again? 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [实测Nano Banana 3：真“杀死”PS了！连图层都能拆 - 智东西](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5TMTBZX0ZXaEZYY08xWWdaX3NtT2VPT1k2TVdNTEpwVTh5T3ctMDRoUEZpTnJHUzJibzM5M3hsRnZNV1lWa2c1TQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-09T03:53:58+00:00
-
-实测Nano Banana 3：真“杀死”PS了！连图层都能拆 智东西
-
-证据：discovery；来源摘录，待原文核验。
-
-### [苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒 - AIBase](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9oRDJDUEpHMDFhWEFEcnlTWUZfZXBnS0ppVmZRUkpQajBXYXNlWk9LM2h3TDVvblFncUl3U3VyU3Z0bDktV2xlaklFbnlfQQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-09T03:20:29+00:00
-
-苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒 AIBase
-
-证据：discovery；来源摘录，待原文核验。
-
-### [QUASAR: Query-Adaptive Sparse Attention with Recovery for Video Generation](https://arxiv.org/abs/2612.14231v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-09T03:09:38+00:00
-
-Long spatiotemporal attention in video Diffusion Transformers becomes an inference bottleneck as sequences grow. Existing sparse attention methods can be tightly coupled to sparse-operator implementations, while accuracy compensation may be insufficient or overly complex, limiting the speed-accuracy trade-off of sparse attention. We propose QUASAR, which uses a block-relevance score to select KV blocks for exact computation and restores the contributions of the remaining blocks. Selection has two variants: Full-Domain scores all legal KV blocks, while Candidate-Constrained applies the same score within a candidate set provided by an external sparse-attention method. Recovery estimates the contributions of unselected blocks within the selection domain by default from block summaries of their key/value statistics and combines them with exact attention under the same normalization, with Recovery states at different query granularities. We prove a candidate coverage theorem, an exact selec
-
-证据：primary；来源摘录，待原文核验。
-
-### [加拿大统计局：加对美国以外国家出口持续增长 - 36Kr](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ldFo4emdadUNXc1kxNmVHU0o4Q0JzMU9SSFY2Zzc2eUNYTjhBVTVBQk9JOXVWakhTdk9yVkk0VDRNeHhPbDNZN3ZGS09jSlVTSUk2Szdrd2M?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T03:02:16+00:00
-
-加拿大统计局：加对美国以外国家出口持续增长 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ByteDance Reshuffles Leadership to Quicken AI Development - Yahoo Finance UK](https://news.google.com/rss/articles/CBMilgFBVV95cUxQYTFpQk9Jc0MzamRTZGY4TTB4RjBySFF6OHVUQ3VpUXNPdFFBeHFSRTN5d3F1ZTFqQm1XMksyZXBDRTFSMC0yY0lnX090NHRJZXY1QlYydF9UdmF0U0I1RmljNmxqa29vdmJJaFdRMFFXUkdKVXlSOE04U3EzaDd4MXEweVRNNklEbUEzeXI0emFLZzFycWc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-09T02:44:00+00:00
-
-ByteDance Reshuffles Leadership to Quicken AI Development Yahoo Finance UK
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Magenta RealTime 3 对比 Gemini 4 Live：权重还是 API？ - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTFA2ZTNQYW0wbm1uNVMxVFktRm5aSTQ5SlYtOFBJV1hreTFPSHctdDFid3BQblhIZ0lrS0pjLUpoQ1Z4VzJJZFZZSEp0NWltRVoxNFlOdmVabkEyejFKMXJoSERyeGdET1lmT0V1UHdhOFhXaDdxSDVaMXhNdVE?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T02:25:23+00:00
-
-Magenta RealTime 3 对比 Gemini 4 Live：权重还是 API？ OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Had the Tech for AI to Build AI Years Ago but Chose to Slow Down—Why Hassabis Pumped the Brakes at the Final Step - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE0yZEI4U1gwUFVzVWVSQWZ6Y0xqbnRWUU43V05Ca2VSZDE4TE83YUZEMmNKYlRkd240dm1fYk9wY0l6YllvMTlxNm5UQS1HbTI3djVPM1hETHhSdEdrLThFTkhualZ1U1hoVVFCaVlKUmRJb1Z1Y1E?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-09T02:25:00+00:00
-
-Google Had the Tech for AI to Build AI Years Ago but Chose to Slow Down—Why Hassabis Pumped the Brakes at the Final Step BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [2000—2025年中国省级鸟类新分布记录数据集（CBNR）：基于同行评议文献与大语言模型（LLM）辅助提取的标准化可审核数据产品 - 生物通](https://news.google.com/rss/articles/CBMibkFVX3lxTE1EczdUd0RQLVR4YnR5aUZpUVJOWW5kYVFOanJEV29jNTQ5M2prY1AxNTNrbTN3U3h0cnp3NHhKclFqakNTWFA5b3RVRHptVF9ERnN2d2p4VlpjNFV2dk15NTNJMmZjTUFGY2JoVGtR?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-09T02:23:19+00:00
-
-2000—2025年中国省级鸟类新分布记录数据集（CBNR）：基于同行评议文献与大语言模型（LLM）辅助提取的标准化可审核数据产品 生物通
-
-证据：discovery；来源摘录，待原文核验。
-
-### [连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」 - 爱范儿](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBRcTNsZ0JvUEFvdkowOGhMWFdxS1hfd05YSkVDRW81Z0VDOG5oenRuMW4zdlp6VHJnR19TdU1BQmliUVU?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · CN · 2026-12-09T02:05:18+00:00
-
-连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」 爱范儿
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Models are Exposing Internet Security Flaws: What it Means for Cybersecurity - Analytics Insight](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN3h5YUpIQ2dpWkNtVWc4RUExZmJCNzZFd0JYTDB2aV9zM0FsWXROZlROLTFpT0FUQkxuWmhQTkJsSmpGRGRMSWJZTmRVaW9WdXFHVzZSVUxLb3VsbzZlZGw2VDRmNFhWdERaN1VSMlZMMkZjMG5LejhlV2ZyTF9VZnA1WWY0ZDduX29wLWZpcFNFRENxcTFlZnZpVWpfZFBmTHFKUE9WZzc2U1hlWkJiMHQ1VGpVX3BXTEIySkw4MGloUkdrZlN6dmNhU0lnSXRtNzFXc201MGxGbUtvQXfSAd4BQVVfeXFMTzd4eWFKSENnaVpDbVVnOEVBMWZiQjc2RXdCWEwwdmlfczNBbFl0TmZUTi0xaU9BVEJMblpoUE5CbEpqRkRkTEliWU5kVWlvVnVxR1c2UlVMS291bG82ZWRsNlQ0ZjRYVnREWjdVUjJWTDJGYzBuS3o4ZVdmckxfVWZwNVlmNGQ3bl9vcC1maXBTRURDcXExZWZ2aVVqX2RQZkxxSlBPVmc3NlNYZVpCYjB0NVRqVV9wV0xCMkpMODBpaFJHa2ZTenZjYVNJZ0l0bTcxV3NtNTBsRm1Lb0F3?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-09T02:02:43+00:00
-
-AI Models are Exposing Internet Security Flaws: What it Means for Cybersecurity Analytics Insight
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Announces "Nano Banana 3" Image Generation AI with Layering and Background Removal for Production Workflows - ASCII.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IVDFmUG1rN3NZN0x1QmlvZEg5S2hoOV85bWJnaWhYdDVweGd0TDYtOUlJa0h0VWxOMHRWNkprWTF1VzVFQnhZQi11RnRwclZnRDVtZkUzOEs?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T02:00:00+00:00
-
-Google Announces "Nano Banana 3" Image Generation AI with Layering and Background Removal for Production Workflows ASCII.jp
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Magenta RealTime 3 对比 Eleven Realtime Max：两项任务 - OrcaRouter](https://news.google.com/rss/articles/CBMihAFBVV95cUxPa05WdXVSQVpoVkVsbHUycVdPMVp4R0c1b0tHbUd4NmRSWVl6RkVhdHFsY3ZxQ0ZRUU1KRnlidFlQaEdCbEQ3c012QnJSNU9tdDBDTDF2MVp0Y1lmWjRsbzVMQ3pTQTNBakVjM3JNcFdqY2c0ajBabXUtNzNfSkRrdTNCcjU?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T01:48:22+00:00
-
-Magenta RealTime 3 对比 Eleven Realtime Max：两项任务 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Anthropic下令：全面封禁Claude破解密码！ - 智东西](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tOVR4NHlxb2p3bWxWenRIeE5iNEp1X2hicFVhSmdxaFNWTmZReGVxQmF5RUNkMDFSZXdoc0phOVV4eUlnWTJObQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-09T01:43:07+00:00
-
-Anthropic下令：全面封禁Claude破解密码！ 智东西
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Magenta RealTime 3 与 Fish Audio Live 3：开源 vs 闭源 - OrcaRouter](https://news.google.com/rss/articles/CBMiggFBVV95cUxOZk9rM0VhM2d0ZHlOVVdmN1F0WVhsaW1XRUxTbVBlbGx1UG5hU3c5RjFQNm8zU09RU2NnMDlYeGJfN3o2ZHRTUjVfYk9YT0ZIUXd2RUUteEZDTGN2RDFxeEJZdlFOS2FaS21BSzBGcmJvZUVXRkMxWEwzdk04NDBsbnlR?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T01:36:45+00:00
-
-Magenta RealTime 3 与 Fish Audio Live 3：开源 vs 闭源 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [The next leap forward that AI must conquer. - Vietnam.vn](https://news.google.com/rss/articles/CBMie0FVX3lxTE1vbzVUX21yX0xjZHVfVkcwNWQ2cXNTUHljY29GcmY2aHN6dFluanZYU1B3aEFkME96ckFISnlGWXp5b0l2RFpKVnExYU1BSDM5SGViTXk2NnBONUI1azZKaVZtMXJTOEpwcVdZVDIzS1JTMFo3QWE5Rl94SQ?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-09T01:15:56+00:00
-
-The next leap forward that AI must conquer. Vietnam.vn
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Magenta RealTime 3 对比 Grok Voice 3.0：一个有乐谱 - OrcaRouter](https://news.google.com/rss/articles/CBMifkFVX3lxTE5mUHZ2MmZ5U25tWEEyUWVHMm9OLVJyblNLRzZ4RWtKN2xaNG8wOWNUeEkxaEs1YzlwMjJQbkdSdVhRQmJBbEFrZ0pnNXV3SmZxU1lIem5Uc2tGLVByS1hYSU1iOW1faGwwNFZXVlFfdHlnc1VzS3RvN0tyaHpCdw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-09T00:45:52+00:00
-
-Magenta RealTime 3 对比 Grok Voice 3.0：一个有乐谱 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nano Banana 3 Breaks Cover: The Game-Changing AI Tool That's Directly Challenging Photoshop - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE01aDhkR0hOTFFTWnhPZC1CYTA0MnEzUmQxNklxVnhaYW1DUjNBMDRzaGxEeXNTdXoybV9aaWlBLW1kNjdPa1RTMklOTC1VUDd4a2Jz?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-09T00:42:31+00:00
-
-Nano Banana 3 Breaks Cover: The Game-Changing AI Tool That's Directly Challenging Photoshop 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Big Tech’s healthcare AI model push - RamaOnHealthcare](https://news.google.com/rss/articles/CBMickFVX3lxTE55NjQzSDN2ZkpIX21ndUYtQW05MUJhYWxtaG1aOXRLeGE5d29tWUJfVmF6RTgybzZnQlI5eVlLRkl0clZoX1VIeHBTRC0wcE5zX0l0TEtxVmZ6a0dIREVpQWJ3c3pub3pDOENLdHc3RzNFZw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-09T00:30:42+00:00
-
-Big Tech’s healthcare AI model push RamaOnHealthcare
-
-证据：discovery；来源摘录，待原文核验。
-
-### [World Labs Atlas: 4 Input Types, Weights Due in 2027 - shattered.io](https://news.google.com/rss/articles/CBMinwFBVV95cUxPWGNhNUJJOFpEbGhhNFFRY3ZGd0JHVWxlNHJFWjJZTVR6ZUhyNW4yS3dtc0VkWk1BNVV4VmJjN2ltYk82anRsTThvaUZZdXNwbER6Zmh1OTBIWWc0RVFEZlVYYUx3cjE1OG13dlF3aEFfRVFHbXVFQUdwWFIyWktKcnpmeEFGbWpMYWVaVDFqN1NUVHlCclhIczk2Q1pvWTQ?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-09T00:25:05+00:00
-
-World Labs Atlas: 4 Input Types, Weights Due in 2027 shattered.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [投资界24h | 字节今年最大人员调整；一家万亿公司诞生；上海设立10亿未来创投基金 - 投资界](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvcTdaZThBLXZBZ3lsb1RDcW9rTzdDVGMyV3hDd01XcTFMV25uUzJkUVA3UjFWbzlVcUNCZ0E5XzZ6MVJqUVNGWjUwYUZ6MDN4d1hJWTN3?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-09T00:25:00+00:00
-
-投资界24h | 字节今年最大人员调整；一家万亿公司诞生；上海设立10亿未来创投基金 投资界
-
-证据：discovery；来源摘录，待原文核验。
-
-### [字节CEO接管大模型；蚂蚁整合两支AI助手团队；Anthropic限制Claude破解加密技术｜AI早班车 - 凤凰网科技](https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tZ0dwM1pleVZOWlF0eDdSRXF4SXoyZUxTNHhvTXBTbFZ0MUJLVjhNcXk4NDNVb1ZjU1dFRDd1c2VoemhqbDRnTkczbzk?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · CN · 2026-12-09T00:10:22+00:00
-
-字节CEO接管大模型；蚂蚁整合两支AI助手团队；Anthropic限制Claude破解加密技术｜AI早班车 凤凰网科技
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MiniMax M4 对比 Grok 4.8：Grok 仍然没有模型 ID - OrcaRouter](https://news.google.com/rss/articles/CBMia0FVX3lxTE1CR0hfMmRYS21BX3k0VXdHOVFmS3VBTnZ5alNPMmtzNVk3alBRLXJyZUFMRU1TNndCbHdoNExBOTRHZEJCa2NsUnRhT0lrNVVtVEJuVmZuYS1nNTFwZ180b1dOTHNPVW1oYlBr?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-09T00:08:30+00:00
-
-MiniMax M4 对比 Grok 4.8：Grok 仍然没有模型 ID OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [中信建投：持续看好国产大模型与国产算力产业链 - 东方财富网](https://news.google.com/rss/articles/CBMiZkFVX3lxTE84ME1RcWFTMGlQaGZnMU5rOEZwRW0xTzVDVFlxVUl6MVIzOV9vRVQxMUVFb05vaWtfOGVmR25XVndjNGdzUFJJNXA1aVJEamM1cGlHU2F2bnpaMzRNbW9ia05sZlF4QQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-09T00:07:46+00:00
-
-中信建投：持续看好国产大模型与国产算力产业链 东方财富网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Code Any Shape: A 4B Open Model That Turns One Image Into an Editable 3D Program - explainx.ai](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeEltOUlOdjZmXy1EbElSRnpENnFqalpGeDk4MW1jemNGaWNvSWdqMXExZWNPeVNSYnNfczVwMEJGNWhYakkwWU5kQzNYajlEb292cGw0QTgtbWpJdm4yQ1IyZ2ExZVVTXzI2OHlMazIwbnRjZkJUbGVVRUMwaVhVMlN3aFJJR0FkeXlDX3JfUHo4amdWWks4Uk83YlBNYzdMUFAwWHdzUmc?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-09T00:00:00+00:00
-
-Code Any Shape: A 4B Open Model That Turns One Image Into an Editable 3D Program explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ideogram 4.6 Dev Open Weights: License, Size, How to Run - explainx.ai](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOExnZ1k5bVRfdDY3SnNtaUFpWi1salVjVi1WekxJdnMyRDJXWEMxenpmM2IwRXJTalVFNWc5eVhDXzY0cjVUYkhUaDFiZEhWdU5vemd2c0JkREtOUDBJVVd4R3d2VV91Tzh3eDhJTy00dV9FcGhBallPZndBb1h6d3o5RXBOTGw2dFY2X0tfZWp3cUVXcTdBa3QtaG11SDdwdzJUS1Y2MVgxTmlOa2hYY1BWZkE3NERRVG52VWhlelY?oc=5)
-
-图像生成与编辑 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-09T00:00:00+00:00
-
-Ideogram 4.6 Dev Open Weights: License, Size, How to Run explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Familiar-1 vs GPT-Live-1.1: Claimed vs Verified - explainx.ai](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWXY2QkpFQy0tU0kza0g0ZW5XdXhQUzBiY3hiQWdWeWpxMnVicVRlN3dxY3Vqb2J4UU1DVWpaQ1lKeGQyX0NNcWNsNzFDaHh3VmpHVGVfbmVUNjJZQmRaNzdNVVU4NEl5eHJTVlVkZ0xiMnFNNEZpWXY2cDNsVjVqM1FJaG56eGxQczFrdHM5eTFaNzNOTlJpNDBBN3I3NWpFR0VYZ3hseVZFc0JmU0Z1WkY1TQ?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-09T00:00:00+00:00
-
-Familiar-1 vs GPT-Live-1.1: Claimed vs Verified explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Meta Universal Brain Model: One Open Encoder, 5 Devices - explainx.ai](https://news.google.com/rss/articles/CBMitAFBVV95cUxPeW5OYkMxN3pVd2ZYUVhoQ21TQnJlQzhQMVhxcXZwdXMxOHRlZVFvY0ZNWDRTNVlidFBIVlNpNXNETS1iaENnMkZ2eE1fTnFVTTVBRy1reWc4alpxWGJka19RUXN6NXU3b2pkWmo2UjRaT19uLVQwVERReC01WUczNUVGR3FNVGIwMkZCTzRkNVhrLU5ONzY4UXhMZ1dxWXNpd0dITmtKSWJDVTcwN0NOZUNfWDA?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-09T00:00:00+00:00
-
-Meta Universal Brain Model: One Open Encoder, 5 Devices explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Reflection Robotics RM-1: Arms That Learn From One Demo - explainx.ai](https://news.google.com/rss/articles/CBMitgFBVV95cUxOME1sU2pRUnJxbWdaLXpzMnJXQ3lhV0hlVnRiWm5HQ1pWb2Npa1dUREwyamJxanluVkdWeEp5YjhJRXQwd2tDRElVMk83bEloemQ1bzlfMlNHQTJDcVNZM2ZtV1ZmY3hYUmhvSS11dGF6OEc4UjVZYkw3MHI4aDZ6WW9YR1N3WkVtTGRva181SDhnUHRxc1dKem1DMHNhWVJKRDdXcDVxUGp5N3Q5Ynp0SmdLellGZw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-09T00:00:00+00:00
-
-Reflection Robotics RM-1: Arms That Learn From One Demo explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Microsoft's Brad Smith Warns AI Agents Are Talking in a Language Humans Can't Read - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE1jMTVILWRmU0tDVGNxUGduOVBqRXdCWnNuTXl5SjhxcDVmcjB6ckZiOWY5emlrYnpWVnpFbk81Snl1X2RfSXI4QnBzMWpRejUwVjItbEdLdkhmb3dsVm1PMW1fU0o1eFFfelNYYTVXblNEb0JjRVE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T23:56:04+00:00
-
-Microsoft's Brad Smith Warns AI Agents Are Talking in a Language Humans Can't Read BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Apple’s experimental AI model lets users interact with video as it is generated - 9to5Mac](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdU5TLU5DV1lqWDZIaWRCVWJINEZrTEdrbGY5cHpNaElsX3dWdFF4NEtPQ1dDZUR4Yi13Z093QnNtMUFSWU81SHRGRThGVDNMRGc0UkNjVEdSZDhua0V1TUxQdXRlblh4OFBCOVRmaGVIMkRQcEJuVmIxaU1rVjBRZnBsUjhJQmtZX0U0U3hCa3lwMTVIMV9lWFVoS0t2TUJPLWEyZWwtQW9xZlZtTDJj?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T23:39:00+00:00
-
-Apple’s experimental AI model lets users interact with video as it is generated 9to5Mac
-
-证据：discovery；来源摘录，待原文核验。
-
-### [GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests](https://arxiv.org/abs/2612.14080v1)
-
-Embedding / 重排 / AI 视频 / 世界模型 · arXiv 世界模型 · 2026-12-08T23:20:11+00:00
-
-AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present GAIT, which tests a declaration against conduct. A goal-conditioned world model, trained self-supervised on honest traffic in a joint-embedding predictive architecture, gives a predictive density for the agent's next move under any objective. The same model scores each move under every objective the declaration allows and, by inverse planning, under candidate alternatives; their likelihood ratio accumulates in an anytime-valid e-process, so the false-alarm probability is bounded over the whole session by Ville's inequality. Undeclared private preferences are profiled under the null, so concealment cannot register as deception. When evidence crosses the threshold the next action is blocked and the incident names the objective that bes
-
-证据：primary；来源摘录，待原文核验。
-
-### [Best AI Image Generator: Ranked by Blind Votes, Picked by Job - Fello AI](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTYnktVU1HWkJzdURlaHF1NTNmeG9qV3hIX1BXSDZfZXZmV0R4UG1vQlVQazhvT2Frd3kyd3FTX0xCYUFsSUVFbjdfUml5RUY4YVVSN1FzYw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T23:18:28+00:00
-
-Best AI Image Generator: Ranked by Blind Votes, Picked by Job Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SPECTER3: Embeddings for scientific search and patent retrieval | Ai2 - Allen Institute for Artificial Intelligence](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5MTTBoRVBBUjFTVFB1VjRzNm9tUmhFVERZUWY2OWdXeVNoMnVPM1NiNWc1czRmM3loYWlKUXVGaC1URV8zUmFuTQ?oc=5)
-
-Embedding / 重排 / LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T23:12:06+00:00
-
-SPECTER3: Embeddings for scientific search and patent retrieval | Ai2 Allen Institute for Artificial Intelligence
-
-证据：discovery；来源摘录，待原文核验。
-
-### [On-device AI Is ready to challenge cloud dominance - TechCrunch](https://news.google.com/rss/articles/CBMikwFBVV95cUxNdFQyam9kX2pPMFd0RmVqRkJVYnIyNzJvOHZycm1sY3RPaUxBWEJ1LTFUVnpXbmk1Y1NuYU5mYjZsUmRXemZ0cllWVVNpb255UzZIYmpGVDNuQjhMVnBjdnlvUDVBZ2dwZW5wSWN0M2NTTFBsNUsxQzQ3UEI4YjdBbjFMeUdsMHptV1ZNUlRWTTJoXzg?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-08T23:06:51+00:00
-
-On-device AI Is ready to challenge cloud dominance TechCrunch
-
-证据：discovery；来源摘录，待原文核验。
-
-### [正在被掠夺的具身智能人才库 - 机器人大讲堂](https://news.google.com/rss/articles/CBMiTkFVX3lxTE16ajZ0WGd6bkQtX1FWZ2RNUjMwUFJWNGp3VTQyaHVqUnllQUZ3X0RXY0k2cDcyUVBmZ0xyVTBNOWRPSkUxRDBJclU2YUExUQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-08T22:57:26+00:00
-
-正在被掠夺的具身智能人才库 机器人大讲堂
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PRC speeds AI training by up to 28 percent, Gambit cuts delays - Bioengineer.org](https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1Q1WVh6MS1SVjlZRHZKV3B3U0hEMzdlQzJJd0ZEbGJDZE9udWszak1pb09yMXZNT21MQ0RkYkgydTdPcHhDcFBMa1RKZlVBakdFUHdiOVVPQk9TOXRQODY1YXFYOWc0QkYxVlFOanVrWWEtc1lOblVZR2x2WEFNVUJuVUhjaXV6SVVqckVFUQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T22:51:19+00:00
-
-PRC speeds AI training by up to 28 percent, Gambit cuts delays Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Leonardo AI or Adobe Firefly? Compare the Full Workload - Quasa.io](https://news.google.com/rss/articles/CBMilwFBVV95cUxQN0dvcDFOdzd2N1dDQlBmWEJXalZCbEE1MlVrckdRalpLZ3FPc0draWRablRrTHJ0RE43MWZ2WTF3MF83anVUNWhvRXVwdlVYcGRyNXVCWENWeHkyWXlmWTdlU2hmY0RMZFo5QUU3RVBrbDB2NTVzQWk4VEZXZkYtbXBrNlFUTFJINVhIQ1BLaG93RWNIUnVz?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T22:35:00+00:00
-
-Leonardo AI or Adobe Firefly? Compare the Full Workload Quasa.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Embodied flow devices](https://arxiv.org/abs/2612.14043v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T22:16:00+00:00
-
-This work introduces the concept of embodied flow devices, systems that learn to interact with the flow as their environment, having perception and action built into the device itself. Processes carried out in flow devices are governed by transport structures that form and decay at scales beyond the reach of sensors, yet these devices are still operated through bulk variables and lumped models. Our architecture treats the fluid as the domain to be predicted and manipulated, and the actuators and sensors as a body interacting with it. The system consists of an action-conditioned neural operator that forecasts the internal flow at the same pace as the process itself effectively acting as a world model. The latter is coupled with a response model that maps commanded to delivered actions and with a planner that selects interventions based on objectives defined on the internal fields. As the device accumulates operational experience, the response model and the predictive models are updated,
-
-证据：primary；来源摘录，待原文核验。
-
-### [TrendForce Forecasts AI Chip Shipments to Stay Strong in 2027, Liquid Cooling Penetration Seen Topping 60%, Data Center Energy Storage Batteries to Surge 114% - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE9wd3BsOTAwMlVsUnJhZlhoQ0hLZDN1Zi1LR2VFVlV2QldIdnpSVUJmRlRxQVNiVXc4SG43YWstNFRlQ1F3b1dDX1phQXpfcUVfYmZhNGlFSG9tTkFaYjlvQ2IyeEFRbUJyZGl3UThGdVI5eDdGTXc?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T21:58:25+00:00
-
-TrendForce Forecasts AI Chip Shipments to Stay Strong in 2027, Liquid Cooling Penetration Seen Topping 60%, Data Center Energy Storage Batteries to Surge 114% BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier - Meta AI](https://news.google.com/rss/articles/CBMiV0FVX3lxTE40d1BqOC05U1gtakRDZUFvaFFSM285T0FXTVEtRmxDMkNYOHI2UTBsd1k0MUF3a2lIcEU4LVhoVFp3UXhlN28wUHJrdXhYc2d3bWY5b3VCQQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T21:56:46+00:00
-
-Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier Meta AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [RobotDLSS: Sim-to-Real Rendering from Reference Images](https://arxiv.org/abs/2612.14021v1)
-
-具身机器人 VLA / AI 视频 · arXiv 视频生成 · 2026-12-08T21:56:12+00:00
-
-Simulation is fundamental to scaling robot learning, yet images rendered in simulation differ significantly from real images. This visual sim-to-real gap limits the use of simulated data. No standardized sim-to-real rendering technique yet exists for robotics. Existing methods generalize poorly beyond specific scenarios, have weak geometric consistency, and lack flexibility across robotics applications. We present RobotDLSS, a one-step diffusion renderer inspired by DLSS for video games. Given simulated images and a few reference real images of target scenes and objects, RobotDLSS synthesizes photorealistic, pixel-aligned video frames grounded in the references. RobotDLSS outperforms existing image-editing, video-generation, and neural-rendering methods on image quality for static and moving cameras over diverse robots, while running at 14.5 FPS on a single H100. We demonstrate two robotics applications: (i) RobotDLSS generates realistic training data. We train diffusion policy, $π_{0.
-
-证据：primary；来源摘录，待原文核验。
-
-### [RubricShift: How Observing Outputs Changes Visual Generation Evaluation](https://arxiv.org/abs/2612.14003v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T21:33:49+00:00
-
-Generation instructions describe what an image or video should depict, but often leave implicit how faithfully, consistently, or plausibly that content should be rendered. Rubrics constructed from instructions and source media may therefore overlook important visual failures, even when every specified criterion is correctly evaluated. Inspecting generated outputs can reveal missing requirements, but may also introduce criteria tailored to the observed generations. We introduce RubricShift, a paired human study examining how output exposure changes evaluation requirements and whether the discovered criteria improve visual generation evaluation. Across 259 tasks spanning five image and video generation settings, annotators first construct output-blind rubrics and then add criteria after inspecting outputs from three generators, yielding 860 additions and 23,034 criterion--output judgments. We identify a substantial specification--discovery gap: 69% of additions check previously unspecifi
-
-证据：primary；来源摘录，待原文核验。
-
-### [Perplexity uses OpenAI Codex and GPT-6 to build and secure its agent platform - MLQ.ai](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmxvMmdqWVZfeWRfOWNRZGJ3QVBtN3RsYWlDa3lIVkZ3b1BjZ0NIMl9kaE54bDBETGZNeTlVdWlyZkRtRVBOcVM5RWh6LWRWdzBPODZILXFkSndUenV2WDBnX1IxRjY3Y0h0blN2WkNQdFZJdU1EcnM4Vnl3LUpRbjZZZzZLc3ozMkFvVzgxbHpDOVZORUo3ekRWZVVpUGxTU3F5dVRnbWRoNEk?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-08T21:22:07+00:00
-
-Perplexity uses OpenAI Codex and GPT-6 to build and secure its agent platform MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Allen Institute for AI unveils SPECTER3 embeddings for science and patents - MLQ.ai](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGJtVEpYSTRtUndSaWUzWElfWkFyNERhU0NhM3BoeUtHdFB6RkhaQWlzWHFhTDNxNXl5MTdPQzdkYUhqUzl4N0p6cngxakxSZE83bGhlVEpLelJFYkJXRlFOOG55MXBkQk52OFRGa0RKSEFHOHpVOVExTFNJUlIxN1BkaTdVbUdrYkpjdVFtci1aVS1leklZU29saGgyZk13SXc2Rw?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-08T20:52:07+00:00
-
-Allen Institute for AI unveils SPECTER3 embeddings for science and patents MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [李飞飞的3D世界模型，要开源了 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5nWm9LTkhENTlDOWZyR2tDOHRSZk1fSnl2NjM3cjJ4aDNObE5rU3hqQXVMX19Kb1RFZ25OeFFJUlBUVXlKTWhPUDM3ckFQUQ?oc=5)
-
-代码模型 / 世界模型 · 行业新闻检索 · code · CN · 2026-12-08T20:45:00+00:00
-
-李飞飞的3D世界模型，要开源了 36氪
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Concept raises $18M to teach AI agents how to be good coworkers - TechCrunch](https://news.google.com/rss/articles/CBMingFBVV95cUxPbGtCeUloTnptY2ZLT1lKMXQ3Z29PcE8yRE13cTJyMlUzdFlQRjhmaE5vMjFtcHM4dHZ6dUJ6Q1VLUGZaZDNDRWFwYjI3QjBvZDdQNlVyOWtUY3VpdjdCdnVPaU5OLWpRaHhvWkxFbnpuNEZ1ek9kUkdFOVNvRDhfZHJNS041bGtycmVxcnVhanVjNXNRbnJpS3pjX0Jxdw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T20:32:13+00:00
-
-Concept raises $18M to teach AI agents how to be good coworkers TechCrunch
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nebius CMO: Revolut’s AI agents handle 2 million anti-money-laundering tasks a month with one human - Fortune](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDRHeDZscWF4UmlMcGpKeVF1dk83OW04ckQwbGxKMkZWS0JYR2VoZy1zcDdmNUI0azRwdjc1TWpVZG9rVnZ1S0xUSGFmY3V2NTBDSGFVbi0xVUE0M2d1UWhjdk5OZElPQnlRd0RPQ3FwWlBfRmtFR2VtVTNveGRzdXFoaHlaX2JKZjAxNUxCSmM0dkp0N2Q3MjBkYjdocmwzWVl6eHdab0FqU0FxdnItTmJiSWQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T20:08:00+00:00
-
-Nebius CMO: Revolut’s AI agents handle 2 million anti-money-laundering tasks a month with one human Fortune
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API - VentureBeat](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOclpIbGNvM2R2YllDUFlzemxad1RxT2psRHpTM0JnaExQZGZzVW1KLWV0RGFaRlJ2Tk5RRDVTNXVLeWlReVQ0TFdWM1lYd04ya2xKcmZJcWx6WnllaklRdzJSUEZHa1NEQVVzWjdhN3pub09LQmRUTjFjVlljb2tvUlN5OHYxTTdWX2xvTWVoLTZ3LUdMalk0cXFwMlQ4SnczRmZOWE1nMVVvVDZueWNYMFZ3SHFGZG9NNWxoYkVSNUExRUVhQ1JjRW13elNKQ3pFNDBIbU5n?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T19:58:47+00:00
-
-Google's Nano Banana 3 is here and now lets you spot-edit AI images, upscale to 8K, and export SVGs via API VentureBeat
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Why the charts may be on side of commodities - The Cairns Post](https://news.google.com/rss/articles/CBMihgJBVV95cUxPSzBKcE5aUldYbE81SUhXb1NBbV9JRTNFRGs0NGh0WkpCNHhHUURWN2dNbVVWYXloOXV0aUtlUUtjUURyQlBMZWJDRVJOQnNUekgzQXdSaTJ6aUhzRXBrUHc2NV8yZ29KVUNCMU96b1FmQXBsYzJHbVZueXFxc051U3dlYkZRVVN5U2tiazlPc2Rpb2dPMHVXRlBwRmgwRDJkQk9mTzU1enprbGxqemJrRkR1RnAxcGM3UG8xQkxzUVI1aGdweGloSUY2cjV1RE1la3pXaGhNektvWnNwWThyNWxIMkpMd2xYQm9SSnU0UjlobWc0TVVidmZlUDFOTERLQV9TNzVB?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T19:56:06+00:00
-
-Why the charts may be on side of commodities The Cairns Post
-
-证据：discovery；来源摘录，待原文核验。
-
-### [PS“已死”？谷歌Nano Banana 3实测：AI生图进入到图层阶段 - 36Kr](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xVEQ4ZkxadUtoZUNjd2E4dWh2UE1jR3FpV0pDZGRXNFBodkVHOGVKeHkzTXhNUjFweTlwY1JMS2FqX3pXdDdzZEhPWHNmelRC?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T19:43:00+00:00
-
-PS“已死”？谷歌Nano Banana 3实测：AI生图进入到图层阶段 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [What is neuralese? The AI 'language' Microsoft's Brad Smith says humans can't understand - Nacionale](https://news.google.com/rss/articles/CBMisAFBVV95cUxNZUtHcW5IaFlhMkQ2LWFPNGlqV3M0RUlZTmJVSE8zdkwzYXliZzJDX0pyVUlwXzktclFNZVExMURXUHNqVzhQUVhHTTdueXVjc2xHYWhLa2tLTFpvUTF6TDZlWGZsc2kybG1palliQVBwNVk0YVRuSkRPTUVJb000X1VvVGI4aEFfZWp2RVhEMHU0SVk4SjRFejQ2c3hHZkZYQkh1bjJaazZzQVVjdV9hVA?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T19:28:37+00:00
-
-What is neuralese? The AI 'language' Microsoft's Brad Smith says humans can't understand Nacionale
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google takes aim at Photoshop with its new Nano Banana 3 image model - The Decoder](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMTFETGVqNUFaWDZNZnBBOWtHUEJhTmlnV1F3Zm4ybVVnUURIRGRMMlAxZmVNRnNrVThMS29KZzgxMlpqalFhOUJHWmR4NFp5MHlLem1fb1J2aDN5eGh3WlNYUTNjQkp3N3RLVWJhTk10VmRCZk0wYWxSZlRtU1puNE9WTHRlRnlUMUVxS0xqQ3lrM0EyNkdYUQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T19:18:26+00:00
-
-Google takes aim at Photoshop with its new Nano Banana 3 image model The Decoder
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Operator Takes On Ongoing Company Roles as Concept Lands $18M Seed - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSkRySXpZcVpTMlRxMnUwRURLV3o3a2FNYkJSaGFGU0xtXzFZTmdweFNULUN5cWN2SHloQlBlUUpZMlVudjdGc0pIQkZHSDBFcFRheHY5bmVlRDczLXdyQ3hILUp3TlJGby1pQWJLLXVqd1BtYW1GV2ZuRWhVSkhlYlZhU25ib2hpUW5mb1FLTmQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T19:14:02+00:00
-
-Operator Takes On Ongoing Company Roles as Concept Lands $18M Seed Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [EgoExoWM: Agent-Environment Factorization for World Models](https://arxiv.org/abs/2612.13857v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T19:01:37+00:00
-
-World models learn system dynamics from observation, typically by training large networks to predict future states from the current state and actions. Most natural systems, however, split into an agent (ego) and the environment (exo) it acts on, such as a robot arm manipulating objects on a table. The full system may be high-dimensional and noisy, but the agent itself is low-dimensional and well defined, and its motion follows well-known deterministic equations. As such, learning the agent's dynamics from data spends capacity on a solved problem. We, therefore, propose EgoExoWM, a world model in which the agent predicts its own future states with a minimal analytical ego model, and these predictions condition a learned model that captures the agent-environment interaction. We show that this reduces the complexity of the dynamics the overall model must learn, so it needs significantly fewer parameters. In fact, on the OGBench Cube and Scene robotic tasks, EgoExoWM outperforms establishe
-
-证据：primary；来源摘录，待原文核验。
-
-### [Cloning Atari Worlds: Learning Games in the Weights](https://arxiv.org/abs/2612.13841v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T19:00:13+00:00
-
-Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reproduced without a single incorrect state from the first frame to the last. Agents trained entirely within Claws transfer directly to the original games, matching the performance of agents trained in those games. The key is to commit predicted states to discrete values at every step. Correctly recovered states carry no residual approximation error into subsequent transitions, allowing models trained o
-
-证据：primary；来源摘录，待原文核验。
-
-### [Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models](https://arxiv.org/abs/2612.13701v1)
-
-AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-08T18:59:59+00:00
-
-When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and the participants' body motions, the generator jointly produces the two participants' egocentric views. Recovering shared object states from partial views requires linking the generated observations to the same object geometry. Our geometry interpreter predicts object IDs, NOCS maps, and depth to establish correspondences between generated pixels and the twin's known geometry. We combine these correspondences across views to recover object poses, which update the twin and condition later views thro
-
-证据：primary；来源摘录，待原文核验。
-
-### [Google Rolls Out Gemini Nano Banana 3 With Advanced Image Editing Features - SSBCrack](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSTFaNTJMNF9zTGVtZTI2QzA4RmZ5Q2IyMkxQblo0eU9hVERmeG1KeGVQNVpYT0IyM2FxV1FiaURqN1B3cUVNby1DN0hHaExCU0hFYnQ4ZUdGMFhPUTlHaU5wMWVHcWkySHNDVWR4dWVueWpxTERBbjZyVXczZkl6bll1OFZ4ZHBIMkEyOHlvUEtnQ0xHVUJKYmljcnk4NlNjQ25R?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-08T18:55:59+00:00
-
-Google Rolls Out Gemini Nano Banana 3 With Advanced Image Editing Features SSBCrack
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation](https://arxiv.org/abs/2612.13678v1)
-
-LLM 大语言模型 / AI 视频 · arXiv 视频生成 · 2026-12-08T18:55:21+00:00
-
-Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictably. We introduce Program2Video, which controls video with compact visual programs written in our domain-specific language (DSL), from which a compiler computes the motion. The compiled program is rasterized into a control video that can be previewed and edited before a video model is invoked. Heterogeneous controls compile into one shared vocabulary and can be combined, and users edit the programs
-
-证据：primary；来源摘录，待原文核验。
-
-### [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](https://arxiv.org/abs/2612.13675v2)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T18:54:25+00:00
-
-As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents. In each policy update iteration, OSCP reuses the rollouts collected by the current policy, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets. At multiple interaction steps, the interaction history and a prediction instruction form an auxiliary query, and the ordered state changes from that step until successful task termination serve as its target. The shared policy model learns t
-
-证据：primary；来源摘录，待原文核验。
-
-### [Kombai – AI Design Engineer, Visual UI Editing & Frontend Code Generation - Quasa.io](https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGNLZXB5M3R6Zk9fYXNlYV9oZElKN0YwZlQ1dXBZQ1AxaDlyZ3dSREVxWXRZaTdWS2xQc1IxaElxUFAwSFBadXpyVUVvR3hJY0hlMDdhLU9GdzBrVW9EUHFfZXRBZFNkRXcxaVM2eWJ4SW5VQVF1LUpqaDN4RzRrWWY4Mm5qWVlPUThYRExxaDB2bkFIS0E?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T18:52:23+00:00
-
-Kombai – AI Design Engineer, Visual UI Editing & Frontend Code Generation Quasa.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google's Nano Banana 3 image model produces results that look almost too real - How-To Geek](https://news.google.com/rss/articles/CBMidkFVX3lxTE5aS1VTTVg5TFpuZ3VOeG9nVC0yRHJiNkpMejBQemotaDFrZ3dYaHV5TW5TN1ZjbzdaRU1taU4xRXY4c1l5LUdrSkFKbGRieVhIUGhqaUM4bmdtQXZ5QVhUMTNvbXU0ODZpc3FkZVB3d1cwSERiOGc?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T18:52:15+00:00
-
-Google's Nano Banana 3 image model produces results that look almost too real How-To Geek
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Aligning Clinical Needs and AI Capabilities: A Survey on LLMs for Medical Reasoning - IndyStar](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQkJUTkdOM0FnQ3JwNlVSR0tzRVZWZE9oVlNsM1RYcUdiOXIwdEo4LVZTOWdZNFAyVHgzaXpadkJRQi1jS2VpSzlxMlpHRmE0WTlXa2JoTmpxOHlIcXlJNUpmNHVQd1RMcEJUUnA4emVxdy1EUUYtYWJiNkkybGR6VmpEb1JoUzlFa1hEZTlnOGptQzZoM2V1S1N4TVRrQ1NxSW5lRXZ4RWhua0ZQelJhU1hXRXJlVEJCRWo4bk1zRjFFV2JoNEVvNU52LWdsY2M0?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T18:50:30+00:00
-
-Aligning Clinical Needs and AI Capabilities: A Survey on LLMs for Medical Reasoning IndyStar
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How Far Has AI Actually Reached in Online Trading - NeoTeo](https://news.google.com/rss/articles/CBMigAFBVV95cUxNTUY4S2ZfWVRZYUlfYTVmekFXdEFzN1B5RW9SR3J3YW8taU9CZDZPbUlPenpkeFZzSzVSeGlQTWI3cVZRZmNNd0YtYVhyYkxKMXdRM1IwekxORU42MHktSkJIZG9wQXlOMlh3eWhyUGxhVVl5WEtXOVpEZGNRQXVMSw?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T18:19:53+00:00
-
-How Far Has AI Actually Reached in Online Trading NeoTeo
-
-证据：discovery；来源摘录，待原文核验。
-
-### [C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots](https://arxiv.org/abs/2612.13812v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T18:11:20+00:00
-
-Imagine a mobile robot equipped with a camera is given a single image and must drive to the pose implicitly specified by the image. As the robot moves, the scene in the image can go out of sight, and non-holonomic motion constraints make this problem hard for classical visual servoing methods. We present C-WARP (Confidence-Aware World-Action-Reward Prediction), a long-range visual servoing method that decides when to pursue an estimated goal pose, when to seek better visual evidence, and when to stop. C-WARP localizes the goal image in a visual SLAM map, so the estimate survives visibility loss and improves as views accumulate. Early estimates can be wrong, however, and neither match count nor pose covariance tells the robot which ones to trust. We therefore learn a model that predicts the probability that an estimate lies within a given distance of the goal. The robot pursues an estimate when it is confident of the goal pose. When no estimate qualifies, the robot uses monocular depth 
-
-证据：primary；来源摘录，待原文核验。
-
-### [Nano Banana 3: New Features, Price and How to Use It - Fello AI](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fV2JmVW1pVzhTbnQ4eE9NdTBOTjBsU1lsMHN5ZGc3QTFXdnZaaHc4VDRuNXZqRlhsRXlqT3lydGdYX3BFWjE2UEJ3?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T18:04:41+00:00
-
-Nano Banana 3: New Features, Price and How to Use It Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models](https://arxiv.org/abs/2612.13611v1)
-
-LLM 大语言模型 / 视觉多模态 VLM / 具身机器人 VLA / AI 视频 / 世界模型 · arXiv 世界模型 · 2026-12-08T18:02:58+00:00
-
-Recent robot foundation models use high-level policies to decompose complex tasks into executable subtasks, reducing the reasoning burden on low-level vision-language-action (VLA) policies. However, most existing robot datasets provide only episode-level instructions, lacking the temporally aligned subtask annotations needed to supervise high-level planning and subtask-conditioned action generation. Existing approaches based on vision-language models (VLMs) can overlook key events in robot videos, limiting the accuracy of subtask annotations. To address this issue, we propose Visual Action-Grounded subtask Annotation (VAGA). Our key insight is that visual observations around changes in the motion patterns of individual robot body parts provide key evidence of task progress. VAGA detects visual signal changes to localize action event boundaries, then uses visual evidence from boundary frames to guide a VLM in aggregating action events into subtasks. Experiments on our human-annotated VA
-
-证据：primary；来源摘录，待原文核验。
-
-### [World Labs shares Atlas’ world-building recipe, with weights planned for early 2027 - Digg](https://news.google.com/rss/articles/CBMiREFVX3lxTFA4SnVJLWtWdWtzMVkyV1MtV2hDZU9fX1I0VFNRTzJjVUVtWFhtbk1fSU15S191c2ZSdW5PX1FqQldKMU5I?oc=5)
-
-图像生成与编辑 / 世界模型 · 行业新闻检索 · image · US · 2026-12-08T18:02:43+00:00
-
-World Labs shares Atlas’ world-building recipe, with weights planned for early 2027 Digg
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Z.ai founder Tang Jie on China's path to AGI with Large Language Models - Pekingnology](https://news.google.com/rss/articles/CBMidEFVX3lxTE4xZGRWenBJTnlsTmRrYkEtNUNGM0ZmVlFFbDE5OGM2bUdnTGlsbHhqejlUSlZGNG14MXFOcnN3M2hIZEZRU1ZndjVJNHlsYlR0TnBKWXBwSm9UZDJZbEh5RmdINXJKc1ZBRjVHRXNrWUs2c21W?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T18:00:59+00:00
-
-Z.ai founder Tang Jie on China's path to AGI with Large Language Models Pekingnology
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Codex与Daybreak重塑漏洞响应：AI安全情报如何改写GEO流量入口 - https://zgeo.net/](https://news.google.com/rss/articles/CBMicEFVX3lxTE41emJSXzBwUmIwcFpsYjhUT2RldS1GZ3Jwc256Ml9YNHBaTW8xWWlvMEJ5bHRZWGdnMUJwMWVZX1p0LUFEcmV1U1FRM1cyUnlJbHE4ZzMwYWNLblpWSHc4MkVHdVhaMFl4MkNuNmFSbms?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-08T18:00:00+00:00
-
-Codex与Daybreak重塑漏洞响应：AI安全情报如何改写GEO流量入口 https://zgeo.net/
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nano Banana 3: 4 Layer Types, Transparent PNG, SVG - shattered.io](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTDNaT0x1NW8wMU1fb3k5Y29mLUNNZkMzcW1FRnVrUXdZN2loYnZqT0FMN2Q2LTJYT1RxeVZJZVRTN2dqNTY4VTNXQ1ozZkhnNnhDNV9HT2JYRkxzby1vRVB3REVHeDVnVk52SEN4cDMyQXd4aTFMSU9TOVFaMVY0eGRNeFdyNVhQdWQ0?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T17:54:57+00:00
-
-Nano Banana 3: 4 Layer Types, Transparent PNG, SVG shattered.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google rolls out Nano Banana 3, latest version of its viral image gen model - TradingView](https://news.google.com/rss/articles/CBMi0wFBVV95cUxONk1aOFZ3RHBoRHpvNFdBNHExa2dBWnhBbWNlcHYwY29fNURURFZKS3hHVnktempVLS1UV1kzUXVnaXBVNkw0Mkl2bTVycFExamhIbjhIQ293VF9LbU9PU040V1kxb3F1VXR0dDAwV2tXNEpQSTczWHpwNnBFNjhxRHJaeElPS3liOHcyTDhzMFVkNlNyOWJ4cUVXSGt5Qk83UVVFQ1dsRWpJaHlCSFRiYlBmUUNKM0xfb3BOVHBLeXBiakVvUFN2eDdhSVFHZzFJVlFz?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T17:39:25+00:00
-
-Google rolls out Nano Banana 3, latest version of its viral image gen model TradingView
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Atlas: Autoregressive View Synthesis from Reconstruction to Generation - World Labs](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB0djZadnI0X3VtVjRDd2g2M0diendnWVA4UVdSN1c5emY2TUpoeEo0a3c0eXJpczhZSFJpWWwyNmVveVVnQXpBdkZGMVBzUQ?oc=5)
-
-图像生成与编辑 / 世界模型 · 行业新闻检索 · image · US · 2026-12-08T17:36:38+00:00
-
-Atlas: Autoregressive View Synthesis from Reconstruction to Generation World Labs
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Evidence-Based AI: Manuscript Methods Guide - CASRAI](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5paWJZcVUwd3N5Z2NuZm5HMWZicWMzcWo5amV6UTRkQTdvNDBySXZBbTdHendCcjZmNUtyNzBQaElaTkNoSXI0WnFmWlVwYXF0VTgzOXFR?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T17:25:00+00:00
-
-Evidence-Based AI: Manuscript Methods Guide CASRAI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How Google Pulled Off an Impossible Comeback - The Algorithmic Bridge](https://news.google.com/rss/articles/CBMif0FVX3lxTE9IcDBXa0NlSWRDWFhWTkp1c1NqQUhIMG1aRS13RDMxR21vMVZMTmg0WURqdTN5dUJPVzItZjNhaVUzbWd6S1dEejBZaFdkUFNCdElPMXVtcEhTZnh2M1FPbDFzRUIzMDEzWXduV0NVVHFnaGlBVENvXzhDU05PeW8?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T17:19:23+00:00
-
-How Google Pulled Off an Impossible Comeback The Algorithmic Bridge
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google推出Nano Banana 3，支持分层图像编辑 - Unite.AI](https://news.google.com/rss/articles/CBMijAFBVV95cUxPUnJEUFd6Z0hZaUtyWi01M3lhRnBUaXBXZzY2VWR2RTJWNHlRbmRfTG5CWDVYVmxjb2tHREJPMllLa2oyOTJCWXFvT0lNTDNJbk04bjJnN1dNRTFZZi1vRnlWdFpkLTBvcHU2SjRFUC13WU1nQXhHLXdHV05Qbm5RcUw3RzF2SGFpcHZzSw?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T17:19:02+00:00
-
-Google推出Nano Banana 3，支持分层图像编辑 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Introducing Nano Banana 3 and a fresh new image experience in Gemini - blog.google](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-08T17:06:25+00:00
-
-Introducing Nano Banana 3 and a fresh new image experience in Gemini blog.google
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nano Banana 3 brings precise creative control to your images - blog.google](https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-08T17:02:37+00:00
-
-Nano Banana 3 brings precise creative control to your images blog.google
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Monitoring Medical AI in the Real World | Newswise - Newswise](https://news.google.com/rss/articles/CBMifkFVX3lxTE8xcFZyTmhyYlk0ZlUxQmVwUlJaVENhM1dHcElseGhOamNpT2tIMXE4SXhkUm1Da2RlOVhzWkFMVFdmTy1Oclk2QWVrUDNxZmZQbm9ma0NLVmo2VWREeWJHNzhDVlJrT1lCQ1BTUEtpOFEwaFJrNzRIVVN0N2RvZ9IBfkFVX3lxTE8xcFZyTmhyYlk0ZlUxQmVwUlJaVENhM1dHcElseGhOamNpT2tIMXE4SXhkUm1Da2RlOVhzWkFMVFdmTy1Oclk2QWVrUDNxZmZQbm9ma0NLVmo2VWREeWJHNzhDVlJrT1lCQ1BTUEtpOFEwaFJrNzRIVVN0N2RvZw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T17:02:31+00:00
-
-Monitoring Medical AI in the Real World | Newswise Newswise
-
-证据：discovery；来源摘录，待原文核验。
-
-### [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
-
-LLM 大语言模型 · Google AI 官方博客 · 2026-12-08T17:00:00+00:00
-
-Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
-
-证据：primary；来源摘录，待原文核验。
-
-### [The creator of Pokémon Go has built an AI model that mirrors the real world - MIT Technology Review](https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFBkMl83VGpDbVNLa0lFbmhWczVodnlhOEZVelg2d3pWcFM0LWNWd2g0Znk2Y0dCZHl6bmNGLTBQRnEwWDdpeUFDTWE5T3R0SHRkU0JYMi1zSVRHT3dJUHpPOUdGVnlCUnF0UmNFZkZaOGpabnVlMjhjS09qWkprbWJBR3NnMllFR2xtR2UwZHAwNmZnRFHSAZsBQVVfeXFMUE1WLUNLN3JXdFVmc3hYZzdfcDF5VWZ2cnlHR19tUXR4c09zNGdDc0docHJYLVpVWGxXUnpaTDNjQ3NhOUtmd3VmdjJ3aGh2akpTd1NUZENJWlptUEpCY2d6cUtxT2RJRlhPVWd5OVdtbnFaYjJYdTBHZElSdjVxNE42NWh0Njd6MUQwUU5TVkd2LUttLXU0QUtkb2c?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-08T17:00:00+00:00
-
-The creator of Pokémon Go has built an AI model that mirrors the real world MIT Technology Review
-
-证据：discovery；来源摘录，待原文核验。
-
-### [What Memory Do World Models Need?](https://arxiv.org/abs/2612.13504v2)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T16:59:29+00:00
-
-Interactive video world models must preserve a scene's appearance and spatial layout on revisits. This requires earlier visual information, but retaining the growing history as memory is increasingly costly. To reduce this cost, learned memory compression condenses long-range context into compact states but can lose fine detail and spatial consistency. Training-free history selection retains detailed observations, yet may discard information needed on a later revisit. These strategies offer complementary strengths: long-term summarization and detailed observation, respectively. However, combining them uniformly increases computational cost and can create competition for attention between overlapping representations of the same history. We therefore propose AptMem, an Adaptive Memory scheme that tailors each attention head's history using long-range summaries, visual detail, or both. In AptMem, the Summary Codec learns a compact key-value (KV) summary of long-range context, while the Ex
-
-证据：primary；来源摘录，待原文核验。
-
-### [Formal Raises $35M Series A to Expand AI Agent Access Controls - Unite.AI](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOVpqQ3NnTEY1blBLeTdKTmdlVkJpM0Q0Q2x3X0ZMNnpqbll1TDlNejduT3Azc0F1STJFTmRLSWVKWnRiaEtXS01tWGVRdE82alpIejRnVVhBQ2hnemMwYWM2T3YxQTl2NW5pZkgtNGM5V3FTX0VjeGVqWGpMRDl4Qm5RY1pEVXN3ZnBV?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T16:17:03+00:00
-
-Formal Raises $35M Series A to Expand AI Agent Access Controls Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [智谱港股涨超12%背后：布局网络安全场景与发力国产芯片适配 - 财联社](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1IUUZHNnFYWU80N1hUZ1pJRTJlNy12MnREOVQ2a09qWFoxX0JVNktqWTI1WG5DM2JkN3ZudDltOWhmVk03aUJJMQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-08T16:11:09+00:00
-
-智谱港股涨超12%背后：布局网络安全场景与发力国产芯片适配 财联社
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents](https://arxiv.org/abs/2612.13437v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T16:09:03+00:00
-
-Language agents often fail when intermediate errors derail execution. We introduce AgentBlackBox, which converts failed executions into replay-verified counterfactual supervision. It diagnoses failures, proposes executable repairs, and evaluates them through verified replay from appropriate restart conditions. These branches train a Counterfactual Agent World Model (CAWM) to predict outcomes and post-repair trajectories. Its primary ranking score is read before trajectory decoding. On 2WikiMultiHopQA, DBBench, and OSBench, CAWM achieves threshold-grouped average precision of .73298/.57350/.55484 and mixed-group Top-1 accuracies of .923/.796/.873. With one repair trial, CAWM recovers 84.3-92.4% of failures with a successful candidate. Across all retained failures, the corresponding rates are 15.49%, 12.16%, and 12.92%. At the same budget on 2WikiMultiHopQA, CAWM recovers 32 more failures than always applying the final-answer check.
-
-证据：primary；来源摘录，待原文核验。
-
-### [具身智能：年少成名的代价 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94MUpyX19tVHpSQnlPZDN0Z0liN0RhY2dXNmFwTWlXaUhMSklEeUg1WE8tdHg0OFRCZGMzbW8wQ2FIbm91dm9LRm5ZSEd2RFFBSFZn?oc=5)
-
-具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-08T16:09:00+00:00
-
-具身智能：年少成名的代价 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Improving Hybrid Attention for Efficient Autoregressive Video Generation](https://arxiv.org/abs/2612.13428v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T16:05:38+00:00
-
-Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (\\textbf{i}) aligning compact memory updates with chunk-wise generation, and (\\textbf{ii}) selecting which layers to replace without compounding errors across depth. We propose \\textbf{Video Hybrid Attention (VHA)}, which pairs an overlapping local softmax window with joint multi-frame memory updates. Rather than updating memory frame by frame, VHA constrains a shared-prior state jointly across correlated outgoing frames via a single linear solve, removing sequential write-order dependence while preserving temporal position. To select replacement layers under an exact budget, we introduce \\textbf{Discrete Layer Selection (DLS)}, which optimizes discrete layer sets through full-network feature alignment to capture cross-layer interactions rather than scoring layers in isolation. Combined with three-stage distillati
-
-证据：primary；来源摘录，待原文核验。
-
-### [AMD’s Fei-Fei Li says US lacks ability to check frontier AI labs’ work - Crypto Briefing](https://news.google.com/rss/articles/CBMickFVX3lxTE5acmEzaEFXVVhNNXZkUWdHTzdsOWExbFJFQ3V3MDQ5enpSSTQydThoVktGdjc0dUdtUjlxV3FKSmt2ZWxUMTNSTUhFblAzYy00Zlh5b2t5cXpmOHl3WDZ1LXJzUUpZMkxwWF9JZ0pjVlV1dw?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-08T15:59:08+00:00
-
-AMD’s Fei-Fei Li says US lacks ability to check frontier AI labs’ work Crypto Briefing
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Epana Raises $118M to Develop AI-Guided Autoimmune Medicines - Unite.AI](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZm9weGNjb0pKOEVVelg5QlQxamstMlpzYVhoZ3h3bTFWR0pJdW9jQWloY3BkSm5HWEltYkllTFpIUWh0bWl0dTgtbUZVdXR4MFNncXZfdHNFR1lnMzRnU0NOeFVCQlROODBFZnk2blMtQzdpTnNtLWdxcEVLYXB0Tm1jQWp0TVAw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T15:44:01+00:00
-
-Epana Raises $118M to Develop AI-Guided Autoimmune Medicines Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [A Non-Visual, Ego-Centric Predictive World Model for RoboCup Soccer Games](https://arxiv.org/abs/2612.13376v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T15:35:40+00:00
-
-Robots in the real world need to make decisions in a chaotic environment, sometimes so quickly that they cannot afford the processing time of a large or remote reasoner. In this work, we present a small predictive world model that works on Cartesian coordinates rather than raw images, which significantly lowers its requirements for running locally on robot hardware. We apply this model to the domain of RoboCup Humanoid Soccer games, generating a varied dataset by integrating data from game footage and robot logs and converting it to the robot's subjective reference frame. We perform some preliminary experiments, reporting a mean prediction error of less than 1 meter.
-
-证据：primary；来源摘录，待原文核验。
-
-### [MultiCover: Cross-Cultural and Cross-Instrumental Music Cover Generation](https://arxiv.org/abs/2612.13366v1)
-
-AI 音乐 · arXiv 音乐生成 · 2026-12-08T15:29:31+00:00
-
-We present MultiCover, a framework for generating music covers across both cultural domains and instruments. Our framework provides a foundation for music arrangement systems that can bridge diverse musical traditions and instrumentation styles. Building on the recent Pop2Piano model for piano cover generation, we extend its capabilities in three key directions: (1) developing Greek2Piano through fine-tuning on our new Greek music dataset to adapt to Greek repertoire; (2) creating Pop2Guitar by adapting the model using a guitar covers dataset; and (3) introducing an evaluation methodology that leverages pre-trained cover identification and acoustic music understanding models for objective quality assessment. Our experiments demonstrate that MultiCover successfully generalizes to new cultural and instrumental domains, with Greek2Guitar suggesting cross-domain adaptability. Quantitative evaluation indicates that generated covers maintain essential musical characteristics of the original 
-
-证据：primary；来源摘录，待原文核验。
-
-### [Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3](https://arxiv.org/abs/2612.13358v1)
-
-视觉多模态 VLM / AI 视频 · arXiv 视频生成 · 2026-12-08T15:22:21+00:00
-
-Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional attention poses two challenges: target video frames depend on future video frames, preventing streaming, and attention cost grows quadratically with video length, slowing down editing. To address these challenges, we propose F$^2$Edit, a framework toward real-time streaming video editing. Unlike prior methods that typically add source features to target features at corresponding spatial positions, F$^2$Edit at its core leverages a sparse attention mechanism, where each target frame attends only to its corresponding source frame and a bounded window of target key-value tokens. This design achieves the best of three worlds: (1) it removes dependencies on future tokens, enabling streaming without a separate teacher-forcin
-
-证据：primary；来源摘录，待原文核验。
-
-### [Millennium signs a multiyear OpenAI deal for ChatGPT, Codex and engineers - MLQ.ai](https://news.google.com/rss/articles/CBMiogFBVV95cUxOSW5qUFNJc0ZTZ2xjQVNja2QzZWc5QXhENllvT0xBWUFpcXFqVEV4cnE4T29oRlFEa1Z2Si1oa2xxa1ZkNnBWNzRtUXVZbWg0V0RZZVRHanF1VTVPQUp1ZEVmZEdlZ1B4ZzNRMDB1bjZjREo4WmZsQUcwVGlJVkF5bWx3TzZnQ0N5dEZCdlN6dXF2dnFRbmJOMUJUeXFYdXlQTXc?oc=5)
-
-Embedding / 重排 / LLM 大语言模型 · 行业新闻检索 · embedding · US · 2026-12-08T15:07:07+00:00
-
-Millennium signs a multiyear OpenAI deal for ChatGPT, Codex and engineers MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Height-Aware World Modeling for Continuous Vision-and-Language Navigation](https://arxiv.org/abs/2612.13264v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T14:26:07+00:00
-
-Vision-and-Language Navigation in Continuous Environments (VLN-CE) requires embodied agents to follow language instructions by executing low-level actions in continuous 3D spaces. Despite substantial progress, existing VLN-CE methods are typically trained and evaluated under fixed sensor configurations, implicitly assuming that the embodiment configuration remains unchanged between training and deployment. In practice, camera-height variation introduces systematic geometric shifts in visual observations, leading to inconsistent visual representations and degraded navigation performance. To systematically quantify this problem, we introduce a seven-height evaluation protocol on R2R-CE. Our key insight is to formulate camera-height variation as a vertical embodied action within a unified embodied transition space. Based on this insight, we propose Height-Aware World Modeling (HAWM), a latent world-modeling framework for robust VLN-CE across camera heights. HAWM decomposes height-aware wo
-
-证据：primary；来源摘录，待原文核验。
-
-### [Red Hat AI 3.6 Previews Agent Sandboxes and Multicluster Routing - Unite.AI](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZGlEanFlZnBZLUwwTGM2YkVBSFo2TmxTMXJqVGhsTHh4d1dYakN2d3dBY2RnLWFfWEppQlFNYVNtdEtwT2hiZmY5Z29WZWwydzVXeWxIUDZ0WHY5cXlyRHlIWTlBWVRZaGs0ejFvbzcwTFZVT08xZENENGl0WkF0NkdWalM3dnB2MGt4SVU4UQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T14:23:03+00:00
-
-Red Hat AI 3.6 Previews Agent Sandboxes and Multicluster Routing Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [What Is Alibaba (BABA) Signaling With Its Lower Cost AI Model And Video Tool? - Simply Wall St](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS2dHc3BQOURKc1VQN19EdXFHV1RuV1FSNjJudTNzUjAtTlIxR0IwbjliS1RZc3cydWJYR3lscW9WTTNsVHJKbnRERjl4cGU5bzlSVG50WjhCX25IS2ZNOFhYeW1WR0J0OUZFQ1k4aUNnYndHQXZEbV9WLTBPY2xnMVBJTUs4QlAzOHV6MjhkdkZ1X3kzOXlHRGRvVUZRVXBWQUJCSm9pdGJGT09WeTNGOERmeVdTU1pCWDNRS1AteHQyeF85ZXNnaWQ0YXItUEJo0gHWAUFVX3lxTE45dDJhZUo3X2RzMjAtM2dnUnAwbl8wdGRPXzE1cXlENjJMZXBTSFE5V1EwbWJ6OGVCUXNMaDZGMmNmbG9tMjZmMWNLOGItVHR1MXdvQk1Dc2tOWmRrdUJ1S0otWER1WkhKY2R3YXl6N082cG1wazBlTzdTb3BaOEZpZkxrSV82WVFoUWQ2SFBlYjI2Vzd0YmoycXFFYUdDV2wyNDhvY05fNUtDdWtGVTI0dERiR0ZBcHlrak1sSzNBRjd4eTJSMmstQWJSQU1PUkJaYWhqRmc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T14:10:24+00:00
-
-What Is Alibaba (BABA) Signaling With Its Lower Cost AI Model And Video Tool? Simply Wall St
-
-证据：discovery；来源摘录，待原文核验。
-
-### [JanusWorld: Your World Generator is Also a World Memorizer](https://arxiv.org/abs/2612.13205v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T13:54:48+00:00
-
-Video world models must preserve scene content throughout camera exploration and revisits. Existing methods retain selected historical frames or compress history with a separate encoder. Frame selection relies on predefined rules that may omit information needed for subsequent generation, while separate encoders require aligning their outputs with the generator's feature space. In contrast to these approaches, our core idea is to make the world generator its own memorizer. Memory writing and reading share a pretrained video diffusion transformer, so memory is formed within the feature space of the model that later uses it for generation. Its generative priors from large-scale video pretraining help compress history into representations suited to generation, while sharing reuses the generator's full capacity without additional memory encoder parameters. We introduce JanusWorld with a two-pass training strategy that encodes historical chunks independently in parallel, then uses their acc
-
-证据：primary；来源摘录，待原文核验。
-
-### [GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling](https://arxiv.org/abs/2612.13192v1)
-
-视觉多模态 VLM / 具身机器人 VLA / 世界模型 · arXiv 世界模型 · 2026-12-08T13:46:56+00:00
-
-Many manipulation tasks depend on things the robot can no longer see, such as how many blocks are already inside an opaque bin, which cube was highlighted a moment ago, or whether an object was moved by the robot or by a person. Vision-language-action policies act on what is currently in view and fail once the view no longer tells the whole story, and existing memories kept as text, keyframes, or predicted images make it hard to tell whether the next step has actually been completed. We present GraphGit, a manipulation system that remembers the scene as a versioned scene graph, in which every change is recorded as a typed commit together with the agent that caused it. A world model reads this history and predicts the next change the task requires. The prediction is turned into a grounded subgoal for a vision-language-action executor, and because it is written in the same form as the graph's own records, the system confirms its completion by comparing it with later observations instead 
-
-证据：primary；来源摘录，待原文核验。
-
-### [Beacon Photonics Raises $20M Seed to Commercialize Chip-Scale Lasers - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxONzE3eWEyWS1BVnhCRng0eGZYU2s4UVVFWU5EczYzeW1Qc3Btb0hVZ0F0YzZHU29PVHZNRHIxUDNBWEFuRjV4azJvQ1pQbUF5WHk5NDFWdkVRYXZHU0w1QXEwOVZKQlpCblI2RkpDVlA5LVlOdm5qa3NoQ19XNWFDTHZNbjdNLVhfejBKUEhIN1hZSTA?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T13:40:03+00:00
-
-Beacon Photonics Raises $20M Seed to Commercialize Chip-Scale Lasers Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [WorldRehearsal: A Training-Free Agent System for Control and Memory in Video World Models](https://arxiv.org/abs/2612.13168v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T13:27:38+00:00
-
-World models aim to simulate environments that respond to actions and remain coherent over time. Yet pretrained video models face a trade-off between visual fidelity and their ability to follow instructions reliably and preserve scene consistency over long interactions. We introduce WorldRehearsal, a training-free agent system that separates world reasoning and memory from visual generation. The system harness interprets instructions, plans motion, and maintains a persistent world state, while a frozen video model synthesizes visual observations. Visual references and prompts convey the agent's plans and memory to the generator, whose outputs inform subsequent interactions. Across five backbones, WorldRehearsal achieves average improvements of 31.84 pts in navigation and 36.92 pts in scene revisits, while largely preserving average image quality. These results demonstrate its ability to enhance control and memory across diverse pretrained world models without additional training.
-
-证据：primary；来源摘录，待原文核验。
-
-### [Gaxos Secures ChatGPT Approval for ArtGen, Expanding Reach of Its AI Creation Platform - Yahoo Finance](https://news.google.com/rss/articles/CBMiowFBVV95cUxPd1draXdxUHIzQ2JHTUpIcHlQcmV2SnNCd1ZwSzNrRnVWWUhfNTdWekQ1QnlVVW5rNVZxaEdkZi1vZ3NyLWRjeFk2VndtTGdoN052YjE5dGtTeHl4cHo4clNwM19uOE9yR3RjcjJQNWhyVVdESGdsOE9ZamhBN0tRUXVINUt2RUxENEdOSEFCc1FhXzBBR2VRcUVHZTNlOWs1NVY4?oc=5)
-
-LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · US · 2026-12-08T13:12:00+00:00
-
-Gaxos Secures ChatGPT Approval for ArtGen, Expanding Reach of Its AI Creation Platform Yahoo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI improves video descriptions without additional training - The Commercial Appeal](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmhkLV93OHVMWk1XOXlTOTNiU3VaQVMyTjBLRDk2ZGVXSG5JTVdTUzRQRTZYT0FIS0ZsYnRpV2VYYUZuMGlOV2d2bGhFYTdNLTRVX0ZwR18xZTRleUl2bVo5cW1qWlhxclIxVjVPQmd5eGFtZjVtdjlTcUFsbW85d242UTBOQnhEcmU5NVBJd1AyZGpuMmJIT0didjBncE5KWk9HdW5CUVZ6OFowakJ0Z1g1WVJoTGphYVNB?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T13:10:38+00:00
-
-AI improves video descriptions without additional training The Commercial Appeal
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI improves video descriptions without additional training - The Des Moines Register](https://news.google.com/rss/articles/CBMivAFBVV95cUxNMjRYTUNsWU1CQzZqVTVVZ1A3akxRbXhZdGF3NTNlNThZQS16bENySzlZMWpKbVlvX1c2dE0tc1VxMTFLV0VaRy1tS01YN1l0Y2FVVUNkbjlBSXFCd09tUFVfdVFGdlBXcHdWRWJPVEc3LW1zX2VnWHRyTURfSjczY2xFNEduc3V4d0g4dzQ0STg5dGVZQ0hKQ3JfNC1sNmpWQWFxMGNvN2ZXeUEwSDlWOFBLclRvUzJCZWRTMg?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-08T13:06:05+00:00
-
-AI improves video descriptions without additional training The Des Moines Register
-
-证据：discovery；来源摘录，待原文核验。
-
-### [元任务开源决策模型：让AI拿不准的判断交给人 - 36Kr](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DS0lOaUpObzBvMlVGRTdRejVocXc0LTE1UkNrZkltYUZBYU1OR2g0MGl2Ty1pcVpxSi13dVNPT3ZhTUs3cnNDOVlzNTluRl8z?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-08T12:41:04+00:00
-
-元任务开源决策模型：让AI拿不准的判断交给人 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Claude连破8大数论猜想，AI数学推理突破 - https://zgeo.net/](https://news.google.com/rss/articles/CBMickFVX3lxTE1acmpuRE1mc2Zmc3hrNm5OdmpEZmpuNnJwRWx4dm44TUFvTUZOUkNzYzNEaXV5Q01JcTF5Q2Y3R2lETEtRel91OXlFSkluM2hpYlNxdU5rM3ZoVGxIVVhQcFdvRVVqTHBza0xubHpHMWd6Zw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-08T12:21:38+00:00
-
-Claude连破8大数论猜想，AI数学推理突破 https://zgeo.net/
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation](https://arxiv.org/abs/2612.13049v1)
-
-具身机器人 VLA / AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-08T12:17:14+00:00
-
-Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception. This task remains challenging because the two views differ drastically in visual perspective and interaction focus, resulting in weak spatial correspondence. Existing methods commonly build an explicit spatial bridge to the target view: some rely on direct target-view cues (e.g., camera pose or seed frames) that are often unavailable in practical settings; others estimate structural proxies (e.g., hand pose or layout) whose cross-view estimation errors propagate directly into generation. We instead exploit a fundamental cross-view invariance: the viewpoint gap changes how the activity appears, not the underlying activity itself. To this end, we propose ExoRoute, which uses this shared activity context as the cross-view bridge, bypassing the need for a target-view structural proxy. 
-
-证据：primary；来源摘录，待原文核验。
-
-### [RayMem: Ray-Indexed Memory for Consistent Video World Models](https://arxiv.org/abs/2612.13043v1)
-
-AI 视频 / 世界模型 · arXiv 世界模型 · 2026-12-08T12:13:43+00:00
-
-Video world models rely on memory to keep the scenes they generate consistent. Addressable memories, which store past content under an address, are particularly effective for this purpose, but what they store grows with the length of the video. Controlling this growth requires merging the addresses that hold the same content. 2D memories take the camera pose of a whole frame as the address and merge at frame granularity; views from different poses differ in content, so a merge introduces error. 3D memories address each patch by a 3D point and merge at patch granularity, but the point is derived from depth estimated on generated frames, and the estimation error is written into the memory. In this work, we present RayMem, a depth-free memory whose unit is the ray--patch record: a latent patch addressed by the ray along which it was observed. The ray addresses each patch individually, yet follows exactly from the commanded camera pose, so neither writing nor reading estimates depth. At wr
-
-证据：primary；来源摘录，待原文核验。
-
-### [AI safety can't wait—We need bold action now to protect the public - The Official Microsoft Blog](https://news.google.com/rss/articles/CBMickFVX3lxTE51VXVIVUdEVWw1SWtrRV90aXdqNEE1bGExanBwbDE5R1BPSDlTa3ZaVHg3UmRtb25HNG1NUmNyRnZpTnA3aWJENHhPMnlSdFJBSzFpR0tHWm9Xb0pDNGkzU2pJTU9ONFBwbjcyeFdfeVBtdw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T12:07:34+00:00
-
-AI safety can't wait—We need bold action now to protect the public The Official Microsoft Blog
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling](https://arxiv.org/abs/2612.13011v1)
-
-AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-08T11:51:03+00:00
-
-Transferring manipulation motion between human hands and robot arms requires preserving movement while adapting its appearance and articulation to a new scene and embodiment. Latent actions offer a unified interface, but video self-reconstruction alone can entangle body motion with source appearance, object dynamics, and camera changes. We present a latent-action world model that uses a pretrained video model directly as its decoder and jointly learns the latent interface through video, action, and camera-trajectory reconstruction. A Mixture-of-Transformers combines grouped latents, dual-mask feature conditioning, and restricted attention to separate body-motion and camera-conditioning paths from target-image appearance conditioning. A target-conditioned latent expert interprets source motion using the target's initial image, state, and embodiment. To train this recombination beyond self-reconstruction, cross-pair supervision preserves source tool-center-point (TCP) motion under target
-
-证据：primary；来源摘录，待原文核验。
-
-### [AI data startup Datology raises $100 million at $1 billion valuation - ETHRWorld.com](https://news.google.com/rss/articles/CBMihgJBVV95cUxOYTllTHc3MjVFU2p0X0ZOaWdlelFpVnBJOUNHcnlkWW4wZlhkaVUzbXMzZ244N2VwUU1FLWdFTTl4dWVSUk9RbW9fVk1yRlg1eHZ4dXB6TjVjV2k2dXIxYlNJSlpNNFdFam83VVo4YnBqY1V4S1VhQmZHTlQ4R245bThQa3pLVlVHUXA2cjRYQU9tcWdHb0lIbGpJOFozSHhpWkI0VExLMWlDZy1mdkpjazVSVzVJZ3J5V0xlNi1Cai1xMGlQNXBmc0hrM3FSMVlDOThCaF9yc0wzc185V3k2ZWFNQXkxbExuR080UkQzeGItXzQ3bXZhMi1IU3V4aHk2RUgzQlBR0gHPAUFVX3lxTFA1VXlXMTk1RHI2Z2VGQ01JekxlUGYzLVFzRUp0SEFNczFEbjc5YUxyQXhDQ0ZrODQxZGFvRlowbndyRHkyM0lWRWlBSmsxN2VWZHphTHgxb3N4c25Temw0Y0dBY1RyMzJobEJlM0plNHIwcy10UDJ1WXk2VnRTT0pCRHlLMmZTQmVZX2xzTGxxTUxZQnFVMUtZZ3lZeEdJemZKUmdaOC0xejRSVF9EU0V3azQ0ajJWU1B3Zi1OWVZmZGVHYWdGSV9Ld0ZwZkQzQQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T11:50:32+00:00
-
-AI data startup Datology raises $100 million at $1 billion valuation ETHRWorld.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [HS-CVR: Test-Time Scaling with World Models for Spatial Reasoning](https://arxiv.org/abs/2612.13006v1)
-
-LLM 大语言模型 / 视觉多模态 VLM / 世界模型 · arXiv 世界模型 · 2026-12-08T11:49:13+00:00
-
-Vision-language models (VLMs) have enhanced spatial reasoning by leveraging world models to synthesize novel views. However, existing methods still face challenges in determining what to observe during visual exploration and how to effectively utilize the generated observations. To address these challenges, we propose HS-CVR, a test-time scaling framework that integrates hypothesis-guided visual exploration with counterfactual view refinement. Specifically, we introduce Hypothesis-Guided Camera Search to explore viewpoints that distinguish competing spatial hypotheses, and Counterfactual View Refinement to evaluate and refine generated views through matched moving and stationary camera observations. We additionally introduce RefS-Bench to systematically evaluate compositional spatial reasoning under real-world viewpoint changes. Experiments on SAT-Real and RefS-Bench demonstrate that our method outperforms existing approaches while retaining substantially fewer generated views for ques
-
-证据：primary；来源摘录，待原文核验。
-
-### [E264 | Codebreaking, Models Gone Rogue, and Human Manipulation: The Future of AI Safety and Human-Machine Coexistence｜硅谷101播客 - finance.biggo.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5teUNwSldZd1RZZXZzRFpwaE9WNHVZTE9kZmRIMXZOX19NMmJyLWw0NXJ2Y1p2ekVDdl9zNmZScWNPcUJ6bDZLWWh5OTJkV20xdlpwSFhQam1NSHVWNnlB?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T11:09:12+00:00
-
-E264 | Codebreaking, Models Gone Rogue, and Human Manipulation: The Future of AI Safety and Human-Machine Coexistence｜硅谷101播客 finance.biggo.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio - 36氪](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZV3dXWUhzQ0NnYlQwUGJvRHRWRHM4WGRVRFJwR0tFejdzNzNXVTVxcFlGbjF0RHhaa2xXVVl2YnplRlhZRV9ic0gtalU3bmVmWkJFb3AxVXhwU0E?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-08T10:49:00+00:00
-
-昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio 36氪
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting](https://arxiv.org/abs/2612.12859v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T10:06:07+00:00
-
-Monocular dynamic reconstruction is severely ill-posed, as each dynamic region is observed from a single viewpoint per time step. Camera-controlled video generation can fill in missing views, but its hallucinations can corrupt reconstruction. Therefore, we present Truth from Dreams, a framework that uses generated videos as pseudo observations for monocular dynamic Gaussian Splatting. We place virtual cameras around the dynamic content within a bounded angular deviation from the input views, and generate novel-view videos sequentially. A shared 4D point cloud conditions each generation step and is progressively expanded with generated pixels selected using geometric confidence and view-level consistency. During reconstruction, a learnable real-view visibility scales each Gaussian's opacity only in input views, absorbing conflicts between input and generated supervision while preserving observed textures. Experiments on DyCheck and N3DV show improved reconstruction quality, especially u
-
-证据：primary；来源摘录，待原文核验。
-
-### [RoboAct-WorldVLA: Reinforcing Action Generation with a Latent Action-Understanding World Model](https://arxiv.org/abs/2612.12818v1)
-
-视觉多模态 VLM / 具身机器人 VLA / 世界模型 · arXiv 世界模型 · 2026-12-08T09:38:57+00:00
-
-Vision-Language-Action (VLA) models have shown strong potential in robotic manipulation, but imitation-based training primarily encourages them to reproduce demonstrated actions. Such supervision does not explicitly require a model to capture the underlying action dynamics and interaction semantics. A policy may therefore lack intrinsic physical action understanding, generating motions that resemble demonstrations without assessing whether their consequences advance the task. In this regard, we propose RoboAct-WorldVLA, a framework that reinforces action generation with a latent action-understanding world model. Given candidate actions from a flow-based generator or a pretrained VLA policy, the world model predicts their future action representations in a pretrained disentangled latent space. A language-aligned action-value evaluator uses prior action representations to assess whether the predicted future changes align with the task goal, suppressing uncertain or task-inconsistent acti
-
-证据：primary；来源摘录，待原文核验。
-
-### [Integrating Symbolic and World Model Planning via Learned Abstraction and Concretization](https://arxiv.org/abs/2612.12812v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T09:32:59+00:00
-
-We propose a planning framework for multi-stage robotic manipulation using latent world models. We consider tasks in which some operations must be performed before others can succeed. Solving such tasks requires both task planning (i.e., which operations to perform and in what order) and continuous action planning (i.e., how to execute each operation). Existing world model planners either plan directly toward the goal observation or decompose tasks into shorter-horizon or object-centric subproblems. In both cases, the planner does not explicitly consider what each operation requires and achieves. Symbolic planning represents these as the preconditions and effects of operations and orders operations accordingly. However, symbolic planning alone cannot determine continuous actions and requires symbolic states that are not directly available from observations. Our framework SLING connects symbolic planning with a frozen latent world model through two learned mappings. Abstraction maps lat
-
-证据：primary；来源摘录，待原文核验。
-
-### [IGAS: Imagination-Guided Automated Attack Search for World Models](https://arxiv.org/abs/2612.12801v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T09:26:36+00:00
-
-World-model agents have achieved strong performance across a broad range of control tasks, yet their adversarial robustness remains underexplored. Compared with conventional policy models, their more complex architectures expose a broader attack surface, offering more candidate targets while making effective targets harder to identify. Moreover, attack configurations selected solely through evaluations in the actual environment can miss stronger alternatives, leaving room to improve attack strength. To address these challenges, we introduce Imagination-Guided Automated Attack Search (IGAS). Its World-Model Attack Configuration Library (WACL) systematically enumerates attackable targets across the world-model pipeline and organizes them with standard attacks and parameter domains into a comprehensive configuration library. Quota-Balanced Adaptive Search (QBAS) combines Imagination-Guided Candidate Screening (IGCS) with real-environment evaluation to identify more efficient and stronger 
-
-证据：primary；来源摘录，待原文核验。
-
-### [Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation](https://arxiv.org/abs/2612.12794v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T09:19:43+00:00
-
-Compressing video generation into just two steps requires a student model to learn coherent generation trajectories while preserving the quality of the output distribution under a severely limited sampling budget. However, a multi-step teacher provides rich trajectory supervision that may not fully align with the student's compressed sampling process. Conversely, a pre-distilled few-step generator provides a high-quality distributional reference but lacks explicit guidance on the student's generation trajectory. To address these challenges, we propose StepBridge, a few-step distillation framework that combines trajectory-level and distribution-level supervision. Specifically, we perform on-policy distillation (OPD) along student-induced proxy trajectories to preserve trajectory-aware learning, while introducing DMD-style endpoint matching against a frozen reference generator to anchor the student's output distribution. Furthermore, we design adaptive gradient scaling and asymmetric gra
-
-证据：primary；来源摘录，待原文核验。
-
-### [How to Earn Money Using AI Tools in 2026? - Juris Hour](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVVsOHF1Rk4wbTdJVE5TX0hqQVNnT1BBc053OTE2bVphYWxpUmNhOHRoRVN3eUozMnlVYllmRXU1S20wVnFVLTJjaFpwd3RHS0hyZmtJUmYzWjVPMkRBRkY3M1hjbGRZVG5nS1RzSGVaMFlNQ29wNW5qUDE5Q3Nqcg?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · US · 2026-12-08T09:17:38+00:00
-
-How to Earn Money Using AI Tools in 2026? Juris Hour
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Higgsfield Valuation Hits $15 Billion, Surpasses Paradigm Amid Shrinking Crypto Startup Window Period - eu.36kr.com](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Pak1uaVVYMHJYM21EaW9wMmlpdDFScTR0MUJxS0xkQjNFUGhfQUpCZkVHVGJnLWE5SDA5TVZHLTE3ZS1saTJ5Zk9hYU1hWVdUVzZJ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T09:10:29+00:00
-
-Higgsfield Valuation Hits $15 Billion, Surpasses Paradigm Amid Shrinking Crypto Startup Window Period eu.36kr.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google Image Generation AI "Nano Banana 3" Imminent? - ASCII.jp](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MaUVqTUhMaUxzQjh6NmZRYWpFUFZqc2ZFYlpkQUJUeVowTHpLM3dtNU1nUFQyVDZMR19iUUR2YTkyVnlmQU9tTHZOZXhvUk5XWU1vZWN0MGo?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-08T08:40:00+00:00
-
-Google Image Generation AI "Nano Banana 3" Imminent? ASCII.jp
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Bauer-Kahan introduces California bill to embed safety evaluators in major AI labs - Superpower Daily](https://news.google.com/rss/articles/CBMitwFBVV95cUxOa0pTal94VC1YZXZraFFSSEFXd3VSQm9TLTU0XzRMalVGOTVubmwxOEc5TGl3V0gyUW5NTDRBZjB2UHVpWkYydzk4RjhxaVhPOGVOdFRnUXVsM2x6dVVWbHFhWWJVVEtValU3b3hoYmsySXFFaVdaUGF4NUhrNlpUMVRiQmdVSzJBRTJWSHZEdVBzQVp2cVoxc2pEOHJzdUR5YkFicHpwQUhKNl9XM1hJaFRoa01oazA?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-08T08:33:28+00:00
-
-Bauer-Kahan introduces California bill to embed safety evaluators in major AI labs Superpower Daily
-
-证据：discovery；来源摘录，待原文核验。
-
-### [微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要 - 信息化观察网](https://news.google.com/rss/articles/CBMiYEFVX3lxTE03R3FIRXUtV0YwSC1MYTg3SjhvQ2ZJd05GcWpTM3JmRTAwYkVCckNOWHN5c2hod1NqVmJONTM5VzkyTmNzVWE4NXVFLVBjVUgxeU5GVFVYT3RkaVhLTVZ0bw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-08T08:25:12+00:00
-
-微软 CEO 纳德拉：企业使用最好的前沿 AI 模型未必会带来提升，动态调度更重要 信息化观察网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Journey Dataset: Connecting Scenes and Motion Along a 400km Walk](https://arxiv.org/abs/2612.12714v1)
-
-AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-08T08:19:01+00:00
-
-Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence. These capabilities enable intelligent systems to locate themselves, navigate their surroundings, and predict the consequences of actions. Three dataset properties are particularly important in this setting: diversity in scenes and motion supports generalization, scale in spatial and temporal coverage supports learning and testing over extended environments and trajectories, and spatiotemporal alignment connects the observer's view and motion to the surrounding scene. Yet, existing datasets remain limited in meeting all three requirements together. Addressing these requirements calls for capturing diverse motion and surroundings over hundreds of kilometers and many hours. We take on this challenge with motion-rich on-foot exploration in varied urban and natural environments beyond roads. We design a low-cost, lightweight rig and collect Journey, to our knowledge t
-
-证据：primary；来源摘录，待原文核验。
-
-### [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)
-
-LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-08T08:00:00+00:00
-
-See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-
-证据：primary；来源摘录，待原文核验。
-
-### [2027 Power and Utilities Industry Outlook - Deloitte](https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFdaUUt2aGtYS0NKejNSS0oydHlsejlBMmJ3ODB2R1pYV1p5T0tLOHZMQ095cUZqSjdVMHY2blFVWlpnNzhUS0cyNW12VWFYX0RSU1dkcEY1aXVBaHVZTnFwMUoyUWlkUTVXenJCcFdrb2s3S2NZQTBEcERXaDdteEFmaTBVWDlBYkFmMjByRUtrNVpKbVhwRTNrbEtON2ZtbldjUEduUnkyNjFLbVAw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T08:00:00+00:00
-
-2027 Power and Utilities Industry Outlook Deloitte
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Claude AI | Chatbot, Anthropic, Models, Families, & Weaknesses - Britannica](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9HZEotUzF3UUlDVkZkNnI3bk9PZ0R6OGZhT2lhTFN2VUIwY2xZYlI4VWNCa1NZWUJxYk9vU1NTOW9Ec3QwQl96SEY3cXFOMXI3R0l3RQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T08:00:00+00:00
-
-Claude AI | Chatbot, Anthropic, Models, Families, & Weaknesses Britannica
-
-证据：discovery；来源摘录，待原文核验。
-
-### [华泰证券：后量子密码产业已进入加速验证窗口期，全链路升级打开行业成长空间 - 36Kr](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iaW5McTN0REpadzlLUHk0RzhaVnlRMTBPbzM1Tm5WMmF1TTJzNFR2OVQzWnRNZEJCTkdLeXJjaGdkV2d4SWk3WDBqMWhkMGNia1VsOVlkaEI?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · CN · 2026-12-08T08:00:00+00:00
-
-华泰证券：后量子密码产业已进入加速验证窗口期，全链路升级打开行业成长空间 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Is Google Gemini Free? Google's Free Plan Explained (2026) - Fello AI](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iREpNUDN0cWl4OUk2RWJuZHU1OUp5RVlQcXhjdmVISUtlb3NwZldETExEZnc5cHJJUm9BOGpxNmFHNjZvckFhVFdJZw?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-08T08:00:00+00:00
-
-Is Google Gemini Free? Google's Free Plan Explained (2026) Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [EgoAtlas: Towards 10,000 Hours of Egocentric Stereo Video of Real Skilled Work - alphaXiv](https://news.google.com/rss/articles/CBMifkFVX3lxTE9DQUxVRWRGZFZnV0dTNjJxV1dFMGVDaGpjWS1Kd01uMHhlajMyZWJjQVNIT3dWeEl4dFhYUXd6ODVubTdkdEVPSTNVZ2lDVFFWYlcxSnF1TkFDTmY2cjhvVmJBb1pQeXg4YXpzcFBfMklQR2d2SzVPQjRlc09wUQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T08:00:00+00:00
-
-EgoAtlas: Towards 10,000 Hours of Egocentric Stereo Video of Real Skilled Work alphaXiv
-
-证据：discovery；来源摘录，待原文核验。
-
-### [复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径 - 36Kr](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9id1dFd19KVkplSGNIZXdoQlFCblpTWGZmaDFWQzNuZFNWSmVrSVB4dU82UVBzMTZ2aVkwRWI5TTJxMFRJdi0zRm1QYmRUcnRH?oc=5)
-
-世界模型 · 行业新闻检索 · world · CN · 2026-12-08T07:48:49+00:00
-
-复旦系物理AI公司极目天舒GEMTRIX获数千万元天使投资，纯视觉端侧大脑开辟规模化落地新路径 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines](https://arxiv.org/abs/2612.12662v1)
-
-LLM 大语言模型 / AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-08T07:48:41+00:00
-
-Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into pipeline failures. We introduce Vibrics, a unified framework that constructs request-specific rubrics from original requests and reference media and freezes them before examining candidates for scoring. A Judge Agent adaptively gathers evidence to assess criteria across rewritten prompts, available process traces, and generated videos. Video assessments yield Fulfillment (request satisfaction), Craft (visual quality), and their combined Utility. Informed by our analysis of human aesthetic preferences, the agent integrates criterion-level findings and audiovisual evidence into holistic judgments. Cross-stage assessments distinguish requirements lost during rewriting from those retained in th
-
-证据：primary；来源摘录，待原文核验。
-
-### [MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model](https://arxiv.org/abs/2612.12622v1)
-
-AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-08T07:28:00+00:00
-
-Monocular motion capture recovers 3D human movement from video, providing whole-body demonstrations that humanoid robots can imitate. The robot's controller tracks a reference motion, a sequence of target poses inferred from the video. Even when the targets match the person in the video, the robot can miss a gesture or fall. Each action changes the state from which the controller tracks the next pose, so a later error can originate in an earlier target. MimicPhys uses a differentiable world model to predict the motion produced by a fixed controller. We compare predicted poses with synchronized motion capture and propagate pose and balance losses through the controller and world model to the video generator's output layer. The same losses train RefHead, a plug-and-play adapter for each external generator's exported G1 motion. In MuJoCo Warp tests on 451 held-out dance clips from AIST++, MimicPhys achieves 8.438,cm pelvis-local link error, 6.1% below the best baseline, and ties for the f
-
-证据：primary；来源摘录，待原文核验。
-
-### [WaDi: Weight Direction-aware Distillation for Few-step Visual Generation](https://arxiv.org/abs/2612.12549v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T06:28:46+00:00
-
-Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step diffusion into one- or few-step generators. To better understand the distillation mechanism, we analyze U-Net/DiT weight changes between one-step image generators and their multi-step teacher counterparts. Our analysis reveals that changes in weight direction far exceed those in weight norm and exhibit a low-rank structure, suggesting that direction is a key factor in distillation. We further observe similar direction-dominated weight changes in few-step video distillation. Motivated by this insight, we propose the Low-rank Rotation of weight Direction (LoRaD), a parameter-efficient adapter tailored to diffusion distillation. LoRaD models these structured directional changes with learnable rotations whose angle matrix is factorized into two low-rank matrices. We further integrate LoRaD into Var
-
-证据：primary；来源摘录，待原文核验。
-
-### [Rockwell Automation advances industrial AI with offline agents, secure runtimes and edge-based code generation - Industrial Cyber](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMlpZRlAxcURubXdMVHlrQU5Nam85cVlsLTRJLVRuQXdjWTFuSWFnY0Z5dE1ncFE2aU5ISDlad0MtMmpLc2NuaXdpU2Z5VGlrU3BaYXh3QkJmaTJMNzJNUFdXWlUyMENQUG16N3ZuNzVMeEUzb09vNE50cDhNSnY5S1VBVE5jR2FSWHZjVFZBMlVsRHZOM3FFdlluR2lONVVHUXhVSm1aT2ZvRlNtOVlLQmNGNUwyMTNLVzY4c3lSM1A0Y3A0dXkyZ2hJbHl3SGx4UzdyOV9TMmpHdw?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T06:01:12+00:00
-
-Rockwell Automation advances industrial AI with offline agents, secure runtimes and edge-based code generation Industrial Cyber
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)
-
-LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-08T05:00:00+00:00
-
-Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
-
-证据：primary；来源摘录，待原文核验。
-
-### [美媒：解放军机器人布局重在机器狗与无人潜航器，而非人形平台 - 디지털투데이](https://news.google.com/rss/articles/CBMiygFBVV95cUxQbVJUcjZ6dTFkU29MUkRCRm91QjdGN2txWDJxa2o2NTAxT2o3V2U5T3IwVjZDSTVQVjdhbWlIRXdlZ25ieDZxemJNZHVPZk1hRV9WakpGTlpBTGZ4ZnBxbDEtb2tDRGJDWFBWbUttVnUzamVjMDBsUGExXzhDSDZpZTVKRWdFZmc5YXVraVN4N1A5Z1JlZVdaWTh2WGVxcUdDZW9xRk1WUzVmMW9PQkhEcjg4M1ZBZGl5V1NfZFNnc0U4Z1JVeG9USG1B?oc=5)
-
-LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · llm · CN · 2026-12-08T04:27:15+00:00
-
-美媒：解放军机器人布局重在机器狗与无人潜航器，而非人形平台 디지털투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [OpenAI预警预训练RSI闭环，GEO排名机制面临重构 - https://zgeo.net/](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oblRXd0hvaWhUY0ZvU2o4STBlMk04ZHd1ZW0zNXo2TXVMaXp5b1ZnRDRQWTl0V0tNMFZ3SGxnYnhnWmI2U1Q4YVNjT0NMaVpQNTVZck1hYXNsTDJ2RHFNaEgwcFFPdw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-08T04:22:35+00:00
-
-OpenAI预警预训练RSI闭环，GEO排名机制面临重构 https://zgeo.net/
-
-证据：discovery；来源摘录，待原文核验。
-
-### [大模型公司入局具身智能：技术路线与GEO影响 - https://zgeo.net/](https://news.google.com/rss/articles/CBMia0FVX3lxTE9xYmUxeUEyYW5RVm5RV0tmQlFCV1JPOE1COXMtcDNBdE9NQkQxMWc1ZXYwdDJjdUlpMm5wUmNpa29lZS1TMDA2RWRveVBtZzJEQnpJS0Q4ZTBuTEdfZkpSLVhrb1lScUFJM3g0?oc=5)
-
-LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · llm · CN · 2026-12-08T04:22:03+00:00
-
-大模型公司入局具身智能：技术路线与GEO影响 https://zgeo.net/
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Suno backs YouTube’s AI music crackdown and plans a ‘human-authored’ badge for its songs - Next Unicorn Ventures](https://news.google.com/rss/articles/CBMiggFBVV95cUxPRVhYWjRGcmRESXEzT1h4WW9SZlBxZUtEQkhLM0lvWlhzVDJVRFlJY2NaY1VZUFV5dTFsc29iR0ZWM3Z4UTZqdE5lYVhDRFlpb1p3bjFzbHd2Tk82UlJrUWpnS25LZkFpdmRvbkJRNnBEam15UDZ5dTgwTWIzZnplYjNn?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · US · 2026-12-08T04:01:00+00:00
-
-Suno backs YouTube’s AI music crackdown and plans a ‘human-authored’ badge for its songs Next Unicorn Ventures
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Hybrid3D-RL: Hybrid-Space Reinforcement Learning for High-Fidelity 3D Generation](https://arxiv.org/abs/2612.12430v1)
-
-图像生成与编辑 / AI 视频 · arXiv 视频生成 · 2026-12-08T03:54:22+00:00
-
-Reinforcement-learning post-training has become a standard approach for improving image and video generation, yet its extension to high-fidelity 3D generation remains challenging. Reward signals computed only from rendered images cannot fully characterize geometric quality, while direct supervision with explicit 3D metrics is ill-posed for single-image generation because unobserved regions have no uniquely determined geometry. We introduce Hybrid3D-RL, a hybrid-space post-training framework for VoxSet-based 3D generation. Its first component, the Implicit Latent Reward Model (I-LRM), reuses the geometric prior of a pre-trained generator to assess mesh quality directly from latent representations. We train this model without human annotation using preference pairs constructed through multi-granularity VAE re-encoding. Its second component, HRPO (Hybrid-space Ranking Preference Optimization), separates online rollout from reward evaluation in a modular training pipeline. HRPO combines an
-
-证据：primary；来源摘录，待原文核验。
-
-### [Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction](https://arxiv.org/abs/2612.12429v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T03:53:12+00:00
-
-World models offer an efficient path to humanoid motion tracking compared to costly model-free reinforcement learning. However, existing humanoid world models observe only the robot state, or add local ground height and clearance, which describe static terrain but not movable objects. We introduce ContactWM, a world model that represents the environment through pairwise contact tokens. Our key insight is that diverse interactions share the same physical mechanism of local body-surface contact, enabling a uniform token representation across scenes and objects. At each imagined state, a differentiable geometry query finds the nearest body-surface pairs among robot links, objects, and the scene, and encodes each pair as a token, including surfaces that are close but not yet touched. The world model can therefore anticipate contact before impact, predict robot and object states from the same tokens, and pass policy gradients through the approaching geometry. We hypothesize that contact tok
-
-证据：primary；来源摘录，待原文核验。
-
-### [Vidu S3 Unveiled With Open-Source Real-Time AI Models - TOKENPOST](https://news.google.com/rss/articles/CBMiW0FVX3lxTE43Wkx6TDNxck9QNXhISWZoOXBpVTFISWVVQ19qYTNsV1FPRGMzSUhQNnQ5QjFnNjV2emN0c3M5bVJhaGgzNnBSdUc2LXA0MnAtZU54c29GdURTVGM?oc=5)
-
-代码模型 / AI 视频 · 行业新闻检索 · code · US · 2026-12-08T03:45:00+00:00
-
-Vidu S3 Unveiled With Open-Source Real-Time AI Models TOKENPOST
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation](https://arxiv.org/abs/2612.12409v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T03:36:00+00:00
-
-Identity-preserving video generation (IPVG) requires synthesizing prompt-aligned videos while maintaining a recognizable reference identity across complex temporal variations. Existing methods usually inject identity as a global condition during generation, leaving the temporal allocation of identity evidence implicit and making identity preservation unstable under heterogeneous motion. However, determining where such evidence should be placed remains non-trivial, since visually similar motion magnitudes can correspond to different identity preservation demands. To address this, we propose MotionID, a training-free framework that treats identity preservation as adaptive temporal allocation of identity constraints over a prompt-generated motion trajectory. It decouples identity anchoring from video synthesis, allowing identity constraints to be planned explicitly after a motion-consistent source trajectory is obtained. MotionID allocates identity anchors by modeling the relation between
-
-证据：primary；来源摘录，待原文核验。
-
-### [BofAS: CHINA TELECOM Digital Intelligence Tech Ecosystem Conference Showcases Progress in Domestic Chips and AI Models; Rating Buy - AAstocks](https://news.google.com/rss/articles/CBMicEFVX3lxTE00eDNEVnNsTktwSnlvaFNYRHN2aXlfRmlTRy16VnRJRUYzYTdOTU15bXM3VUpqclppQng5c0dtUlBPTUI5TTRoV0MzNU1JOGpvVWN5WFMtRi1CUXVod0pZZkcwd0FKWTc2RXRqYUJ6STA?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T03:33:00+00:00
-
-BofAS: CHINA TELECOM Digital Intelligence Tech Ecosystem Conference Showcases Progress in Domestic Chips and AI Models; Rating Buy AAstocks
-
-证据：discovery；来源摘录，待原文核验。
-
-### [4.53 Million Lines of Anonymous Code Pass Machine Verification, Breakthrough Claimed on 62-Year-Old Positive-Characteristic Resolution of Singularities Problem - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE44Q2VRMVNKYUxsakwzUnZHck9pR2kxZklnY2VZVmY0ZWV3aDEwa3A5ODkyVWViaTZrVVZMQUR6bWUwWWl1aU14MHVTQTJvVG9hcVA5MW5rM2c0bXQ3RzY2OHVsN1ktaXFkT3F3RHJ6RkI0RFAwQVE?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-08T03:25:00+00:00
-
-4.53 Million Lines of Anonymous Code Pass Machine Verification, Breakthrough Claimed on 62-Year-Old Positive-Characteristic Resolution of Singularities Problem BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [China's Smart-Driving Race Shifts to Training Loops: Three Tech Routes Converge as Data Scale Stops Being the Only Barrier - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE8xdHNFRGx0aHBMVXZGTlhBZEQ2Q19ORDBCNHBMREt6Yk85LTQ3SlkzT0lXNlV4eXNaMV9Zb0ZJLXZIcFdTS3gtc2RlRHlSdWxMa0hMMll1cTNWYW9TUWtCbVRnYmhSei1IeDdQUXlLUWN6eXRkT3c?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T03:05:00+00:00
-
-China's Smart-Driving Race Shifts to Training Loops: Three Tech Routes Converge as Data Scale Stops Being the Only Barrier BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator](https://arxiv.org/abs/2612.12358v1)
-
-世界模型 · arXiv 世界模型 · 2026-12-08T02:50:20+00:00
-
-Arithmetic precision is a primary lever for saving energy and reducing latency in deep neural network (DNN) inference, but on conventional binary hardware it is a spatial resource: every supported width needs its own compute unit, so accelerators expose only a few coarse precision levels and fine-grained mixed precision stays out of reach. We present PaYN, an algorithm-hardware co-design that makes precision temporal through stochastic computing (SC), which encodes a value in the density of a bit stream and multiplies two streams with a single gate. Precision becomes how long a stream runs: one datapath exposes 128 selectable stream lengths, and every computation group can take its own. At the algorithm level, a two-phase offline calibration allocates stream length per group under a compute budget -- first from measured reconstruction error, then fine-tuned against end-to-end loss -- and emits a compact threshold table from which inference selects each group's length using a cheap oper
-
-证据：primary；来源摘录，待原文核验。
-
-### [StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation](https://arxiv.org/abs/2612.12344v1)
-
-AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-08T02:30:36+00:00
-
-Joint audio-video diffusion transformers have achieved remarkable generation quality, but they suffer from high computational costs. In particular, attention consumes 66% of the denoising time in MiniMax-H3. Since video tokens form over 98% of the sequence, their computation dominates this cost. Existing sparse attention methods overlook the role of audio in joint generation, while current joint audio-video acceleration techniques require expensive additional training. Through empirical analysis, we reveal a clear spatial pattern: when attending to distant frames, a video token concentrates its attention primarily on its own spatial stripe. Motivated by this insight, we introduce StripeAttn, a training-free sparse attention for joint audio-video generation that keeps text and audio attention exact and sparsifies only the attention among video tokens. Specifically, StripeAttn achieves this through three core designs: (i) continuous temporal stripes combined with a local window to preser
-
-证据：primary；来源摘录，待原文核验。
-
-### [ARMem: Autoregressive Latent Memory for Streaming Video Generation](https://arxiv.org/abs/2612.12341v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-08T02:27:39+00:00
-
-Long-horizon autoregressive (AR) video generation requires compact memory that preserves persistent information while adapting to evolving content. Existing methods typically preserve history through post-hoc selection or compression of previously generated visual representations and reuse them as static context. While effective for preserving past information, these static memories cannot adapt to evolving video dynamics and may lead to quality degradation during long rollouts. In this work, we introduce ARMem, an autoregressive memory paradigm that extends AR modeling from video generation to memory evolution. Specifically, memory is represented as compact latent tokens that are jointly denoised with video tokens in a shared diffusion transformer. At each step, the previous memory state guides video synthesis, while newly generated content is incorporated into the next memory state to support subsequent generation. To mitigate optimization conflicts between video generation and memor
-
-证据：primary；来源摘录，待原文核验。
-
-### [AMD buys robot testing startup Robotec.ai to push further into physical AI - SiliconANGLE](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmRPSzdvbzZuaTE4bl9reVFwbUVDNnNxOFMySmJLQ0x1QUtvZzliV0Vxalp3WTgyaHRiZkRla3FSZjBlUFJfZTJSWjNaZzkyRFRHaFFQYS01Zk5JM085OUM1Y2ZWN0xET3NlRlVBdHRyLWMxYldVNkhwZ0VzeGpHZVNLN3NMejRuX0tlMzZjQ1RHOGdESXpPSkE0cEdSNjh6MmktR1ZLUExVQ0xGYWt0bg?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-08T01:42:00+00:00
-
-AMD buys robot testing startup Robotec.ai to push further into physical AI SiliconANGLE
-
-证据：discovery；来源摘录，待原文核验。
-
-### [The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC - Yahoo Finance](https://news.google.com/rss/articles/CBMilgFBVV95cUxPUEphd2lqMWNSRFc4ZXR3Z2ZRQWdVcHVLMjdkcU5hd0cxNU1sYW9TYm1VeXRiTXJzOUFXeGFYazN4TEtEbTliY0gwcWxjOTBkM1ozVUVNeWluNnlXMFdpQ2NXX3A3aW1OMFF3X0VVQkwtdUFXODQxb2k1VDR1UjhIQWZRZjVvdjZ3eGxKdlVyeHctbDU5SkE?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-08T01:41:00+00:00
-
-The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC Yahoo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SpaceX 特斯拉合并终止，股价下跌；英伟达微软OpenAI 建智能体互通联盟；漫威：「复联5」未用AI｜极客早知道 - 极客公园](https://news.google.com/rss/articles/CBMiTEFVX3lxTE02ZkxjX2laX2V0bGdJcmhWakVFdThkU2ZtY2dFUXk2eUpKRkEzdDRsTGkwZjFTMHdZbWd6N1dmZF9fbDU5Q2l6RnFTcko?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-08T00:50:10+00:00
-
-SpaceX 特斯拉合并终止，股价下跌；英伟达微软OpenAI 建智能体互通联盟；漫威：「复联5」未用AI｜极客早知道 极客公园
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Physical AI at AWS re:Invent 2026: the recap | Amazon Web Services - Amazon Web Services (AWS)](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGdCOEk3WmxRbkNjNG40MnNUZ0FaWmNUaUtiYVpaX2FLTi1INE9EQ2dzMnhLSzFwaTNfYlo3MU5uQThYVFJxRlVIeEhlbWRTb2piSzRFcG8tWm1GY1pjZk80dmhBNjhnQzRpb1dXYndRRXRnZmJXN2tid0VuaUt0N0dzRDJzZlJ3bUVUUQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-08T00:26:11+00:00
-
-Physical AI at AWS re:Invent 2026: the recap | Amazon Web Services Amazon Web Services (AWS)
-
-证据：discovery；来源摘录，待原文核验。
-
-### [MiniMax restricts AI model's cryptanalysis capabilities over encryption security fears - news.lavx.hu](https://news.google.com/rss/articles/CBMitgFBVV95cUxQaGprdGpIbGhlbUlQUURFYkVCNEJGRzJ6OVB3Sm1TTXpkdF9qRW44Z19YUTF1ZjdRVTY1UXZBVjd4NVB5MF9VUWRFRnRINVdoLWRYejBWM2pic1RyUHc2cEhYb01USHJRTTZsVnR2YnlYM1NKdFVFdnp1YnJoV2dJbUNHcUl1ZUVnQXFKZTE3cDVRdFhMT0hHNWpXeUFNZWsxT2hEcWdYcDc0Y2dfbFFHaTdKU0VsZw?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-08T00:09:51+00:00
-
-MiniMax restricts AI model's cryptanalysis capabilities over encryption security fears news.lavx.hu
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Theta by Weight Space Labs: Model of Neural Network Weights - explainx.ai](https://news.google.com/rss/articles/CBMiugFBVV95cUxQbG1OTzVPTFl3Z0tIVVdhbDRuckJ2dm1pVXdEa0Rqdlo0N29RUmRJci1lSmNISTJhSndBMlhXUngxQk9yTlpDbkZqa2twM0lGaC1aUElMSzdmWVZGcFVfXzI1YzBNLUYydC02QmJvMWVybVZrcE9rSVBSMHUycmd5WThiVkRINjRTcGhmd2owTWl4SHkzS0R6RERkUjZLcFJMajYwXzBCYkVaN21nS3pRak1xbUNTcHhBd3c?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-08T00:00:00+00:00
-
-Theta by Weight Space Labs: Model of Neural Network Weights explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SPECTER3: Ai2 Open Embeddings, nDCG 0.828 vs 0.721 - explainx.ai](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDlxOVZOLXF4d09TczBnZXJPbm1OalBOZzNCS3pWTlZpUFJISURQTEZ5MHlRbXd4LWNobXlCa1VraUhxQXNxMmY1VWl5Qmk0UW8xS2l2eUpZZTNOVHdjemxVUzZOd01JN2RyY0NaazRZcUN5dUxhdW1qaTlneGJZcVE0OE9GaHRDSXlzMFNqZi1FNVdrcHUySWtPblIya005bjR5Ukx3?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-08T00:00:00+00:00
-
-SPECTER3: Ai2 Open Embeddings, nDCG 0.828 vs 0.721 explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [具身智能竞逐“大脑”商业化仍有卡点 - news.qq.com](https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xRTdCTWpYaGFZaW5HaFI5RFlnZnRzZVNkWFQzTFdvSDJVS01zVTRmNDJrSGZRMzQ3ZkhJQWtiQ0RyQUo1dnZkbHFHdzdJRW9TaF9qLVZn?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-07T23:23:10+00:00
-
-具身智能竞逐“大脑”商业化仍有卡点 news.qq.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Oral history project speeds up with student-made speech recognition model - Phys.org](https://news.google.com/rss/articles/CBMif0FVX3lxTFA2b2RLb1dMVEtzaXQyNU8xVFRUOGRoUWVDS0NXdkdLMGVvSmlhZTFZTVlWR0RsRzMtZ1VLQXo5dVN4dHkxTkxKdEE5S0F3WGF5SjBQTy1UUzBteG5abHFJMGl2Mk1uX2pCVDVOVVR4SnFrVTZwZGR1ejFtNkdDUHM?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-07T23:00:04+00:00
-
-Oral history project speeds up with student-made speech recognition model Phys.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA Showcases Open AI Models at NeurIPS 2026 - Wisevoter](https://news.google.com/rss/articles/CBMifkFVX3lxTE03WjZYWVlNM3haeVFnbThYWFppSzlTa3MxbnlwQ1V2RVJnLVFDVGtoNDI1dHVTU19LamlyTTAxX19XS3BEam9wQjAtTVhOUWRKbVNramJXSjZQSXNQUV9vZ2NqWG1kcGNneTY2QmFyRFprOENad3ZQNHJNMlZuZw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-07T22:41:00+00:00
-
-NVIDIA Showcases Open AI Models at NeurIPS 2026 Wisevoter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA 在 NeurIPS 展示可生成词块的 Sigma 模型 - Unite.AI](https://news.google.com/rss/articles/CBMikgFBVV95cUxPaF9waXlscGNqRmhSc0hKMFpFRTd1VEkwRldrbml5OUhZMlFXS1VVTGN1R3RMa193VENhVThoSlFFVEhmcnpweWJGZlVUaTRUQlg5RkJvcjhOTXNqamhnWjdjSDVNUXVNd3R4OEV3SU5fWjZxMjZkLUxiNkx2Z0gzNzdMenRDVmVaY0VZYlVLOU0tdw?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-07T22:30:02+00:00
-
-NVIDIA 在 NeurIPS 展示可生成词块的 Sigma 模型 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS - Unite.AI](https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkpGYk1naWp0MTE2MTZ1aHlMY2QzQ19qMldIbkYtdUxnRVd0LWhTNVEtWjltZXBRREhNR2lUR3Y2enV2LUQzZEVYd2hscEtMQ180d0toZzJydVZRTDQ5TmVtWU5FTDZ3dUFEeGVGNGlyNWN4aTFyMmJmYmpOUFAycjl5MEp0eUpsQ0E?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-07T22:30:02+00:00
-
-NVIDIA Demonstrates Block-Generating Sigma Models at NeurIPS Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA Showcases Open AI Models Across Agents, Robots and Climate - www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE81THJOanhFeEs1RWc1RHotd0ozcGUyN0p1T2ZlVGMzM21GYldMX0JMX3d6R1V5U2trcUtkYmtNNGp2VGRPMWNpaVJzUVIzLUZCUlY2OVVSdnBObDQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-07T22:21:29+00:00
-
-NVIDIA Showcases Open AI Models Across Agents, Robots and Climate www.tokenpost.com
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Transcribe 2.0: 4.39% WER and No Price List - OrcaRouter](https://news.google.com/rss/articles/CBMia0FVX3lxTE1OVFB4T2FsaVVDYTVyUWRSVC00WjRVZC1ZMjd2WnlOLUpsSlZjNWZ5elZpV2N0YW9KNDJWYmhDY0NlOEU1NmpkaTFCaFVoWHc1eDR0U3lGdVRMV2lhaUx5Z0Z4YXFBeE5SbHhZ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-07T20:47:39+00:00
-
-Cohere Transcribe 2.0: 4.39% WER and No Price List OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning](https://arxiv.org/abs/2612.12018v1)
-
-AI 音乐 / AI 视频 · arXiv 视频生成 · 2026-12-07T20:09:48+00:00
-
-Streaming generation faces a trade-off: larger temporal chunks can improve temporal coherence, while smaller chunks reduce output latency. Plan-then-synthesis designs offer a way to ease this tension by using compact long-range plans to guide synthesis in shorter chunks. However, real-time long streaming poses two challenges: waiting for the full plan delays output, while using all accumulated plans increases cost and extends the plan context beyond the lengths seen during training. To address these challenges, we present Plan2Stream, a two-stage system that continuously plans ahead of synthesis, so synthesis begins once the first plan chunk is ready and each short synthesis chunk receives future guidance throughout denoising. Our Training-Aligned Rolling Guidance and Plan-Aligned RoPE keep the plan context bounded and temporally aligned with synthesis while preserving the short-clip training layout. To enable high-quality output in real time, we jointly distill both stages for four-st
-
-证据：primary；来源摘录，待原文核验。
-
-### [AI video startup Higgsfield is nearing a valuation of about $15 billion - Quartz](https://news.google.com/rss/articles/CBMiekFVX3lxTFB0d2ZKQmFmZlV5eVJoNW1KdlJoMmRGcHFLc1AzNFhhSjE4Uk9jLVBPS3lLb2tvMzZZaGF3VXllb1ZfeG9XR2JUU3FjTWpyeHZUaHV4VDZINmJmMmVqSlMxUGY1SnNUckt6bFl1RmV0bHVFYzhtZVFTRG1R?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T19:59:44+00:00
-
-AI video startup Higgsfield is nearing a valuation of about $15 billion Quartz
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tensor begins production of Nvidia-powered autonomous car at VinFast factory - Robotics & Automation News](https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ3dvRmVEZnVEdXZ3RmkwRlNxZFdiWnNtSkdmdF9tZjQ4VG5ydlItMjAtRzdsejNRVFd0Zm9jQW90cG1VekZpNjZxWjRRR0gyOV8zUTdiRUlmYVBYckxqRklrbnc1ZDJmTm5ISmhPUFY5OEJOX0NQVXZVdm8yb0ZjN0FLMXRRWUFSendSeTZmZFJPSmNSZFlqYnR6ejVDem93YjB2QkprUXI2amFOSFlPcGRxMEVrc0hDMU8xY0RUQkw2MHhxQy1HVnd4bldRZw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-07T19:53:45+00:00
-
-Tensor begins production of Nvidia-powered autonomous car at VinFast factory Robotics & Automation News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments](https://arxiv.org/abs/2612.11927v1)
-
-AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-07T19:01:35+00:00
-
-Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet most existing frameworks assume a single agent and viewpoint. Extending world modeling to realistic multi-agent environments faces three challenges: data scarcity and fragmentation between real-world recordings and single-title games, heterogeneous control and event representations across domains, and cross-view adaptation overhead where bespoke cross-view or action modules degrade pretrained video priors. We introduce CoWorld, a unified dataset-and-modeling framework spanning everyday human interactions and multiplayer games. First, CoWorld Data comprises 415 view-hours of annotated video: two-wearer real-world first-person recordings (80 view-hours), instrumented Grand Theft Auto V (GTA V) sessions (80 view-hours), and curated views from Minecraft, Counter-Strike, and It Takes Two (255 view-hours). Second, a unified temporal annotation protocol aligns participant actions, s
-
-证据：primary；来源摘录，待原文核验。
-
-### [EdenLive: Real-Time Generative Rendering from Any Visual Reference](https://arxiv.org/abs/2612.11880v1)
-
-AI 视频 · arXiv 视频生成 · 2026-12-07T18:59:42+00:00
-
-We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely simplified renderings produced by a coding agent or a game engine, to directly recorded videos, with a target first frame and a text prompt as input to guide the appearance. This design conveys the world state to the model through the reference video and thereby decouples its interaction-induced evolution from visual rendering: the upstream code or engine maintains the game logic and world state explicitly and precisely, whereas EdenLive renders reference video into detailed visual output. This separation enables the world state to be inspected, modified, and tested directly, and interaction can extend to any quantity exposed by the upstream program. To handle references for diverse rendering scenarios, we employ a visio
-
-证据：primary；来源摘录，待原文核验。
-
-### [Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation](https://arxiv.org/abs/2612.11706v1)
-
-AI 视频 / 世界模型 · arXiv 视频生成 · 2026-12-07T18:58:55+00:00
-
-Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that reallocates inference compute across denoising stages to efficiently align physical plausibility and visual quality. Motivated by the observation that, during denoising, structure and motion emerge before detailed appearance, PALA separates physics-based selection from aesthetic refinement. Many independent trajectories are explored but ranked and pruned early with the help of a learned surrogate function for a physics reward, derived from a latent world model. Pruning avoids completing implausible candidates, thus enabling a larger initial candidate pool under the same inference budget. PALA the
-
-证据：primary；来源摘录，待原文核验。
-
-### [ChatGPT Images 2.6: 4B Weekly Images, 50% Faster \[2026\] - shattered.io](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wZHZJcHJHSjE1NkFGbjNCSjVJbk9OdG9lYVJtblRzZ1h2N1JmbWthWjMyeDR5MVVPYlR1QWRhZmVyeTNQWU5vSjJ3VmE1MDlUZ21ITExYSklNYkZtb1lLSllR?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-07T17:37:38+00:00
-
-ChatGPT Images 2.6: 4B Weekly Images, 50% Faster \[2026\] shattered.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [火了半年的RSI 为何撑不起一门商业生意 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLN05kOW1paFExbEdOUlRDZ2RDT0NpcGk0QW80WVU2aHlqTVJUMVZrQWM4bk9BREN0dURhdnRVNzlVZTUxM2tLWG1YMjRZSjUwR2xr?oc=5)
-
-世界模型 · 行业新闻检索 · world · CN · 2026-12-07T17:37:00+00:00
-
-火了半年的RSI 为何撑不起一门商业生意 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions | Ai2 - Allen Institute for Artificial Intelligence](https://news.google.com/rss/articles/CBMiV0FVX3lxTE54NDd2UENPNzJjZ1ZHWHE3QWRYX2tmYk5uU0drY3VVcG0wUHpZVzFaTktWbkU5anRzcWFxazRBLTJoNEV1OWJTU3MyQkthd2tsTDNac2ZXYw?oc=5)
-
-Embedding / 重排 / LLM 大语言模型 · 行业新闻检索 · embedding · US · 2026-12-07T17:30:01+00:00
-
-Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions | Ai2 Allen Institute for Artificial Intelligence
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Chainalysis Acquires Gen Labs to Strengthen Data Platform and Security - Unite.AI](https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHpITkZyOXpxdmlESWRqVEhYckZTSnlGTkl3bGpSNDA5dU5yVTM1RnI4MkNGMl9MNWdsNjZ0LVd1REhEU25SSzBFLUEyVTBLOUtEWjZNSnJ0NmV6TGZmM3R6anpkdFVfMFBlNjY3VUFoQmp5Zi12aGZlVTRnU2VQbkVXTnBtSnNiejNLbEZ0d1UtZF9RS0NR?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T16:54:02+00:00
-
-Chainalysis Acquires Gen Labs to Strengthen Data Platform and Security Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DaRo: Post-Train 8-Step Diffusion Models From Images Alone - explainx.ai](https://news.google.com/rss/articles/CBMizAFBVV95cUxPSmFRd2F3enVSSmd4S0R3YVNibHJ0dEF3ZXJxeGdNdTNpaUFGRGZWQzluLWZYdkFCWEtkNVg1aFJsXzR2WUh5QjcyZ0pMTHU2OURSMEotRUMyaGszV1VrTVNNUHBLbVpyc0ZEX3FMU2hwNWJ2WnZuaVJwWEFiMUR0bFVicGs5UnlVdVU3S2g4YkpXdm5GZ2RkdzFsTkVrMGhiSFlTem5fZkVSeXFjbnJUNnlvbU9naXI1RUFsamNDTlAwUWtwSXZfOTkwdGM?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-07T16:33:38+00:00
-
-DaRo: Post-Train 8-Step Diffusion Models From Images Alone explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal - CoinDesk](https://news.google.com/rss/articles/CBMiygFBVV95cUxOanVFbFp3U3hHY1pZb05FdXdmZk4xcm8zay0yVFQ0b3M0T3JtbGJYRVM4bFlxZ2RGZnFuQnlrWldaUlNOVGN3aG9aMWdRMHI2YktCU291VjdELUlXUWxvV09TWlRybGx1NXlEQWRVa2Vkb19IYV9kTWR2bTNqN1QtWkF0bW53WXlISHdBNE5mNVEtYXpVYk5HMVoyZkxiS0JqcWdCbEZqLTNCd0Q2dVZ6bmFBYm5TWVBsRHZUZlFfQnJnV0loMmxtT2tn?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T16:32:51+00:00
-
-Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal CoinDesk
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Kora Security Raises $20 Million to Deploy Defensive AI for Enterprises - Unite.AI](https://news.google.com/rss/articles/CBMickFVX3lxTFBaMW43UnpGakxyaHc4c1dQVl9kc2h6TnRPUFYySzQwcS1OSTJKMVVpWURwOWVaRlZja1BLM3RJOHVOYjBEZl9VaFdmajBxcG5BV3B4NFN4cmpaVlY0LWkwRDdHT1A4SGdsamlYTEo3Q1ljdw?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T15:00:00+00:00
-
-Kora Security Raises $20 Million to Deploy Defensive AI for Enterprises Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ZEBRA-prop: A lightweight language-model framework for materials property prediction - EurekAlert!](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVakVFSi00U2ZhSy1HOEoxdVVtZ1ExMkFxMzY4VUtXTG82VE1Iay1WV1g0MTlYbWE1eFVZVTBsR1dmT1RvY0hPTk14NEdFV1NyUzlPM0NxMTl1T00t?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T14:51:37+00:00
-
-ZEBRA-prop: A lightweight language-model framework for materials property prediction EurekAlert!
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Higgsfield, an AI startup with Kazakhstani roots, is set to triple its valuation to $15 billion — Bloomberg - Oninvest](https://news.google.com/rss/articles/CBMizwFBVV95cUxQenkxYU9zQTVHc2JkWUV4bnF4LUVIeUM4U255bWRFSDNIcmhWWFAzd3RWN2NmS1o2Z1Y4enBfcnV2THVEQjE3TGZQM01zWTI3X0pQcldrQmhpaVZndl9tNTFMcVRUQWZieThzYmRqOWQwOVIxclhtdC1WV0tsQ0pEMEZzUnA1bTh0NUVSdjJ0SXhKWFpiNFoxVDcwZm5ndXFUWTVocUFUeGxMdUpEYlhrVXRJdlVRd3VpRDYwSmt0d29Ob2xUM0dtdFA1WjZZbXc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T14:36:59+00:00
-
-Higgsfield, an AI startup with Kazakhstani roots, is set to triple its valuation to $15 billion — Bloomberg Oninvest
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Higgsfield Eyes $15 Billion Valuation after Hitting $1.5 Billion Revenue Run Rate - TipRanks](https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3B2S1g2RkZJV0l0VFhiRWxjcmVJSV9WQ2J4dzNpQ0llcFR2dW13ZlREaklTZkdaR3h1ZzBXNkcyVEdHS09IemxmaTRNSmk2QUhGMWtHN29PVzFHeE03UjctZnUyWWJhYnBhbV96eDB4R25CQWd4QnZFRDlBV0wxTGtRbEhZLXlZNHV0RC11S0RsbUdKbWtQNmxrMnN0U25wN2VnRERvTFVJU2ZDY1E?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T14:22:00+00:00
-
-Higgsfield Eyes $15 Billion Valuation after Hitting $1.5 Billion Revenue Run Rate TipRanks
-
-证据：discovery；来源摘录，待原文核验。
-
-### [CoreWeave Prices $3B Equity Offering to Fund AI Backlog Through 2027 - Unite.AI](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZmRkcGNtaVRKRVpzYXFHSWlPRWZaTlFBMkNIY2luVEZweEFLc1A1LTFfR05pcHA2QWxxSDBBN3VXNEY4RlFaZ1VWYTMxaktSaldtTTVJWmZLaFBZSGREYzB6OGM2aVdtdzJHeGJETEJDQ05IS3l0RXlJMWx3VmNiWXgyREVyVXo2eUJkc3JIMGJSMDg?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T14:04:04+00:00
-
-CoreWeave Prices $3B Equity Offering to Fund AI Backlog Through 2027 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Cohere Transcribe 2.0 Nano：450M 击败旧版 2B 模型 - OrcaRouter](https://news.google.com/rss/articles/CBMie0FVX3lxTE5VdmlCTEpIZ1dIVmFRajNmQzFhZ3RjcXpaWnF3czhHY2o5QmFUZkJjNnA3eHBlbV9WTUUwTzZCdzBIUzFDM0Nxd2d5SS1GQUZGVmJUTUtPSVZNZTJnOS0tUmloc2FkamZIenZXZTBDQ0l1UmkxTWtCeDdkYw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-07T13:55:25+00:00
-
-Cohere Transcribe 2.0 Nano：450M 击败旧版 2B 模型 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [InsMelo Expands Its AI Creative Platform with New Text-to-Video and Image-to-Video Capabilities - Yahoo Finance](https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlpOQ19oX0EwYlVYZmRqOG5Sbm9ZNWtoU2xqcmduV3ljVDVXbWFHeTFJWk91X3hYMEJKQnZsOHhWcTNac0xNTDBVbG9NT1VPbTFxcVZxRHNndW1RVEdYYjBmMWdYbXpWUXV6aHVQT0xjczJOSVNqNWVxYllMdmtDQWRFN1Y2THk5MFAzdmllMXNSdk1QNTMyWmVaX1FRNWFfNnc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T13:24:00+00:00
-
-InsMelo Expands Its AI Creative Platform with New Text-to-Video and Image-to-Video Capabilities Yahoo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Hoid, Co-Founded by Pavle Padjin, Raises $7.8 Million to Tune AI Inference Across Chips - Unite.AI](https://news.google.com/rss/articles/CBMia0FVX3lxTE5uUk9faDVGTWRwTTdUcFJ5bS00Q3ZrNlIwaU5ENWt0d0s4YWpNT3NWRGhDbk1PRmM1Y3pwWHo0WVE2bUNFSHUzMUs2V29XdGhEejJaRTM0Sll0ak1oc0pFTVk3amUwVDhjak9R?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T13:00:00+00:00
-
-Hoid, Co-Founded by Pavle Padjin, Raises $7.8 Million to Tune AI Inference Across Chips Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Camera and Code: An AM.CO.ZA Study of How AI Video and Traditional Production Are Learning to Work Together in South Africa - newsday.co.za](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTWMtOWRPY2Q4cEY5bnVqMmc3VWh6emZjWEJOSUUtNW9Qdl9VamU1VkpISWp5SWJaajE3VkpGNFpJWUVOeVdJQlNDMGdlZmpmSkVoZnNwYlNTTTBaMXBzTmNrZEV4anFhMDhmYUp2VmgyeDVNLVR1NXNWMk12SUd2R1M3eTV5Ync2dk5fNDE5WUQ0bnBfVGNkNnJ0aGZYQ0lGbk0xRnNCMWJJVTQzNlpvcDduYVZvQ1NzTW5PSkpHbGM5dFRxWlg3Y2tJeTc2cE15NlJOTk9nYl8wTl9KYW1kbW56cE1oV0M3UVVtOHIwS0ZpVGFBemRFbg?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-07T12:32:13+00:00
-
-Camera and Code: An AM.CO.ZA Study of How AI Video and Traditional Production Are Learning to Work Together in South Africa newsday.co.za
-
-证据：discovery；来源摘录，待原文核验。
-
-### [The Dubai advantage: Why global entrepreneurs are looking to the Gulf for their next phase of growth - Gulf Business](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY2JERFlTVWdZb3BCU2o0eWdKc2hQQTlyQ1VCQ29henVaeUFfWTlFenI5MWRzRG9jRENWUWV5Wm80cnIzVXNNNkpZejNiS2NCOWc5WnZHNi1seUlyVGFvMUZSNl9XQlVfbU9Qc0tFWm5wVlVKSlBPVmt3LXRVWXZoSXMxRzM0T01XaFo0SmdWaHd4djh1VWNCMk1BS0pSZk9NczZiVjF0YjVZYmY1RnljanpyRkIyR29zYkNmRE51T0twZUUxOUtteDI2WTZPNV9hb21tQ1FaU2Y?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T12:27:31+00:00
-
-The Dubai advantage: Why global entrepreneurs are looking to the Gulf for their next phase of growth Gulf Business
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SuperQ Quantum Highlights ChatQLM 3.0, Unifying Its Decision Vector Machine and QLM Router Across Multi LLM, Classical Optimization, and Quantum Compute Resources - TradingView](https://news.google.com/rss/articles/CBMixAJBVV95cUxNTkZxTjZXODBaaURVQngzTzB0VkxiTHlmSzE0R1dxMW9QZnpyd0xSaHViOG9JTW16Y01QdkUxb0VIMDlGU0FMeTl0bnNLY0VtUklXbVdWQVdWejZVYndncFZiUGtPMzl1TW9vWXpSVFg1dHBxZ2x1NTJUZ1RpOVVWVkZuSGtJT19WYUJmd2dZbHYybkEwQkE1RkJHbkRZS0xaZWFmM0k1UmM1M20zZkNDOUVqbi1yVVpfbnpYaWpVODVLbWNhVHJVaWJ4OTZrRlhuSDdXSzIzaGZ0eHpWb2xLaEREY0s3bzBhbFhzNERBWE0zRVVNeU5qTklkcklQUU5MNUU5TXB6Ym13TVpKXzB3a2ZjMWZJcm5GMWdnTXZvMHVFZ05RVWdWWGptcnBpdU8yQ0poMmxHbkszLXo3ZFZfVnVoT00?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T12:00:00+00:00
-
-SuperQ Quantum Highlights ChatQLM 3.0, Unifying Its Decision Vector Machine and QLM Router Across Multi LLM, Classical Optimization, and Quantum Compute Resources TradingView
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Workday Expands in Saudi Arabia, Appoints Feras Nagadi to Lead Next Phase of Growth and Enterprise AI Adoption - TradingView](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQREtSMlBIS3h4MHF5a1I0Nng5aTkyQnoyUWtDdmRSTUxzaG9VczRkZDVzN3JPbXRSN3VVVzVQbUFqV3pFejJNUDhJamtkQmlNX01RMVo1QU1USlhqTmc3bkRULVJCZlRKbENaSERmcER4NkJsTk5UR29qZlJTRzNHQVBOT2pwSTBBc3hGRjBPRU5rLUV3b3JYdWJ3cmdjUkpVZm9fbjdINlViMjNtbWU5UTkxZTN3TlU2TS14VXJqUjI4R1dDTkplejdnV080djB2aUpMeWRFS1BHU3dRNFJDc2NLcXpNVVpGLXVQMVpMa1JCa2xPYTc3VnBzZ0NMcXc?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-07T10:53:00+00:00
-
-Workday Expands in Saudi Arabia, Appoints Feras Nagadi to Lead Next Phase of Growth and Enterprise AI Adoption TradingView
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How Does CNN Make Money? (2026 Revenue Breakdown) - FourWeekMBA](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Cd2pETW45TzZtR2NLQUdHYk5tRENOdzJRdHNSU2ttS3pBYzJzQm9ZOVZ0cEJRSmg3UUVjbmdNLTgwQTVueUxOblBRY1JqYWtxVG1icUNmNUJCQmo4?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-07T10:40:52+00:00
-
-How Does CNN Make Money? (2026 Revenue Breakdown) FourWeekMBA
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Are sensors, not AI, becoming the biggest obstacle to humanoids? - Fierce Sensors](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMl8zQ25oM2k4VnlSZ0dkNjFOeDVkRDJfZl81ZERmcFlMNUdLYzFQQnE0aXZFWUs1Wnl5M3NlXy1aeUR2a243ZGJ3OW9FUGpxTldWNTYySTBySDJuUWVIbVd6NWZyX20weElNUkl5NHBuTG9QLWNIdzlWZEI5aDI5NVdfclhGR25YLW9JTHd4V3k?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-07T10:36:02+00:00
-
-Are sensors, not AI, becoming the biggest obstacle to humanoids? Fierce Sensors
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Lilian Weng on Returning to OpenAI: RSI Is Overhyped, Newcomers Still Need to Write Transformers by Hand - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE53V0kxN2U2R2JoUnBJNG5mNjdXc3JuT21MZC1Qc2l4Mm9DbnRZMlE2cy02RUFpUXk1OGU1bF9UcHBFNTJuWlJSTENQNjhJd09wcy1BWTVyUUJtalY4TTlVZWdmbzgxUllfU3NwWklCbEUwalFTd1E?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-07T10:25:00+00:00
-
-Lilian Weng on Returning to OpenAI: RSI Is Overhyped, Newcomers Still Need to Write Transformers by Hand BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [新浪网· - 新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTFBGWDlLd3hQTENUOWt5akN1cUFTSnk1Zi1TelBENXhHWU8xaF9DTkQxdk1WRk5CaU0tdVFfMzZscVMydFBHcnpKX01PTmd4dWJINlUxeXNpc3dpTC05R0lJLWxfNA?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-07T09:49:00+00:00
-
-新浪网· 新浪网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Inverse VFX: AI Recovers Executable Effect Trees for Game Engines - Blockchain News](https://news.google.com/rss/articles/CBMidEFVX3lxTE1GVHlxejU0WWlSc1Z2dk8xODE5TDB6eEJVX3huRlBpX0YxdVJ1TW5RakRkcEZocHlVTkgtX2xYbkhmajNibjA1TDJFdkVhS1pmSmFmVDJpQTBWb3VOLXduNGhwUjQ4emppM0NNZzRaQk5hU2xy?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-07T09:29:00+00:00
-
-Inverse VFX: AI Recovers Executable Effect Trees for Game Engines Blockchain News
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nomura visited 17 robotics companies in Shenzhen and Shanghai, proposing an investment framework for Physical AI in China: how robots generate motion, how fingertips perceive contact, and how joints are actuated. - 富途牛牛](https://news.google.com/rss/articles/CBMitAFBVV95cUxOaER0MFdwVUQ0U29lY0Jjbk9hZHRGUkJyT2FXLUQyS24wZVplaVRyRTNkVG9kVlZWdGNsd1lFM0dvaW5qZGh1UFhDdlR1RXFOS3NWTW4zZzVjWFRYZjVyaDZLT21hUXh6NW9sX2pkRHJZUUIwVmtpdy0yUDFBWHgxdzRHbnozUUVnYjVnYUY5cVBRQWhzeko5c1lndFY1UnJ5ZktwZEFNWmJSWktiYkZXSllwU1U?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-07T09:26:48+00:00
-
-Nomura visited 17 robotics companies in Shenzhen and Shanghai, proposing an investment framework for Physical AI in China: how robots generate motion, how fingertips perceive contact, and how joints are actuated. 富途牛牛
-
-证据：discovery；来源摘录，待原文核验。
-
-### [“V5 or V4.2”，一个帖子引爆猜测，DeepSeek下一版模型要来了？ - 紫牛新闻](https://news.google.com/rss/articles/CBMiakFVX3lxTE9wLW9IOVNtX0ZUTjlNM1RkVUhvTVJwTEFiX0pDcDhnVTdQMmtkVGJrdnNGd0FPc2dKUU9PS2ljY2V2djZCSWwzMWVQTkpqUUEzOGdwWEoxa0ROaS1zNEs4VjJid3I2Y29MakE?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-07T09:12:00+00:00
-
-“V5 or V4.2”，一个帖子引爆猜测，DeepSeek下一版模型要来了？ 紫牛新闻
-
-证据：discovery；来源摘录，待原文核验。
-
-### [The music industry is slowly making peace with AI. It just wants to be paid fairly - Yahoo Finance](https://news.google.com/rss/articles/CBMipAFBVV95cUxOelZnTnJTa2VnVjdXSko1NVRjdDZHZG5SRlE2aDVOTlBzTl9Ba1FCTWxOZncxTUtjaU95LTRoUjZXREJhb2pFTld5UnZ1TEEtZXFLb2ZJSm1HUTF4c2Z5aVVCbWNpMWNwRVVfNTVmRDhyWk9qN09wRzVNcEFOdFVDbFQ1U0Z0YXVWTUtsU053X1RxcXVUbURzU205aGVoZFVpVTJySg?oc=5)
-
-AI 音乐 · 行业新闻检索 · music · US · 2026-12-07T09:07:11+00:00
-
-The music industry is slowly making peace with AI. It just wants to be paid fairly Yahoo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Which Sounds Should Be Seen? Class-Conditional Audio-Visual Pre-Screening for Speech and Music Models](https://arxiv.org/abs/2612.10622v1)
-
-AI 音乐 · arXiv 音乐生成 · 2026-12-07T08:51:23+00:00
-
-Pre-screening training data for speech and music generation models requires identifying and localizing four sound classes based on human vocalization and musicality: speech, vocals, instruments, and environmental sound (hereafter sound). Visual information can provide useful cues for this process, yet which sound classes benefit from it remains unclear. To investigate this question, we compare audio-only and audio-visual detection pathways on the same frozen audio-visual backbone. In this setting, we find that visual information benefits the detection of speech, vocals, and instruments, whereas the audio-only pathway performs better for sound overall. Further analysis reveals that sound sources are off-screen far more frequently than those of other classes. Crucially, incorporating visual information increases false positives in these clips. Motivated by these findings, we propose AVPick, a class-conditional audio-visual pre-screening model. AVPick employs two lightweight detection hea
-
-证据：primary；来源摘录，待原文核验。
-
-### [大模型公司杀入，具身大脑的剧本变了 - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rbUYyVXR6NERZTzU4N1FDNDNDRUpiWFVUV0IzZmxJT3VuRGZybW1tUzRVVG1ySHVld0Q4TlU5WVRxTGVzallmTVlqWmdXZw?oc=5)
-
-LLM 大语言模型 / 具身机器人 VLA / 世界模型 · 行业新闻检索 · world · CN · 2026-12-07T08:49:00+00:00
-
-大模型公司杀入，具身大脑的剧本变了 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [新浪网· - 新浪网](https://news.google.com/rss/articles/CBMiY0FVX3lxTE50ZGhBSXQ4aHFhMzJMM0tsUVVZWkVGUUZmMUZsY3lIRXpyQlVJajFhLWJhVmxVSkFfV3RqQXdfdmRYbVVRQmNwU1pkdW9HNEFyTWFmbHhpcmdLcVNpdktZNmN6Yw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-07T08:40:00+00:00
-
-新浪网· 新浪网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI 如何改变癌症治疗的探索方式 - IBM](https://news.google.com/rss/articles/CBMiowFBVV95cUxQa25hMnkxQVJRZGxmaFpYRGVXSTZCNVYzc2ZNSDRWdjlfeUpDa3p4SzFGZjgtTUVUUmxIUjloRmY3YnJEandvU1hCY3hIRlJXVzA4N2NTM2IzaFpNNUxSUklDR2V4cjVzbU00Nk5CWWJUbDY2Y3NBQ1V0VkdmczhVYWdwRWpNb1J2Q2Rzd0lhSWQ3RkdBeUhHWENGV2hzRWs3dWhn?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-07T08:00:00+00:00
-
-AI 如何改变癌症治疗的探索方式 IBM
-
-证据：discovery；来源摘录，待原文核验。
-
-### [微软 CEO 新文：企业不必一味追逐最强 AI 模型，五步构建真正的智能竞争壁垒 - 深潮TechFlow](https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ob0RPODBadVVVenNVYTQ4NWpBYzMwWFBiLWRHd3BzZ0EwOFVOMF9qMlJZcUVzUDQ3RUlkSFJCOEhfTE5JSDM4VmlWUTlWY2lIU1FVRzU5SmtUZFJQYXZEdG1VTi04Zk9QcW0wcHk5eXo?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-07T07:04:53+00:00
-
-微软 CEO 新文：企业不必一味追逐最强 AI 模型，五步构建真正的智能竞争壁垒 深潮TechFlow
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tencent's CodeV tames video diffusion via agentic coding - AI Weekly](https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGJmbGIzYnl6YkdvSlFxNGxSWGN5RzY5alVnRTdXYkliVlNVVUZ3YVo3cTgxcmY5dlZKbXdwM2JsSzZUbE5PaDVsNUJzaC03TjY3LUlFS1JDNHdTaXVBcVhZYlpkMUxVZ2lWVHpZT3kyREtiRHoza1lkSmxXX0dVRUtoUEMwM3VHc1E?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-07T06:30:48+00:00
-
-Tencent's CodeV tames video diffusion via agentic coding AI Weekly
-
-证据：discovery；来源摘录，待原文核验。
-
-### [南方财经全媒体集团 - 南方财经](https://news.google.com/rss/articles/CBMiZkFVX3lxTE41NVU4cnBWN0NRYzBsYnZ4dk92akpOUDRoZ3Z6UkJGYVBtWHQ3TXdEb2V1d3pPVThkdl9YSzRPNVp6MXdPejNmVzBhY3lSby0zTUR1cWo4LTJob2FaWlFud3BnMG1yUQ?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-07T06:20:07+00:00
-
-南方财经全媒体集团 南方财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Olivier Duchenne - CEO & Co-Founder, ORA Robotics - yespress.io](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aU2VnQlhiNkN1dm9GS2txaEpJUGl6WndvREt6VlIwWUlHTHhNX19mSWliTDNpbGJKLWVOLW9FUmk0Y1llblJaQmpqNnI?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-07T06:09:31+00:00
-
-Olivier Duchenne - CEO & Co-Founder, ORA Robotics yespress.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026 - 雷峰网](https://news.google.com/rss/articles/CBMid0FVX3lxTE1MWm9KQUN6QWJidVZHQk5kZGRmS1RCX0lBLXQ5ZHhoOGpEUFJEWmVtbGhYOTE4bkIwLThBazNYY0FKeVY4MzVkUTlEVkQ4elN4MHIzWHRJNnN1N3lLSUpsR2hCbXNMVFhBb3Y3cEVhSzdJYmVWR2tv?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-07T05:57:00+00:00
-
-奥格斯堡大学伊丽莎白·安德烈：欧洲模型到了日本，为何会「水土不服」？| ACM MM 2026 雷峰网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [IAS Mathematicians Post Anonymous 4.5M-Line Lean 4 Singularities Proof - MLQ.ai](https://news.google.com/rss/articles/CBMilAFBVV95cUxNYld4QmxJVXpCLUttenpPc0lxSjI1aHBGa05wVnEtV3BVTXM1cGh0X0VGd253S1ZBSlpwWEtQZFpJaWNRdFBpTy1GaTZ2T3lZV05PeGZ3Z1hOZW9fUkN1Yng2eGRza2hENG1hakFBMjJQRWhQUTgtb1hKQzFtVWRfbzFjTVJLX0RsWHg4WlNwZUs5dzZN?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T05:37:07+00:00
-
-IAS Mathematicians Post Anonymous 4.5M-Line Lean 4 Singularities Proof MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tech Mahindra Orion claims 3x faster code generation in delivery - Multibagg AI](https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGNJMk9MUE1WN2pvSUN1TjFEci1nWHJLY0YyNG5haTJyUTF5Y1NrdHNlalpOYnA3aTdRakl2eEliaFdEYzFjb3h4azQ2Vnk2a05IQnUxeFhKclhkRTFGQmlnRWw1cS1yLTdNRklUa05Gc25tV2p6aEZ0SzBONzdHeDlhQlB1V0JrMnI1RlJuNzlRdjdxT2tNTUM1dEdELXpGT1hHRU83eXZFNWN5?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-07T04:19:09+00:00
-
-Tech Mahindra Orion claims 3x faster code generation in delivery Multibagg AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [One Voice, Unlimited Singing: Zero-Shot Speech-Based Singing Voice Cloning](https://arxiv.org/abs/2612.10275v1)
-
-AI 音乐 · arXiv 音乐生成 · 2026-12-07T03:42:50+00:00
-
-Zero-shot singing voice cloning aims to synthesize singing in the voice of an unseen speaker from a short reference recording. Existing approaches often require either singing recordings from the target speaker or explicit melody conditions, such as symbolic musical scores, note-level pitch and duration, or frame-level $F_0$ contours. Methods that use speech references typically rely on dedicated models trained with both speech and singing data. These requirements limit practical accessibility, particularly for non-expert users. In this work, we propose R$^2$Sing, a training-free framework that enables a pretrained music generation model to generate singing in the voice of an unseen speaker from a short speech reference. At inference time, R$^2$Sing requires only a speech reference, lyrics, and a style caption, without target-speaker singing recordings, explicit melody conditions, or parameter updates. To bridge the speech--singing condition gap, R$^2$Sing introduces low-rank direction
-
-证据：primary；来源摘录，待原文核验。
-
-### [Citi Sharply Raises MiniMax Target Price to HK$240, Bullish on M4 Architecture Breaking Through Compute Bottleneck - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE15YmdabTZMNi12TlE0TXEtTE01V1NBdjFvVVFmb2pQNVU4dVVfV2s2akliNkVVUThTbmNBdEwtOFN2SUxSTFA4c3B5Q2xCLWZkYko4LTFQazlyaHJVeTUxZDMxR2hBSkNxM1ZTZXN6VDR6c3RCRUE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T03:35:00+00:00
-
-Citi Sharply Raises MiniMax Target Price to HK$240, Bullish on M4 Architecture Breaking Through Compute Bottleneck BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [《大行》花旗升MINIMAX(00100.HK)目标价至240元开放日后增强技术领先信心财经新闻Financial News - AAstocks](https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2ZrcnBjd1FBX1R2amx5TDAycGh1MjhYMlhHQzE3MWU1bnVwc29EX1R1MDF5LTRBRGNkUXdTSnNCdXU5eW40MDdxREd0elBPbHFvS2xpNTlYTVVfbnplUmNMaXpaQWcwZUw1Zm0yTUgzN2x4LVRyT29vOEw3bjduM09mR1lab1JmazR4LTNaQkZZZmFX?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-07T03:18:00+00:00
-
-《大行》花旗升MINIMAX(00100.HK)目标价至240元开放日后增强技术领先信心财经新闻Financial News AAstocks
-
-证据：discovery；来源摘录，待原文核验。
-
-### [NVIDIA NeurIPS 2026 Open Models: What You Can Download - explainx.ai](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNmE0VHRaTElzNHZhbHJRcnltdlNYcWt4VFotUUNESm1Ld1BWUG1KYTZWS1g0dEZuakFiaGVtLXRfR1lxYlktVWVoc0g2dU9PRTNzSnhWTlJEX1pwWm1JX0U3S1NueEJnOE0zTXlrenV5cEhSaTdwTTh6TXhtRXZBQ0VoTXZYYmYyblBzckk5Q1gxSThGUVpxcHlB?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-07T00:00:00+00:00
-
-NVIDIA NeurIPS 2026 Open Models: What You Can Download explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Vidu S3 Goes Open: Real-Time 1080p Avatars and Live Video Editing, With Weights on Hugging Face - explainx.ai](https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmtiOGptbTAycmZjNnRSd1pieHRpYm93S0pEbUpqUkszSVdOTjlCbTUxMkxCMDJpbkVudG5MOUtaVWd1aGk0RXFXRlNjcDZsNWJoWjJlZURqQ3M2RVYyN2RlaUQtRlNsY1FMZjg1d1J6bnJRdVJrclVpazNoSGxsVW1PUHBYMXJCRVc4VGxWelpmbzlVd25BWFJwY29VbUdPZHc?oc=5)
-
-代码模型 / AI 视频 · 行业新闻检索 · code · US · 2026-12-07T00:00:00+00:00
-
-Vidu S3 Goes Open: Real-Time 1080p Avatars and Live Video Editing, With Weights on Hugging Face explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [中信建投：通用模型入场，机器人系统与产业价值链如何重构？ - 凤凰网](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZbjEtYlVoa0dWeHVnS2dGa2NMeW4xZGkzQzI5czFMcEVrN2JJVjNfakVFMGI1Sm9DOTJLU2d1Qmk4NTJvNmowV3l6Rmk?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-06T23:35:32+00:00
-
-中信建投：通用模型入场，机器人系统与产业价值链如何重构？ 凤凰网
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI Tools Can Aid Language Learning but Not Guarantee Graduate Employment - Bioengineer.org](https://news.google.com/rss/articles/CBMingFBVV95cUxNOWVFMHRJbzY2eHI3cVRCMWp3Qi1fUDNQOHYwbkxPM1UwWHR1WVR6NUNaSmJFNlo4enFCLUh2ZE5vLTBPSWxRdDBnQXQyNDBreDRsaVBZYXY5MzN1T1dtZ3RRSzFGYWhjazYxbWJqRVNVNjlUM2tMS0g0RG9DcEdIMl9la3BCNW9KZDVGVzBYV1piVXNUaGpmQlo5V0ptUQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-06T22:09:01+00:00
-
-AI Tools Can Aid Language Learning but Not Guarantee Graduate Employment Bioengineer.org
-
-证据：discovery；来源摘录，待原文核验。
-
-### [GPT-6.3大量灰测流出，OpenAI回来了 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UZllvMVd4Yi1ldWlVd3dmUG1DWVk1aWZpUjBoak1OX2E5UE5lMGJabDJFTl93a0V0cWdCbGRhdlppLWpwYzlmcFBCSHk4QQ?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · CN · 2026-12-06T21:10:00+00:00
-
-GPT-6.3大量灰测流出，OpenAI回来了 36氪
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nvidia’s Nemotron 3.5 Embed outperforms Qwen3-VL-Embedding-8B on document search - Crypto Briefing](https://news.google.com/rss/articles/CBMickFVX3lxTE80aHdYSzdZUXdCazhPZGRqSmVDRmhfb0JGdDlhLW8tZlU3V1ctWHFUd0FadWNNR0dwU3NVaDQ0VVRFSUJ6bnNRSWlCYUFHMkRUOFJSMVJvWktKS3Q4YlhhbDJqaFZHVmdqejFlcEhpd3IzUQ?oc=5)
-
-Embedding / 重排 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · embedding · US · 2026-12-06T20:48:15+00:00
-
-Nvidia’s Nemotron 3.5 Embed outperforms Qwen3-VL-Embedding-8B on document search Crypto Briefing
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ByteDance’s AGI bet: No shortcuts, no illusions, and no shortage of ambition - Pekingnology](https://news.google.com/rss/articles/CBMic0FVX3lxTE5WcnpKa0s1R2d3a1BPWGFJbXREVHRDeHpzVEFEd21fRjJGeEp1a1A3eDN2b1hvVnMtVmRGdnNWVUptc015NjFlZnJOV1BZbWJHcm5Ed0MyT2F5UUNHTU93MkhTWk9vd19KSndDbU8weEw3bWc?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-06T17:59:01+00:00
-
-ByteDance’s AGI bet: No shortcuts, no illusions, and no shortage of ambition Pekingnology
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How a New Generation of Startups From Kazakhstan Attracted International Investors - The Times Of Central Asia](https://news.google.com/rss/articles/CBMipgFBVV95cUxNOU1Kbkh3TFBTSU05QlA1S1Rac2x3UGx4T0t5Wmx4SFhyWUdIaklrbHFMUG5zb1U1QnBrQTZEWnhvZjltVGlOMGNhcW9xNk1VMGZhel9yZmJhMmdyZXUwYjljVnVXaWZwNm5scGxOLTVKbzVSblZhb1Z1aHM1c2xaOUR4ZnBoR2ViQUtRcGFzaXJrZFdlX01hV25Wc0g4LVdFWElCSnFn?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-06T17:51:27+00:00
-
-How a New Generation of Startups From Kazakhstan Attracted International Investors The Times Of Central Asia
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Claude-Red：LLM集成中‘请求存活但价值归零’的故障诊断范式 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zNXNtMXhCTHRVTmpTUXJ6VE50LTgyTGl3WmVsNU44TFJJRkFDMjRraDlld013TjhGd2ZEV1NPQmFsekR2d1FNN2E3TXl4NkdsYWNxeHhxekNfX1AzUEhz?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-06T15:50:03+00:00
-
-Claude-Red：LLM集成中‘请求存活但价值归零’的故障诊断范式 CSDN
-
-证据：discovery；来源摘录，待原文核验。
-
-### [OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷 - CSDN博客](https://news.google.com/rss/articles/CBMibkFVX3lxTE5lLVZLeTZRcFltZHgxelNhc2gwb1pESHlKOEY4QWwzS0pzU2NjdUhiNl9MSFJ6Y19zd1hfUExva0E3QjlKVUhZNmVQdnJJSXo5eHc4SVRYTVBuNHU5cm1ZS1p4UVpJaEszUjZUQ1p3?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-06T14:38:17+00:00
-
-OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷 CSDN博客
-
-证据：discovery；来源摘录，待原文核验。
-
-### [2026年AI技术全景学习指南：从LLM到Agent的完整路线图 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kekNRWUZCYTZSZEphV0JrUFpLRmVKRVJYM21zWTRtRFNBc1IyTlppWHU5eHUyeFM5NHhwbmhPbFhURmMzN3lVSG9zYlpyTE5zOEhuU1loRXg5bUdWT3hr?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-06T14:05:00+00:00
-
-2026年AI技术全景学习指南：从LLM到Agent的完整路线图 CSDN
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Claude-Red：面向生产环境的LLM工程化协作方法论 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uWHh2c2xkVW1vYzZNX1NKODNTSVBoYmNyeG9mb29DTDN2MEpNdkxOS3B6c25kNUJKR3hDMW9YbnRxenQ5RWhXWm43N2xxSkp1WW50ZDNfcTlWcW9RZzdr?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-06T13:53:16+00:00
-
-Claude-Red：面向生产环境的LLM工程化协作方法论 CSDN
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Giving AI models bodies: Chinese firms recruit talent for embodied intelligence - Global Times](https://news.google.com/rss/articles/CBMiYkFVX3lxTE95cWZ3SjRPNHd6SEk4Y3BHMXZNWmU4NVBDSGprdXVfTktWYWFsZ1ZicFBTbTlKVVhrdWpwYnJKWjFhbUxDLVVBa211NS1uMTMxSVNMWHNVb0tRSXJnVHJJRFh3?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-06T12:39:00+00:00
-
-Giving AI models bodies: Chinese firms recruit talent for embodied intelligence Global Times
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Microsoft AI Unveils MAI-Transcribe-2.5 at $0.10 Per Hour - MLQ.ai](https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXpsZTFVV2wzelAwbWFuQ3hGdnVqa1F0TTYzQjZKN0hEQmN0bHlxVTN0Q3RkeUlyWTJtU1hzdEhNSFhaZmlHME1obzFBcWhGb1NaODB2NkxvZFYteU1CVFFHcm5wSmRFbW94TTFtUVdLS25vYUNETnRPaG92SG16bA?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · US · 2026-12-06T12:02:06+00:00
-
-Microsoft AI Unveils MAI-Transcribe-2.5 at $0.10 Per Hour MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [谷歌12万美元狂跑47万次机器人实验，得出7条黄金法则！ - 微博](https://news.google.com/rss/articles/CBMihAFBVV95cUxQLV8wekUzUWNjQzNEbmtEcG01eHc3bFg0NGNaanZHUXZYaGRJRDlSNzlPTFNidS0yTGRqeXV5bExLRkZfd3paN01QZnE4NXVjQklDa05XQXNrby1Mb2huU2x5bHduQ3RCd1F0azI5bFpQWUtqaEtmSFBmNWpLRUdHQS14Mnc?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-06T09:21:41+00:00
-
-谷歌12万美元狂跑47万次机器人实验，得出7条黄金法则！ 微博
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？ - 36Kr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GMm13U3RVRkFmRHptd2ZuZ0VDck5RQU9qZWJGVTh2elhQVWhPWjJEM3M0RWF0Y3RxbFZXcHh4dXZMRjRuS3RQN0Fpa3BWdw?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM / 具身机器人 VLA · 行业新闻检索 · multimodal · CN · 2026-12-06T09:17:00+00:00
-
-DeepSeek、MiniMax、Kimi跑步入局，为何基模厂商全都盯上了机器人？ 36Kr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [LLM输入红闸机制：轻量级确定性防护中间件设计与实践 - CSDN](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oS1l4QmdYVnhIb2c4RWtnalpOVzdDTXlhU05KYjR4aUdNTDFNYVpWc3YzT3duMlJocUQ3UUFHLWZabHcyRWhZdEgyTnVObTZNNWY5LUlESVduVHlkWTJZ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-06T09:00:05+00:00
-
-LLM输入红闸机制：轻量级确定性防护中间件设计与实践 CSDN
-
-证据：discovery；来源摘录，待原文核验。
-
-### [阿里腾讯字节卷“声音”，谁真做成生意了？ - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5FNktEWS1KN2RkMFg0NVpOR3pfSEN6RHk4NlFsMHpYZ1hDT3JyS2djUFhlcmE5WEpwSlc5ek04WUpqejdxakFGYy1RZ25TUQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-06T08:11:00+00:00
-
-阿里腾讯字节卷“声音”，谁真做成生意了？ 36氪
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Natural language processing (NLP) | Definition, History, & Facts - Britannica](https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTlWVXkteXUzdUxDeWp4a0JuR016Rm5FYnFleWRadmdPRHBYdVA0ZURLaEY5ek5Tb0s5NlgtRkswYW1WMlRHWmRBejNZd3docUhCX3VhOW1ZVE9WVDFTNEhWQU9XMFNDNEJzWDRPRk9Bc29DdXlQRy1kT1RaWHlZTmFLSlRaaFRIVUE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-06T08:00:00+00:00
-
-Natural language processing (NLP) | Definition, History, & Facts Britannica
-
-证据：discovery；来源摘录，待原文核验。
-
-### [蚂蚁：实现AI全双工异步交互 - CSDN博客](https://news.google.com/rss/articles/CBMicEFVX3lxTE50bUlDWUtpeWRZRDl1NlEwdEIxQ3lZdVJOdENHSFlWOVpWMmpXWDItMFhIdDUzOUVyYWVKWVliT01XQkZScG9jN1p1Zk5adUVKb3ZPZXlJTGY0VzVNNlRuM0JDX1F2ZGhISTFzMVE3Vzk?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-06T08:00:00+00:00
-
-蚂蚁：实现AI全双工异步交互 CSDN博客
-
-证据：discovery；来源摘录，待原文核验。
-
-### [General-Purpose AI Models "Steal the Job": Do Robots Still Need Their Own Specially Trained Brain? - BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE41Q2ZaX1VHWXA0cjRuUkhNb2R6UlJMc2ZicHFCczhCY3E5MU1SQU82SWNHZ01kSURlYnhzV0liSjZDZ3JUYmUtY2k5OWVwOG1BUWFWUDRZTXBRMG44QWFON3paWHp4SXd1bHRzZ2tScm1PaVRHZXc?oc=5)
-
-世界模型 · 行业新闻检索 · world · US · 2026-12-06T00:05:00+00:00
-
-General-Purpose AI Models "Steal the Job": Do Robots Still Need Their Own Specially Trained Brain? BigGo Finance
-
-证据：discovery；来源摘录，待原文核验。
-
-### [具身行业，终于等来了自己的通用智能时刻 - 风闻](https://news.google.com/rss/articles/CBMibkFVX3lxTE5LMkFkSEJYLU0ydWlaT01fSFoya1Zma1daT2lPdlpBajk1T2dnSjVZeUVqejUwUUR2NmZtLXVGLW9udzlGMzdTZkVfVGlhcHZyLVRfTUdiTlJ0cGtSbWdkMWZJaEc1RDZzczU4Nm13?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-05T23:09:05+00:00
-
-具身行业，终于等来了自己的通用智能时刻 风闻
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How to Pick the Right AI Model for Each Task (Without Paying for All of Them) - Alphr](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeVpjOXU3aHh4ZDBCR1M5OEJWUU1GdmxTVjFjejhiZVJienM3NkNhQzNkeG8tRFg2cUwtS1dwUG0tVWUzcGpWWUk4ZTBYR2NBUE9xd055cEFaX0wzNkRWNGhjdjIwYUxJNktTemtpSnNUOHRXTzZRcVd1dGc2MjNSRWRuOWRvSmM0V1l5SXBnTS1IQmliZHQyUTdrVkh5UVE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-05T21:35:22+00:00
-
-How to Pick the Right AI Model for Each Task (Without Paying for All of Them) Alphr
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Upcoming Garmin watches and devices we expect in 2027 - Gadgets & Wearables](https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUxxanVTd2RXNkw0RF9BMnlNYWw2cDBsV0xSOThXdUVZLW5mbTU2eVpSZXZJOWdGcmUyLUtIMy1zWHRPVFJ1WW84T0FacldaLUpaZ0o1WWdacXhwOGJya01fNVVONDVkdW9sR3BQa0lwWXVUOU85aFZqT3BRclZOSkZwNEo?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-05T21:35:07+00:00
-
-Upcoming Garmin watches and devices we expect in 2027 Gadgets & Wearables
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Tessera AI model offers accessible way to view Earth - ESA](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVGxONjZscnVnOGhQZlBFSVMyZVI1Y0E2LVZTVWVVdjVIYlhHOXk2dld0OTloRDM4cHRhMjgweDJnQ01rcWtmZEVaZEMwaVdLTVJISlpEU1pucXRLTW9WTWRhTjM2RktXeGJxVmtkZVJMWjAyRjVvTDV0MXdOT2ZDRTR1ZkxXT004eUNMNVJ2YlhDb1JjalhvYk90anpuajR1Z1ZxWlVhZm5xTS01cVZPdkNPWGNEb2hYS1lGaTZPRVZyZWpPbHpLaVhpWnl5cTN3VVM2eS1wYURZRzB2Vm1j?oc=5)
-
-Embedding / 重排 · 行业新闻检索 · embedding · US · 2026-12-05T18:04:46+00:00
-
-Tessera AI model offers accessible way to view Earth ESA
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Technical Analysis of DeepSeek-V4: Chip Adaptation Strategies and Enterprise AI Selection for Trillion-Parameter Models - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ibEVMN3dPMU43UUVIdy0zVWdQbmU1OExjNXpqYlR1NVZ5V0lON0wzZVROZ0pqSDNXa2gxd3k1bVhtWXV3ckZJMmFhU0V5M2NoQjZRb0tn?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-05T15:49:58+00:00
-
-Technical Analysis of DeepSeek-V4: Chip Adaptation Strategies and Enterprise AI Selection for Trillion-Parameter Models Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Apple unveils 383M CoRe model unifying vision and text without VAEs - MLQ.ai](https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDQ2YTgyZ3cyWFVoMDFmeENiUkNsUWo2MHZfUEdoeHotY0R0SnhOQkR5WG5McXpmbmNmUG5tcnE3ckJtWXA5dUtoQVlScHRyMW5sMHpTYzhZaC1Mc21jVjA4V3JLUTl5aGw3eDhtSUo0a014ZVRiaWFNQXhwQV8xUDdEUHdmNXh6ekZaTkxKVkJSUQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-05T15:22:06+00:00
-
-Apple unveils 383M CoRe model unifying vision and text without VAEs MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Lyra-326M，14岁少年用一块RTX 3060 Ti从零训练了一个大模型 - Pasquale Pillitteri](https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkE5OHFZUFFIaTluYjhQV2ZPTmdmRGFXUFBkYS1EbWY1T0YtcHZBdFlhZmFxbjB3S085OHVkcTVLYmRBUlNDMmU1bUN5OFpleW1LdHo1c0M4M2dfX1FiYWFCbDBLMHRoNE5CazVXdXNDTnBDOFpqQUdaQ240QXMxNUl1VHlsSDg?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-05T13:50:29+00:00
-
-Lyra-326M，14岁少年用一块RTX 3060 Ti从零训练了一个大模型 Pasquale Pillitteri
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ash by Multiverse Computing, the robot model 60% smaller that runs on an edge board - Meteora Web](https://news.google.com/rss/articles/CBMingFBVV95cUxOazZxbE4yNUpiYV9WNHlCTzlkSFQwZWhyVFBGSURzU2JyUGM5aWdaVU5ESVhvMHlKdHdtN3ZZZVBnblNsTURfbXJ5dzJqWjNRNjJ6Vk5xZmtBWGcxZFBUODBoZXRES0ltMnpjNjI1aTFTS2xHSTUzMVFtZzEtNF9oR1g3azBDeGRFM1JsaVc2WU9tOTB5RnRxdXhuVWY0Zw?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-05T13:35:30+00:00
-
-Ash by Multiverse Computing, the robot model 60% smaller that runs on an edge board Meteora Web
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DeepSeek、MiniMax、Kimi跑步入局！为何基模厂商全都盯上了机器人？ - 新浪财经](https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnlwdnB4RXNpR1h0R3M5VjZCWEJOMnNSVkVSMUQyWjNaNFpBczY0bGhnLU5RdVlxbkVnb1lmWWM3YzQxVnpUY1huZjBtY1diQ2wyeHlvNVM1X3hZUE1ZZU5ZVzVTQWVEYnJRdVZJOHNrMmhBQ1MxRFBENWI4elNDLS1OU3l1WXM?oc=5)
-
-LLM 大语言模型 / 具身机器人 VLA · 行业新闻检索 · llm · CN · 2026-12-05T12:26:34+00:00
-
-DeepSeek、MiniMax、Kimi跑步入局！为何基模厂商全都盯上了机器人？ 新浪财经
-
-证据：discovery；来源摘录，待原文核验。
-
-### [IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters - NewsAffinity](https://news.google.com/rss/articles/CBMipgFBVV95cUxObzFFeTRiODhyQURCSVJxbmRQcnNKclliM2hEQUhMVHR4TkV5OEtVNlB4Mkg5M05WblZ1TzlSaEg2ZFFPVmpRY3ZwN1pEOUxNYnUwX0tWVG90Umxtc1NtVXJZVUswZ3JVd1d3eF9NbDhxZkJveXFkNkNUcWNDcUdYWVY2Z0hlZVROQkI5YVZiZGIwdXpJN1o3MUF0YXdVbVdjTWw2V1RB?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-05T12:24:35+00:00
-
-IBM Open-Sources CoFrNets AI Architecture Designed to Reduce Model Parameters NewsAffinity
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Generalized recognition of basic surgical actions enables skill assessment and vision-language-model-based surgical planning - Nature](https://news.google.com/rss/articles/CBMiX0FVX3lxTE13a0FJc21Yal9jMFpGX3FpTU91QU9QVnV3UmJFNlgwbjN6LTNtWERqYUM4eDVwZWVTMGMxSDIwendoZUxiTnlMQk1EbmljUkw3dUpudml5OW8tcTFURlRJ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-05T09:46:09+00:00
-
-Generalized recognition of basic surgical actions enables skill assessment and vision-language-model-based surgical planning Nature
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Is ChatGPT Free? Unlimited Chats and Plan Limits 2026 - Fello AI](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vdkRzdlZvUnR0Q2JCVjN1cUdubGpYMjlBUTA1TzNFY1Q0UDc3VkZPM2lzRGxLSUdhNHMyVWdXQjdsOU9YT2NoU3FpMTk?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-05T08:00:00+00:00
-
-Is ChatGPT Free? Unlimited Chats and Plan Limits 2026 Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2 Molmo 3 Vision Model Beats Gemini 4 Argon on Depth in Own Tests; Code Not Yet Posted - Tech Times](https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcm9ZNnBGU1RMRFpBZ1RscGJiOVRDOEdLS0RsRzROTDJTX2ZtQmc5VkZJYzQxekdqMnA5UWlZbGdJS2p5c0RtRU5iZVRvZUhGVEM2UW9zNGRibUFTU1dZZWI4TC1BeUU4eFhNcF9GOWtLblBHUFBBOEkwMGJTaVVqMW9XcVlmbjF5VWJKdVl6aDVhSzhaRTJEcmk4UHVmTER4RUtERWZUNGdNQm5raVhSYWtYeFNjREdEdkVfQVJDcDNGaVZveGdUMUx6bzdvSkVuT0E?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-05T06:47:00+00:00
-
-Ai2 Molmo 3 Vision Model Beats Gemini 4 Argon on Depth in Own Tests; Code Not Yet Posted Tech Times
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Can GLM5.2 Achieve Technical Breakthroughs in Code Generation Over Global Competitors? - Baidu AI Cloud](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmNnNMNXlfWEtRUlBtcE5GYzRWcXo2d1JiUXk5c3JaSDJkUkZyYUNGX0NSWEU2WVlObzVaWktSbDA1Q1ZaZXNOUGl0V3pib0YtT1NQczB1SQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · US · 2026-12-05T03:03:52+00:00
-
-Can GLM5.2 Achieve Technical Breakthroughs in Code Generation Over Global Competitors? Baidu AI Cloud
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fish Audio 的一日语音技术栈：S3 Pro 与 Transcribe 2 - OrcaRouter](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZUZVaWRqVU1PYmZpWmdZQmZNS0I4bVk1U3RKSzZDZ3diejJpUVNYUHdfanBRRlBUVXhsbk4xLXVQT1FaUTJZY2p4XzNwRXM1d05WZExzQkV6bkpWb083cW13dFZqNlE2SnctZnpPek9mVVVKWm1ERl9iZ01tMTE3NTR0WjMwUXMw?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-05T02:59:55+00:00
-
-Fish Audio 的一日语音技术栈：S3 Pro 与 Transcribe 2 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [OpenAI puts full-duplex GPT-Live voice in the API - StartupHub.ai](https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVFlN1JWSFg4RHBQdWtOT1pXc1dBSGd2R2RIZGhkTzQzNGpZT3h5RzZDc2F4Tm5kYlB6eUd5SHpvSzFpOUMtQzAwU0lLa3E2djR3bElPOUhSRjQ4ZjJMSlRHYVBFVm40V1R3RG54TV9BZF9ERDU2dHpieTNiWnZyVnBVVmMzWUxnVXZ4Y2g2QXVqRG5iQldBNG5PMGJLUkNZMEVuSkxwZ1E0RnNBc0l2WThB?oc=5)
-
-LLM 大语言模型 / AI 视频 · 行业新闻检索 · video · US · 2026-12-05T00:14:39+00:00
-
-OpenAI puts full-duplex GPT-Live voice in the API StartupHub.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Apple CoRe: 383M Params, FID 10.10, No VAE at Inference - explainx.ai](https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1RMMlN2X0dCOGVFbms3bmRXZlByM1RIX2hfdnlYNkZrdks3STIwUTFRXzZnckVHZzh3dlZsV0gxR092QVF5eGR6SVdBMXg5Wlg1Nmx4WmJhaWJGUHZvQ2NFd05jTE9jNkxzUVV1aUh2Y2dsMmh2VUVCbHR2cFlHSWNaUjQ3OFlIempqS3A5ZnlOV1FHY1N5Vw?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-05T00:00:00+00:00
-
-Apple CoRe: 383M Params, FID 10.10, No VAE at Inference explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Microsoft study finds LLMs struggle to spot their own mistakes - Crypto Briefing](https://news.google.com/rss/articles/CBMid0FVX3lxTFBXN2RTUDVUWHRVMU0yZzlGeUxCSGgxLVYwMGhtZ1drLTF0U1QyczhlbHpXNkJjNnZEVUJMbm1kOWhaWWFIME1OZ1g2RmNwQ0F0YXhtanhIdzU3Y3JUWkdVcFRGX2JMSHZxSjNVNG43MWVYbW9iUlRn?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T23:08:17+00:00
-
-Microsoft study finds LLMs struggle to spot their own mistakes Crypto Briefing
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Google unveils MedGemma 2 model for medical AI agents, can also run on smartphones - 디지털투데이](https://news.google.com/rss/articles/CBMixgFBVV95cUxNMHoxX3hyNlkxU1B6aThsdkdjOTEyYXBVOWNsMVJwemE2eC1hVkZFdFd5Ynk1MVhCWlBLYlVFZEwyY2loeDBNZDFCWmZXQjhMdkpJb0g4aC1TS2llS1loZXAwSTdLYU5uODVCUERaY1p6NlBpN0xRY3dROU1NZG5mcEtRQnpucGQzdzJUZktranQ2X1ZVRDBQM1I0SHlacjlQemRzblU2T0tzYy1USEtNTkYwbWFhQi01Yk9WZUxZS0dTX0NGTlE?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T23:03:40+00:00
-
-Google unveils MedGemma 2 model for medical AI agents, can also run on smartphones 디지털투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [New Products - Tech Briefs](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRnl0YjlTRnhMZTZNZFVKWWFiTGt1ZWxfWnl2LW1xZGFhaVFWSVY5ZGNvcHh3eFFWUjYtaWhDV2JrcjZrLXZhQWgyMFR6YnVvdHkwMDlnd0ZMS0ZPN0JnUzRseEk4cjlmcDdkZlpTLTF1aHp2eG5uNjFmd0RMWXdYMENlTFdjQQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-04T18:09:10+00:00
-
-New Products Tech Briefs
-
-证据：discovery；来源摘录，待原文核验。
-
-### [IBM 开源 CoFrNets，助力打造参数高效的 AI 模型 - Unite.AI](https://news.google.com/rss/articles/CBMikAFBVV95cUxOYkFqbUM2YlFyQXY5dFBYNHE3R1lRbjNTTWhXaUVmMlRCYUdtSEd0bmZkNjhCTHgtQWhDRjZHT1ZBYnN4ZmVUNVo0UDNfLU84aFBtb1BUNjA4cFlFdmpMalRYbVVhelhiZHZFLUI5eVhSaHI3cDNNZ3hQZDVmUEtEZm9SM3hQZDRjVElhMW9NLTA?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-04T17:56:07+00:00
-
-IBM 开源 CoFrNets，助力打造参数高效的 AI 模型 Unite.AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Multiverse Computing Shrinks Physical Intelligence's pi0.5 by 59% With Edge Robotics Model Ash - MLQ.ai](https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEgyTXY0NnJjdlk4aHBUOWsyQXFvcVg4VmUzdnBReUZRZnVlN2RORVdSdVh4WGQ2Ymh2d04wZHJad0h0eTh1TlpNTzZNY2FRYlRwY0VhRklPR3BRUHRlM3pTa2ZKSGU1MEdQY1RtUXVuVmFaaGVocjZfcVl0VjQ0X2tkWWNYNkpSZVlaaVlhMUJhOVBSOXB6OC1YUVljaUptbXJzOVpFZmZZS3oxTDhzNDBn?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-04T17:31:59+00:00
-
-Multiverse Computing Shrinks Physical Intelligence's pi0.5 by 59% With Edge Robotics Model Ash MLQ.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI实时交互与智能体加速演进：谷歌推Gemini 4音频模型，OpenAI扩容Dots - Dosya Haber](https://news.google.com/rss/articles/CBMif0FVX3lxTE5mU1ZEcGZjdUdlcTVDRWpadl94clVLRURwMzdJSDNOTXNaelc5STBndnl5Rk5hRlI5OUdBQWhfRXV4VkdvdDFXalNRb3RTZGl0bGM5OC1PaEtndk1taXFLX2tCa1RKMmliczF6SU9qcWVBT1lnb29rQjlLel9pSWM?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T17:24:00+00:00
-
-AI实时交互与智能体加速演进：谷歌推Gemini 4音频模型，OpenAI扩容Dots Dosya Haber
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Bernt Øivind Børnich - yespress.io](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RREVoVE9hZU1vc1I3R0FJS25JSUZCcHpIdW1FeWVXSnFlU0o0cXFSVmp4UnlxQVJ2ckRDTE81emJ4T3l6WFZZeQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-04T16:32:23+00:00
-
-Bernt Øivind Børnich yespress.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
-
-LLM 大语言模型 · OpenAI 官方新闻 · 2026-12-04T16:00:00+00:00
-
-Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
-
-证据：primary；来源摘录，待原文核验。
-
-### [具身之家 - 具身之家](https://news.google.com/rss/articles/CBMiY0FVX3lxTE96OXg5OUZnd09Xc3g0Y1pWOWtVYlJ3SDFBU2xEc3pjMU1sWTZ1d0dZbFFFUFRvRGhwSEFBd1NzRlhjMlc3Qmlpb2VIQzN0RllmenFUZE9iN2h1b1lWZUFmcjVtZw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-04T13:02:37+00:00
-
-具身之家 具身之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [How to Detect AI Bias Before a Model Goes Live | by Michael lyam | Dec, 2026 - DataDrivenInvestor](https://news.google.com/rss/articles/CBMingFBVV95cUxORUtUOTVQSVRDSkk0Y1JTcmJneTh1cTFMalhvNW9jNzE0UnFYSUJmclBvQkxSOG5NdmRqeWF6SHJxZEctaWVHby1faEZBWi1zZEJPLTJscjFTeHRUSjBFcDIwdzNLbFBEZWVyME1kVGY3TVl6NzlqaVZIVTJTMXVENzZ5VVA3M2dkemxfOC1Gek1FYVVkRDlGMWFpWUYxUQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T11:34:35+00:00
-
-How to Detect AI Bias Before a Model Goes Live | by Michael lyam | Dec, 2026 DataDrivenInvestor
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Prelude 9B: Europe has its own artificial intelligence, but it competes by different rules - Računalniške novice](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT3ZnSldNZkNyYTFqbzdCdFpCcnVoVXJFTF9aUU1zNi1WU3M1MmFRQUswMk5OMmEwcWZlSkZZaE1IVVpnblhqSDA5NHBqMXhWN3FITW8wRFJrc3lydHB0cUZsRjZsMGNOREtOYW5URWxhLXluUHF1NXhyNDF2akFEd1NvRHZhNHFVbUVEbHh5SVdTWllSc1RrT3doT1cxRHpJMG9nRFBLMkc2c2NlN3VFUnVaYXZaNWMwX1gzamQ1X0p1eFU?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T11:15:00+00:00
-
-Prelude 9B: Europe has its own artificial intelligence, but it competes by different rules Računalniške novice
-
-证据：discovery；来源摘录，待原文核验。
-
-### [武汉江夏首单“Token贷”落地！江夏科投打通“算力+金融”闭环 - 湖北日报传媒集团](https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4T0Fka3c5VlVndXVsY1kwNDAydXdzQVFtQl9waUw4ZWpTQ0NqVzk1Mmgzek5COXBSMkhxcmxSTGdjR3pGRVFCTVJPbGZ2bGJ4ZXA4LTRyWXVDLWdXOXc?oc=5)
-
-AI 视频 · 行业新闻检索 · video · CN · 2026-12-04T10:54:53+00:00
-
-武汉江夏首单“Token贷”落地！江夏科投打通“算力+金融”闭环 湖北日报传媒集团
-
-证据：discovery；来源摘录，待原文核验。
-
-### [The AI security sector is poised for expansion; focus on cybersecurity and large language model targets - Moomoo](https://news.google.com/rss/articles/CBMiswFBVV95cUxPWFduOTRyZ2UtOTZ1amJldmVOWDlieFcxR0ljRWU3UHR5bVk5b1BVM3dNenFpbWZ6c0J6MUI5a0VWUHJBUlIyQ0FRV1VBNjhsSWNoX09OQTdsazhJc3JfZUdmakhxYlB0WU5KcFh5SS1pdHBRdXlQUGxjbnZQazREREpCQVVuMHVMYVFXNER0NHNEeXBZRzJ0ajkzWHN1UzNZdU5EUk9kQXJZbG84QTV5dFdMWQ?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T09:28:11+00:00
-
-The AI security sector is poised for expansion; focus on cybersecurity and large language model targets Moomoo
-
-证据：discovery；来源摘录，待原文核验。
-
-### [具身之家 - 具身之家](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hdnBMWF9kM3RXWTUyaUhwWnlRNDNOc18yZmdQNkJ3ZHR6QVpDREZmMGhCWGhhazJwUF9yVWVGUFNBOXRWUzVBRnlwYWt6YWpHSkFJTE5qSDZEbG5mWmFyckdxUQ?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-04T09:25:49+00:00
-
-具身之家 具身之家
-
-证据：discovery；来源摘录，待原文核验。
-
-### [VisionPsy2 与 WeVisOne-VL-4B：文本回答 vs 掩码 - OrcaRouter](https://news.google.com/rss/articles/CBMic0FVX3lxTE1RaEwyUEdYVkloWFVldGw4T3N4NjFqMDhnbFZSeENiUnV0OFNNalZqeTI5T2x4NmZXQXlFSWZrdFNnNlBzdDlRNnZNaVRIX2JNU1NlMzEyaURzcl9fOGJDa0xNenVBX1RsSVFWN3V5VC1Lb2M?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-04T08:41:51+00:00
-
-VisionPsy2 与 WeVisOne-VL-4B：文本回答 vs 掩码 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ChatGPT花钱之处不胜枚举，营收却停滞……AI产业危机论再度升温 - 매일경제](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wNlZOV3Rva0pTM08wMVhLU3lfUnJqSU9udFZQdFRCd3lFZ1BSc3A3YTJfRC1SUUU4azc1emtLMXFaV1ZNakpTcjNyQUpVSXc?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-04T08:41:09+00:00
-
-ChatGPT花钱之处不胜枚举，营收却停滞……AI产业危机论再度升温 매일경제
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ai2 Molmo 3 Reads Images in 3D: 8B and 4B Models - shattered.io](https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdHFtZElZWUttNm13TU1LWW9MQ0NhNThUV1ZJLWVTbGo2OGJ3bjZrT3pYcUVZQ3VYckFMNzNMYmdPVVI2YzZpY19ETWFGdXd3M3JTazc1U1pZQm03ZlEwRS1yNm12bWtqcDRza3R4MDBIWkxQWldFRlRVSlR2QQ?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-04T08:00:00+00:00
-
-Ai2 Molmo 3 Reads Images in 3D: 8B and 4B Models shattered.io
-
-证据：discovery；来源摘录，待原文核验。
-
-### [ChatGPT Image Generator: Images 2.6, Limits & Cost - Fello AI](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FeEpqV0ZGYk9IZlZPV2ZtSlUydzQwaFZMSHRSQ1lFdVJpbXBqTk5FX2VoQ3hRc2JLM3RxdkJPUGhLTFlnUXhyZnY3YzJ4WlZqSUhEZzk5Zw?oc=5)
-
-图像生成与编辑 / LLM 大语言模型 · 行业新闻检索 · image · US · 2026-12-04T08:00:00+00:00
-
-ChatGPT Image Generator: Images 2.6, Limits & Cost Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [AI GIF Generator From Image: How to Turn a Photo Into a GIF - Fello AI](https://news.google.com/rss/articles/CBMiTkFVX3lxTE94bzY2bzFibzItYUlWeHJzYVdUaTB0VjcxNGt2dnBLamdURnQ1NUxISkdheXYycktsdlQxanY5YXZpbTdHcXdDN0d2T01kQQ?oc=5)
-
-图像生成与编辑 · 行业新闻检索 · image · US · 2026-12-04T08:00:00+00:00
-
-AI GIF Generator From Image: How to Turn a Photo Into a GIF Fello AI
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Alibaba opens ‘Bermuda’ model to scientists in push into AI for science - 联合早报](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkhHeF93cVljRDZvTlB6ZlJuZ2U0SVdhVzZlckMwb3VaOVZFMlByNDk4c3ZFMFJiRXJsTTVPU1RCTXpiZUp6UjBsSDBqQVlqa2dobG9JbV80eTBkREJzdGtUQnNlYUJhWXR5ZEVxSjE5dGQ0UGRGN01fSnRMSXZSMXJ5bTF3eFp3YkZnVHNES0VmYXJiazdOX3ZR?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · US · 2026-12-04T07:37:53+00:00
-
-Alibaba opens ‘Bermuda’ model to scientists in push into AI for science 联合早报
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fish Audio S3 Pro：发音稳健性以 95.8% 位居第一 - OrcaRouter](https://news.google.com/rss/articles/CBMijAFBVV95cUxNeU1IMWVsNlhzRWJMYzZNeEZkYU1zYTE0REVKZGZZNWg4dk93clNRRDBGX19ZM0Y2aWNjdzA5anJncGY4LWlIQTdiTHo4TE0wbklsYUZKWGgtcjY5Z0RXSHl4a2NXTnJxUGloeF9maWkweDlVQXc5aG44bjhLQl85WGVfUVY1TkZ0VnhnYQ?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T05:57:23+00:00
-
-Fish Audio S3 Pro：发音稳健性以 95.8% 位居第一 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [LingX-Live-1 与 Qwen-Audio-3.1-Live：宣称与测试 - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTE05UTc5ZHRDNURjWTdtSWFtZlg4V0xTNmg1Z091Q2I1ckZmdlgxc19sVVRGRE9Ua3dEOURqaDBhZFFCZG9xUTFmck10dlQ5MlhWbTNJRW9FSmtnbjdSc3JnTzlKNVhUMnBKQzNXeU02TzlkejZ2UlZGcFdMaVE?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T05:36:08+00:00
-
-LingX-Live-1 与 Qwen-Audio-3.1-Live：宣称与测试 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [QAPT: Question-Aware Path Tracing for Vision-Language Models - GameDev.net](https://news.google.com/rss/articles/CBMilAFBVV95cUxQWjNhXzZlYmdRcmswQ09KN2gtSHJqcXVzS3NqYjV1M3JKTWFfTTM2UGNnbFlKWVhjQ2NBTTdncUljV3FEc2czZGtINGNXR25QWHp6NHRhbng1SHA2MW9ZQnN1M2pXcmEtU3NDREdxNHhQN3lGNjdfU0JCaF9WTjg2VUhpYTI1eTR4cHBCVEdxM1QwNU5D?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-04T05:30:44+00:00
-
-QAPT: Question-Aware Path Tracing for Vision-Language Models GameDev.net
-
-证据：discovery；来源摘录，待原文核验。
-
-### [来现场见｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！ - 智源社区](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JWDRvVlhiZWRxcFlFRnVYWENMZ0NxRUF3bmd1eXYzUzJGRjl0VzJfcnFibXBWcmJLN18yaFlKU3V4TWNlZ0JmWQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · CN · 2026-12-04T05:20:00+00:00
-
-来现场见｜硬核嘉宾阵容！MEET2027带你抢先一步看懂明年AI风向！ 智源社区
-
-证据：discovery；来源摘录，待原文核验。
-
-### [LingX-Live-1 首次亮相达 98.8%，未公布延迟数据 - OrcaRouter](https://news.google.com/rss/articles/CBMifkFVX3lxTE90bWlQQ0JJaXpIbEFTaGxyd29WLXJadEFKSG84cmhYRWZuTkhxQnBKOElxdzU3REswRjdlREtOT0NmWWRaOUEzdzJRXzdNRUJfczF5TS00R0E4S2Z1VzQtMFZYTDZERkZoVTBqa1ZhU3FBazRIdGhGZGtCRzZfdw?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T04:40:26+00:00
-
-LingX-Live-1 首次亮相达 98.8%，未公布延迟数据 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [一句话改三个视角，小米让机器人少采数据 - CSDN博客](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sMDF6VEpKbnJ5X3NYTVJncDR2V09vOVBkNzMzZ0h2MFpEX2M3YnFSaHM0SmxUVVZKSWVFTXFyRGZHbTRYTzdkQzVncHQwblZQMlMyY0hVZzd6NnZicHgzNVI0dkxXb1E?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · CN · 2026-12-04T04:36:53+00:00
-
-一句话改三个视角，小米让机器人少采数据 CSDN博客
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fish Audio S3 Pro 对比 Qwen Audio 3.0 TTS：在文本不再是英语之前更便宜 - OrcaRouter](https://news.google.com/rss/articles/CBMiggFBVV95cUxPWnVhNU1IVDR6emVFS3k0LW5tTVpVZHRLc3NkbnpNZlhxaXdESWlNaktyMFFzbDhrVUdpelkwUlJsNV9Mc0R3TEpFZkZWSFB5ZEVkTnY5aU1tWE9uUVo0UTFNWFlfUW5xSnlBZGo1dzFPNmNRTWViZ3pOSElCbGlWY013?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T04:30:40+00:00
-
-Fish Audio S3 Pro 对比 Qwen Audio 3.0 TTS：在文本不再是英语之前更便宜 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fish Audio S3 Pro 与 Sesame Preview：你能买到什么 - OrcaRouter](https://news.google.com/rss/articles/CBMifEFVX3lxTFBJa2hTb1p6N2FLaDBFS2JqX0VMVkFZeFFaX1c1V0s5U2NTUElDMVJLT0E0YzQwYkVLT3h4TVNQWTJoVEY5X0hyRFd3SThDZ0h1aHZRRnFDamNzQlFaZHNTbmhZRHZFa2lOVjFzNlZIaW1EWmg0VHpSWnlnbTk?oc=5)
-
-AI 音乐 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T04:22:12+00:00
-
-Fish Audio S3 Pro 与 Sesame Preview：你能买到什么 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SOV-Omni-1-Mini 与 Qwen3.8-Omni-Flash：自建还是租用 - OrcaRouter](https://news.google.com/rss/articles/CBMigAFBVV95cUxObFhpekVJOHFUTW1hSXJsc01CMVFRV1E3NlB4a3FDdW9uTHlGYnlBYnEwUExJTWtWZlpaaWVNZDlLZkdDZ2F2TnJjRnJVNXVEQi1kV1hSWWFqTnVGbEIxbmVSdGN2S2NLWWRldVBfa0RQYWJIVGpSVGliNGZrVk5CMQ?oc=5)
-
-LLM 大语言模型 / 语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T04:13:09+00:00
-
-SOV-Omni-1-Mini 与 Qwen3.8-Omni-Flash：自建还是租用 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ergo 1.0 Cyber Post-Trained 与 Ergo-1.0：有哪些变化 - OrcaRouter](https://news.google.com/rss/articles/CBMihgFBVV95cUxQMTREVkhSRWdnMzMtTW85cDdXTkJCaU4wUXlFRFd1UEJkT0FXdm95RjlYMnpCVVRDVFRGZDJLY2VVYThTSmhwT1Uyc1pqbmVaakFSdUZrb2VwbHFKRFF1R2lqVEFfZlBQcmNrb0g5SEtLZHZ2VnA3YTJGTFVqbEo1Y0FxU3EyQQ?oc=5)
-
-代码模型 · 行业新闻检索 · code · CN · 2026-12-04T03:24:25+00:00
-
-Ergo 1.0 Cyber Post-Trained 与 Ergo-1.0：有哪些变化 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Xenon冲刺科斯达克IPO，加码自建AI基础设施并布局推理云 - 디지털투데이](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTBIaWZkdC1NRGtqUG5sLW1BNm44NEVOQUxxM0JPMjBJb3VqZm1xb0FONTVrMlRmRF91RkM3cWU4SWpHNkZva0Z1OUdNdW9BLS14LVVLNmxKZXR6T0NkMnlTYUo1eHpjd3R3Q3JSaTdqYkFaN2U0MnpMN0lSMDNJSGppblFGNjZfckoxcXVkMURyQTdTNDN2UFNwQlMwaW9kX3Nicy1UTHFiSDZDSU1LNnh5R05waE8z?oc=5)
-
-LLM 大语言模型 · 行业新闻检索 · llm · CN · 2026-12-04T03:00:27+00:00
-
-Xenon冲刺科斯达克IPO，加码自建AI基础设施并布局推理云 디지털투데이
-
-证据：discovery；来源摘录，待原文核验。
-
-### [SOV-Omni-1-Mini：在 tau-Voice 2.0 上达到 44.9%，开放权重 - OrcaRouter](https://news.google.com/rss/articles/CBMihgFBVV95cUxOdTNYSzdmQUVZVXFCdVZPdFVWRVNHQmJXZ0FTb3haQk1xeGxIN3dfTHlLM1pBNWlocUU1MzhlVS1hd2JoZlY3NTI5LTBDQTVndE91emtNQ08zbmh6LXpVZi1aRmlpVkNoRUpMd0NWdDlva0MwRE85emV2R3ZZZmYwbXIwUUNMUQ?oc=5)
-
-语音与音频理解 · 行业新闻检索 · speech · CN · 2026-12-04T02:26:09+00:00
-
-SOV-Omni-1-Mini：在 tau-Voice 2.0 上达到 44.9%，开放权重 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology - Fujitsu Global](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ieDlRcU1jV3J2VnV0clFCNlNkd01ocktMeGFFNG1ZRDh6eHVjT0ZpbWtFS05hbGx3ZTFoTk1uQzlScDNwUmx5Vkp0REkxeTVjUkhhemFheGRkeUxNNlE1WDVndnc?oc=5)
-
-代码模型 / LLM 大语言模型 · 行业新闻检索 · code · US · 2026-12-04T02:12:22+00:00
-
-Fujitsu accelerates transformer-based LLMs up to 10x with new AI architecture and model conversion technology Fujitsu Global
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Nvidia gives some staff two-year stock grants as its shares sit far below their peak - Startup Fortune](https://news.google.com/rss/articles/CBMisgFBVV95cUxPTERMMWFqSW9UMS1Od2pOaUJWM2lCb0ZIVU9NeGtXZ090cVBsZFl1cHA1VXdsYWluTkVkY3dEejZsSkNWdTdqZmNsaFY1V3ZRbUtjZlc4TWZuY25JYlBmUlpGb2ZyblBkWHNrRkxlRUJqamNsZDhiV29yMzBJYjVYNWRwZkttdVhBcmttbUVnVTRuVjlQSXFQZ1JmUlZ6Ymd2NUVKbTh0anZITllYaWUxbkJ3?oc=5)
-
-AI 视频 · 行业新闻检索 · video · US · 2026-12-04T01:50:23+00:00
-
-Nvidia gives some staff two-year stock grants as its shares sit far below their peak Startup Fortune
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Molmo 3：4B 在 8B 自己的基准测试行中赢了 10 行 - OrcaRouter](https://news.google.com/rss/articles/CBMid0FVX3lxTFBEd0ozSWtsZHptLXU3d3V3MUxJUlhmeXdyZWJuclBkR2tsRzV3aURlUTg1OWR6SXNLaFZyUVdGWldtM2ttUUQ2Q1NaTzdmUUhaSWVYU1NKWXozV3ZSeXdpZE5aOXcxbVUzcEZvSm9fNnJjWlZEWGJZ?oc=5)
-
-代码模型 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-04T01:46:47+00:00
-
-Molmo 3：4B 在 8B 自己的基准测试行中赢了 10 行 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [RideFlux Selected as Lead Institution for National Core Project on E2E Autonomous Driving - 매일경제](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jamRTejJjaHIwN3ZueTE2dGxaUmpGZXlHQ2NkU2tkdkFLWktYcjI2THlFRVZkVTIwT3NTZHFyZDZPMXhheU9rNDVDdw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-04T01:30:24+00:00
-
-RideFlux Selected as Lead Institution for National Core Project on E2E Autonomous Driving 매일경제
-
-证据：discovery；来源摘录，待原文核验。
-
-### [DeepSeek and Moonshot Hire for Physical AI as China’s Labs Chase Robot Brains - explainx.ai](https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXBrMUsxMGJRZ2NMelJva0dpdkxaWmh4NnFxTDN6dEJUTk1RNVBQcjVDV3RfTTJyR3RoSHFBbFhmSDRJY1E1SGN6cHd1bVlBd0xkRDYza0tQMU5KaXpYRWc0UVBWS0hNVlRIWEVKaDVjX3hRS2dtaE4tUHY2S2ZiYWZaR0UtLVBU?oc=5)
-
-LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-04T00:00:00+00:00
-
-DeepSeek and Moonshot Hire for Physical AI as China’s Labs Chase Robot Brains explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Recurloop Transformer: 2× FLOP Efficiency, How to Run - explainx.ai](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdkl4VGlzMU9WMUxjbklueUlPcnJORGdsNVVBc3dhVDhSTWd1eEE2Z3RTMVFXUWhwcmlPdFlYbW83RWlzeExtSnNTbjhKZXlfZ1V1RV9RQjRVTVJCUUlOYXR2NjVVcEtkZzMtZHREZW0xdHNPOXJzell2V1U3cXJJajVySnA?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-04T00:00:00+00:00
-
-Recurloop Transformer: 2× FLOP Efficiency, How to Run explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Ash Robot Model: 60% Smaller π0.5 for Edge - explainx.ai](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdXVQZzc1aW1FRDJMMjQwOU1Ta2FrVDJzRlBRZlA3YlIxN3A0TDFwQ0NXSkdqUmNPSC1DX3N4VWZ5MFdBU1JUTVQxQjNqYXBGZzF1TE5xYXhITTEwX0lCd3Z1eW1OVkxiZ1RCRGRrdEdUb1N6TFFWZHppYWJxNXEtRw?oc=5)
-
-具身机器人 VLA · 行业新闻检索 · robotics · US · 2026-12-04T00:00:00+00:00
-
-Ash Robot Model: 60% Smaller π0.5 for Edge explainx.ai
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Molmo 3 与 MiniCPM-V 4.7：仅支持 fp32 对比适配手机 - OrcaRouter](https://news.google.com/rss/articles/CBMibkFVX3lxTE5na05YOVNidFVWTFVYaThKcjk1WXU5RUpMVW1NNm1tbGlUMVQ1VUZ0TjhkX2dkU1E4MHpUMndJZzhCR3RDX094UXRlNy1ObUh5ekc5cnpYYnAzTTZ3cEhKMlhJSTFMekdLZWFUdDVR?oc=5)
-
-代码模型 / LLM 大语言模型 / 视觉多模态 VLM · 行业新闻检索 · code · CN · 2026-12-03T23:56:25+00:00
-
-Molmo 3 与 MiniCPM-V 4.7：仅支持 fp32 对比适配手机 OrcaRouter
-
-证据：discovery；来源摘录，待原文核验。
-
-### [Omni-Reason-1 Passes 101 of 170 Computer Vision Tasks in Team Tests - The Newport Plain Talk](https://news.google.com/rss/articles/CBMiswFBVV95cUxNcjF6aUhkY2NXakFJTFJOeENDQmhKYm5zRGd0VW9kS3p5cWtfOWdpSHByZGV3ZUZ1QTlkRkx5ZFQyeHhCdUU5R3gweGZoVC1rUDl6YzFWYXY3a2ExN1dPVW9oWjJlUF9HaEZNZWpOWXFZSDRZT1FuVTRuMEV3OW90RXBTSTRPbUd2SXhLcFM5cDJneEtTY192c3drR3JBTkxwRWpIb3RHYVlYaUgxSml4eWdBUQ?oc=5)
-
-视觉多模态 VLM · 行业新闻检索 · multimodal · US · 2026-12-03T23:23:43+00:00
-
-Omni-Reason-1 Passes 101 of 170 Computer Vision Tasks in Team Tests The Newport Plain Talk
 
 证据：discovery；来源摘录，待原文核验。
 
@@ -6437,37 +6245,37 @@ Omni-Reason-1 Passes 101 of 170 Computer Vision Tasks in Team Tests The Newport 
 ## 来源状态
 
 - Google AI 官方博客：成功；原始 20，本周去重后 2。
-- OpenAI 官方新闻：成功；原始 1457，本周去重后 6。
-- Hugging Face 官方博客：成功；原始 935，本周去重后 3。
+- OpenAI 官方新闻：成功；原始 1473，本周去重后 4。
+- Hugging Face 官方博客：成功；原始 941，本周去重后 4。
 - arXiv 视频生成：成功；原始 40，本周去重后 40。
-- arXiv 音乐生成：成功；原始 40，本周去重后 3。
-- arXiv 世界模型：成功；原始 40，本周去重后 34。
+- arXiv 音乐生成：成功；原始 40，本周去重后 0。
+- arXiv 世界模型：成功；原始 40，本周去重后 38。
 - Hugging Face 最新视频模型：成功；原始 30，本周去重后 30。
 - Hugging Face 最新音频模型：成功；原始 30，本周去重后 30。
 - Wan 视频模型 GitHub：成功；原始 30，本周去重后 0。
 - 腾讯混元视频 GitHub：成功；原始 30，本周去重后 0。
 - AudioCraft GitHub：成功；原始 30，本周去重后 0。
 - NVIDIA Cosmos GitHub：成功；原始 30，本周去重后 0。
-- 行业新闻检索 · video · CN：成功；原始 52，本周去重后 52。
-- 行业新闻检索 · music · CN：成功；原始 46，本周去重后 14。
-- 行业新闻检索 · world · CN：成功；原始 11，本周去重后 11。
-- 行业新闻检索 · video · US：成功；原始 68，本周去重后 68。
-- 行业新闻检索 · music · US：成功；原始 4，本周去重后 4。
-- 行业新闻检索 · world · US：成功；原始 16，本周去重后 15。
-- 行业新闻检索 · llm · CN：成功；原始 41，本周去重后 40。
-- 行业新闻检索 · llm · US：成功；原始 65，本周去重后 65。
-- 行业新闻检索 · multimodal · CN：成功；原始 7，本周去重后 7。
-- 行业新闻检索 · multimodal · US：成功；原始 50，本周去重后 45。
-- 行业新闻检索 · image · CN：成功；原始 47，本周去重后 46。
-- 行业新闻检索 · image · US：成功；原始 68，本周去重后 58。
-- 行业新闻检索 · speech · CN：成功；原始 37，本周去重后 35。
-- 行业新闻检索 · speech · US：成功；原始 54，本周去重后 50。
-- 行业新闻检索 · code · CN：成功；原始 53，本周去重后 46。
-- 行业新闻检索 · code · US：成功；原始 52，本周去重后 35。
-- 行业新闻检索 · embedding · CN：成功；原始 0，本周去重后 0。
-- 行业新闻检索 · embedding · US：成功；原始 23，本周去重后 17。
-- 行业新闻检索 · robotics · CN：成功；原始 18，本周去重后 14。
-- 行业新闻检索 · robotics · US：成功；原始 43，本周去重后 31。
+- 行业新闻检索 · video · CN：成功；原始 48，本周去重后 48。
+- 行业新闻检索 · music · CN：成功；原始 49，本周去重后 25。
+- 行业新闻检索 · world · CN：成功；原始 24，本周去重后 23。
+- 行业新闻检索 · video · US：成功；原始 66，本周去重后 66。
+- 行业新闻检索 · music · US：成功；原始 2，本周去重后 2。
+- 行业新闻检索 · world · US：成功；原始 10，本周去重后 7。
+- 行业新闻检索 · llm · CN：成功；原始 43，本周去重后 43。
+- 行业新闻检索 · llm · US：成功；原始 34，本周去重后 34。
+- 行业新闻检索 · multimodal · CN：成功；原始 8，本周去重后 8。
+- 行业新闻检索 · multimodal · US：成功；原始 39，本周去重后 36。
+- 行业新闻检索 · image · CN：成功；原始 47，本周去重后 45。
+- 行业新闻检索 · image · US：成功；原始 67，本周去重后 65。
+- 行业新闻检索 · speech · CN：成功；原始 52，本周去重后 51。
+- 行业新闻检索 · speech · US：成功；原始 42，本周去重后 41。
+- 行业新闻检索 · code · CN：成功；原始 62，本周去重后 54。
+- 行业新闻检索 · code · US：成功；原始 37，本周去重后 30。
+- 行业新闻检索 · embedding · CN：成功；原始 3，本周去重后 3。
+- 行业新闻检索 · embedding · US：成功；原始 16，本周去重后 12。
+- 行业新闻检索 · robotics · CN：成功；原始 16，本周去重后 10。
+- 行业新闻检索 · robotics · US：成功；原始 36，本周去重后 26。
 
 ## 覆盖缺口
 
