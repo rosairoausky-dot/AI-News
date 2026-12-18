@@ -6,6 +6,7 @@ on:
       - 'README.md'
       - 'agent.py'
       - 'sync_workbench.py'
+      - 'refresh_social.py'
       - 'public_fetch.py'
       - 'config/**'
       - 'reports/**'

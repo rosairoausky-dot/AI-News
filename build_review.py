@@ -18,6 +18,14 @@ def build():
     counts = {d:len(re.findall('domain: "'+d+'"',app)) for d in ['video','music','world']}
     from sync_workbench import sync
     app = sync(app, report, ROOT)
+    snapshot=json.loads(re.search(r'id="researchSnapshot" type="application/json">(.*?)</script>',app,re.S).group(1))
+    from agent import webpage
+    history=json.loads((ROOT/'reports/index.json').read_text(encoding='utf-8'))
+    view_report={**snapshot['news']}
+    if snapshot.get('social'):
+        view_report['gaps']=list(view_report.get('gaps',[]))+['社媒为公开搜索索引摘录，非登录后原帖全文；账号身份和观点真实性未核验。微信公众号、小红书没有取得有效索引条目，不表示平台没有动态。']
+    news=webpage(view_report,history)
+    (ROOT/'site/index.html').write_text(news,encoding='utf-8')
     taxonomy=json.loads((ROOT/'config/taxonomy.json').read_text(encoding='utf-8'))
     catalog=json.loads((ROOT/'reports/catalog.json').read_text(encoding='utf-8')) if (ROOT/'reports/catalog.json').exists() else {'projects':[]}
     base=app[:app.index('DATA.push(')]

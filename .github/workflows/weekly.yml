@@ -26,6 +26,7 @@ jobs:
       - name: 重建工作台与统一页面
         run: |
           python refresh_catalog.py
+          python refresh_social.py
           python refresh_media.py
           python refresh_rankings.py
       - name: 构建公开页面

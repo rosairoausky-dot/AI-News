@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:53:19.611563+08:00",
+  "generatedAt": "2026-12-18T10:25:49.143552+08:00",
   "boards": [
     {
       "id": "aa-video",
@@ -409,8 +409,8 @@
           "url": "https://artificialanalysis.ai/video/leaderboard/text-to-video"
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
-      "contentHash": "62798419f03bfdf70c802d09b8eb937417d6a9b69d3de1bf901055529827d34a",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
+      "contentHash": "5c2b60895961db3fc8742856a8cffec4b7ec40d94808e234d5db136c716aa665",
       "status": "ok"
     },
     {
@@ -576,7 +576,7 @@
           "access": "Open weights"
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "contentHash": "d0139c9a6c5beebcde447ab4a9b76fe90d907a648d2feedd8ec2dbe99980285b",
       "status": "ok"
     },
@@ -683,7 +683,7 @@
           "access": "Open weights"
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "contentHash": "d0139c9a6c5beebcde447ab4a9b76fe90d907a648d2feedd8ec2dbe99980285b",
       "status": "ok"
     },
@@ -1086,7 +1086,7 @@
           "rank": 35
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "contentHash": "a1c51fa9e6f1d4970f58293f4f648dda890a68d987f48b21ab8e61e0542adff3",
       "status": "ok"
     },
@@ -1489,7 +1489,7 @@
           "rank": 35
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "contentHash": "a1c51fa9e6f1d4970f58293f4f648dda890a68d987f48b21ab8e61e0542adff3",
       "status": "ok"
     },
@@ -1619,368 +1619,380 @@
           "rank": 19
         },
         {
+          "model": "Mistral 5 Flash Max",
+          "score": 40.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 20
+        },
+        {
           "model": "Amazon Ergo",
           "score": 38.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 20
+          "rank": 21
         },
         {
           "model": "Claude Haiku 5.5 Max",
           "score": 37.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 21
+          "rank": 22
+        },
+        {
+          "model": "Mistral 5 Nano Max",
+          "score": 36.0,
+          "url": "https://artificialanalysis.ai/leaderboards/models",
+          "rank": 23
         },
         {
           "model": "Grok 4.7 Xhigh",
           "score": 35.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 22
+          "rank": 24
         },
         {
           "model": "Tencent Hy4",
           "score": 35.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 23
+          "rank": 25
         },
         {
           "model": "Ling 3.2 Flash",
           "score": 33.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 24
+          "rank": 26
         },
         {
           "model": "Beam 2.0 (Pre-RL Checkpoint)",
           "score": 31.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 25
+          "rank": 27
         },
         {
           "model": "ERNIE 5.5 Flash Preview",
           "score": 31.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 26
+          "rank": 28
         },
         {
           "model": "Inkling 2 Small",
           "score": 31.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 27
+          "rank": 29
         },
         {
           "model": "Nex N3-Flash-Preview max",
           "score": 30.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 28
+          "rank": 30
         },
         {
           "model": "MiMo-V2.6-Pro",
           "score": 30.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 29
+          "rank": 31
         },
         {
           "model": "MiniMax-M3.1-Flash",
           "score": 29.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 30
+          "rank": 32
         },
         {
           "model": "Qwen3.8-Flash-Next",
           "score": 28.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 31
+          "rank": 33
         },
         {
           "model": "JoyAI-VL-Preview",
           "score": 28.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 32
+          "rank": 34
         },
         {
           "model": "GPT-6 Luna Max",
           "score": 28.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 33
+          "rank": 35
         },
         {
           "model": "GLM-5.3-Flash Max",
           "score": 28.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 34
+          "rank": 36
         },
         {
           "model": "MiMo-V2.6-Flash",
           "score": 27.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 35
+          "rank": 37
         },
         {
           "model": "Mistral Large 4 High",
           "score": 26.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 36
+          "rank": 38
         },
         {
           "model": "Muse Spark Open Xhigh",
           "score": 25.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 37
+          "rank": 39
         },
         {
           "model": "Qwen4 35B A3B Xhigh",
           "score": 25.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 38
+          "rank": 40
         },
         {
           "model": "Solar Mini 4.5",
           "score": 24.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 39
+          "rank": 41
         },
         {
           "model": "Tencent Hy4 Flash",
           "score": 24.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 40
+          "rank": 42
         },
         {
           "model": "Agnes 2.5 Pro Theta",
           "score": 24.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 41
+          "rank": 43
         },
         {
           "model": "Ling-3.2-air",
           "score": 23.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 42
+          "rank": 44
         },
         {
           "model": "Quasar 1.2 358B Max, Based on GLM-5.3",
           "score": 23.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 43
+          "rank": 45
         },
         {
           "model": "DeepSeek V4 Pro 0813 Max",
           "score": 23.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 44
+          "rank": 46
         },
         {
           "model": "Nanbeige4.3-33B",
           "score": 20.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 45
+          "rank": 47
         },
         {
           "model": "Inkling 2 Mini",
           "score": 20.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 46
+          "rank": 48
         },
         {
           "model": "JT-4.1 Flash 236B A21B",
           "score": 19.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 47
+          "rank": 49
         },
         {
           "model": "K2 Horizon 375B A23B",
           "score": 18.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 48
+          "rank": 50
         },
         {
           "model": "Beam 1.0",
           "score": 18.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 49
+          "rank": 51
         },
         {
           "model": "Nanbeige4.3-3B",
           "score": 15.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 50
+          "rank": 52
         },
         {
           "model": "Solar Pro 4",
           "score": 14.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 51
+          "rank": 53
         },
         {
           "model": "K2 Horizon 32B",
           "score": 14.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 52
+          "rank": 54
         },
         {
           "model": "K2 Horizon MoVA 36B A4B",
           "score": 14.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 53
+          "rank": 55
         },
         {
           "model": "Apodex 1.1",
           "score": 14.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 54
+          "rank": 56
         },
         {
           "model": "Nemotron 3.5 Super VL",
           "score": 14.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 55
+          "rank": 57
         },
         {
           "model": "Inkling Xhigh",
           "score": 13.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 56
+          "rank": 58
         },
         {
           "model": "Nemotron 3 Ultra 550B A55B Reasoning",
           "score": 12.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 57
+          "rank": 59
         },
         {
           "model": "Gemini 3.5 Flash-Lite",
           "score": 12.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 58
+          "rank": 60
         },
         {
           "model": "MiniCPM5-15B-A2.5B",
           "score": 11.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 59
+          "rank": 61
         },
         {
           "model": "Mi:dm K 3.0 Pro",
           "score": 11.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 60
+          "rank": 62
         },
         {
           "model": "K2 Horizon 7B",
           "score": 11.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 61
+          "rank": 63
         },
         {
           "model": "A.X-K2",
           "score": 9.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 62
+          "rank": 64
         },
         {
           "model": "K2 Horizon 3.7B",
           "score": 8.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 63
+          "rank": 65
         },
         {
           "model": "K-EXAONE 2.0",
           "score": 8.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 64
+          "rank": 66
         },
         {
           "model": "Muse Glimmer High",
           "score": 6.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 65
+          "rank": 67
         },
         {
           "model": "Command A+",
           "score": 6.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 66
+          "rank": 68
         },
         {
           "model": "LFM3-1.7B",
           "score": 6.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 67
+          "rank": 69
         },
         {
           "model": "Nemotron 3.5 Lightning",
           "score": 6.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 68
+          "rank": 70
         },
         {
           "model": "Gemma 4 E4B Reasoning",
           "score": 5.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 69
+          "rank": 71
         },
         {
           "model": "Mistral Medium 3.5",
           "score": 5.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 70
+          "rank": 72
         },
         {
           "model": "Gemma 4 31B Reasoning",
           "score": 4.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 71
+          "rank": 73
         },
         {
           "model": "Mistral Small 4 Reasoning",
           "score": 4.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 72
+          "rank": 74
         },
         {
           "model": "Gemma 4 26B A4B Reasoning",
           "score": 4.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 73
+          "rank": 75
         },
         {
           "model": "gpt-oss-120b High",
           "score": 4.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 74
+          "rank": 76
         },
         {
           "model": "Gemma 4 12B Reasoning",
           "score": 3.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 75
+          "rank": 77
         },
         {
           "model": "North Mini Code",
           "score": 3.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 76
+          "rank": 78
         },
         {
           "model": "K2 Horizon 0.9B",
           "score": 3.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 77
+          "rank": 79
         },
         {
           "model": "NVIDIA Nemotron 3 Nano 4B",
           "score": 2.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 78
+          "rank": 80
         },
         {
           "model": "LFM3-VL-2B",
           "score": 2.0,
           "url": "https://artificialanalysis.ai/leaderboards/models",
-          "rank": 79
+          "rank": 81
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
-      "contentHash": "fa8bbe27ffdb86ed00fd7d6a3f2bc5c47b326611b490319c51dfd5e2b287c7d7",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
+      "contentHash": "17acac3d3c786b0316ec49339078e4f4589bf48e4844cb36d8ecb95dcaab5a12",
       "status": "ok"
     },
     {
@@ -2769,8 +2781,8 @@
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell"
         }
       ],
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
-      "contentHash": "66b68619886ce9745766cb39c0b78e88cf7eb0fcbcc39dd1bdea6890f1b5b6bd",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
+      "contentHash": "2ffb3521fdfce721fefd89193bce4ce63dafdb88be96fe9f998ea4d8fad7dc1c",
       "status": "ok"
     }
   ],
@@ -2778,31 +2790,31 @@
     {
       "name": "Artificial Analysis",
       "ok": true,
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "rows": 44
     },
     {
       "name": "Music Arena",
       "ok": true,
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "rows": 24
     },
     {
       "name": "WorldScore",
       "ok": true,
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "rows": 70
     },
     {
       "name": "Artificial Analysis LLM",
       "ok": true,
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
-      "rows": 79
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
+      "rows": 81
     },
     {
       "name": "Artificial Analysis Image",
       "ok": true,
-      "retrievedAt": "2026-12-17T20:53:19.611563+08:00",
+      "retrievedAt": "2026-12-18T10:25:49.143552+08:00",
       "rows": 86
     }
   ]
